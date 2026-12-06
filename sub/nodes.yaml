@@ -1,0 +1,897 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: true
+proxies:
+- name: SG-01 | 3.0MB/s | 265ms
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 46.250.244.12
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- type: anytls
+  name: HK-01 | 1.5MB/s | 59ms
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- type: anytls
+  name: HK-02 | 1.5MB/s | 53ms
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: SG-02 | 1.5MB/s | 403ms
+  network: xhttp
+  port: 443
+  server: cdn-genshin-v4-sg.damaoooo.com
+  servername: cdn-genshin-v4-sg.damaoooo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: bc473a68-a21a-407b-a0d3-35bb204bf26a
+  xhttp-opts:
+    host: cdn-genshin-v4-sg.damaoooo.com
+    mode: auto
+    path: /14fa083f-771a-4b79-82af-e2bc21729dbd
+- type: anytls
+  name: TW-01 | 1.0MB/s | 98ms
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: px.ads.linkedin.com
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- type: anytls
+  name: TW-02 | 0.9MB/s | 80ms
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: TW-03 | 0.9MB/s | 89ms
+  server: er8u54dh.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 2902c46c8493
+  udp: true
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- type: vless
+  name: HK-03 | 0.2MB/s | 104ms
+  server: free.fugui.lol
+  port: 47396
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: swdist.apple.com
+  sni: swdist.apple.com
+  skip-cert-verify: false
+  client-fingerprint: ios
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+- cipher: 2022-blake3-chacha20-poly1305
+  name: DE-01 | 3.6MB/s | 231ms
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+  port: 443
+  server: 89.127.4.161
+  type: ss
+- fingerprint: ''
+  name: FR-01 | 3.3MB/s | 269ms
+  password: dongtaiwang.com
+  port: 23550
+  server: ip5.934618.xyz
+  skip-cert-verify: false
+  sni: ip5.934618.xyz
+  type: anytls
+  udp: true
+  username: dongtaiwang.com
+- type: ss
+  name: DE-02 | 3.3MB/s | 241ms
+  server: 47.254.149.216
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: vless
+  server: 94.228.222.89
+  port: 443
+  udp: true
+  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
+  tls: true
+  servername: key-master-saver.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  flow: xtls-rprx-vision
+  name: NL-01 | 2.8MB/s | 204ms
+- type: vless
+  server: 94.185.83.38
+  port: 443
+  udp: true
+  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+  tls: true
+  servername: key-master-saver.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  flow: xtls-rprx-vision
+  name: SE-01 | 2.8MB/s | 246ms
+- name: EE-01 | 2.5MB/s | 241ms
+  type: vless
+  server: 94.159.98.82
+  port: 2053
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  network: tcp
+  tls: true
+  flow: xtls-rprx-vision
+  servername: 94.159.98.82
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: CH-01 | 2.5MB/s | 277ms
+  server: 6484e3g.ch3.nodegate.club
+  port: 443
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  tls: true
+  reality-opts:
+    public-key: KU7TWBmytfGqIiWd2aDB-3O4yvxy0hUevSCy0WKjOkI
+    short-id: f385d1e19e771e35
+  servername: 6484e3g.ch3.nodegate.club
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: fbc9077ac9ef
+  udp: true
+- name: NL-02 | 2.5MB/s | 204ms
+  server: 13.141.36.136
+  port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+    short-id: 7b2b1a14a6e0630d
+  servername: fc82dfx.nl8.h1clayd.click
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /0616f2d729aa
+    host: fc82dfx.nl8.h1clayd.click
+    mode: auto
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: ios
+  name: NL-03 | 2.5MB/s | 273ms
+  password: 5GLNLmNZFM
+  port: 2053
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: ios
+  name: GB-01 | 2.5MB/s | 361ms
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
+- name: ES-01 | 2.5MB/s | 388ms
+  server: 13.143.137.15
+  port: 31001
+  type: vless
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc
+    short-id: 5bc6cbb663c9561d
+  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: RU-01 | 2.4MB/s | 362ms
+  network: xhttp
+  port: 443
+  server: 48.102.213.255
+  servername: ru1.meowcat.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
+  xudp: true
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  name: CN-01 | 2.5MB/s | 610ms
+  port: 955
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.100
+  type: wireguard
+  udp: true
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  name: CN-02 | 2.5MB/s | 626ms
+  password: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  port: 8742
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.207
+  skip-cert-verify: false
+  tls: false
+  type: wireguard
+- cipher: chacha20-ietf-poly1305
+  name: NL-04 | 2.2MB/s | 203ms
+  password: h4DvY5AJqopnzop4dSuyaegyGqOKNkNz
+  port: 1080
+  server: 213.176.16.147
+  type: ss
+  udp: true
+- name: FR-02 | 2.2MB/s | 261ms
+  type: vless
+  server: 9.247.23.153
+  port: 443
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  udp: true
+  network: tcp
+  tls: true
+  flow: xtls-rprx-vision
+  servername: crops-video.download
+  skip-cert-verify: true
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+- name: DE-03 | 2.0MB/s | 277ms
+  client-fingerprint: chrome
+  encryption: none
+  network: ws
+  port: 8443
+  server: 72.61.179.194
+  sub_tag: M003-260806
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.143 Safari/537.36
+    path: /go.php/products
+  xudp: true
+  packet-encoding: xudp
+  servername: v1n3.11676767.xyz
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: RU-02 | 1.8MB/s | 367ms
+  network: xhttp
+  port: 443
+  server: ru1.meowcat.me
+  servername: ru1.meowcat.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    path:
+    - /x
+  name: US-01 | 1.8MB/s | 285ms
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  xudp: true
+- name: US-02 | 1.8MB/s | 287ms
+  type: vmess
+  server: 204.12.225.226
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: avgobeat.org
+  skip-cert-verify: true
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+- name: DE-04 | 1.7MB/s | 295ms
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: US-03 | 1.6MB/s | 383ms
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- type: ss
+  name: DE-05 | 1.6MB/s | 242ms
+  server: 47.254.149.88
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  tls: false
+  skip-cert-verify: false
+- name: DE-06 | 1.2MB/s | 204ms
+  server: c2a3fcg.de27.hopnode.icu
+  port: 443
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  servername: c2a3fcg.de27.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 7b9452553f64
+  udp: true
+- type: hysteria
+  name: US-04 | 1.2MB/s | 378ms
+  server: 38.6.222.132
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: US-05 | 1.3MB/s | 582ms
+  server: 37.203.209.18
+  port: 8443
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+  udp: true
+- name: SE-02 | 1.2MB/s | 297ms
+  server: 74bd2fx.se5.hopnode.icu
+  port: 443
+  type: vless
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  tls: true
+  reality-opts:
+    public-key: oiey7eCpp5k4UB5uW4oPhT48SCmi2Fe615DDYrxe1DQ
+    short-id: 8c2e0bea91576b8a
+  servername: 74bd2fx.se5.hopnode.icu
+  client-fingerprint: firefox
+  network: xhttp
+  xhttp-opts:
+    path: /4976cd8bf3f6
+    host: 74bd2fx.se5.hopnode.icu
+    mode: auto
+  udp: true
+- type: anytls
+  name: US-06 | 1.3MB/s | 888ms
+  server: sdf65h46wr.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+- type: hysteria
+  name: US-07 | 1.1MB/s | 365ms
+  server: 38.6.222.131
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: NL-05 | 1.0MB/s | 259ms
+  network: xhttp
+  port: 443
+  server: 196.240.5.22
+  servername: 7d01ce6f.ferrin.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7d01ce6f-a998-4f16-b76f-ca42461d44f3
+  xhttp-opts:
+    mode: auto
+    path: /
+- type: vless
+  name: US-08 | 0.9MB/s | 523ms
+  server: 16b245t.us15.safetunn.shop
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: 16b245t.us15.safetunn.shop
+  sni: 16b245t.us15.safetunn.shop
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc
+    short-id: 3cf39a81d92c6ad4
+- type: vless
+  server: 196.196.148.227
+  port: 443
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  name: SE-03 | 0.7MB/s | 294ms
+- name: CH-02 | 0.6MB/s | 310ms
+  server: db66aft.ch1.h1clayd.click
+  port: 443
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+    short-id: 8e80a263986b5eac
+  servername: db66aft.ch1.h1clayd.click
+  client-fingerprint: firefox
+  network: tcp
+- type: vless
+  name: DE-07 | 0.5MB/s | 349ms
+  server: free.fugui.lol
+  port: 19482
+  uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: swdist.apple.com
+  sni: swdist.apple.com
+  skip-cert-verify: false
+  client-fingerprint: ios
+  reality-opts:
+    public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+    short-id: fa514b83
+- type: hysteria
+  name: FR-03 | 0.4MB/s | 406ms
+  server: 62.210.124.132
+  port: 24667
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: US-09 | 0.3MB/s | 215ms
+  server: 104.21.87.20
+  port: 2083
+  type: vless
+  uuid: 47525ee4-b128-444a-bcc6-95917b5e2053
+  tls: true
+  alpn:
+  - http/1.1
+  servername: cdn.crackerbinam.org
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /connect-a7b2
+    headers:
+      Host: cdn.crackerbinam.org
+  udp: true
+- name: NL-06 | 0.3MB/s | 355ms
+  server: 196.242.10.64
+  port: 443
+  type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
+    short-id: f29a40c384d08fe7
+  servername: 805c0et.il1.safetunn.shop
+  client-fingerprint: firefox
+  network: tcp
+- name: FI-01 | 0.3MB/s | 1542ms
+  server: 48.102.142.245
+  port: 443
+  type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  auth: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: fi-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: true
+- name: PL-01 | 0.2MB/s | 447ms
+  server: e60764t.pl2.safetunn.shop
+  port: 443
+  type: vless
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  tls: true
+  reality-opts:
+    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
+    short-id: e28362d4f89cc20d
+  servername: e60764t.pl2.safetunn.shop
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: DE-08 | 0.7MB/s | 6485ms
+  server: 196.196.148.229
+  port: 443
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+    short-id: 755b0495328ac861
+  servername: c3c488t.de27.hopnode.icu
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- type: hysteria
+  name: US-10 | 0.2MB/s | 186ms
+  server: 137.175.82.42
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '20'
+  down: '20'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: US-11 | 0.2MB/s | 248ms
+  server: 137.175.82.41
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: vless
+  name: NL-07 | 0.1MB/s | 293ms
+  server: nl.alpheratzz.org
+  port: 8443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: api-v1-6b10251e.vmagnum.win
+  sni: api-v1-6b10251e.vmagnum.win
+  skip-cert-verify: false
+- type: vless
+  name: NL-08 | 0.1MB/s | 600ms
+  server: 55661dt.nl9.hopnode.icu
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  udp: true
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  sni: 55661dt.nl9.hopnode.icu
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+- name: CA-01 | 0.1MB/s | 347ms
+  server: im.lovehk.xyz
+  port: 443
+  type: anytls
+  password: 186f91b5-400a-40aa-9c47-d811865a358c
+  udp: true
+  sni: im.lovehk.xyz
+  skip-cert-verify: true
+- type: vless
+  name: NL-09 | 0.1MB/s | 894ms
+  server: 196.242.10.38
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  servername: 15b171g.nl7.h1clayd.click
+  sni: 15b171g.nl7.h1clayd.click
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+    short-id: 50a749f0eccb628c
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 5b79e8a94241
+proxy-groups:
+- name: 🇭🇰 香港
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  proxies:
+  - HK-01 | 1.5MB/s | 59ms
+  - HK-02 | 1.5MB/s | 53ms
+  - HK-03 | 0.2MB/s | 104ms
+- name: 🇸🇬 新加坡
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  proxies:
+  - SG-01 | 3.0MB/s | 265ms
+  - SG-02 | 1.5MB/s | 403ms
+- name: 🇹🇼 台湾
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  proxies:
+  - TW-01 | 1.0MB/s | 98ms
+  - TW-02 | 0.9MB/s | 80ms
+  - TW-03 | 0.9MB/s | 89ms
+- name: 🚀 亚洲自动
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  proxies:
+  - SG-01 | 3.0MB/s | 265ms
+  - HK-01 | 1.5MB/s | 59ms
+  - HK-02 | 1.5MB/s | 53ms
+  - SG-02 | 1.5MB/s | 403ms
+  - TW-01 | 1.0MB/s | 98ms
+  - TW-02 | 0.9MB/s | 80ms
+  - TW-03 | 0.9MB/s | 89ms
+  - HK-03 | 0.2MB/s | 104ms
+- name: ⚡ 极速精选
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 30
+  lazy: true
+  proxies:
+  - SG-01 | 3.0MB/s | 265ms
+  - HK-01 | 1.5MB/s | 59ms
+  - HK-02 | 1.5MB/s | 53ms
+  - SG-02 | 1.5MB/s | 403ms
+  - TW-01 | 1.0MB/s | 98ms
+  - TW-02 | 0.9MB/s | 80ms
+  - TW-03 | 0.9MB/s | 89ms
+  - HK-03 | 0.2MB/s | 104ms
+- name: ♻️ 全部自动
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 600
+  tolerance: 100
+  lazy: true
+  proxies:
+  - SG-01 | 3.0MB/s | 265ms
+  - HK-01 | 1.5MB/s | 59ms
+  - HK-02 | 1.5MB/s | 53ms
+  - SG-02 | 1.5MB/s | 403ms
+  - TW-01 | 1.0MB/s | 98ms
+  - TW-02 | 0.9MB/s | 80ms
+  - TW-03 | 0.9MB/s | 89ms
+  - HK-03 | 0.2MB/s | 104ms
+  - DE-01 | 3.6MB/s | 231ms
+  - FR-01 | 3.3MB/s | 269ms
+  - DE-02 | 3.3MB/s | 241ms
+  - NL-01 | 2.8MB/s | 204ms
+  - SE-01 | 2.8MB/s | 246ms
+  - EE-01 | 2.5MB/s | 241ms
+  - CH-01 | 2.5MB/s | 277ms
+  - NL-02 | 2.5MB/s | 204ms
+  - NL-03 | 2.5MB/s | 273ms
+  - GB-01 | 2.5MB/s | 361ms
+  - ES-01 | 2.5MB/s | 388ms
+  - RU-01 | 2.4MB/s | 362ms
+  - CN-01 | 2.5MB/s | 610ms
+  - CN-02 | 2.5MB/s | 626ms
+  - NL-04 | 2.2MB/s | 203ms
+  - FR-02 | 2.2MB/s | 261ms
+  - DE-03 | 2.0MB/s | 277ms
+  - RU-02 | 1.8MB/s | 367ms
+  - US-01 | 1.8MB/s | 285ms
+  - US-02 | 1.8MB/s | 287ms
+  - DE-04 | 1.7MB/s | 295ms
+  - US-03 | 1.6MB/s | 383ms
+  - DE-05 | 1.6MB/s | 242ms
+  - DE-06 | 1.2MB/s | 204ms
+  - US-04 | 1.2MB/s | 378ms
+  - US-05 | 1.3MB/s | 582ms
+  - SE-02 | 1.2MB/s | 297ms
+  - US-06 | 1.3MB/s | 888ms
+  - US-07 | 1.1MB/s | 365ms
+  - NL-05 | 1.0MB/s | 259ms
+  - US-08 | 0.9MB/s | 523ms
+  - SE-03 | 0.7MB/s | 294ms
+  - CH-02 | 0.6MB/s | 310ms
+  - DE-07 | 0.5MB/s | 349ms
+  - FR-03 | 0.4MB/s | 406ms
+  - US-09 | 0.3MB/s | 215ms
+  - NL-06 | 0.3MB/s | 355ms
+  - FI-01 | 0.3MB/s | 1542ms
+  - PL-01 | 0.2MB/s | 447ms
+  - DE-08 | 0.7MB/s | 6485ms
+  - US-10 | 0.2MB/s | 186ms
+  - US-11 | 0.2MB/s | 248ms
+  - NL-07 | 0.1MB/s | 293ms
+  - NL-08 | 0.1MB/s | 600ms
+  - CA-01 | 0.1MB/s | 347ms
+  - NL-09 | 0.1MB/s | 894ms
+- name: 🔯 手动选择
+  type: select
+  proxies:
+  - ♻️ 全部自动
+  - 🇭🇰 香港
+  - 🇸🇬 新加坡
+  - 🇹🇼 台湾
+  - SG-01 | 3.0MB/s | 265ms
+  - HK-01 | 1.5MB/s | 59ms
+  - HK-02 | 1.5MB/s | 53ms
+  - SG-02 | 1.5MB/s | 403ms
+  - TW-01 | 1.0MB/s | 98ms
+  - TW-02 | 0.9MB/s | 80ms
+  - TW-03 | 0.9MB/s | 89ms
+  - HK-03 | 0.2MB/s | 104ms
+  - DE-01 | 3.6MB/s | 231ms
+  - FR-01 | 3.3MB/s | 269ms
+  - DE-02 | 3.3MB/s | 241ms
+  - NL-01 | 2.8MB/s | 204ms
+  - SE-01 | 2.8MB/s | 246ms
+  - EE-01 | 2.5MB/s | 241ms
+  - CH-01 | 2.5MB/s | 277ms
+  - NL-02 | 2.5MB/s | 204ms
+  - NL-03 | 2.5MB/s | 273ms
+  - GB-01 | 2.5MB/s | 361ms
+  - ES-01 | 2.5MB/s | 388ms
+  - RU-01 | 2.4MB/s | 362ms
+  - CN-01 | 2.5MB/s | 610ms
+  - CN-02 | 2.5MB/s | 626ms
+  - NL-04 | 2.2MB/s | 203ms
+  - FR-02 | 2.2MB/s | 261ms
+  - DE-03 | 2.0MB/s | 277ms
+  - RU-02 | 1.8MB/s | 367ms
+  - US-01 | 1.8MB/s | 285ms
+  - US-02 | 1.8MB/s | 287ms
+  - DE-04 | 1.7MB/s | 295ms
+  - US-03 | 1.6MB/s | 383ms
+  - DE-05 | 1.6MB/s | 242ms
+  - DE-06 | 1.2MB/s | 204ms
+  - US-04 | 1.2MB/s | 378ms
+  - US-05 | 1.3MB/s | 582ms
+  - SE-02 | 1.2MB/s | 297ms
+  - US-06 | 1.3MB/s | 888ms
+  - US-07 | 1.1MB/s | 365ms
+  - NL-05 | 1.0MB/s | 259ms
+  - US-08 | 0.9MB/s | 523ms
+  - SE-03 | 0.7MB/s | 294ms
+  - CH-02 | 0.6MB/s | 310ms
+  - DE-07 | 0.5MB/s | 349ms
+  - FR-03 | 0.4MB/s | 406ms
+  - US-09 | 0.3MB/s | 215ms
+  - NL-06 | 0.3MB/s | 355ms
+  - FI-01 | 0.3MB/s | 1542ms
+  - PL-01 | 0.2MB/s | 447ms
+  - DE-08 | 0.7MB/s | 6485ms
+  - US-10 | 0.2MB/s | 186ms
+  - US-11 | 0.2MB/s | 248ms
+  - NL-07 | 0.1MB/s | 293ms
+  - NL-08 | 0.1MB/s | 600ms
+  - CA-01 | 0.1MB/s | 347ms
+  - NL-09 | 0.1MB/s | 894ms
+  - DIRECT
+rules:
+- GEOIP,CN,DIRECT
+- DOMAIN-SUFFIX,cn,DIRECT
+- MATCH,🔯 手动选择
