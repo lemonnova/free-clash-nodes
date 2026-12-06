@@ -1,0 +1,305 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: true
+proxies:
+- name: ES-01 [0.26MB/s 2070ms]
+  server: 13.143.137.15
+  port: 31001
+  type: vless
+  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc
+    short-id: 5bc6cbb663c9561d
+  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- type: anytls
+  name: HK-01 [1.76MB/s 251ms]
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- type: anytls
+  name: HK-02 [1.39MB/s 105ms]
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: JP-01 [0.55MB/s 2097ms]
+  type: vless
+  server: icook.hk
+  port: 443
+  uuid: 0926cac2-cdb1-405a-9454-796585658a24
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: proxytunnel-2df.pages.dev
+  tls: true
+  servername: proxytunnel-2df.pages.dev
+  client-fingerprint: chrome
+- name: JP-02 [0.44MB/s 1024ms]
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  username: tB4vN7qP
+- name: KR-01 [0.30MB/s 491ms]
+  type: vless
+  server: 151.245.106.49
+  port: 2053
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  udp: true
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+- name: KR-02 [0.22MB/s 704ms]
+  port: 1090
+  server: 121.169.46.116
+  skip-cert-verify: true
+  type: socks5
+  username: T2clM0QlM0Q6
+- name: SG-01 [0.63MB/s 993ms]
+  password: 8ajed28p064z
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_e2492c71-zone-isp_proxy1-ip-178.171.23.238
+- name: TW-01 [0.78MB/s 265ms]
+  server: er8u54dh.df6h451rh.xin
+  port: 443
+  type: anytls
+  password: 2902c46c8493
+  udp: true
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+- type: anytls
+  name: TW-02 [0.52MB/s 378ms]
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- type: anytls
+  name: TW-03 [0.21MB/s 601ms]
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: px.ads.linkedin.com
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- type: hysteria
+  name: US-01 [0.30MB/s 2381ms]
+  server: 38.6.222.132
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: US-02 [0.25MB/s 1970ms]
+  server: 38.6.222.131
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: US-03 [0.23MB/s 897ms]
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+proxy-groups:
+- name: 🇭🇰 香港
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - HK-01 [1.76MB/s 251ms]
+  - HK-02 [1.39MB/s 105ms]
+- name: 🇸🇬 新加坡
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - SG-01 [0.63MB/s 993ms]
+- name: 🇯🇵 日本
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - JP-01 [0.55MB/s 2097ms]
+  - JP-02 [0.44MB/s 1024ms]
+- name: 🇰🇷 韩国
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - KR-01 [0.30MB/s 491ms]
+  - KR-02 [0.22MB/s 704ms]
+- name: 🇹🇼 台湾
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - TW-01 [0.78MB/s 265ms]
+  - TW-02 [0.52MB/s 378ms]
+  - TW-03 [0.21MB/s 601ms]
+- name: 🚀 亚洲自动
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - HK-01 [1.76MB/s 251ms]
+  - HK-02 [1.39MB/s 105ms]
+  - JP-01 [0.55MB/s 2097ms]
+  - JP-02 [0.44MB/s 1024ms]
+  - KR-01 [0.30MB/s 491ms]
+  - KR-02 [0.22MB/s 704ms]
+  - SG-01 [0.63MB/s 993ms]
+  - TW-01 [0.78MB/s 265ms]
+  - TW-02 [0.52MB/s 378ms]
+  - TW-03 [0.21MB/s 601ms]
+- name: ⚡ 极速精选
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - HK-01 [1.76MB/s 251ms]
+  - HK-02 [1.39MB/s 105ms]
+  - TW-01 [0.78MB/s 265ms]
+  - SG-01 [0.63MB/s 993ms]
+  - JP-01 [0.55MB/s 2097ms]
+  - TW-02 [0.52MB/s 378ms]
+- name: 🔐 加密节点
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - ES-01 [0.26MB/s 2070ms]
+  - HK-01 [1.76MB/s 251ms]
+  - HK-02 [1.39MB/s 105ms]
+  - JP-01 [0.55MB/s 2097ms]
+  - KR-01 [0.30MB/s 491ms]
+  - TW-01 [0.78MB/s 265ms]
+  - TW-02 [0.52MB/s 378ms]
+  - TW-03 [0.21MB/s 601ms]
+  - US-01 [0.30MB/s 2381ms]
+  - US-02 [0.25MB/s 1970ms]
+  - US-03 [0.23MB/s 897ms]
+- name: ♻️ 全部自动
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - ES-01 [0.26MB/s 2070ms]
+  - HK-01 [1.76MB/s 251ms]
+  - HK-02 [1.39MB/s 105ms]
+  - JP-01 [0.55MB/s 2097ms]
+  - JP-02 [0.44MB/s 1024ms]
+  - KR-01 [0.30MB/s 491ms]
+  - KR-02 [0.22MB/s 704ms]
+  - SG-01 [0.63MB/s 993ms]
+  - TW-01 [0.78MB/s 265ms]
+  - TW-02 [0.52MB/s 378ms]
+  - TW-03 [0.21MB/s 601ms]
+  - US-01 [0.30MB/s 2381ms]
+  - US-02 [0.25MB/s 1970ms]
+  - US-03 [0.23MB/s 897ms]
+- name: 🔯 手动选择
+  type: select
+  proxies:
+  - ♻️ 全部自动
+  - 🇭🇰 香港
+  - 🇸🇬 新加坡
+  - 🇯🇵 日本
+  - 🇰🇷 韩国
+  - 🇹🇼 台湾
+  - 🚀 亚洲自动
+  - ⚡ 极速精选
+  - 🔐 加密节点
+  - ES-01 [0.26MB/s 2070ms]
+  - HK-01 [1.76MB/s 251ms]
+  - HK-02 [1.39MB/s 105ms]
+  - JP-01 [0.55MB/s 2097ms]
+  - JP-02 [0.44MB/s 1024ms]
+  - KR-01 [0.30MB/s 491ms]
+  - KR-02 [0.22MB/s 704ms]
+  - SG-01 [0.63MB/s 993ms]
+  - TW-01 [0.78MB/s 265ms]
+  - TW-02 [0.52MB/s 378ms]
+  - TW-03 [0.21MB/s 601ms]
+  - US-01 [0.30MB/s 2381ms]
+  - US-02 [0.25MB/s 1970ms]
+  - US-03 [0.23MB/s 897ms]
+  - DIRECT
+rules:
+- GEOIP,CN,DIRECT
+- DOMAIN-SUFFIX,cn,DIRECT
+- MATCH,🔯 手动选择
