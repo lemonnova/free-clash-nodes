@@ -1,0 +1,226 @@
+[
+ {
+  "name": "ES-01 [0.26MB/s 2070ms]",
+  "region": "ES",
+  "mbps": 0.26,
+  "delay": 2070,
+  "type": "vless",
+  "server": "13.143.137.15",
+  "egress_ip": "76.164.203.38",
+  "egress_colo": "MAD",
+  "rounds_ok": 3,
+  "mbps_each_round": [
+   0.26,
+   0.32,
+   0.23
+  ]
+ },
+ {
+  "name": "HK-01 [1.76MB/s 251ms]",
+  "region": "HK",
+  "mbps": 1.76,
+  "delay": 251,
+  "type": "anytls",
+  "server": "ibsdsf.df6h451rh.xin",
+  "egress_ip": "203.218.76.22",
+  "egress_colo": "HKG",
+  "rounds_ok": 3,
+  "mbps_each_round": [
+   1.22,
+   4.15,
+   1.76
+  ]
+ },
+ {
+  "name": "HK-02 [1.39MB/s 105ms]",
+  "region": "HK",
+  "mbps": 1.39,
+  "delay": 105,
+  "type": "anytls",
+  "server": "5641sdds.df6h451rh.xin",
+  "egress_ip": "112.118.37.232",
+  "egress_colo": "HKG",
+  "rounds_ok": 3,
+  "mbps_each_round": [
+   1.39,
+   1.29,
+   1.55
+  ]
+ },
+ {
+  "name": "JP-01 [0.55MB/s 2097ms]",
+  "region": "JP",
+  "mbps": 0.55,
+  "delay": 2097,
+  "type": "vless",
+  "server": "icook.hk",
+  "egress_ip": "141.147.162.33",
+  "egress_colo": "NRT",
+  "rounds_ok": 3,
+  "mbps_each_round": [
+   0.12,
+   0.55,
+   0.75
+  ]
+ },
+ {
+  "name": "JP-02 [0.44MB/s 1024ms]",
+  "region": "JP",
+  "mbps": 0.44,
+  "delay": 1024,
+  "type": "socks5",
+  "server": "103.248.150.238",
+  "egress_ip": "103.248.150.238",
+  "egress_colo": "NRT",
+  "rounds_ok": 3,
+  "mbps_each_round": [
+   0.44,
+   0.52,
+   0.43
+  ]
+ },
+ {
+  "name": "KR-01 [0.30MB/s 491ms]",
+  "region": "KR",
+  "mbps": 0.3,
+  "delay": 491,
+  "type": "vless",
+  "server": "151.245.106.49",
+  "egress_ip": "151.245.106.49",
+  "egress_colo": "NRT",
+  "rounds_ok": 3,
+  "mbps_each_round": [
+   0.3,
+   0.41,
+   0.0
+  ]
+ },
+ {
+  "name": "KR-02 [0.22MB/s 704ms]",
+  "region": "KR",
+  "mbps": 0.22,
+  "delay": 704,
+  "type": "socks5",
+  "server": "121.169.46.116",
+  "egress_ip": "121.169.46.116",
+  "egress_colo": "ICN",
+  "rounds_ok": 3,
+  "mbps_each_round": [
+   0.28,
+   0.22,
+   0.16
+  ]
+ },
+ {
+  "name": "SG-01 [0.63MB/s 993ms]",
+  "region": "SG",
+  "mbps": 0.63,
+  "delay": 993,
+  "type": "http",
+  "server": "brd.superproxy.io",
+  "egress_ip": "178.171.23.238",
+  "egress_colo": "SIN",
+  "rounds_ok": 3,
+  "mbps_each_round": [
+   0.63,
+   0.56,
+   0.72
+  ]
+ },
+ {
+  "name": "TW-01 [0.78MB/s 265ms]",
+  "region": "TW",
+  "mbps": 0.78,
+  "delay": 265,
+  "type": "anytls",
+  "server": "er8u54dh.df6h451rh.xin",
+  "egress_ip": "60.249.85.31",
+  "egress_colo": "TPE",
+  "rounds_ok": 3,
+  "mbps_each_round": [
+   0.78,
+   0.77,
+   0.88
+  ]
+ },
+ {
+  "name": "TW-02 [0.52MB/s 378ms]",
+  "region": "TW",
+  "mbps": 0.52,
+  "delay": 378,
+  "type": "anytls",
+  "server": "rtifgjdr.df6h451rh.xin",
+  "egress_ip": "211.22.180.127",
+  "egress_colo": "KHH",
+  "rounds_ok": 3,
+  "mbps_each_round": [
+   0.52,
+   0.63,
+   0.49
+  ]
+ },
+ {
+  "name": "TW-03 [0.21MB/s 601ms]",
+  "region": "TW",
+  "mbps": 0.21,
+  "delay": 601,
+  "type": "anytls",
+  "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
+  "egress_ip": "220.130.58.136",
+  "egress_colo": "KHH",
+  "rounds_ok": 2,
+  "mbps_each_round": [
+   0.21,
+   0.0,
+   0.21
+  ]
+ },
+ {
+  "name": "US-01 [0.30MB/s 2381ms]",
+  "region": "US",
+  "mbps": 0.3,
+  "delay": 2381,
+  "type": "hysteria",
+  "server": "38.6.222.132",
+  "egress_ip": "198.200.57.141",
+  "egress_colo": "SJC",
+  "rounds_ok": 3,
+  "mbps_each_round": [
+   0.33,
+   0.27,
+   0.3
+  ]
+ },
+ {
+  "name": "US-02 [0.25MB/s 1970ms]",
+  "region": "US",
+  "mbps": 0.25,
+  "delay": 1970,
+  "type": "hysteria",
+  "server": "38.6.222.131",
+  "egress_ip": "198.200.57.141",
+  "egress_colo": "SJC",
+  "rounds_ok": 3,
+  "mbps_each_round": [
+   0.34,
+   0.25,
+   0.14
+  ]
+ },
+ {
+  "name": "US-03 [0.23MB/s 897ms]",
+  "region": "US",
+  "mbps": 0.23,
+  "delay": 897,
+  "type": "vmess",
+  "server": "172.245.106.236",
+  "egress_ip": "172.245.106.236",
+  "egress_colo": "ORD",
+  "rounds_ok": 3,
+  "mbps_each_round": [
+   0.39,
+   0.23,
+   0.05
+  ]
+ }
+]
