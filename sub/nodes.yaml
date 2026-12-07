@@ -1,0 +1,1549 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: true
+proxies:
+- ip: 172.16.0.2/32
+  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
+  mtu: 1280
+  name: CN-01 [2.93MB/s]
+  port: 955
+  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  reserved:
+  - 0
+  - 0
+  - 0
+  server: 8.6.112.100
+  type: wireguard
+  udp: true
+  _src: ermaozi
+- name: DE-01 [7.99MB/s]
+  type: hysteria2
+  server: 177.3.221.167
+  port: 443
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  skip-cert-verify: true
+  sni: de-reserv.alderfield.apruxdomain.xyz
+- type: ss
+  name: DE-02 [2.38MB/s]
+  server: 47.254.171.1
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: free18
+- type: ss
+  name: DE-03 [2.13MB/s]
+  server: 47.254.149.88
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  tls: false
+  skip-cert-verify: false
+  _src: barabama-cfmem
+- type: ss
+  name: DE-04 [2.07MB/s]
+  server: 47.254.171.1
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: Barabama/FreeNodes/nodes/merged.yaml
+- type: ss
+  server: 47.254.183.65
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  name: DE-05 [2.04MB/s]
+  _src: Barabama/FreeNodes/nodes/merged.yaml
+- type: ss
+  name: DE-06 [1.82MB/s]
+  server: 47.254.183.65
+  port: 443
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  cipher: 2022-blake3-chacha20-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: free18
+- name: DE-07 [1.67MB/s]
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  _src: ermaozi
+- name: DE-08 [1.63MB/s]
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  _src: ermaozi
+- name: DE-09 [1.62MB/s]
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  _src: ermaozi
+- name: DE-10 [1.53MB/s]
+  port: 9002
+  server: 158.173.154.3
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: DE-11 [1.36MB/s]
+  server: c2a3fcg.de27.hopnode.icu
+  port: 443
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+  servername: c2a3fcg.de27.hopnode.icu
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 7b9452553f64
+  udp: true
+  _src: ermaozi
+- fingerprint: ''
+  name: FR-01 [4.61MB/s]
+  password: dongtaiwang.com
+  port: 23550
+  server: ip5.934618.xyz
+  skip-cert-verify: false
+  sni: ip5.934618.xyz
+  type: anytls
+  udp: true
+  username: dongtaiwang.com
+  _src: ermaozi
+- type: vless
+  name: FR-02 [2.62MB/s]
+  server: 104.224.47.81
+  port: 443
+  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: crops-video.download
+  sni: crops-video.download
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  _src: free18
+- name: FR-03 [2.42MB/s]
+  type: vless
+  server: fr3.starmy.store
+  port: 443
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  udp: true
+  tls: true
+  servername: fr3.starmy.store
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  flow: xtls-rprx-vision
+  _src: barryfar
+- name: FR-04 [2.31MB/s]
+  type: vless
+  server: 194.122.84.180
+  port: 443
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  udp: true
+  tls: true
+  servername: fr3.starmy.store
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
+    short-id: ee91aef543760cea
+  flow: xtls-rprx-vision
+  _src: barryfar
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: FR-05 [2.18MB/s]
+  network: tcp
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  server: edge.bookmai.com
+  servername: mother-earth.fyi
+  tls: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  x-toolall-mihomo: true
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: FR-06 [2.14MB/s]
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  _src: ermaozi
+- type: hysteria
+  name: FR-07 [2.02MB/s]
+  server: 62.210.124.132
+  port: 24667
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+  _src: barabama-cfmem
+- name: FR-08 [1.98MB/s]
+  type: vless
+  server: edge.bookmai.com
+  port: 443
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  udp: true
+  tls: true
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  flow: xtls-rprx-vision
+  _src: barryfar
+- name: FR-09 [1.97MB/s]
+  type: vless
+  server: 37.235.217.114
+  port: 443
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  udp: true
+  tls: true
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+    short-id: ''
+  flow: xtls-rprx-vision
+- name: FR-10 [1.72MB/s]
+  port: 6103
+  server: 87.98.174.157
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  _src: Barabama/FreeNodes/nodes/merged.yaml
+- type: anytls
+  name: HK-01 [16.75MB/s]
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  _src: barabama-cfmem
+- type: anytls
+  name: HK-02 [14.25MB/s]
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+  _src: barabama-cfmem
+- name: IL-01 [1.73MB/s]
+  port: 443
+  server: 62.90.77.30
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  _src: Barabama/FreeNodes/nodes/merged.yaml
+- name: JP-01 [2.62MB/s]
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  username: tB4vN7qP
+  _src: ermaozi
+- name: JP-02 [0.56MB/s]
+  port: 443
+  server: fan.571589.xyz
+  tls: true
+  type: http
+  _src: Ruk1ng001/freeSub:clash.yaml
+- client-fingerprint: ios
+  name: KR-01 [5.28MB/s]
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  _src: Au1rxx/free-vpn-subscriptions/output/by-country/clash-KR.yaml
+- client-fingerprint: firefox
+  name: KR-02 [4.02MB/s]
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  _src: au1rxx-kr
+- name: LT-01 [1.82MB/s]
+  type: vless
+  server: 13.141.36.121
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  servername: bdc5a0t.lt1.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  _src: barryfar
+- name: LT-02 [1.26MB/s]
+  type: vless
+  server: 45.15.179.54
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  servername: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  _src: barryfar
+- name: LT-03 [1.20MB/s]
+  type: vless
+  server: bdc5a0t.lt3.h1clayd.click
+  port: 443
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  udp: true
+  tls: true
+  servername: bdc5a0t.lt3.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  _src: barryfar
+- name: MX-01 [0.32MB/s]
+  password: DJy1T0dt
+  port: 42000
+  server: 144.225.47.8
+  type: socks5
+  username: Tek2x6av
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: NL-01 [2.17MB/s]
+  password: 'null'
+  port: 443
+  server: 5.255.118.82
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+  _src: Barabama/FreeNodes/nodes/merged.yaml
+- name: NL-02 [2.08MB/s]
+  password: 'null'
+  port: 9002
+  server: 84.17.47.126
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: NL-03 [2.04MB/s]
+  port: 443
+  server: 185.246.153.42
+  skip-cert-verify: true
+  sni: 482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.apache-iv.com
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- type: vless
+  server: 94.228.222.89
+  port: 443
+  udp: true
+  uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
+  tls: true
+  servername: key-master-saver.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
+  flow: xtls-rprx-vision
+  name: NL-04 [2.04MB/s]
+  _src: Barabama/FreeNodes/nodes/merged.yaml
+- name: NL-05 [1.94MB/s]
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: NL-06 [1.85MB/s]
+  password: None
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  _src: ermaozi
+- name: NL-07 [1.77MB/s]
+  password: ''
+  port: 9002
+  server: 84.17.47.146
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: NL-08 [1.73MB/s]
+  password: None
+  port: 443
+  server: 51.158.243.91
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  _src: Barabama/FreeNodes/nodes/merged.yaml
+- name: NL-09 [1.71MB/s]
+  password: None
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  _src: ermaozi
+- name: NL-10 [1.70MB/s]
+  password: 'null'
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  x-toolall-mihomo: true
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: NL-11 [1.69MB/s]
+  password: 'null'
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  _src: ermaozi
+- name: NL-12 [1.60MB/s]
+  password: None
+  port: 9002
+  server: 84.17.47.149
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  _src: ermaozi
+- name: NL-13 [1.60MB/s]
+  password: 'null'
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+  _src: Barabama/FreeNodes/nodes/merged.yaml
+- name: NL-14 [1.57MB/s]
+  password: 'null'
+  port: 9002
+  server: 84.17.47.147
+  skip-cert-verify: true
+  sni: 84.17.47.147
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+  _src: ermaozi
+- name: NL-15 [1.55MB/s]
+  password: None
+  port: 9002
+  server: 84.17.47.123
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: NL-16 [1.52MB/s]
+  password: 'null'
+  port: 9002
+  server: 84.17.47.146
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: NL-17 [1.22MB/s]
+  server: 196.242.10.64
+  port: 443
+  type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: _PmAltJdmbTFK8AH3rdXjDki7uCLFhfQ3ZNdTY3lUjQ
+    short-id: f29a40c384d08fe7
+  servername: 805c0et.il1.safetunn.shop
+  client-fingerprint: firefox
+  network: tcp
+  _src: ermaozi
+- name: NL-18 [0.37MB/s]
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  _src: ermaozi
+- type: vless
+  name: PL-01 [4.02MB/s]
+  server: 89.40.1.66
+  port: 443
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  udp: true
+  tls: true
+  servername: 4f008dg.pl9.nodegate.club
+  sni: 4f008dg.pl9.nodegate.club
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
+    short-id: 5a315c38f545398e
+  network: grpc
+  grpc-opts:
+    grpc-service-name: c93d46252fef
+  _src: free18
+- name: RO-01 [2.11MB/s]
+  port: 9002
+  server: 193.176.84.20
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: RO-02 [2.11MB/s]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: RO-03 [2.10MB/s]
+  password: None
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  _src: ermaozi
+- name: RO-04 [2.06MB/s]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: RO-05 [2.06MB/s]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.33
+  skip-cert-verify: true
+  sni: 193.176.84.33
+  tls: true
+  type: http
+  username: 'null'
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: RO-06 [2.04MB/s]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: RO-07 [2.03MB/s]
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  _src: ermaozi
+- name: RO-08 [2.02MB/s]
+  password: None
+  port: 9002
+  server: 193.176.84.37
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: RO-09 [1.99MB/s]
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+  _src: ermaozi
+- name: RO-10 [1.99MB/s]
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: RO-11 [1.98MB/s]
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  tls: true
+  type: http
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: RO-12 [1.98MB/s]
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  _src: ermaozi
+- name: RO-13 [1.97MB/s]
+  port: 9002
+  server: 193.176.84.39
+  skip-cert-verify: true
+  tls: true
+  type: http
+  _src: ermaozi
+- name: RO-14 [1.96MB/s]
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  _src: ermaozi
+- name: RO-15 [1.95MB/s]
+  port: 9002
+  server: 193.176.84.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: RO-16 [1.94MB/s]
+  port: 9002
+  server: 193.176.84.21
+  skip-cert-verify: true
+  sub_tag: Z001-260618
+  tls: true
+  type: http
+  udp: true
+- name: RO-17 [1.84MB/s]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  sni: 193.176.84.35
+  tls: true
+  type: http
+  username: 'null'
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: RO-18 [1.81MB/s]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: RO-19 [1.73MB/s]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.33
+  skip-cert-verify: true
+  sni: 193.176.84.33
+  tls: true
+  type: http
+  username: 'null'
+  _src: ermaozi
+- name: RO-20 [1.72MB/s]
+  port: 9002
+  server: 193.176.84.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  _src: ermaozi
+- name: RO-21 [1.67MB/s]
+  port: 9002
+  server: 193.176.84.30
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: RO-22 [1.66MB/s]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: RO-23 [1.60MB/s]
+  port: 9002
+  server: 193.176.84.40
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
+  _src: ermaozi
+- name: RO-24 [1.06MB/s]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+  _src: Barabama/FreeNodes/nodes/merged.yaml
+- name: RO-25 [0.37MB/s]
+  password: 'null'
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  _src: ermaozi
+- name: RU-01 [1.91MB/s]
+  port: 1446
+  server: 46.29.166.134
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- type: vless
+  server: 196.196.148.227
+  port: 443
+  udp: true
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  name: SE-01 [0.44MB/s]
+- name: SG-01 [4.26MB/s]
+  password: 8ajed28p064z
+  port: 44445
+  server: brd.superproxy.io
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: brd-customer-hl_e2492c71-zone-isp_proxy1-ip-178.171.23.238
+  _src: ermaozi
+- name: SG-02 [1.13MB/s]
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  _src: Ruk1ng001/freeSub:clash.yaml
+- name: TH-01 [4.63MB/s]
+  password: VAwyJQX0iKMJiyCw5UVK9wGH
+  port: 42000
+  server: 103.14.164.202
+  skip-cert-verify: true
+  type: socks5
+  username: route164JIa2CBPxfy
+  _src: ermaozi
+- name: TH-02 [0.14MB/s]
+  password: YlRoWvE0dL_cUqS94wPeKnA4
+  port: 62000
+  server: 87.84.49.245
+  type: socks5
+  username: ks878449260d
+  _src: Ruk1ng001/freeSub/clash.yaml
+- type: ss
+  name: TR-01 [2.27MB/s]
+  server: 194.87.41.228
+  port: 443
+  password: JU2q16VbzePsdasZEbPXWT
+  cipher: chacha20-ietf-poly1305
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  _src: free18
+- name: TW-01 [11.64MB/s]
+  password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+  _src: ermaozi
+- name: TW-02 [4.70MB/s]
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sub_tag: M001-260618
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  udp: true
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+- type: anytls
+  name: TW-03 [1.64MB/s]
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: px.ads.linkedin.com
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  _src: barabama-cfmem
+- name: US-01 [3.07MB/s]
+  type: vmess
+  server: 172.67.190.164
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: guanwang.awsno.com
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+  _src: barryfar
+- type: vmess
+  name: US-02 [2.98MB/s]
+  server: 172.67.190.164
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+  _src: Barabama/FreeNodes/nodes/merged.yaml
+- name: US-03 [2.87MB/s]
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  _src: ermaozi
+- type: vmess
+  name: US-04 [2.83MB/s]
+  server: 188.114.99.137
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: US-05 [2.82MB/s]
+  port: 8443
+  server: 45.150.164.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: US-06 [2.69MB/s]
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  _src: ermaozi
+- name: US-07 [2.54MB/s]
+  password: ''
+  port: 9002
+  server: 138.199.35.201
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: US-08 [2.42MB/s]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.206
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  _src: Ruk1ng001/freeSub/clash.yaml
+- name: US-09 [2.37MB/s]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.202
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: US-10 [2.35MB/s]
+  port: 9002
+  server: 138.199.35.213
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: US-11 [2.33MB/s]
+  password: 'null'
+  port: 443
+  server: 23.133.176.14
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+  _src: Barabama/FreeNodes/nodes/merged.yaml
+- name: US-12 [2.23MB/s]
+  password: ''
+  port: 9002
+  server: 138.199.35.203
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: US-13 [2.20MB/s]
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  _src: ermaozi
+- name: US-14 [2.18MB/s]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.214
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: US-15 [2.15MB/s]
+  password: ''
+  port: 9002
+  server: 138.199.35.196
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+  udp: true
+- name: US-16 [2.11MB/s]
+  password: 'null'
+  port: 9002
+  server: 138.199.35.198
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- name: US-17 [2.02MB/s]
+  port: 9002
+  server: 138.199.35.204
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: US-18 [2.01MB/s]
+  port: 9002
+  server: 138.199.35.212
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+  _src: ermaozi
+- name: US-19 [1.68MB/s]
+  type: vless
+  server: usa3.nfnpx.online
+  port: 443
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  udp: true
+  tls: true
+  servername: usa3.nfnpx.online
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  flow: xtls-rprx-vision
+  _src: barryfar
+- type: hysteria
+  name: US-20 [1.61MB/s]
+  server: 38.6.222.131
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: US-21 [1.59MB/s]
+  server: 38.6.222.132
+  port: 11008
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- name: US-22 [1.13MB/s]
+  password: 75bPoRcB
+  port: 62000
+  server: 216.132.114.27
+  type: socks5
+  username: JzufiJ62
+  _src: Ruk1ng001/freeSub/clash.yaml
+- type: hysteria
+  name: US-23 [0.86MB/s]
+  server: 137.175.82.41
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '11'
+  down: '55'
+  auth-str: dongtaiwang.com
+- type: hysteria
+  name: US-24 [0.86MB/s]
+  server: 137.175.82.42
+  port: 20022
+  password: dongtaiwang.com
+  tls: true
+  servername: bing.com
+  sni: bing.com
+  skip-cert-verify: true
+  alpn:
+  - h3
+  up: '20'
+  down: '20'
+  auth-str: dongtaiwang.com
+  _src: barabama-cfmem
+- name: US-25 [0.39MB/s]
+  port: 443
+  server: 137.175.22.84
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  _src: Barabama/FreeNodes/nodes/merged.yaml
+proxy-groups:
+- name: 🇭🇰 香港
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - HK-01 [16.75MB/s]
+  - HK-02 [14.25MB/s]
+- name: 🇸🇬 新加坡
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - SG-01 [4.26MB/s]
+  - SG-02 [1.13MB/s]
+- name: 🇯🇵 日本
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - JP-01 [2.62MB/s]
+  - JP-02 [0.56MB/s]
+- name: 🇰🇷 韩国
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - KR-01 [5.28MB/s]
+  - KR-02 [4.02MB/s]
+- name: 🇹🇼 台湾
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - TW-01 [11.64MB/s]
+  - TW-02 [4.70MB/s]
+  - TW-03 [1.64MB/s]
+- name: 🚀 亚洲自动
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - HK-01 [16.75MB/s]
+  - HK-02 [14.25MB/s]
+  - JP-01 [2.62MB/s]
+  - JP-02 [0.56MB/s]
+  - KR-01 [5.28MB/s]
+  - KR-02 [4.02MB/s]
+  - SG-01 [4.26MB/s]
+  - SG-02 [1.13MB/s]
+  - TW-01 [11.64MB/s]
+  - TW-02 [4.70MB/s]
+  - TW-03 [1.64MB/s]
+- name: ⚡ 极速精选
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - HK-01 [16.75MB/s]
+  - HK-02 [14.25MB/s]
+  - TW-01 [11.64MB/s]
+  - DE-01 [7.99MB/s]
+  - KR-01 [5.28MB/s]
+  - TW-02 [4.70MB/s]
+- name: 🔐 加密节点
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - CN-01 [2.93MB/s]
+  - DE-01 [7.99MB/s]
+  - DE-02 [2.38MB/s]
+  - DE-03 [2.13MB/s]
+  - DE-04 [2.07MB/s]
+  - DE-05 [2.04MB/s]
+  - DE-06 [1.82MB/s]
+  - DE-11 [1.36MB/s]
+  - FR-01 [4.61MB/s]
+  - FR-02 [2.62MB/s]
+  - FR-03 [2.42MB/s]
+  - FR-04 [2.31MB/s]
+  - FR-05 [2.18MB/s]
+  - FR-07 [2.02MB/s]
+  - FR-08 [1.98MB/s]
+  - FR-09 [1.97MB/s]
+  - HK-01 [16.75MB/s]
+  - HK-02 [14.25MB/s]
+  - KR-01 [5.28MB/s]
+  - KR-02 [4.02MB/s]
+  - LT-01 [1.82MB/s]
+  - LT-02 [1.26MB/s]
+  - LT-03 [1.20MB/s]
+  - NL-04 [2.04MB/s]
+  - NL-17 [1.22MB/s]
+  - PL-01 [4.02MB/s]
+  - SE-01 [0.44MB/s]
+  - TR-01 [2.27MB/s]
+  - TW-01 [11.64MB/s]
+  - TW-03 [1.64MB/s]
+  - US-01 [3.07MB/s]
+  - US-02 [2.98MB/s]
+  - US-04 [2.83MB/s]
+  - US-13 [2.20MB/s]
+  - US-19 [1.68MB/s]
+  - US-20 [1.61MB/s]
+  - US-21 [1.59MB/s]
+  - US-23 [0.86MB/s]
+  - US-24 [0.86MB/s]
+- name: ♻️ 全部自动
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: false
+  proxies:
+  - CN-01 [2.93MB/s]
+  - DE-01 [7.99MB/s]
+  - DE-02 [2.38MB/s]
+  - DE-03 [2.13MB/s]
+  - DE-04 [2.07MB/s]
+  - DE-05 [2.04MB/s]
+  - DE-06 [1.82MB/s]
+  - DE-07 [1.67MB/s]
+  - DE-08 [1.63MB/s]
+  - DE-09 [1.62MB/s]
+  - DE-10 [1.53MB/s]
+  - DE-11 [1.36MB/s]
+  - FR-01 [4.61MB/s]
+  - FR-02 [2.62MB/s]
+  - FR-03 [2.42MB/s]
+  - FR-04 [2.31MB/s]
+  - FR-05 [2.18MB/s]
+  - FR-06 [2.14MB/s]
+  - FR-07 [2.02MB/s]
+  - FR-08 [1.98MB/s]
+  - FR-09 [1.97MB/s]
+  - FR-10 [1.72MB/s]
+  - HK-01 [16.75MB/s]
+  - HK-02 [14.25MB/s]
+  - IL-01 [1.73MB/s]
+  - JP-01 [2.62MB/s]
+  - JP-02 [0.56MB/s]
+  - KR-01 [5.28MB/s]
+  - KR-02 [4.02MB/s]
+  - LT-01 [1.82MB/s]
+  - LT-02 [1.26MB/s]
+  - LT-03 [1.20MB/s]
+  - MX-01 [0.32MB/s]
+  - NL-01 [2.17MB/s]
+  - NL-02 [2.08MB/s]
+  - NL-03 [2.04MB/s]
+  - NL-04 [2.04MB/s]
+  - NL-05 [1.94MB/s]
+  - NL-06 [1.85MB/s]
+  - NL-07 [1.77MB/s]
+  - NL-08 [1.73MB/s]
+  - NL-09 [1.71MB/s]
+  - NL-10 [1.70MB/s]
+  - NL-11 [1.69MB/s]
+  - NL-12 [1.60MB/s]
+  - NL-13 [1.60MB/s]
+  - NL-14 [1.57MB/s]
+  - NL-15 [1.55MB/s]
+  - NL-16 [1.52MB/s]
+  - NL-17 [1.22MB/s]
+  - NL-18 [0.37MB/s]
+  - PL-01 [4.02MB/s]
+  - RO-01 [2.11MB/s]
+  - RO-02 [2.11MB/s]
+  - RO-03 [2.10MB/s]
+  - RO-04 [2.06MB/s]
+  - RO-05 [2.06MB/s]
+  - RO-06 [2.04MB/s]
+  - RO-07 [2.03MB/s]
+  - RO-08 [2.02MB/s]
+  - RO-09 [1.99MB/s]
+  - RO-10 [1.99MB/s]
+  - RO-11 [1.98MB/s]
+  - RO-12 [1.98MB/s]
+  - RO-13 [1.97MB/s]
+  - RO-14 [1.96MB/s]
+  - RO-15 [1.95MB/s]
+  - RO-16 [1.94MB/s]
+  - RO-17 [1.84MB/s]
+  - RO-18 [1.81MB/s]
+  - RO-19 [1.73MB/s]
+  - RO-20 [1.72MB/s]
+  - RO-21 [1.67MB/s]
+  - RO-22 [1.66MB/s]
+  - RO-23 [1.60MB/s]
+  - RO-24 [1.06MB/s]
+  - RO-25 [0.37MB/s]
+  - RU-01 [1.91MB/s]
+  - SE-01 [0.44MB/s]
+  - SG-01 [4.26MB/s]
+  - SG-02 [1.13MB/s]
+  - TH-01 [4.63MB/s]
+  - TH-02 [0.14MB/s]
+  - TR-01 [2.27MB/s]
+  - TW-01 [11.64MB/s]
+  - TW-02 [4.70MB/s]
+  - TW-03 [1.64MB/s]
+  - US-01 [3.07MB/s]
+  - US-02 [2.98MB/s]
+  - US-03 [2.87MB/s]
+  - US-04 [2.83MB/s]
+  - US-05 [2.82MB/s]
+  - US-06 [2.69MB/s]
+  - US-07 [2.54MB/s]
+  - US-08 [2.42MB/s]
+  - US-09 [2.37MB/s]
+  - US-10 [2.35MB/s]
+  - US-11 [2.33MB/s]
+  - US-12 [2.23MB/s]
+  - US-13 [2.20MB/s]
+  - US-14 [2.18MB/s]
+  - US-15 [2.15MB/s]
+  - US-16 [2.11MB/s]
+  - US-17 [2.02MB/s]
+  - US-18 [2.01MB/s]
+  - US-19 [1.68MB/s]
+  - US-20 [1.61MB/s]
+  - US-21 [1.59MB/s]
+  - US-22 [1.13MB/s]
+  - US-23 [0.86MB/s]
+  - US-24 [0.86MB/s]
+  - US-25 [0.39MB/s]
+- name: 🔯 手动选择
+  type: select
+  proxies:
+  - ♻️ 全部自动
+  - 🇭🇰 香港
+  - 🇸🇬 新加坡
+  - 🇯🇵 日本
+  - 🇰🇷 韩国
+  - 🇹🇼 台湾
+  - 🚀 亚洲自动
+  - ⚡ 极速精选
+  - 🔐 加密节点
+  - CN-01 [2.93MB/s]
+  - DE-01 [7.99MB/s]
+  - DE-02 [2.38MB/s]
+  - DE-03 [2.13MB/s]
+  - DE-04 [2.07MB/s]
+  - DE-05 [2.04MB/s]
+  - DE-06 [1.82MB/s]
+  - DE-07 [1.67MB/s]
+  - DE-08 [1.63MB/s]
+  - DE-09 [1.62MB/s]
+  - DE-10 [1.53MB/s]
+  - DE-11 [1.36MB/s]
+  - FR-01 [4.61MB/s]
+  - FR-02 [2.62MB/s]
+  - FR-03 [2.42MB/s]
+  - FR-04 [2.31MB/s]
+  - FR-05 [2.18MB/s]
+  - FR-06 [2.14MB/s]
+  - FR-07 [2.02MB/s]
+  - FR-08 [1.98MB/s]
+  - FR-09 [1.97MB/s]
+  - FR-10 [1.72MB/s]
+  - HK-01 [16.75MB/s]
+  - HK-02 [14.25MB/s]
+  - IL-01 [1.73MB/s]
+  - JP-01 [2.62MB/s]
+  - JP-02 [0.56MB/s]
+  - KR-01 [5.28MB/s]
+  - KR-02 [4.02MB/s]
+  - LT-01 [1.82MB/s]
+  - LT-02 [1.26MB/s]
+  - LT-03 [1.20MB/s]
+  - MX-01 [0.32MB/s]
+  - NL-01 [2.17MB/s]
+  - NL-02 [2.08MB/s]
+  - NL-03 [2.04MB/s]
+  - NL-04 [2.04MB/s]
+  - NL-05 [1.94MB/s]
+  - NL-06 [1.85MB/s]
+  - NL-07 [1.77MB/s]
+  - NL-08 [1.73MB/s]
+  - NL-09 [1.71MB/s]
+  - NL-10 [1.70MB/s]
+  - NL-11 [1.69MB/s]
+  - NL-12 [1.60MB/s]
+  - NL-13 [1.60MB/s]
+  - NL-14 [1.57MB/s]
+  - NL-15 [1.55MB/s]
+  - NL-16 [1.52MB/s]
+  - NL-17 [1.22MB/s]
+  - NL-18 [0.37MB/s]
+  - PL-01 [4.02MB/s]
+  - RO-01 [2.11MB/s]
+  - RO-02 [2.11MB/s]
+  - RO-03 [2.10MB/s]
+  - RO-04 [2.06MB/s]
+  - RO-05 [2.06MB/s]
+  - RO-06 [2.04MB/s]
+  - RO-07 [2.03MB/s]
+  - RO-08 [2.02MB/s]
+  - RO-09 [1.99MB/s]
+  - RO-10 [1.99MB/s]
+  - RO-11 [1.98MB/s]
+  - RO-12 [1.98MB/s]
+  - RO-13 [1.97MB/s]
+  - RO-14 [1.96MB/s]
+  - RO-15 [1.95MB/s]
+  - RO-16 [1.94MB/s]
+  - RO-17 [1.84MB/s]
+  - RO-18 [1.81MB/s]
+  - RO-19 [1.73MB/s]
+  - RO-20 [1.72MB/s]
+  - RO-21 [1.67MB/s]
+  - RO-22 [1.66MB/s]
+  - RO-23 [1.60MB/s]
+  - RO-24 [1.06MB/s]
+  - RO-25 [0.37MB/s]
+  - RU-01 [1.91MB/s]
+  - SE-01 [0.44MB/s]
+  - SG-01 [4.26MB/s]
+  - SG-02 [1.13MB/s]
+  - TH-01 [4.63MB/s]
+  - TH-02 [0.14MB/s]
+  - TR-01 [2.27MB/s]
+  - TW-01 [11.64MB/s]
+  - TW-02 [4.70MB/s]
+  - TW-03 [1.64MB/s]
+  - US-01 [3.07MB/s]
+  - US-02 [2.98MB/s]
+  - US-03 [2.87MB/s]
+  - US-04 [2.83MB/s]
+  - US-05 [2.82MB/s]
+  - US-06 [2.69MB/s]
+  - US-07 [2.54MB/s]
+  - US-08 [2.42MB/s]
+  - US-09 [2.37MB/s]
+  - US-10 [2.35MB/s]
+  - US-11 [2.33MB/s]
+  - US-12 [2.23MB/s]
+  - US-13 [2.20MB/s]
+  - US-14 [2.18MB/s]
+  - US-15 [2.15MB/s]
+  - US-16 [2.11MB/s]
+  - US-17 [2.02MB/s]
+  - US-18 [2.01MB/s]
+  - US-19 [1.68MB/s]
+  - US-20 [1.61MB/s]
+  - US-21 [1.59MB/s]
+  - US-22 [1.13MB/s]
+  - US-23 [0.86MB/s]
+  - US-24 [0.86MB/s]
+  - US-25 [0.39MB/s]
+  - DIRECT
+rules:
+- GEOIP,CN,DIRECT
+- DOMAIN-SUFFIX,cn,DIRECT
+- MATCH,🔯 手动选择
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  nameserver:
+  - https://1.1.1.1/dns-query
+  - https://8.8.8.8/dns-query
+  proxy-server-nameserver:
+  - 1.1.1.1
+  - 8.8.8.8
+  nameserver-policy:
+    geosite:cn:
+    - 223.5.5.5
+    - 119.29.29.29
