@@ -1,0 +1,162 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: true
+proxies:
+- name: HK-01
+  server: hk002.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true
+  sni: hk002.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+- name: TW-01
+  password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+  _src: ermaozi
+- name: TW-02
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: false
+  sub_tag: M001-260618
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+  udp: true
+  sni: twmoon1-cdn-route.couldflare-cdn.com
+- type: anytls
+  name: TW-03
+  server: mfjh645drfj1dr6j5.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
+  tls: true
+  servername: px.ads.linkedin.com
+  sni: px.ads.linkedin.com
+  skip-cert-verify: true
+  client-fingerprint: chrome
+  _src: barabama-cfmem
+- type: anytls
+  name: TW-04
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: JP-01
+  password: J5rM2xL9
+  port: 42000
+  server: 103.248.150.238
+  skip-cert-verify: true
+  type: socks5
+  username: tB4vN7qP
+  _src: ermaozi
+- name: JP-02
+  port: 443
+  server: fan.571589.xyz
+  tls: true
+  type: http
+  _src: Ruk1ng001/freeSub:clash.yaml
+- type: ss
+  name: JP-03
+  server: 47.91.15.175
+  port: 5555
+  password: '123456'
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- name: SG-01
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  _src: Ruk1ng001/freeSub:clash.yaml
+- name: SG-02
+  server: sg001.fjolskylduoryggisverndar.com
+  port: 443
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  udp: true
+  sni: sg001.fjolskylduoryggisverndar.com
+  skip-cert-verify: true
+proxy-groups:
+- name: PROXY
+  type: select
+  proxies:
+  - AUTO
+  - ASIA
+  - HK
+  - TW
+  - JP
+  - SG
+  - DIRECT
+- name: AUTO
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies: &id001
+  - HK-01
+  - TW-01
+  - TW-02
+  - TW-03
+  - TW-04
+  - JP-01
+  - JP-02
+  - JP-03
+  - SG-01
+  - SG-02
+- name: ASIA
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies: *id001
+- name: HK
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - HK-01
+- name: TW
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - TW-01
+  - TW-02
+  - TW-03
+  - TW-04
+- name: JP
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - JP-01
+  - JP-02
+  - JP-03
+- name: SG
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - SG-01
+  - SG-02
+rules:
+- GEOIP,CN,DIRECT
+- MATCH,PROXY
