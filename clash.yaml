@@ -1,0 +1,392 @@
+{
+  "mixed-port": 7890,
+  "allow-lan": false,
+  "ipv6": true,
+  "mode": "rule",
+  "log-level": "warning",
+  "profile": {
+    "store-selected": true
+  },
+  "proxies": [
+    {
+      "client-fingerprint": "chrome",
+      "password": "2902c46c8493",
+      "port": 443,
+      "server": "ibsdsf.df6h451rh.xin",
+      "servername": "docs.microsoft.com",
+      "skip-cert-verify": true,
+      "sni": "docs.microsoft.com",
+      "tls": true,
+      "type": "anytls",
+      "udp": true,
+      "name": "HK-20d737eb15"
+    },
+    {
+      "type": "socks5",
+      "server": "103.248.150.166",
+      "port": 42000,
+      "udp": true,
+      "username": "x0dM1dTw",
+      "password": "ZWCdC3C1",
+      "name": "JP-2e9ac4b325"
+    },
+    {
+      "password": "EGJDy5Kg",
+      "port": 42000,
+      "server": "103.248.150.50",
+      "skip-cert-verify": true,
+      "type": "socks5",
+      "username": "paZFN3JA",
+      "name": "JP-2da0259e35"
+    },
+    {
+      "type": "socks5",
+      "server": "103.248.150.66",
+      "port": 42000,
+      "udp": true,
+      "username": "paZFN3JA",
+      "password": "EGJDy5Kg",
+      "name": "JP-22ea6435f9"
+    },
+    {
+      "type": "socks5",
+      "server": "103.248.150.238",
+      "port": 42000,
+      "udp": true,
+      "username": "tB4vN7qP",
+      "password": "J5rM2xL9",
+      "name": "JP-5df748ef37"
+    },
+    {
+      "alterId": "0",
+      "cipher": "auto",
+      "network": "tcp",
+      "port": 443,
+      "server": "116.206.92.180",
+      "skip-cert-verify": false,
+      "tls": false,
+      "type": "vmess",
+      "udp": true,
+      "uuid": "a7e26545-0fb8-4d50-94bc-3740d57a33e8",
+      "xudp": true,
+      "name": "JP-773dd53479"
+    },
+    {
+      "password": "8ajed28p064z",
+      "port": 44445,
+      "server": "brd.superproxy.io",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "username": "brd-customer-hl_e2492c71-zone-isp_proxy1-ip-72.56.137.53",
+      "name": "SG-f495ccc4ce"
+    },
+    {
+      "port": 443,
+      "server": "154.26.139.24",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "name": "SG-76317e10a9"
+    },
+    {
+      "password": "exaxgqkKkd0TAMrCxeonWg==",
+      "port": 1443,
+      "server": "twmoon1-cdn-route.couldflare-cdn.com",
+      "skip-cert-verify": false,
+      "tls": true,
+      "type": "http",
+      "username": "mrwdfNTD8M79LCukCieldrqZWqs=",
+      "udp": true,
+      "sni": "twmoon1-cdn-route.couldflare-cdn.com",
+      "name": "TW-4ecc522991"
+    },
+    {
+      "fingerprint": "",
+      "password": "2902c46c8493",
+      "port": 443,
+      "server": "rtifgjdr.df6h451rh.xin",
+      "servername": "docs.microsoft.com",
+      "skip-cert-verify": true,
+      "sni": "docs.microsoft.com",
+      "tls": true,
+      "type": "anytls",
+      "udp": true,
+      "username": "2902c46c8493",
+      "name": "TW-c2d3dfcd2d"
+    },
+    {
+      "server": "er8u54dh.df6h451rh.xin",
+      "port": 443,
+      "type": "anytls",
+      "password": "2902c46c8493",
+      "udp": true,
+      "sni": "px.ads.linkedin.com",
+      "skip-cert-verify": true,
+      "name": "TW-9e668fbde0"
+    },
+    {
+      "server": "de004.fjolskylduoryggisverndar.com",
+      "port": 443,
+      "type": "anytls",
+      "password": "01a2471c-8430-7592-81d4-f7ae9bfa2a00",
+      "udp": true,
+      "sni": "de004.fjolskylduoryggisverndar.com",
+      "skip-cert-verify": true,
+      "name": "DE-0362f76fd3"
+    },
+    {
+      "type": "vless",
+      "server": "c2a3fcg.de27.hopnode.icu",
+      "port": 443,
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
+      "udp": true,
+      "network": "grpc",
+      "tls": true,
+      "servername": "c2a3fcg.de27.hopnode.icu",
+      "skip-cert-verify": true,
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s",
+        "short-id": "54a479e84023e8c0"
+      },
+      "grpc-opts": {
+        "grpc-service-name": "7b9452553f64"
+      },
+      "name": "DE-9f46c629d0"
+    },
+    {
+      "type": "hysteria2",
+      "server": "2001:bc8:32d7:17b::5",
+      "port": 22000,
+      "password": "dongtaiwang.com",
+      "sni": "www.microsoft.com",
+      "skip-cert-verify": true,
+      "obfs": null,
+      "obfs-password": null,
+      "name": "FR-1fb74353cf"
+    },
+    {
+      "type": "hysteria2",
+      "server": "2001:bc8:32d7:17b::10",
+      "port": 22000,
+      "password": "dongtaiwang.com",
+      "sni": "www.microsoft.com",
+      "skip-cert-verify": true,
+      "obfs": null,
+      "obfs-password": null,
+      "name": "FR-463309b30a"
+    },
+    {
+      "type": "vless",
+      "server": "45.95.169.31",
+      "port": 443,
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337",
+      "udp": true,
+      "network": "grpc",
+      "tls": true,
+      "servername": "cloud-3ijg.sagereef.org",
+      "skip-cert-verify": true,
+      "client-fingerprint": "firefox",
+      "grpc-opts": {
+        "grpc-service-name": "mobile.api.Event"
+      },
+      "name": "HR-735fb966b0"
+    },
+    {
+      "type": "hysteria2",
+      "server": "89.40.70.197",
+      "port": 443,
+      "password": "a4b069f8-c87a-424a-a196-46743963f06c",
+      "sni": "big2.cf-data-sync.ru",
+      "skip-cert-verify": true,
+      "obfs": null,
+      "obfs-password": null,
+      "name": "NL-0a4ce4b993"
+    },
+    {
+      "type": "hysteria2",
+      "server": "big2.cf-data-sync.ru",
+      "port": 443,
+      "password": "a4b069f8-c87a-424a-a196-46743963f06c",
+      "sni": "big2.cf-data-sync.ru",
+      "skip-cert-verify": true,
+      "obfs": null,
+      "obfs-password": null,
+      "name": "NL-cfc3d1db73"
+    },
+    {
+      "server": "103.88.243.142",
+      "port": 11592,
+      "type": "hysteria2",
+      "password": "41edb44c8e",
+      "auth": "41edb44c8e",
+      "sni": "srv-17e124.21freedom.net",
+      "skip-cert-verify": true,
+      "name": "RU-23e77ecbcf"
+    },
+    {
+      "type": "socks5",
+      "server": "103.14.164.30",
+      "port": 42000,
+      "udp": true,
+      "username": "route164JIa2CBPxfy",
+      "password": "VAwyJQX0iKMJiyCw5UVK9wGH",
+      "name": "TH-618051c20f"
+    },
+    {
+      "password": "VAwyJQX0iKMJiyCw5UVK9wGH",
+      "port": 42000,
+      "server": "103.14.164.202",
+      "skip-cert-verify": true,
+      "type": "socks5",
+      "username": "route164JIa2CBPxfy",
+      "name": "TH-67a05fa2c1"
+    },
+    {
+      "type": "socks5",
+      "server": "221.133.22.195",
+      "port": 62000,
+      "udp": true,
+      "username": "KUs4xRXd",
+      "password": "480w0Yy4",
+      "name": "VN-3653ef24f1"
+    },
+    {
+      "type": "socks5",
+      "server": "221.133.22.51",
+      "port": 62000,
+      "udp": true,
+      "username": "KUs4xRXd",
+      "password": "480w0Yy4",
+      "name": "VN-e30c86f1c8"
+    },
+    {
+      "password": "jHsK2gqs",
+      "port": 62000,
+      "server": "103.184.113.236",
+      "type": "socks5",
+      "username": "qT46DZLv",
+      "name": "VN-fcc3c52b90"
+    }
+  ],
+  "proxy-groups": [
+    {
+      "name": "香港",
+      "type": "url-test",
+      "proxies": [
+        "HK-20d737eb15"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": 300,
+      "tolerance": 50
+    },
+    {
+      "name": "日本",
+      "type": "url-test",
+      "proxies": [
+        "JP-2e9ac4b325",
+        "JP-2da0259e35",
+        "JP-22ea6435f9",
+        "JP-5df748ef37",
+        "JP-773dd53479"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": 300,
+      "tolerance": 50
+    },
+    {
+      "name": "新加坡",
+      "type": "url-test",
+      "proxies": [
+        "SG-f495ccc4ce",
+        "SG-76317e10a9"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": 300,
+      "tolerance": 50
+    },
+    {
+      "name": "台湾",
+      "type": "url-test",
+      "proxies": [
+        "TW-4ecc522991",
+        "TW-c2d3dfcd2d",
+        "TW-9e668fbde0"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": 300,
+      "tolerance": 50
+    },
+    {
+      "name": "自动选择",
+      "type": "url-test",
+      "proxies": [
+        "HK-20d737eb15",
+        "JP-2e9ac4b325",
+        "JP-2da0259e35",
+        "JP-22ea6435f9",
+        "JP-5df748ef37",
+        "JP-773dd53479",
+        "SG-f495ccc4ce",
+        "SG-76317e10a9",
+        "TW-4ecc522991",
+        "TW-c2d3dfcd2d",
+        "TW-9e668fbde0",
+        "DE-0362f76fd3",
+        "DE-9f46c629d0",
+        "FR-1fb74353cf",
+        "FR-463309b30a",
+        "HR-735fb966b0",
+        "NL-0a4ce4b993",
+        "NL-cfc3d1db73",
+        "RU-23e77ecbcf",
+        "TH-618051c20f",
+        "TH-67a05fa2c1",
+        "VN-3653ef24f1",
+        "VN-e30c86f1c8",
+        "VN-fcc3c52b90"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": 300,
+      "tolerance": 50
+    },
+    {
+      "name": "手动选择",
+      "type": "select",
+      "proxies": [
+        "自动选择",
+        "HK-20d737eb15",
+        "JP-2e9ac4b325",
+        "JP-2da0259e35",
+        "JP-22ea6435f9",
+        "JP-5df748ef37",
+        "JP-773dd53479",
+        "SG-f495ccc4ce",
+        "SG-76317e10a9",
+        "TW-4ecc522991",
+        "TW-c2d3dfcd2d",
+        "TW-9e668fbde0",
+        "DE-0362f76fd3",
+        "DE-9f46c629d0",
+        "FR-1fb74353cf",
+        "FR-463309b30a",
+        "HR-735fb966b0",
+        "NL-0a4ce4b993",
+        "NL-cfc3d1db73",
+        "RU-23e77ecbcf",
+        "TH-618051c20f",
+        "TH-67a05fa2c1",
+        "VN-3653ef24f1",
+        "VN-e30c86f1c8",
+        "VN-fcc3c52b90",
+        "DIRECT"
+      ]
+    }
+  ],
+  "rules": [
+    "DOMAIN-SUFFIX,cn,DIRECT",
+    "GEOIP,CN,DIRECT,no-resolve",
+    "MATCH,手动选择"
+  ]
+}
