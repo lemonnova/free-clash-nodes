@@ -1,0 +1,115 @@
+{
+  "mixed-port": 7890,
+  "allow-lan": false,
+  "ipv6": true,
+  "mode": "rule",
+  "log-level": "warning",
+  "profile": {
+    "store-selected": true
+  },
+  "proxies": [
+    {
+      "password": "EGJDy5Kg",
+      "port": 42000,
+      "server": "103.248.150.50",
+      "skip-cert-verify": true,
+      "type": "socks5",
+      "username": "paZFN3JA",
+      "name": "JP-2da0259e35"
+    },
+    {
+      "type": "socks5",
+      "server": "103.248.150.166",
+      "port": 42000,
+      "udp": true,
+      "username": "x0dM1dTw",
+      "password": "ZWCdC3C1",
+      "name": "JP-2e9ac4b325"
+    },
+    {
+      "type": "socks5",
+      "server": "103.248.150.66",
+      "port": 42000,
+      "udp": true,
+      "username": "paZFN3JA",
+      "password": "EGJDy5Kg",
+      "name": "JP-22ea6435f9"
+    },
+    {
+      "type": "socks5",
+      "server": "103.248.150.238",
+      "port": 42000,
+      "udp": true,
+      "username": "tB4vN7qP",
+      "password": "J5rM2xL9",
+      "name": "JP-5df748ef37"
+    },
+    {
+      "password": "8ajed28p064z",
+      "port": 44445,
+      "server": "brd.superproxy.io",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "username": "brd-customer-hl_e2492c71-zone-isp_proxy1-ip-72.56.137.53",
+      "name": "SG-f495ccc4ce"
+    }
+  ],
+  "proxy-groups": [
+    {
+      "name": "日本",
+      "type": "url-test",
+      "proxies": [
+        "JP-2da0259e35",
+        "JP-2e9ac4b325",
+        "JP-22ea6435f9",
+        "JP-5df748ef37"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": 300,
+      "tolerance": 50
+    },
+    {
+      "name": "新加坡",
+      "type": "url-test",
+      "proxies": [
+        "SG-f495ccc4ce"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": 300,
+      "tolerance": 50
+    },
+    {
+      "name": "自动选择",
+      "type": "url-test",
+      "proxies": [
+        "JP-2da0259e35",
+        "JP-2e9ac4b325",
+        "JP-22ea6435f9",
+        "JP-5df748ef37",
+        "SG-f495ccc4ce"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": 300,
+      "tolerance": 50
+    },
+    {
+      "name": "手动选择",
+      "type": "select",
+      "proxies": [
+        "自动选择",
+        "JP-2da0259e35",
+        "JP-2e9ac4b325",
+        "JP-22ea6435f9",
+        "JP-5df748ef37",
+        "SG-f495ccc4ce",
+        "DIRECT"
+      ]
+    }
+  ],
+  "rules": [
+    "DOMAIN-SUFFIX,cn,DIRECT",
+    "GEOIP,CN,DIRECT,no-resolve",
+    "MATCH,手动选择"
+  ]
+}
