@@ -1,0 +1,45 @@
+# 每日免费 Clash 节点池
+
+最后成功检测：2026-12-08T18:26:07+08:00（北京时间）
+合格 24 个；港日新韩台澳 10 个。
+
+连接至少 4/5 成功且覆盖两个 HTTPS 目标；三轮下载中位数至少 0.5 MB/s，高速组至少 2 MB/s。
+本机杭州移动直测；抓取可以经本地代理，节点测试不经该上游代理。
+
+每天 07:30 北京时间尝试更新；电脑需要开机联网。更新失败保留上一版并标记时间，不保证全天稳定。
+
+| 订阅 | 地址 |
+|---|---|
+| clash.yaml | https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml |
+| sub/asia.yaml | https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml |
+| sub/asia-fast.yaml | https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml |
+| sub/nodes.yaml | https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml |
+| sub/nodes.txt | https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt |
+| sub/nodes.b64 | https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64 |
+
+状态看 [status.json](status.json)，实测看 [NODES.md](NODES.md)，来源看 [SOURCES.md](SOURCES.md)。
+节点名称为地区加稳定身份，测速数字放报告，避免自动更新重命名手动选择。
+URI 只导出可保守无损表示的节点，YAML 包含所有合格节点。
+HTTPS 加密内容不会因 HTTP/SOCKS 代理就自动变成明文；代理仍可观察连接目标等元数据。
+
+## 免翻墙订阅（国内直连，不用挂代理）
+
+`raw.githubusercontent.com` 在国内多数网络会被 RST，需要先有代理才能拉——鸡生蛋问题。下面这组地址是**透传反代**，不缓存、不加壳，内容与 raw 逐字节一致，国内直连可用。
+
+| 订阅 | 免翻墙地址 |
+|---|---|
+| clash.yaml | https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml |
+| sub/asia.yaml | https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml |
+| sub/asia-fast.yaml | https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml |
+| sub/nodes.yaml | https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml |
+| sub/nodes.txt | https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt |
+| sub/nodes.b64 | https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64 |
+
+映射规则：把 `https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/<路径>` 整段拼在 `https://gh-proxy.com/` 后面即可，例如 `https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml`。
+
+实测（2026-12-08，杭州移动家宽、不挂任何代理）：上面 6 个文件加 README/NODES/SOURCES 共 9 个路径各拉 3 轮，全部 200 且字节数与仓库完全一致。
+
+**不要用 jsDelivr 系镜像**（`cdn.jsdmirror.com`、`testingcf.jsdelivr.net`、`gcore.jsdelivr.net`）：它们缓存 `@main` 分支，本仓库逐日更新后仍会返回几天前的旧节点；即便逐个路径调用 `purge.jsdelivr.net` 返回 finished，实测依旧返回旧内容，无法作为日更订阅源。
+
+本机若已能上 GitHub，raw 地址仍然是最快拿到最新版的方式；反代适合首次导入或没有代理的环境。
+
