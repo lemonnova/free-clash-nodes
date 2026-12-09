@@ -9,22 +9,6 @@
   },
   "proxies": [
     {
-      "type": "socks5",
-      "server": "47.242.19.215",
-      "port": 8899,
-      "udp": true,
-      "username": "admin",
-      "password": "admin",
-      "name": "香港 12.20MB/s 078489"
-    },
-    {
-      "type": "socks5",
-      "server": "183.60.148.6",
-      "port": 20000,
-      "udp": true,
-      "name": "香港 7.01MB/s ee9761"
-    },
-    {
       "type": "anytls",
       "server": "5641sdds.df6h451rh.xin",
       "port": 443,
@@ -34,14 +18,7 @@
       "sni": "images.ctfassets.net",
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
-      "name": "香港 6.02MB/s a2d62b"
-    },
-    {
-      "port": 443,
-      "server": "fan.571589.xyz",
-      "tls": true,
-      "type": "http",
-      "name": "日本 3.71MB/s acffde"
+      "name": "香港 8.38MB/s a2d62b"
     },
     {
       "type": "socks5",
@@ -50,25 +27,7 @@
       "udp": true,
       "username": "tB4vN7qP",
       "password": "J5rM2xL9",
-      "name": "日本 2.69MB/s 5df748"
-    },
-    {
-      "password": "EGJDy5Kg",
-      "port": 42000,
-      "server": "103.248.150.50",
-      "skip-cert-verify": true,
-      "type": "socks5",
-      "username": "paZFN3JA",
-      "name": "日本 2.44MB/s 2da025"
-    },
-    {
-      "type": "socks5",
-      "server": "103.248.150.66",
-      "port": 42000,
-      "udp": true,
-      "username": "paZFN3JA",
-      "password": "EGJDy5Kg",
-      "name": "日本 2.39MB/s 22ea64"
+      "name": "日本 7.77MB/s 5df748"
     },
     {
       "type": "socks5",
@@ -77,7 +36,25 @@
       "udp": true,
       "username": "x0dM1dTw",
       "password": "ZWCdC3C1",
-      "name": "日本 2.30MB/s 2e9ac4"
+      "name": "日本 4.51MB/s 2e9ac4"
+    },
+    {
+      "type": "socks5",
+      "server": "103.248.150.66",
+      "port": 42000,
+      "udp": true,
+      "username": "paZFN3JA",
+      "password": "EGJDy5Kg",
+      "name": "日本 2.77MB/s 22ea64"
+    },
+    {
+      "password": "EGJDy5Kg",
+      "port": 42000,
+      "server": "103.248.150.50",
+      "skip-cert-verify": true,
+      "type": "socks5",
+      "username": "paZFN3JA",
+      "name": "日本 2.58MB/s 2da025"
     },
     {
       "password": "8ajed28p064z",
@@ -87,21 +64,26 @@
       "tls": true,
       "type": "http",
       "username": "brd-customer-hl_e2492c71-zone-isp_proxy1-ip-72.56.137.53",
-      "name": "新加坡 3.66MB/s f495cc"
+      "name": "新加坡 18.82MB/s f495cc"
     },
     {
-      "fingerprint": "",
-      "password": "2902c46c8493",
       "port": 443,
-      "server": "rtifgjdr.df6h451rh.xin",
-      "servername": "docs.microsoft.com",
+      "server": "154.26.139.24",
       "skip-cert-verify": true,
-      "sni": "docs.microsoft.com",
       "tls": true,
+      "type": "http",
+      "name": "新加坡 4.26MB/s 76317e"
+    },
+    {
       "type": "anytls",
-      "udp": true,
-      "username": "2902c46c8493",
-      "name": "台湾 10.90MB/s c2d3df"
+      "server": "rtifgjdr.df6h451rh.xin",
+      "port": 443,
+      "password": "2902c46c8493",
+      "tls": true,
+      "servername": "docs.microsoft.com",
+      "sni": "docs.microsoft.com",
+      "skip-cert-verify": true,
+      "name": "台湾 21.63MB/s 60b3b6"
     },
     {
       "type": "anytls",
@@ -113,7 +95,7 @@
       "sni": "px.ads.linkedin.com",
       "skip-cert-verify": true,
       "client-fingerprint": "chrome",
-      "name": "台湾 10.24MB/s 71ea94"
+      "name": "台湾 15.54MB/s 71ea94"
     },
     {
       "server": "er8u54dh.df6h451rh.xin",
@@ -123,19 +105,7 @@
       "udp": true,
       "sni": "px.ads.linkedin.com",
       "skip-cert-verify": true,
-      "name": "台湾 8.13MB/s 9e668f"
-    },
-    {
-      "password": "exaxgqkKkd0TAMrCxeonWg==",
-      "port": 1443,
-      "server": "twmoon1-cdn-route.couldflare-cdn.com",
-      "skip-cert-verify": false,
-      "tls": true,
-      "type": "http",
-      "username": "mrwdfNTD8M79LCukCieldrqZWqs=",
-      "udp": true,
-      "sni": "twmoon1-cdn-route.couldflare-cdn.com",
-      "name": "台湾 5.50MB/s 4ecc52"
+      "name": "台湾 13.44MB/s 9e668f"
     }
   ],
   "proxy-groups": [
@@ -143,9 +113,7 @@
       "name": "香港",
       "type": "url-test",
       "proxies": [
-        "香港 12.20MB/s 078489",
-        "香港 7.01MB/s ee9761",
-        "香港 6.02MB/s a2d62b"
+        "香港 8.38MB/s a2d62b"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -155,11 +123,10 @@
       "name": "日本",
       "type": "url-test",
       "proxies": [
-        "日本 3.71MB/s acffde",
-        "日本 2.69MB/s 5df748",
-        "日本 2.44MB/s 2da025",
-        "日本 2.39MB/s 22ea64",
-        "日本 2.30MB/s 2e9ac4"
+        "日本 7.77MB/s 5df748",
+        "日本 4.51MB/s 2e9ac4",
+        "日本 2.77MB/s 22ea64",
+        "日本 2.58MB/s 2da025"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -169,7 +136,8 @@
       "name": "新加坡",
       "type": "url-test",
       "proxies": [
-        "新加坡 3.66MB/s f495cc"
+        "新加坡 18.82MB/s f495cc",
+        "新加坡 4.26MB/s 76317e"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -179,10 +147,9 @@
       "name": "台湾",
       "type": "url-test",
       "proxies": [
-        "台湾 10.90MB/s c2d3df",
-        "台湾 10.24MB/s 71ea94",
-        "台湾 8.13MB/s 9e668f",
-        "台湾 5.50MB/s 4ecc52"
+        "台湾 21.63MB/s 60b3b6",
+        "台湾 15.54MB/s 71ea94",
+        "台湾 13.44MB/s 9e668f"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -192,19 +159,16 @@
       "name": "自动选择",
       "type": "url-test",
       "proxies": [
-        "香港 12.20MB/s 078489",
-        "香港 7.01MB/s ee9761",
-        "香港 6.02MB/s a2d62b",
-        "日本 3.71MB/s acffde",
-        "日本 2.69MB/s 5df748",
-        "日本 2.44MB/s 2da025",
-        "日本 2.39MB/s 22ea64",
-        "日本 2.30MB/s 2e9ac4",
-        "新加坡 3.66MB/s f495cc",
-        "台湾 10.90MB/s c2d3df",
-        "台湾 10.24MB/s 71ea94",
-        "台湾 8.13MB/s 9e668f",
-        "台湾 5.50MB/s 4ecc52"
+        "香港 8.38MB/s a2d62b",
+        "日本 7.77MB/s 5df748",
+        "日本 4.51MB/s 2e9ac4",
+        "日本 2.77MB/s 22ea64",
+        "日本 2.58MB/s 2da025",
+        "新加坡 18.82MB/s f495cc",
+        "新加坡 4.26MB/s 76317e",
+        "台湾 21.63MB/s 60b3b6",
+        "台湾 15.54MB/s 71ea94",
+        "台湾 13.44MB/s 9e668f"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": 300,
@@ -215,19 +179,16 @@
       "type": "select",
       "proxies": [
         "自动选择",
-        "香港 12.20MB/s 078489",
-        "香港 7.01MB/s ee9761",
-        "香港 6.02MB/s a2d62b",
-        "日本 3.71MB/s acffde",
-        "日本 2.69MB/s 5df748",
-        "日本 2.44MB/s 2da025",
-        "日本 2.39MB/s 22ea64",
-        "日本 2.30MB/s 2e9ac4",
-        "新加坡 3.66MB/s f495cc",
-        "台湾 10.90MB/s c2d3df",
-        "台湾 10.24MB/s 71ea94",
-        "台湾 8.13MB/s 9e668f",
-        "台湾 5.50MB/s 4ecc52",
+        "香港 8.38MB/s a2d62b",
+        "日本 7.77MB/s 5df748",
+        "日本 4.51MB/s 2e9ac4",
+        "日本 2.77MB/s 22ea64",
+        "日本 2.58MB/s 2da025",
+        "新加坡 18.82MB/s f495cc",
+        "新加坡 4.26MB/s 76317e",
+        "台湾 21.63MB/s 60b3b6",
+        "台湾 15.54MB/s 71ea94",
+        "台湾 13.44MB/s 9e668f",
         "DIRECT"
       ]
     }
