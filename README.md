@@ -8,7 +8,7 @@
 规则源、GPL-2.0 许可与修改声明见 [rules/SOURCES.md](rules/SOURCES.md) 和 [rules/DERIVED_CONFIGS.md](rules/DERIVED_CONFIGS.md)。
 合格 58 个；港日新韩台澳 9 个。
 
-连接至少 4/5 成功且覆盖两个 HTTPS 目标；三轮下载中位数至少 0.5 MB/s，高速组至少 2.0 MB/s。
+连接至少 4/5 成功且覆盖两个 HTTPS 目标；三轮下载中位数至少 0.5 MB/s，高速组至少 2 MB/s。
 本机杭州移动直测；抓取可以经本地代理，节点测试不经该上游代理。
 
 每天 07:30 北京时间尝试更新；电脑需要开机联网。更新失败保留上一版并标记时间，不保证全天稳定。
@@ -27,12 +27,17 @@
 状态看 [status.json](status.json)，实测看 [NODES.md](NODES.md)，来源看 [SOURCES.md](SOURCES.md)。
 ## 节点从哪里来
 
-这里**没有任何自建节点**。每一轮从下列公开的免费订阅仓库抓取候选（本轮 0 个源成功），在本机逐个实测连通和三轮下载速度，只收录合格者。节点由各来源仓库的作者或其上游抓取/分享，版权归原作者所有；本仓库只做筛选、测速和重新发布，不运营、不担保任何节点。
+这里**没有任何自建节点**。本轮是**复测轮**：没有重新抓取订阅源，候选直接来自上一轮已发布的池子，只在本机把每个节点重新实测一遍连通与三轮下载，保留本次仍合格者。节点最初由下列公开订阅仓库的作者或其上游抓取、分享，版权归原作者所有；本仓库只做筛选、测速和重新发布，不运营、不担保任何节点。
 
-每个节点具体来自哪些源见 [SOURCES.md](SOURCES.md) 的「节点出处」表和 [NODES.md](NODES.md) 的「来源」列；alive.json 每条记录的 `source` 字段是同一信息的机器可读形式。来源为「上代复测」表示本轮原订阅源已不再列出该节点，但上一轮发布过、本轮实测仍可用。
+| 上游来源仓库 | 本轮 |
+|---|---|
+| [SSRSub](https://github.com/ssrsub/ssr/blob/master/v2ray) | 未抓取（复测轮） |
+| [NoMoreWalls](https://github.com/peasoft/NoMoreWalls/blob/master/list.txt) | 未抓取（复测轮） |
+| [Pawdroid](https://github.com/Pawdroid/Free-servers/blob/main/sub) | 未抓取（复测轮） |
+| [Pawdroid-ja](https://github.com/Pawdroid/Free-servers/blob/main/static/sub_ja) | 未抓取（复测轮） |
+| [Pawdroid-ko](https://github.com/Pawdroid/Free-servers/blob/main/static/sub_ko-KR) | 未抓取（复测轮） |
 
-| 来源仓库 | 本轮可解析节点 |
-|---|---:|
+每个节点具体来自哪些源见 [SOURCES.md](SOURCES.md) 的「节点出处」表和 [NODES.md](NODES.md) 的「来源」列；alive.json 每条记录的 `source` 字段是同一信息的机器可读形式。来源标为「上代复测」表示该节点本轮不是从上游订阅重新抓到的，而是来自上一轮已发布池、本轮实测仍合格。
 
 节点名称格式为「中文地区 + 实测中位速度 + 稳定身份」，例如 `香港 1.68MB/s 20d737`；速度就是本机实测的中位下行，不是订阅标签里的宣传数字。速度变化会改变名称，所以手动选择组里请按分组选，不要长期依赖某个节点名。
 URI/Base64 只携带节点，不包含分流规则。统计的是导出条数，不是 v2rayN 客户端在线实测数。
