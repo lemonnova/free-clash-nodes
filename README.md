@@ -1,12 +1,12 @@
 # 每日免费 Clash 节点池
 
-最后成功检测：2026-12-09T07:30:01+08:00（北京时间）
-配置构建时间：2026-12-09T13:39:55.300531+00:00；规则版本：0b6897dc17e0c513d25449c935a9694818e32f0c。
-仅更新分流规则；节点及测量时间沿用上一已发布代，未重新测速。
+最后成功检测：2026-12-10T12:30:26+08:00（北京时间）
+配置构建时间：2026-12-10T04:51:39.675352+00:00；规则版本：0b6897dc17e0c513d25449c935a9694818e32f0c。
+
 四份 YAML 内置 OpenAI、Telegram、YouTube 规则：本地直连，服务走手动选择，中国直连，其余走手动选择。
 服务列表含共享域名、ASN 及进程规则，可能覆盖相关服务以外的流量；Mihomo 首次使用 ASN/GEOIP 时可能下载数据库。
 规则源、GPL-2.0 许可与修改声明见 [rules/SOURCES.md](rules/SOURCES.md) 和 [rules/DERIVED_CONFIGS.md](rules/DERIVED_CONFIGS.md)。
-合格 100 个；港日新韩台澳 14 个。
+合格 58 个；港日新韩台澳 9 个。
 
 连接至少 4/5 成功且覆盖两个 HTTPS 目标；三轮下载中位数至少 0.5 MB/s，高速组至少 2.0 MB/s。
 本机杭州移动直测；抓取可以经本地代理，节点测试不经该上游代理。
@@ -27,55 +27,16 @@
 状态看 [status.json](status.json)，实测看 [NODES.md](NODES.md)，来源看 [SOURCES.md](SOURCES.md)。
 ## 节点从哪里来
 
-这里**没有任何自建节点**。每一轮从下列公开的免费订阅仓库抓取候选（本轮 40 个源成功），在本机逐个实测连通和三轮下载速度，只收录合格者。节点由各来源仓库的作者或其上游抓取/分享，版权归原作者所有；本仓库只做筛选、测速和重新发布，不运营、不担保任何节点。
+这里**没有任何自建节点**。每一轮从下列公开的免费订阅仓库抓取候选（本轮 0 个源成功），在本机逐个实测连通和三轮下载速度，只收录合格者。节点由各来源仓库的作者或其上游抓取/分享，版权归原作者所有；本仓库只做筛选、测速和重新发布，不运营、不担保任何节点。
 
 每个节点具体来自哪些源见 [SOURCES.md](SOURCES.md) 的「节点出处」表和 [NODES.md](NODES.md) 的「来源」列；alive.json 每条记录的 `source` 字段是同一信息的机器可读形式。来源为「上代复测」表示本轮原订阅源已不再列出该节点，但上一轮发布过、本轮实测仍可用。
 
 | 来源仓库 | 本轮可解析节点 |
 |---|---:|
-| [ALIILAPRO/v2ray](https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/server.txt) | 5408 |
-| [Surfboardv2ray/tg](https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/mixed) | 4512 |
-| [anaer/Sub](https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml) | 1794 |
-| [Barabama/fxrj](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/fxrj.yaml) | 1589 |
-| [Barabama/merged](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml) | 1332 |
-| [node-sub-zixf](https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/v2ray.txt) | 777 |
-| [Barabama/merged.txt](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt) | 678 |
-| [w1770/longterm](https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/Long_term_subscription_num) | 551 |
-| [ermaozi/v2ray](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt) | 346 |
-| [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml) | 337 |
-| [FreeHarbor/all](https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt) | 320 |
-| [peasoft/raw.txt](https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt) | 302 |
-| [cgp/list.txt](https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt) | 271 |
-| [free18/v2ray](https://raw.githubusercontent.com/free18/v2ray/main/c.yaml) | 219 |
-| [ZywChannel/free](https://raw.githubusercontent.com/ZywChannel/free/main/sub) | 215 |
-| [mahdibland/Eternity](https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.yml) | 201 |
-| [ts-sf/fly](https://raw.githubusercontent.com/ts-sf/fly/main/clash) | 200 |
-| [ts-sf/fly_1](https://raw.githubusercontent.com/ts-sf/fly/main/addition/clash_1) | 200 |
-| [ts-sf/fly_2](https://raw.githubusercontent.com/ts-sf/fly/main/addition/clash_2) | 200 |
-| [ts-sf/v2](https://raw.githubusercontent.com/ts-sf/fly/main/v2) | 200 |
-| [ts-sf/fly_3](https://raw.githubusercontent.com/ts-sf/fly/main/addition/clash_3) | 200 |
-| [mfuu/sub](https://raw.githubusercontent.com/mfuu/v2ray/master/sub) | 130 |
-| [Kwinshadow/tg](https://raw.githubusercontent.com/Kwinshadow/TelegramV2rayCollector/main/sublinks/mix.txt) | 83 |
-| [peasoft/NoMoreWalls](https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml) | 82 |
-| [cgp/list.yml](https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml) | 81 |
-| [Barabama/datiya](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/datiya.yaml) | 55 |
-| [longyang1233/clash](https://raw.githubusercontent.com/longyang1233/free-nodes-sub/main/clash.yaml) | 55 |
-| [Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml) | 37 |
-| [Barabama/cfmem](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml) | 30 |
-| [ermaozi01/clash](https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml) | 30 |
-| [zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml) | 27 |
-| [Pawdroid/sub_ja](https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_ja) | 20 |
-| [Pawdroid/sub_ko](https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_ko-KR) | 20 |
-| [FreeHarbor/best](https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt) | 18 |
-| [ripaojiedian/clash](https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash) | 17 |
-| [freefq/free](https://raw.githubusercontent.com/freefq/free/master/v2) | 14 |
-| [Pawdroid/sub](https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub) | 11 |
-| [ripaojiedian/sub](https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub) | 10 |
-| [Ruk1ng001/v2ray](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/v2ray) | 2 |
-| [roosterkid/vless](https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt) | 1 |
 
 节点名称格式为「中文地区 + 实测中位速度 + 稳定身份」，例如 `香港 1.68MB/s 20d737`；速度就是本机实测的中位下行，不是订阅标签里的宣传数字。速度变化会改变名称，所以手动选择组里请按分组选，不要长期依赖某个节点名。
-URI/Base64 只携带节点，不包含这些分流规则或策略组；规则请使用四份 Mihomo YAML 订阅。
+URI/Base64 只携带节点，不包含分流规则。统计的是导出条数，不是 v2rayN 客户端在线实测数。
+VLESS/VMess 若要求跳过 TLS 证书校验，不列入分享链接：不降低客户端安全设置，也不把原配置的成绩当作链接的成绩。
 出口地区为中国大陆的节点一律不收录（对翻墙无用，且会把流量绕回本地），统计见 status.json 的 excluded_by_region。
 HTTPS 加密内容不会因 HTTP/SOCKS 代理就自动变成明文；代理仍可观察连接目标等元数据。
 
@@ -104,7 +65,7 @@ HTTPS 加密内容不会因 HTTP/SOCKS 代理就自动变成明文；代理仍�
 
 ## v2rayN / v2rayNG 订阅
 
-`sub/v2rayn.b64` 是 base64 订阅（38 个节点），`sub/v2rayn-asia.b64` 只含港日新韩台澳（12 个）。导入方式：v2rayN 里「订阅 → 订阅分组设置 → 添加」，地址填下表任意一条，类型选 **Base64**，确定后右键更新订阅。
+`sub/v2rayn.b64` 是 base64 订阅（20 个节点），`sub/v2rayn-asia.b64` 只含港日新韩台澳（8 个）。导入方式：v2rayN 里「订阅 → 订阅分组设置 → 添加」，地址填下表任意一条，类型选 **Base64**，确定后右键更新订阅。
 
 | 订阅 | 地址 |
 |---|---|
