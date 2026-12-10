@@ -1,14 +1,14 @@
 # 每日免费 Clash 节点池
 
-最后成功检测：2026-12-10T12:30:26+08:00（北京时间）
-配置构建时间：2026-12-10T04:51:39.675352+00:00；规则版本：0b6897dc17e0c513d25449c935a9694818e32f0c。
+最后成功检测：2026-12-10T15:07:27+08:00（北京时间）
+配置构建时间：2026-12-10T09:03:27.543732+00:00；规则版本：0b6897dc17e0c513d25449c935a9694818e32f0c。
 
 四份 YAML 内置 OpenAI、Telegram、YouTube 规则：本地直连，服务走手动选择，中国直连，其余走手动选择。
 服务列表含共享域名、ASN 及进程规则，可能覆盖相关服务以外的流量；Mihomo 首次使用 ASN/GEOIP 时可能下载数据库。
 规则源、GPL-2.0 许可与修改声明见 [rules/SOURCES.md](rules/SOURCES.md) 和 [rules/DERIVED_CONFIGS.md](rules/DERIVED_CONFIGS.md)。
-合格 58 个；港日新韩台澳 9 个。
+合格 161 个；港日新韩台澳 16 个。
 
-连接至少 4/5 成功且覆盖两个 HTTPS 目标；三轮下载中位数至少 0.5 MB/s，高速组至少 2 MB/s。
+连接至少 4/5 成功且覆盖两个 HTTPS 目标；三轮下载中位数至少 0.5 MB/s，高速组至少 2.0 MB/s。
 本机杭州移动直测；抓取可以经本地代理，节点测试不经该上游代理。
 
 每天 07:30 北京时间尝试更新；电脑需要开机联网。更新失败保留上一版并标记时间，不保证全天稳定。
@@ -27,15 +27,50 @@
 状态看 [status.json](status.json)，实测看 [NODES.md](NODES.md)，来源看 [SOURCES.md](SOURCES.md)。
 ## 节点从哪里来
 
-这里**没有任何自建节点**。本轮是**复测轮**：没有重新抓取订阅源，候选直接来自上一轮已发布的池子，只在本机把每个节点重新实测一遍连通与三轮下载，保留本次仍合格者。节点最初由下列公开订阅仓库的作者或其上游抓取、分享，版权归原作者所有；本仓库只做筛选、测速和重新发布，不运营、不担保任何节点。
+这里**没有任何自建节点**。本轮从下列公开的免费订阅仓库抓取了候选（40 个源成功），在本机逐个实测连通和三轮下载速度，只收录合格者。节点由各来源仓库的作者或其上游抓取、分享，版权归原作者所有；本仓库只做筛选、测速和重新发布，不运营、不担保任何节点。
 
-| 上游来源仓库 | 本轮 |
-|---|---|
-| [SSRSub](https://github.com/ssrsub/ssr/blob/master/v2ray) | 未抓取（复测轮） |
-| [NoMoreWalls](https://github.com/peasoft/NoMoreWalls/blob/master/list.txt) | 未抓取（复测轮） |
-| [Pawdroid](https://github.com/Pawdroid/Free-servers/blob/main/sub) | 未抓取（复测轮） |
-| [Pawdroid-ja](https://github.com/Pawdroid/Free-servers/blob/main/static/sub_ja) | 未抓取（复测轮） |
-| [Pawdroid-ko](https://github.com/Pawdroid/Free-servers/blob/main/static/sub_ko-KR) | 未抓取（复测轮） |
+| 来源仓库 | 本轮可解析节点 |
+|---|---:|
+| [ALIILAPRO/v2ray](https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/server.txt) | 5438 |
+| [Surfboardv2ray/tg](https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/mixed) | 4439 |
+| [anaer/Sub](https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml) | 2364 |
+| [Barabama/fxrj](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/fxrj.yaml) | 1589 |
+| [Barabama/merged](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml) | 1448 |
+| [node-sub-zixf](https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/v2ray.txt) | 815 |
+| [Barabama/merged.txt](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt) | 745 |
+| [w1770/longterm](https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/Long_term_subscription_num) | 551 |
+| [FreeHarbor/all](https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt) | 473 |
+| [Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml) | 425 |
+| [ermaozi/v2ray](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt) | 346 |
+| [peasoft/raw.txt](https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt) | 328 |
+| [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml) | 320 |
+| [free18/v2ray](https://raw.githubusercontent.com/free18/v2ray/main/c.yaml) | 311 |
+| [cgp/list.txt](https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt) | 295 |
+| [ZywChannel/free](https://raw.githubusercontent.com/ZywChannel/free/main/sub) | 215 |
+| [mahdibland/Eternity](https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.yml) | 201 |
+| [ts-sf/fly](https://raw.githubusercontent.com/ts-sf/fly/main/clash) | 200 |
+| [ts-sf/fly_1](https://raw.githubusercontent.com/ts-sf/fly/main/addition/clash_1) | 200 |
+| [ts-sf/fly_2](https://raw.githubusercontent.com/ts-sf/fly/main/addition/clash_2) | 200 |
+| [ts-sf/v2](https://raw.githubusercontent.com/ts-sf/fly/main/v2) | 200 |
+| [ts-sf/fly_3](https://raw.githubusercontent.com/ts-sf/fly/main/addition/clash_3) | 200 |
+| [mfuu/sub](https://raw.githubusercontent.com/mfuu/v2ray/master/sub) | 111 |
+| [Kwinshadow/tg](https://raw.githubusercontent.com/Kwinshadow/TelegramV2rayCollector/main/sublinks/mix.txt) | 83 |
+| [cgp/list.yml](https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml) | 78 |
+| [peasoft/NoMoreWalls](https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml) | 76 |
+| [Barabama/cfmem](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml) | 60 |
+| [Barabama/datiya](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/datiya.yaml) | 50 |
+| [longyang1233/clash](https://raw.githubusercontent.com/longyang1233/free-nodes-sub/main/clash.yaml) | 46 |
+| [Ruk1ng001/v2ray](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/v2ray) | 33 |
+| [ermaozi01/clash](https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml) | 30 |
+| [zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml) | 27 |
+| [ripaojiedian/clash](https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash) | 20 |
+| [Pawdroid/sub_ja](https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_ja) | 20 |
+| [Pawdroid/sub_ko](https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_ko-KR) | 20 |
+| [FreeHarbor/best](https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt) | 17 |
+| [ripaojiedian/sub](https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub) | 15 |
+| [freefq/free](https://raw.githubusercontent.com/freefq/free/master/v2) | 14 |
+| [Pawdroid/sub](https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub) | 6 |
+| [roosterkid/vless](https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt) | 4 |
 
 每个节点具体来自哪些源见 [SOURCES.md](SOURCES.md) 的「节点出处」表和 [NODES.md](NODES.md) 的「来源」列；alive.json 每条记录的 `source` 字段是同一信息的机器可读形式。来源标为「上代复测」表示该节点本轮不是从上游订阅重新抓到的，而是来自上一轮已发布池、本轮实测仍合格。
 
@@ -70,7 +105,7 @@ HTTPS 加密内容不会因 HTTP/SOCKS 代理就自动变成明文；代理仍�
 
 ## v2rayN / v2rayNG 订阅
 
-`sub/v2rayn.b64` 是 base64 订阅（20 个节点），`sub/v2rayn-asia.b64` 只含港日新韩台澳（8 个）。导入方式：v2rayN 里「订阅 → 订阅分组设置 → 添加」，地址填下表任意一条，类型选 **Base64**，确定后右键更新订阅。
+`sub/v2rayn.b64` 是 base64 订阅（45 个节点），`sub/v2rayn-asia.b64` 只含港日新韩台澳（10 个）。导入方式：v2rayN 里「订阅 → 订阅分组设置 → 添加」，地址填下表任意一条，类型选 **Base64**，确定后右键更新订阅。
 
 | 订阅 | 地址 |
 |---|---|
