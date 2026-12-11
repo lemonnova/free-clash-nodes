@@ -15,7 +15,7 @@ proxies:
   servername: 8cc3e3t.us12.safetunn.shop
   client-fingerprint: firefox
   network: tcp
-  name: 美国-AS26666-01
+  name: 🇺🇸 美国 01
 - type: vless
   server: 6ae0866f.fi23.hopnode.icu
   port: 443
@@ -29,7 +29,7 @@ proxies:
   reality-opts:
     public-key: DdqsZ4b8RxJZDLRrHM6tk5uWTGgUzJ7FvutGA-aUFgc
     short-id: 235fd2228a7b1a19
-  name: 芬兰-AS58065-02
+  name: 🇫🇮 芬兰 02
 - type: vless
   server: 199.19.77.29
   port: 443
@@ -44,7 +44,7 @@ proxies:
   reality-opts:
     public-key: 8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU
     short-id: 83ccdf1a74af46f1
-  name: 爱沙尼亚-AS219095-03
+  name: 🇪🇪 爱沙尼亚 03
 - type: vless
   server: 212.2.36.103
   port: 443
@@ -59,7 +59,7 @@ proxies:
   reality-opts:
     public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
     short-id: a712c20c9ae9fc24
-  name: 瑞典-AS214640-04
+  name: 🇸🇪 瑞典 04
 - type: vless
   server: 196.196.148.234
   port: 443
@@ -72,7 +72,7 @@ proxies:
     public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
     short-id: 0fce982486ad9e62
   flow: xtls-rprx-vision
-  name: 美国-AS26666-05
+  name: 🇺🇸 美国 05
 - type: vless
   server: 13.141.51.162
   port: 443
@@ -84,7 +84,7 @@ proxies:
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
     short-id: e1fe01eaac657173
-  name: 荷兰-AS218736-06
+  name: 🇳🇱 荷兰 06
 - type: vless
   server: 153.56.229.45
   port: 443
@@ -98,7 +98,7 @@ proxies:
   reality-opts:
     public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
     short-id: 8e80a263986b5eac
-  name: 瑞士-AS51852-07
+  name: 🇨🇭 瑞士 07
 - type: vless
   server: 185.177.73.146
   port: 443
@@ -113,7 +113,7 @@ proxies:
   reality-opts:
     public-key: 1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg
     short-id: 288eaa92
-  name: 塞浦路斯-AS202448-08
+  name: 🇨🇾 塞浦路斯 08
 - type: vless
   server: 196.196.148.227
   port: 443
@@ -127,7 +127,7 @@ proxies:
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
-  name: 爱沙尼亚-AS58065-09
+  name: 🇪🇪 爱沙尼亚 09
 - type: vless
   server: 164.5.225.125
   port: 443
@@ -141,7 +141,7 @@ proxies:
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
     short-id: e1fe01eaac657173
-  name: 芬兰-AS31389-10
+  name: 🇫🇮 芬兰 10
 - type: vless
   server: 199.19.77.70
   port: 443
@@ -154,7 +154,7 @@ proxies:
     public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
     short-id: 495b02e4ce9bacd3
   flow: xtls-rprx-vision
-  name: 西班牙-AS58065-11
+  name: 🇪🇸 西班牙 11
 - type: vless
   server: 196.196.148.85
   port: 443
@@ -168,7 +168,7 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
-  name: 爱沙尼亚-AS58065-12
+  name: 🇪🇪 爱沙尼亚 12
 - type: vless
   server: 196.196.148.187
   port: 443
@@ -183,113 +183,113 @@ proxies:
   reality-opts:
     public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
     short-id: 217d9020b82aa769
-  name: 德国-AS58212-13
+  name: 🇩🇪 德国 13
 proxy-groups:
-- name: GEMINI-自动
+- name: ⚡ 自动·最快
   type: url-test
   interval: 300
   tolerance: 50
   proxies: &id001
-  - 美国-AS26666-01
-  - 芬兰-AS58065-02
-  - 爱沙尼亚-AS219095-03
-  - 瑞典-AS214640-04
-  - 美国-AS26666-05
-  - 荷兰-AS218736-06
-  - 瑞士-AS51852-07
-  - 塞浦路斯-AS202448-08
-  - 爱沙尼亚-AS58065-09
-  - 芬兰-AS31389-10
-  - 西班牙-AS58065-11
-  - 爱沙尼亚-AS58065-12
-  - 德国-AS58212-13
+  - 🇺🇸 美国 01
+  - 🇫🇮 芬兰 02
+  - 🇪🇪 爱沙尼亚 03
+  - 🇸🇪 瑞典 04
+  - 🇺🇸 美国 05
+  - 🇳🇱 荷兰 06
+  - 🇨🇭 瑞士 07
+  - 🇨🇾 塞浦路斯 08
+  - 🇪🇪 爱沙尼亚 09
+  - 🇫🇮 芬兰 10
+  - 🇪🇸 西班牙 11
+  - 🇪🇪 爱沙尼亚 12
+  - 🇩🇪 德国 13
   url: https://www.gstatic.com/generate_204
   lazy: true
   expected-status: 204
-- name: GEMINI-稳定
+- name: 🛡 稳定·不换
   type: fallback
   interval: 180
   proxies: *id001
   url: https://www.gstatic.com/generate_204
   lazy: true
   expected-status: 204
-- name: GEMINI
+- name: 🚀 Gemini
   type: select
   proxies:
-  - GEMINI-自动
-  - GEMINI-稳定
-  - 美国-AS26666-01
-  - 芬兰-AS58065-02
-  - 爱沙尼亚-AS219095-03
-  - 瑞典-AS214640-04
-  - 美国-AS26666-05
-  - 荷兰-AS218736-06
-  - 瑞士-AS51852-07
-  - 塞浦路斯-AS202448-08
-  - 爱沙尼亚-AS58065-09
-  - 芬兰-AS31389-10
-  - 西班牙-AS58065-11
-  - 爱沙尼亚-AS58065-12
-  - 德国-AS58212-13
+  - ⚡ 自动·最快
+  - 🛡 稳定·不换
+  - 🇺🇸 美国 01
+  - 🇫🇮 芬兰 02
+  - 🇪🇪 爱沙尼亚 03
+  - 🇸🇪 瑞典 04
+  - 🇺🇸 美国 05
+  - 🇳🇱 荷兰 06
+  - 🇨🇭 瑞士 07
+  - 🇨🇾 塞浦路斯 08
+  - 🇪🇪 爱沙尼亚 09
+  - 🇫🇮 芬兰 10
+  - 🇪🇸 西班牙 11
+  - 🇪🇪 爱沙尼亚 12
+  - 🇩🇪 德国 13
   - DIRECT
 rules:
-- DOMAIN-SUFFIX,ai.google.dev,GEMINI
-- DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com,GEMINI
-- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,GEMINI
-- DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com,GEMINI
-- DOMAIN-SUFFIX,geminiweb-pa.clients.google.com,GEMINI
-- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,GEMINI
-- DOMAIN-SUFFIX,appsgenaiserver-pa.clients.google.com,GEMINI
-- DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com,GEMINI
-- DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,cloudaicompanion.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,notebooklm-pa.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,notebooklm.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,antigravity-pa.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,antigravity.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,notebook.google,GEMINI
-- DOMAIN-SUFFIX,deepmind.google,GEMINI
-- DOMAIN-SUFFIX,gemma.ai,GEMINI
-- DOMAIN-SUFFIX,antigravity-unleash.goog,GEMINI
-- DOMAIN-SUFFIX,antigravity.google,GEMINI
-- DOMAIN-SUFFIX,opal.google,GEMINI
-- DOMAIN-SUFFIX,generativeai.google,GEMINI
-- DOMAIN-SUFFIX,flow.google,GEMINI
-- DOMAIN-SUFFIX,ai.studio,GEMINI
-- DOMAIN-SUFFIX,labs.google,GEMINI
-- DOMAIN-SUFFIX,jules.google,GEMINI
-- DOMAIN-SUFFIX,gemini.google,GEMINI
-- DOMAIN-SUFFIX,notebooklm.google,GEMINI
-- DOMAIN-SUFFIX,deepmind.com,GEMINI
-- DOMAIN-SUFFIX,notebook.google.com,GEMINI
-- DOMAIN-SUFFIX,makersuite.google.com,GEMINI
-- DOMAIN-SUFFIX,gemini.gstatic.com,GEMINI
-- DOMAIN-SUFFIX,gemini.google.com,GEMINI
-- DOMAIN-SUFFIX,notebooklm.google.com,GEMINI
-- DOMAIN-SUFFIX,bard.google.com,GEMINI
-- DOMAIN-SUFFIX,jules.google.com,GEMINI
-- DOMAIN-SUFFIX,aistudio.google.com,GEMINI
-- DOMAIN-SUFFIX,labs.google.com,GEMINI
-- DOMAIN-SUFFIX,geller-pa.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,aicode.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,aida.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,opal.google.com,GEMINI
-- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,generativelanguage.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,stitch.withgoogle.com,GEMINI
-- DOMAIN-SUFFIX,labstailwind.pa.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,flow.google.com,GEMINI
-- DOMAIN-SUFFIX,accounts.google.com,GEMINI
-- DOMAIN-SUFFIX,myaccount.google.com,GEMINI
-- DOMAIN-SUFFIX,consent.google.com,GEMINI
-- DOMAIN-SUFFIX,www.google.com,GEMINI
-- DOMAIN-SUFFIX,gstatic.com,GEMINI
-- DOMAIN-SUFFIX,googleusercontent.com,GEMINI
-- DOMAIN-SUFFIX,oauth2.googleapis.com,GEMINI
-- DOMAIN-SUFFIX,www.googleapis.com,GEMINI
-- DOMAIN,google.com,GEMINI
+- DOMAIN-SUFFIX,ai.google.dev,🚀 Gemini
+- DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,geminiweb-pa.clients.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,appsgenaiserver-pa.clients.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,cloudaicompanion.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,notebooklm-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,notebooklm.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,antigravity-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,antigravity.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,notebook.google,🚀 Gemini
+- DOMAIN-SUFFIX,deepmind.google,🚀 Gemini
+- DOMAIN-SUFFIX,gemma.ai,🚀 Gemini
+- DOMAIN-SUFFIX,antigravity-unleash.goog,🚀 Gemini
+- DOMAIN-SUFFIX,antigravity.google,🚀 Gemini
+- DOMAIN-SUFFIX,opal.google,🚀 Gemini
+- DOMAIN-SUFFIX,generativeai.google,🚀 Gemini
+- DOMAIN-SUFFIX,flow.google,🚀 Gemini
+- DOMAIN-SUFFIX,ai.studio,🚀 Gemini
+- DOMAIN-SUFFIX,labs.google,🚀 Gemini
+- DOMAIN-SUFFIX,jules.google,🚀 Gemini
+- DOMAIN-SUFFIX,gemini.google,🚀 Gemini
+- DOMAIN-SUFFIX,notebooklm.google,🚀 Gemini
+- DOMAIN-SUFFIX,deepmind.com,🚀 Gemini
+- DOMAIN-SUFFIX,notebook.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,makersuite.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,gemini.gstatic.com,🚀 Gemini
+- DOMAIN-SUFFIX,gemini.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,notebooklm.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,bard.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,jules.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,aistudio.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,labs.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,geller-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,aicode.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,aida.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,opal.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,generativelanguage.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,stitch.withgoogle.com,🚀 Gemini
+- DOMAIN-SUFFIX,labstailwind.pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,flow.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,accounts.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,myaccount.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,consent.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,www.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,gstatic.com,🚀 Gemini
+- DOMAIN-SUFFIX,googleusercontent.com,🚀 Gemini
+- DOMAIN-SUFFIX,oauth2.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,www.googleapis.com,🚀 Gemini
+- DOMAIN,google.com,🚀 Gemini
 - MATCH,DIRECT
