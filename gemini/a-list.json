@@ -1,590 +1,179 @@
 {
- "source_report": "D:\\dsh-workspace\\clash-pool\\automation\\output\\gemini\\merged-report.json",
- "records": [
-  {
-   "id": "860f8753e7f29e9393b31d434e21a2c9a86ea533770865238e561fc79bbee93c",
-   "name": "🇺🇸 美国 | USA 16",
-   "type": "vless",
-   "server": "8cc3e3t.us12.safetunn.shop",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 271
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 1328
-   },
-   "identity": {
-    "ok": true,
-    "reason": "",
-    "ip": "162.35.179.68",
-    "country": "US",
-    "asn": "AS26666",
-    "proxy": null,
-    "hosting": null,
-    "source": "ipinfo"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "S"
+  "stamp": "2026-12-11 13:39",
+  "source_report": "automation\\output\\gemini\\a-list-20261211-131017.json",
+  "counts": {
+    "total": 12,
+    "api": 12,
+    "anti": 0
   },
-  {
-   "id": "fb34099237b344bc4ee06fe4b1ecf17e25b4eb7f0bc6e7c484d4915e4b354247",
-   "name": "美国_5E37BB",
-   "type": "vless",
-   "server": "196.196.148.234",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 430
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 2295
-   },
-   "identity": {
-    "ok": true,
-    "reason": "",
-    "ip": "162.35.179.68",
-    "country": "US",
-    "asn": "AS26666",
-    "proxy": null,
-    "hosting": null,
-    "source": "ipinfo"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "A"
-  },
-  {
-   "id": "d06619c4c49ef623e7c489632c3f9227f7a7a844e9ce2282f84b16d52ae455ad",
-   "name": "荷兰_E7D769",
-   "type": "vless",
-   "server": "13.141.51.162",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 242
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 3612
-   },
-   "identity": {
-    "ok": true,
-    "error": "status_0_attempt_3",
-    "source": "ipinfo-direct",
-    "country": "NL",
-    "asn": "AS218736"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "A"
-  },
-  {
-   "id": "0900332d27085506da9d83335ff34f4b8f4f9885be44a3bc906c13c0acd85749",
-   "name": "🇩🇪_德国 (13)",
-   "type": "vless",
-   "server": "153.56.229.45",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 262
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 4153
-   },
-   "identity": {
-    "ok": false,
-    "reason": "country_not_allowed",
-    "ip": "94.26.35.216",
-    "country": "CH",
-    "asn": "AS51852",
-    "proxy": null,
-    "hosting": null,
-    "source": "ipinfo"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "A"
-  },
-  {
-   "id": "1f9aae394a599a4849d107b9ab2ca6ec4af52c85d07d6f0839ac86c29c41d7dd",
-   "name": "🇪🇪_爱沙尼亚",
-   "type": "vless",
-   "server": "6ae0866f.fi23.hopnode.icu",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 264
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 1138
-   },
-   "identity": {
-    "ok": false,
-    "reason": "country_not_allowed",
-    "ip": "196.196.204.151",
-    "country": "FI",
-    "asn": "AS58065",
-    "proxy": null,
-    "hosting": null,
-    "source": "ipinfo"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "A"
-  },
-  {
-   "id": "be76e4ba9f82f55b0294dbd608ea3ab5c45c4fd0aa3efcc186342cf4ef7bbd78",
-   "name": "爱沙尼亚(mibei77.com 米贝节点分享) (3)",
-   "type": "vless",
-   "server": "212.2.36.103",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 287
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 2820
-   },
-   "identity": {
-    "ok": false,
-    "reason": "country_not_allowed",
-    "ip": "136.148.221.96",
-    "country": "SE",
-    "asn": "AS214640",
-    "proxy": null,
-    "hosting": null,
-    "source": "ipinfo"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "A"
-  },
-  {
-   "id": "5268134e5b16bd1bbe4b24c7156804c640ad0807b847fe07c6fd1d55ff652e7f",
-   "name": "🇨🇾_塞浦路斯",
-   "type": "vless",
-   "server": "185.177.73.146",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 307
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 1444
-   },
-   "identity": {
-    "ok": false,
-    "reason": "country_not_allowed",
-    "ip": "185.177.73.146",
-    "country": "CY",
-    "asn": "AS202448",
-    "proxy": null,
-    "hosting": null,
-    "source": "ipinfo"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "A"
-  },
-  {
-   "id": "ccfb5abeb81ebc11c6345cf3efbd57bebd7f40b35941af1cc975c6a483340f29",
-   "name": "塞舌尔(mibei77.com 米贝节点分享) (4)",
-   "type": "vless",
-   "server": "196.196.148.227",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 322
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 2448
-   },
-   "identity": {
-    "ok": true,
-    "error": "status_0_ip-api_2",
-    "country": "EE",
-    "asn": "AS58065",
-    "source": "ipinfo-direct"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "A"
-  },
-  {
-   "id": "5b229be35bbe1e70ebc6370d93f0503b79d2cac2785561fefa476195af11f5b6",
-   "name": "FI芬兰(mibei77.com 米贝节点分享) (2)",
-   "type": "vless",
-   "server": "164.5.225.125",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 326
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 4434
-   },
-   "identity": {
-    "ok": true,
-    "error": "status_0_ip-api_2",
-    "country": "FI",
-    "asn": "AS31389",
-    "source": "ipinfo-direct"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "A"
-  },
-  {
-   "id": "9d943a797fa9c63a4a00f029d47823edf10e753cd54e36bd65f2c9243bce3993",
-   "name": "法国_CD1F91",
-   "type": "vless",
-   "server": "199.19.77.70",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 330
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 1947
-   },
-   "identity": {
-    "ok": false,
-    "reason": "country_not_allowed",
-    "ip": "196.196.149.5",
-    "country": "ES",
-    "asn": "AS58065",
-    "proxy": null,
-    "hosting": null,
-    "source": "ipinfo"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "A"
-  },
-  {
-   "id": "128a46e402c70fde4548719e5b05b55ddbe534e1319d9e1bf5c8062af57e4f53",
-   "name": "🇪🇸ES西班牙丨yoyapai.com",
-   "type": "vless",
-   "server": "196.196.148.85",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 340
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 3650
-   },
-   "identity": {
-    "ok": true,
-    "error": "status_0_attempt_3",
-    "source": "ipinfo-direct",
-    "country": "EE",
-    "asn": "AS58065"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "A"
-  },
-  {
-   "id": "01c2649fd84229a0f062943797094b4b93f58a6dc87d593bf6206715b71dd728",
-   "name": "尼日尔(mibei77.com 米贝节点分享) (2)",
-   "type": "vless",
-   "server": "196.196.148.187",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 350
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 2739
-   },
-   "identity": {
-    "ok": true,
-    "reason": "",
-    "ip": "153.56.229.15",
-    "country": "DE",
-    "asn": "AS58212",
-    "proxy": null,
-    "hosting": null,
-    "source": "ipinfo"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "A"
-  },
-  {
-   "id": "eded42e0b5ef327272a485e4d29a1ac373a7e73031b5825f3dd46ee972aab6f4",
-   "name": "波兰_A52E9B",
-   "type": "vless",
-   "server": "45.92.143.22",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 363
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 1819
-   },
-   "identity": {
-    "ok": true,
-    "error": "status_0_attempt_3",
-    "source": "ipinfo-direct",
-    "country": "RU",
-    "asn": "AS203273"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "A"
-  },
-  {
-   "id": "bd1f06b6920704f19ff4214f760387b1193fb3da296309dbe7bb0d7b004ab0ac",
-   "name": "塞浦路斯(mibei77.com 米贝节点分享) (3)",
-   "type": "vless",
-   "server": "45.15.179.54",
-   "port": 443,
-   "rtt": {
-    "ok": true,
-    "success": 8,
-    "attempts": 8,
-    "rtt_ms": 367
-   },
-   "tunnel": {
-    "ok": true
-   },
-   "keepalive": {
-    "survived_s": 90,
-    "ok": true,
-    "error": ""
-   },
-   "gstatic": {
-    "ok": true,
-    "hits": 10,
-    "attempts": 10,
-    "mean_ms": 2861
-   },
-   "identity": {
-    "ok": true,
-    "error": "status_0_attempt_3",
-    "source": "ipinfo-direct",
-    "country": "RU",
-    "asn": "AS203273"
-   },
-   "business": {
-    "ok": true,
-    "verdict": "401_pass",
-    "status": 401
-   },
-   "verdict": "A"
-  }
- ],
- "note": "identity filled from ipinfo for 6 entries whose proxied lookup returned status_0"
+  "records": [
+    {
+      "name": "美国-AS26666-01",
+      "type": "vless",
+      "server": "8cc3e3t.us12.safetunn.shop",
+      "port": 443,
+      "country": "US",
+      "asn": "AS26666",
+      "scope": "api",
+      "verdict": "S",
+      "rtt_ms": 271,
+      "keepalive_s": 90,
+      "gstatic": "10/10",
+      "business": "401_pass"
+    },
+    {
+      "name": "美国-AS26666-02",
+      "type": "vless",
+      "server": "196.196.148.234",
+      "port": 443,
+      "country": "US",
+      "asn": "AS26666",
+      "scope": "api",
+      "verdict": "A",
+      "rtt_ms": 430,
+      "keepalive_s": 90,
+      "gstatic": "10/10",
+      "business": "401_pass"
+    },
+    {
+      "name": "荷兰-AS218736-03",
+      "type": "vless",
+      "server": "13.141.51.162",
+      "port": 443,
+      "country": "NL",
+      "asn": "AS218736",
+      "scope": "api",
+      "verdict": "A",
+      "rtt_ms": 242,
+      "keepalive_s": 90,
+      "gstatic": "10/10",
+      "business": "401_pass"
+    },
+    {
+      "name": "瑞士-AS51852-04",
+      "type": "vless",
+      "server": "153.56.229.45",
+      "port": 443,
+      "country": "CH",
+      "asn": "AS51852",
+      "scope": "api",
+      "verdict": "A",
+      "rtt_ms": 262,
+      "keepalive_s": 90,
+      "gstatic": "10/10",
+      "business": "401_pass"
+    },
+    {
+      "name": "芬兰-AS58065-05",
+      "type": "vless",
+      "server": "6ae0866f.fi23.hopnode.icu",
+      "port": 443,
+      "country": "FI",
+      "asn": "AS58065",
+      "scope": "api",
+      "verdict": "A",
+      "rtt_ms": 264,
+      "keepalive_s": 90,
+      "gstatic": "10/10",
+      "business": "401_pass"
+    },
+    {
+      "name": "瑞典-AS214640-06",
+      "type": "vless",
+      "server": "212.2.36.103",
+      "port": 443,
+      "country": "SE",
+      "asn": "AS214640",
+      "scope": "api",
+      "verdict": "A",
+      "rtt_ms": 287,
+      "keepalive_s": 90,
+      "gstatic": "10/10",
+      "business": "401_pass"
+    },
+    {
+      "name": "塞浦路斯-AS202448-07",
+      "type": "vless",
+      "server": "185.177.73.146",
+      "port": 443,
+      "country": "CY",
+      "asn": "AS202448",
+      "scope": "api",
+      "verdict": "A",
+      "rtt_ms": 307,
+      "keepalive_s": 90,
+      "gstatic": "10/10",
+      "business": "401_pass"
+    },
+    {
+      "name": "爱沙尼亚-AS58065-08",
+      "type": "vless",
+      "server": "196.196.148.227",
+      "port": 443,
+      "country": "EE",
+      "asn": "AS58065",
+      "scope": "api",
+      "verdict": "A",
+      "rtt_ms": 322,
+      "keepalive_s": 90,
+      "gstatic": "10/10",
+      "business": "401_pass"
+    },
+    {
+      "name": "芬兰-AS31389-09",
+      "type": "vless",
+      "server": "164.5.225.125",
+      "port": 443,
+      "country": "FI",
+      "asn": "AS31389",
+      "scope": "api",
+      "verdict": "A",
+      "rtt_ms": 326,
+      "keepalive_s": 90,
+      "gstatic": "10/10",
+      "business": "401_pass"
+    },
+    {
+      "name": "西班牙-AS58065-10",
+      "type": "vless",
+      "server": "199.19.77.70",
+      "port": 443,
+      "country": "ES",
+      "asn": "AS58065",
+      "scope": "api",
+      "verdict": "A",
+      "rtt_ms": 330,
+      "keepalive_s": 90,
+      "gstatic": "10/10",
+      "business": "401_pass"
+    },
+    {
+      "name": "爱沙尼亚-AS58065-11",
+      "type": "vless",
+      "server": "196.196.148.85",
+      "port": 443,
+      "country": "EE",
+      "asn": "AS58065",
+      "scope": "api",
+      "verdict": "A",
+      "rtt_ms": 340,
+      "keepalive_s": 90,
+      "gstatic": "10/10",
+      "business": "401_pass"
+    },
+    {
+      "name": "德国-AS58212-12",
+      "type": "vless",
+      "server": "196.196.148.187",
+      "port": 443,
+      "country": "DE",
+      "asn": "AS58212",
+      "scope": "api",
+      "verdict": "A",
+      "rtt_ms": 350,
+      "keepalive_s": 90,
+      "gstatic": "10/10",
+      "business": "401_pass"
+    }
+  ]
 }

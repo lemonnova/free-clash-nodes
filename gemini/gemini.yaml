@@ -169,32 +169,6 @@ proxies:
     public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
     short-id: 217d9020b82aa769
   name: 德国-AS58212-12
-- type: vless
-  server: 45.92.143.22
-  port: 443
-  udp: true
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  tls: true
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
-    short-id: 1463e3da6fb051f8
-  name: 俄罗斯-AS203273-13
-- type: vless
-  server: 45.15.179.54
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  servername: bdc5a0t.lt4.h1clayd.click
-  sni: bdc5a0t.lt4.h1clayd.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  name: 俄罗斯-AS203273-14
 proxy-groups:
 - name: GEMINI
   type: select
@@ -211,7 +185,20 @@ proxy-groups:
   - 西班牙-AS58065-10
   - 爱沙尼亚-AS58065-11
   - 德国-AS58212-12
-  - 俄罗斯-AS203273-13
-  - 俄罗斯-AS203273-14
+- name: GEMINI-通用
+  type: select
+  proxies:
+  - 美国-AS26666-01
+  - 美国-AS26666-02
+  - 荷兰-AS218736-03
+  - 瑞士-AS51852-04
+  - 芬兰-AS58065-05
+  - 瑞典-AS214640-06
+  - 塞浦路斯-AS202448-07
+  - 爱沙尼亚-AS58065-08
+  - 芬兰-AS31389-09
+  - 西班牙-AS58065-10
+  - 爱沙尼亚-AS58065-11
+  - 德国-AS58212-12
 rules:
 - MATCH,GEMINI
