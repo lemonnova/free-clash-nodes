@@ -1,6 +1,6 @@
 # Gemini / Antigravity 免费节点清单
 
-更新：20261211-1412（UTC+8）
+更新：2026-12-11 14:15（UTC+8）
 
 节点：**13** 条 —— 通用 **13** 条，仅 Antigravity **0** 条。
 
@@ -23,8 +23,10 @@
 
 ## 用法
 
-- Clash / mihomo：直接导入本文件。
+- Clash / mihomo：直接导入本文件，规则已内置，不需要额外下载 geosite.dat。
 - GEMINI：全部节点；GEMINI-通用：Gemini API 与 Antigravity 都能用；GEMINI-仅Antigravity：只给 Antigravity 用。
+- 分流规则（60 条）：Gemini / Antigravity / AI Studio / DeepMind 等 50 个域名走 GEMINI，另加 Google 登录与静态资源（accounts、gstatic、googleusercontent、oauth2、www.googleapis 等）9 条，其余流量 **MATCH,DIRECT** 直连。规则取自 MetaCubeX geosite google-gemini 清单（2026-12-11），已全部展开成 DOMAIN-SUFFIX。
+- 想并入自己的主配置：把 proxies 里的节点、GEMINI 组和 rules 段一起复制过去，组名保持 GEMINI 即可；不要把 MATCH,DIRECT 放在已有规则前面。
 - v2rayN 等客户端：本清单是 Clash 配置，不包含分享链接。
 
 ## 说明
