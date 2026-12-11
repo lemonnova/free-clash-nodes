@@ -15,7 +15,7 @@ proxies:
   servername: 8cc3e3t.us12.safetunn.shop
   client-fingerprint: firefox
   network: tcp
-  name: US-AS26666-01
+  name: 美国-AS26666-01
 - type: vless
   server: 196.196.148.234
   port: 443
@@ -28,7 +28,7 @@ proxies:
     public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
     short-id: 0fce982486ad9e62
   flow: xtls-rprx-vision
-  name: US-AS26666-02
+  name: 美国-AS26666-02
 - type: vless
   server: 13.141.51.162
   port: 443
@@ -40,7 +40,7 @@ proxies:
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
     short-id: e1fe01eaac657173
-  name: NL-AS218736-03
+  name: 荷兰-AS218736-03
 - type: vless
   server: 153.56.229.45
   port: 443
@@ -54,7 +54,7 @@ proxies:
   reality-opts:
     public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
     short-id: 8e80a263986b5eac
-  name: CH-AS51852-04
+  name: 瑞士-AS51852-04
 - type: vless
   server: 6ae0866f.fi23.hopnode.icu
   port: 443
@@ -68,7 +68,7 @@ proxies:
   reality-opts:
     public-key: DdqsZ4b8RxJZDLRrHM6tk5uWTGgUzJ7FvutGA-aUFgc
     short-id: 235fd2228a7b1a19
-  name: FI-AS58065-05
+  name: 芬兰-AS58065-05
 - type: vless
   server: 212.2.36.103
   port: 443
@@ -83,7 +83,7 @@ proxies:
   reality-opts:
     public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
     short-id: a712c20c9ae9fc24
-  name: SE-AS214640-06
+  name: 瑞典-AS214640-06
 - type: vless
   server: 185.177.73.146
   port: 443
@@ -98,7 +98,7 @@ proxies:
   reality-opts:
     public-key: 1lERL4boE60Mi0KCBiv-awcVb46_n_n1ksO7wSZhPGg
     short-id: 288eaa92
-  name: CY-AS202448-07
+  name: 塞浦路斯-AS202448-07
 - type: vless
   server: 196.196.148.227
   port: 443
@@ -112,7 +112,7 @@ proxies:
   reality-opts:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
     short-id: 5d790b096b251cd7
-  name: EE-AS58065-08
+  name: 爱沙尼亚-AS58065-08
 - type: vless
   server: 164.5.225.125
   port: 443
@@ -126,7 +126,7 @@ proxies:
   reality-opts:
     public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
     short-id: e1fe01eaac657173
-  name: FI-AS31389-09
+  name: 芬兰-AS31389-09
 - type: vless
   server: 199.19.77.70
   port: 443
@@ -139,7 +139,7 @@ proxies:
     public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
     short-id: 495b02e4ce9bacd3
   flow: xtls-rprx-vision
-  name: ES-AS58065-10
+  name: 西班牙-AS58065-10
 - type: vless
   server: 196.196.148.85
   port: 443
@@ -153,7 +153,7 @@ proxies:
   reality-opts:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
-  name: EE-AS58065-11
+  name: 爱沙尼亚-AS58065-11
 - type: vless
   server: 196.196.148.187
   port: 443
@@ -168,7 +168,7 @@ proxies:
   reality-opts:
     public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
     short-id: 217d9020b82aa769
-  name: DE-AS58212-12
+  name: 德国-AS58212-12
 - type: vless
   server: 45.92.143.22
   port: 443
@@ -180,7 +180,7 @@ proxies:
   reality-opts:
     public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
     short-id: 1463e3da6fb051f8
-  name: RU-AS203273-13
+  name: 俄罗斯-AS203273-13
 - type: vless
   server: 45.15.179.54
   port: 443
@@ -194,24 +194,24 @@ proxies:
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
-  name: RU-AS203273-14
+  name: 俄罗斯-AS203273-14
 proxy-groups:
 - name: GEMINI
   type: select
   proxies:
-  - US-AS26666-01
-  - US-AS26666-02
-  - NL-AS218736-03
-  - CH-AS51852-04
-  - FI-AS58065-05
-  - SE-AS214640-06
-  - CY-AS202448-07
-  - EE-AS58065-08
-  - FI-AS31389-09
-  - ES-AS58065-10
-  - EE-AS58065-11
-  - DE-AS58212-12
-  - RU-AS203273-13
-  - RU-AS203273-14
+  - 美国-AS26666-01
+  - 美国-AS26666-02
+  - 荷兰-AS218736-03
+  - 瑞士-AS51852-04
+  - 芬兰-AS58065-05
+  - 瑞典-AS214640-06
+  - 塞浦路斯-AS202448-07
+  - 爱沙尼亚-AS58065-08
+  - 芬兰-AS31389-09
+  - 西班牙-AS58065-10
+  - 爱沙尼亚-AS58065-11
+  - 德国-AS58212-12
+  - 俄罗斯-AS203273-13
+  - 俄罗斯-AS203273-14
 rules:
 - MATCH,GEMINI
