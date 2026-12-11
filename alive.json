@@ -1,22 +1,22 @@
 [
   {
-    "name": "香港 8.54MB/s a2d62b",
-    "id": "a2d62b73f7b85710cb52cf82f32ec87f7574c29c2bdbbc8371d2489a47e76b63",
+    "name": "香港 5.39MB/s 26505a",
+    "id": "26505ac4eeba267cdc19cd8e193cbfe67c6d6fc1d8776af0b06fac8415a0370e",
     "region": "HK",
     "type": "anytls",
-    "mbps": 8.5379,
+    "mbps": 5.3872,
     "mbps_each_round": [
-      4.4519,
-      8.5379,
-      9.3132
+      0.9499,
+      5.6259,
+      5.3872
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 281,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 235,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "previous_generation_retest",
       "Barabama/merged",
+      "Barabama/cfmem",
       "Barabama/datiya",
       "ripaojiedian/clash",
       "ermaozi/get_subscribe",
@@ -25,1577 +25,464 @@
     ]
   },
   {
-    "name": "香港 1.75MB/s ee9761",
-    "id": "ee976172360d73e91ea6c1c2efa7bcb0a9a146966067098aca730b1b42efd3f2",
-    "region": "HK",
-    "type": "socks5",
-    "mbps": 1.7475,
-    "mbps_each_round": [
-      0,
-      1.8757,
-      1.7475
-    ],
-    "connection_successes": 4,
-    "connection_attempts": 5,
-    "https_ms": 2883.0,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest"
-    ]
-  },
-  {
-    "name": "香港 1.66MB/s e082a9",
-    "id": "e082a97665976a520989fc1d839e0828ef5ce553c1babd93bb251c77b362f6be",
-    "region": "HK",
-    "type": "http",
-    "mbps": 1.6622,
-    "mbps_each_round": [
-      1.6622,
-      1.7182,
-      1.2075
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1594,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "日本 2.64MB/s 5df748",
-    "id": "5df748ef37d1da5ddb79a2e9407e8325b2e833d0c4b053d95f3928958f407061",
-    "region": "JP",
-    "type": "socks5",
-    "mbps": 2.6385,
-    "mbps_each_round": [
-      1.6519,
-      2.6385,
-      2.6534
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1016,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "longyang1233/clash"
-    ]
-  },
-  {
-    "name": "日本 2.57MB/s 2e9ac4",
-    "id": "2e9ac4b325536025d6daffd7e4c4b805bb85cf5f020561939fcb97230af04d11",
-    "region": "JP",
-    "type": "socks5",
-    "mbps": 2.5723,
-    "mbps_each_round": [
-      2.7239,
-      2.5723,
-      2.3704
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1016,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest"
-    ]
-  },
-  {
-    "name": "日本 2.42MB/s 22ea64",
-    "id": "22ea6435f945a14435939a8ebd80a39f0cc1e85028da3fab22cb9028bf500bd6",
-    "region": "JP",
-    "type": "socks5",
-    "mbps": 2.4155,
-    "mbps_each_round": [
-      2.3817,
-      2.6945,
-      2.4155
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1046,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest"
-    ]
-  },
-  {
-    "name": "日本 2.39MB/s 2da025",
+    "name": "日本 2.52MB/s 2da025",
     "id": "2da0259e35033344896ba11dd3979d11fed71c4440cec3f8eee572e7fc4dc901",
     "region": "JP",
     "type": "socks5",
-    "mbps": 2.3923,
+    "mbps": 2.5221,
     "mbps_each_round": [
-      2.3923,
-      2.7672,
-      1.38
+      2.6667,
+      1.7182,
+      2.5221
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1062,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1047,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "previous_generation_retest",
-      "longyang1233/clash"
+      "previous_generation_retest"
     ]
   },
   {
-    "name": "澳门 1.35MB/s bcd23f",
-    "id": "bcd23f1252bd276d52a5d940d73462c1f53564d636fc0ccfb924f7ec6322daff",
-    "region": "MO",
-    "type": "http",
-    "mbps": 1.3546,
-    "mbps_each_round": [
-      1.3546,
-      1.5015,
-      1.3439
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2063,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "新加坡 4.23MB/s 39aee7",
-    "id": "39aee7cb258acf0f575bcf1363e9482d3db16888d24bc419752a4db302b55f69",
-    "region": "SG",
-    "type": "http",
-    "mbps": 4.2306,
-    "mbps_each_round": [
-      3.9683,
-      4.415,
-      4.2306
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 828,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "新加坡 1.07MB/s 76317e",
-    "id": "76317e10a90fb68c5d03ba721b61f3755680062ba743d2f10bd8a28a4db0762d",
-    "region": "SG",
-    "type": "http",
-    "mbps": 1.0667,
-    "mbps_each_round": [
-      0.9885,
-      1.219,
-      1.0667
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2687,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "新加坡 0.92MB/s fc164d",
-    "id": "fc164d0936ed8febaa91e2ecb9663aa7b674e98692928836f0315dbc521d1cfc",
-    "region": "SG",
-    "type": "http",
-    "mbps": 0.9175,
-    "mbps_each_round": [
-      0.9175,
-      1.0281,
-      0.8619
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1859,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "新加坡 0.51MB/s bd1c51",
-    "id": "bd1c512d868ffe071e77fbaba0bd98a8716b447ee62881dc25cc32aecd17e6fe",
-    "region": "SG",
+    "name": "日本 2.44MB/s 2e9ac4",
+    "id": "2e9ac4b325536025d6daffd7e4c4b805bb85cf5f020561939fcb97230af04d11",
+    "region": "JP",
     "type": "socks5",
-    "mbps": 0.5107,
-    "mbps_each_round": [
-      0,
-      0.5107,
-      1.497
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1360,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "台湾 6.32MB/s 60b3b6",
-    "id": "60b3b676a3ffa6bd659430ceef2cd9118a4e99aa388a1c33feb7b73b05643585",
-    "region": "TW",
-    "type": "anytls",
-    "mbps": 6.3191,
-    "mbps_each_round": [
-      2.7379,
-      6.3191,
-      7.4212
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 265,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Barabama/cfmem",
-      "ermaozi/get_subscribe",
-      "ermaozi01/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "台湾 4.88MB/s 9e668f",
-    "id": "9e668fbde0ac4a5dfb387d48640291297f28e0ecbfd71337cb746840520d722b",
-    "region": "TW",
-    "type": "anytls",
-    "mbps": 4.878,
-    "mbps_each_round": [
-      2.4615,
-      4.878,
-      5.6259
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 250,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Barabama/datiya",
-      "ripaojiedian/clash",
-      "ermaozi/get_subscribe",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "台湾 3.94MB/s 71ea94",
-    "id": "71ea944c4df1f7d3c46c8a9accb669283297269c636afd47cf979af9a447a8af",
-    "region": "TW",
-    "type": "anytls",
-    "mbps": 3.9389,
-    "mbps_each_round": [
-      3.9389,
-      4.9231,
-      3.4828
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 157,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Barabama/merged",
-      "Barabama/cfmem",
-      "Barabama/datiya",
-      "ripaojiedian/clash",
-      "ermaozi/get_subscribe",
-      "ermaozi01/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "台湾 1.76MB/s 5b5df3",
-    "id": "5b5df324945424f00a9c281129cb334ceef05978bd65a0bd748b7ab9fbd81d75",
-    "region": "TW",
-    "type": "http",
-    "mbps": 1.7594,
-    "mbps_each_round": [
-      2.1243,
-      1.7594,
-      0
-    ],
-    "connection_successes": 4,
-    "connection_attempts": 5,
-    "https_ms": 1023.0,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "巴西 1.24MB/s 7d0b94",
-    "id": "7d0b9498bd002c991c7fb5e7aa9a3fa585a0586da2d4d6b31b86327f4270fde7",
-    "region": "BR",
-    "type": "socks5",
-    "mbps": 1.2367,
-    "mbps_each_round": [
-      1.2518,
-      1.1992,
-      1.2367
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2406,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "加拿大 1.00MB/s e120da",
-    "id": "e120dad68a3ba1ebe2e0ff674eec7ebf8a65b1d16001efd7105100c4f1cb1b76",
-    "region": "CA",
-    "type": "http",
-    "mbps": 0.998,
-    "mbps_each_round": [
-      0.998,
-      1.1908,
-      0.2802
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2187,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "德国 2.41MB/s c573d0",
-    "id": "c573d093f5e5cbeb5e9da7cff56a8d2d954a5cff742983d4234ea6a55291a5d9",
-    "region": "DE",
-    "type": "ss",
-    "mbps": 2.4147,
+    "mbps": 2.4383,
     "mbps_each_round": [
       2.4852,
-      2.1978,
-      2.4147
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 766,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "node-sub-zixf"
-    ]
-  },
-  {
-    "name": "德国 2.22MB/s dfc0fa",
-    "id": "dfc0fabea907e695d9fd0e4fea3ff4e4a9604a2f6925a12057b9ed4ddb85949a",
-    "region": "DE",
-    "type": "vless",
-    "mbps": 2.2161,
-    "mbps_each_round": [
-      0,
-      2.2161,
-      2.5229
-    ],
-    "connection_successes": 4,
-    "connection_attempts": 5,
-    "https_ms": 968.5,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Barabama/merged",
-      "free18/v2ray",
-      "Barabama/merged.txt",
-      "FreeHarbor/all"
-    ]
-  },
-  {
-    "name": "德国 2.20MB/s cdfdb9",
-    "id": "cdfdb918b144ab1817dd494bccbf96efc24be0bc0d20055561a6b730bcc8178f",
-    "region": "DE",
-    "type": "http",
-    "mbps": 2.1972,
-    "mbps_each_round": [
-      2.1972,
-      2.1978,
-      2.0645
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1000,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash"
-    ]
-  },
-  {
-    "name": "德国 1.62MB/s 228547",
-    "id": "228547cd6d69370954bdef3f2666819f55d19cb31e44d0eeaa46ecc318ee3693",
-    "region": "DE",
-    "type": "ss",
-    "mbps": 1.6204,
-    "mbps_each_round": [
-      0,
-      1.7837,
-      1.6204
-    ],
-    "connection_successes": 4,
-    "connection_attempts": 5,
-    "https_ms": 2180.0,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Barabama/cfmem",
-      "ermaozi/get_subscribe",
-      "free18/v2ray",
-      "Ruk1ng001/clash",
-      "Ruk1ng001/v2ray",
-      "cgp/list.txt",
-      "Surfboardv2ray/tg",
-      "ermaozi/v2ray",
-      "peasoft/raw.txt",
-      "node-sub-zixf",
-      "Pawdroid/sub"
-    ]
-  },
-  {
-    "name": "德国 1.47MB/s e25547",
-    "id": "e25547f2f74b4bad6d4851f4225a097ed7ebfdf5da3627646aa08a72b6bde0af",
-    "region": "DE",
-    "type": "http",
-    "mbps": 1.4714,
-    "mbps_each_round": [
-      1.8157,
-      1.1403,
-      1.4714
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1453,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "ermaozi/get_subscribe",
-      "Ruk1ng001/clash",
-      "zhangkai/passcro"
-    ]
-  },
-  {
-    "name": "德国 1.44MB/s a86763",
-    "id": "a86763fbe8607ca521b6407d293f4d67b563fcd7dcc8eba58ba6ca3a04723096",
-    "region": "DE",
-    "type": "http",
-    "mbps": 1.4381,
-    "mbps_each_round": [
-      1.4671,
-      1.4381,
-      0.4622
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1562,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "德国 1.24MB/s 1bb680",
-    "id": "1bb680d1e0a8f2ef79fe9c253e2aa1415f4839533efb0932188394458354f349",
-    "region": "DE",
-    "type": "http",
-    "mbps": 1.2369,
-    "mbps_each_round": [
-      1.216,
-      1.701,
-      1.2369
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1468,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "ermaozi/get_subscribe",
-      "Ruk1ng001/clash",
-      "zhangkai/passcro"
-    ]
-  },
-  {
-    "name": "德国 0.96MB/s c962fb",
-    "id": "c962fb34cd4b6e046db9c7fa18f8f4cb86c90c5bbf0cd43eb39cc8dc039b6dcc",
-    "region": "DE",
-    "type": "http",
-    "mbps": 0.9623,
-    "mbps_each_round": [
-      0.1751,
-      0.9623,
-      1.0667
-    ],
-    "connection_successes": 4,
-    "connection_attempts": 5,
-    "https_ms": 1367.5,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Barabama/merged"
-    ]
-  },
-  {
-    "name": "德国 0.74MB/s 82beff",
-    "id": "82beff4495cc9e853b7986991a1ed95477c2d0ac3a031e608924f798221db07d",
-    "region": "DE",
-    "type": "vless",
-    "mbps": 0.7442,
-    "mbps_each_round": [
-      0.6447,
-      0.7442,
-      1.0323
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 3813,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "free18/v2ray",
-      "Ruk1ng001/clash",
-      "FreeHarbor/all"
-    ]
-  },
-  {
-    "name": "德国 0.69MB/s b44b58",
-    "id": "b44b58e9e39b934b7b0e79fbf0ef57c8d70dbbdcf5bf303400f28b3cc03ed542",
-    "region": "DE",
-    "type": "ss",
-    "mbps": 0.6854,
-    "mbps_each_round": [
-      0.3575,
-      0.8013,
-      0.6854
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 688,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Surfboardv2ray/tg",
-      "node-sub-zixf"
-    ]
-  },
-  {
-    "name": "德国 0.69MB/s 3ec166",
-    "id": "3ec166ec054c14ed4f8db6787e7d6299001430c52f95666345361445821920cf",
-    "region": "DE",
-    "type": "http",
-    "mbps": 0.6854,
-    "mbps_each_round": [
-      0.6854,
-      0.8038,
-      0.5893
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 3297,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "德国 0.57MB/s ffb6a2",
-    "id": "ffb6a2690f1df7f82b2d0a1268fc2bb051cd1dfc459c61d44dc025406a04a14c",
-    "region": "DE",
-    "type": "http",
-    "mbps": 0.57,
-    "mbps_each_round": [
-      0.57,
-      1.61,
-      0.1625
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1125,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "芬兰 1.38MB/s 265130",
-    "id": "2651304cce24bc51316ddae562fd14762cd59a917680417898976f6d1897d41f",
-    "region": "FI",
-    "type": "vless",
-    "mbps": 1.38,
-    "mbps_each_round": [
-      0.7642,
-      1.38,
-      1.4585
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 672,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "free18/v2ray",
-      "cgp/list.txt",
-      "peasoft/raw.txt",
-      "node-sub-zixf"
-    ]
-  },
-  {
-    "name": "芬兰 1.26MB/s ad3ee5",
-    "id": "ad3ee58bfee36927921784ee0a84d750d2bb480f145855d1fd73c86370b8c108",
-    "region": "FI",
-    "type": "vless",
-    "mbps": 1.2581,
-    "mbps_each_round": [
-      1.0917,
-      1.2581,
-      1.38
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 703,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "free18/v2ray",
-      "Ruk1ng001/clash",
-      "cgp/list.txt",
-      "peasoft/raw.txt",
-      "node-sub-zixf"
-    ]
-  },
-  {
-    "name": "法国 5.02MB/s 1fb743",
-    "id": "1fb74353cf4ac5913d2cca19b0f93d91116ac6e8ce5c5bc6293eede8e555bd42",
-    "region": "FR",
-    "type": "hysteria2",
-    "mbps": 5.0188,
-    "mbps_each_round": [
-      2.3269,
-      5.3908,
-      5.0188
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 594,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Barabama/cfmem",
-      "ermaozi01/clash",
-      "Barabama/merged.txt"
-    ]
-  },
-  {
-    "name": "法国 3.26MB/s 463309",
-    "id": "463309b30a35aa7a1381b7e96dcf4731ac11bfbd63d56ac925546102b2f4970b",
-    "region": "FR",
-    "type": "hysteria2",
-    "mbps": 3.2613,
-    "mbps_each_round": [
-      1.4184,
-      3.2613,
-      4.3011
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 875,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Barabama/cfmem",
-      "Barabama/merged.txt"
-    ]
-  },
-  {
-    "name": "法国 3.12MB/s ca7586",
-    "id": "ca758698583b0a8fb2ab1d4520ed60bd13748380d8653c93353c366eec2ed2a9",
-    "region": "FR",
-    "type": "vless",
-    "mbps": 3.1213,
-    "mbps_each_round": [
-      1.5103,
-      3.325,
-      3.1213
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 703,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "法国 2.28MB/s d090cf",
-    "id": "d090cf3d77af2824d13bae96c76e5bcca2252481bd5162a1a463fe4631106f11",
-    "region": "FR",
-    "type": "http",
-    "mbps": 2.2753,
-    "mbps_each_round": [
-      2.2753,
-      2.2459,
-      2.6945
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1312,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "ermaozi/get_subscribe",
-      "Ruk1ng001/clash",
-      "zhangkai/passcro"
-    ]
-  },
-  {
-    "name": "法国 2.07MB/s e32902",
-    "id": "e32902754b8fc92b7be9b02e22193de43b3dad378fe6d3d55fc8a328205a5f6b",
-    "region": "FR",
-    "type": "http",
-    "mbps": 2.0725,
-    "mbps_each_round": [
-      2.2167,
-      0.9809,
-      2.0725
-    ],
-    "connection_successes": 4,
-    "connection_attempts": 5,
-    "https_ms": 1187.5,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "法国 1.83MB/s f90b85",
-    "id": "f90b85865b8683db8b803f9e15254a8eeef28e5846471abe3f218deb3414c4b7",
-    "region": "FR",
-    "type": "http",
-    "mbps": 1.8286,
-    "mbps_each_round": [
-      1.6677,
-      2.1069,
-      1.8286
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1578,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged"
-    ]
-  },
-  {
-    "name": "法国 1.81MB/s 03f798",
-    "id": "03f7987dbd3995fafb302d6126f42d4fdaaa7daed57671900f8f65d33504a397",
-    "region": "FR",
-    "type": "http",
-    "mbps": 1.8095,
-    "mbps_each_round": [
-      1.6729,
-      1.8095,
+      2.4383,
       1.8349
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1187,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1047,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "Ruk1ng001/clash"
+      "previous_generation_retest"
     ]
   },
   {
-    "name": "法国 1.80MB/s 9d17c1",
-    "id": "9d17c1596e07a8c9334ce3fbe6f3ef442d247b07c9469fa9de0f9dc9c8cd4efc",
-    "region": "FR",
-    "type": "http",
-    "mbps": 1.8026,
+    "name": "日本 2.32MB/s 5df748",
+    "id": "5df748ef37d1da5ddb79a2e9407e8325b2e833d0c4b053d95f3928958f407061",
+    "region": "JP",
+    "type": "socks5",
+    "mbps": 2.3168,
     "mbps_each_round": [
-      1.992,
-      1.7536,
-      1.8026
+      2.3168,
+      1.3913,
+      2.8289
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1016,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "日本 2.28MB/s 22ea64",
+    "id": "22ea6435f945a14435939a8ebd80a39f0cc1e85028da3fab22cb9028bf500bd6",
+    "region": "JP",
+    "type": "socks5",
+    "mbps": 2.276,
+    "mbps_each_round": [
+      2.276,
+      2.0238,
+      2.3481
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 1000,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "longyang1233/clash"
+      "previous_generation_retest"
     ]
   },
   {
-    "name": "法国 1.55MB/s 092651",
-    "id": "092651c2a4fefc158ddbaef2ad66536c9910a831433514857c42ab406f4b3f0a",
-    "region": "FR",
+    "name": "新加坡 4.00MB/s 39aee7",
+    "id": "39aee7cb258acf0f575bcf1363e9482d3db16888d24bc419752a4db302b55f69",
+    "region": "SG",
     "type": "http",
-    "mbps": 1.5513,
+    "mbps": 4.0,
     "mbps_each_round": [
-      1.5901,
-      1.5513,
-      1.2612
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1187,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "法国 1.23MB/s ad7e00",
-    "id": "ad7e009030cbc9db1c70d2c3f36705657927341212d7cb88fc74e8a50647e4e6",
-    "region": "FR",
-    "type": "http",
-    "mbps": 1.2277,
-    "mbps_each_round": [
-      1.657,
-      0.435,
-      1.2277
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1375,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "法国 1.01MB/s 2c1528",
-    "id": "2c152857207f261fc968e41a9a9ac5cc48eaa03fb5c18dc34e9f276323919c45",
-    "region": "FR",
-    "type": "http",
-    "mbps": 1.0119,
-    "mbps_each_round": [
-      0.2945,
-      1.2219,
-      1.0119
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1203,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash"
-    ]
-  },
-  {
-    "name": "英国 1.85MB/s 18c508",
-    "id": "18c50817410ab65b0c67a0fa6e0e53f36769afa0be7f0474cb874027803664e9",
-    "region": "GB",
-    "type": "http",
-    "mbps": 1.8484,
-    "mbps_each_round": [
-      1.7837,
-      2.008,
-      1.8484
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1063,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "英国 1.57MB/s 641d95",
-    "id": "641d955c5e286e6d725acac219941004c310b5c83e214960f190c27b2831b80d",
-    "region": "GB",
-    "type": "http",
-    "mbps": 1.5705,
-    "mbps_each_round": [
-      1.7068,
-      1.5705,
-      1.561
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1437,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "英国 1.00MB/s 42d756",
-    "id": "42d756ca5071b1e61cb35d78fb4aed2b89bebbedab3df4fef35249c2d731a34b",
-    "region": "GB",
-    "type": "vless",
-    "mbps": 1.0039,
-    "mbps_each_round": [
-      1.0557,
-      1.0039,
-      0.6737
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1438,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "FreeHarbor/all"
-    ]
-  },
-  {
-    "name": "印尼 3.28MB/s 711c00",
-    "id": "711c0005326d55bd94d7e338ddb55e755ba8891e675e3b483a90de63fbf9ccdd",
-    "region": "ID",
-    "type": "http",
-    "mbps": 3.2827,
-    "mbps_each_round": [
-      4.063,
-      3.2827,
-      1.992
+      2.1333,
+      4.1645,
+      4.0
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 1000,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "longyang1233/clash",
-      "Ruk1ng001/clash"
+      "previous_generation_retest"
     ]
   },
   {
-    "name": "印尼 2.38MB/s d9899a",
-    "id": "d9899a50407eea1bc9513b9495d4a0f8a68566ec7d72cf8e2bce9b9dc8973515",
-    "region": "ID",
+    "name": "新加坡 1.62MB/s bd1c51",
+    "id": "bd1c512d868ffe071e77fbaba0bd98a8716b447ee62881dc25cc32aecd17e6fe",
+    "region": "SG",
     "type": "socks5",
-    "mbps": 2.3817,
+    "mbps": 1.6201,
     "mbps_each_round": [
-      1.3509,
-      2.3817,
-      3.5057
+      1.6201,
+      1.4928,
+      1.641
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1500,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash"
-    ]
-  },
-  {
-    "name": "印尼 1.80MB/s c0aaf6",
-    "id": "c0aaf63d5557e4c74dad7b0041ce695c31cd7d3ce3061fa73603d5de638e8bd6",
-    "region": "ID",
-    "type": "socks5",
-    "mbps": 1.7965,
-    "mbps_each_round": [
-      1.7841,
-      1.7965,
-      1.9541
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 703,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "印尼 1.10MB/s 95652e",
-    "id": "95652e00d668f6203f12a77d4fb230b39032cfc07372909ea1c4c22709461dc1",
-    "region": "ID",
-    "type": "socks5",
-    "mbps": 1.1034,
-    "mbps_each_round": [
-      1.1034,
-      1.0449,
-      4.1973
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1703,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "以色列 1.67MB/s e07b4d",
-    "id": "e07b4dd94fad8f24e3439524a465d68338824c3df21d288a4462d7c2e9a27ca3",
-    "region": "IL",
-    "type": "http",
-    "mbps": 1.6677,
-    "mbps_each_round": [
-      1.6842,
-      1.6677,
-      1.657
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1828,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Barabama/merged"
-    ]
-  },
-  {
-    "name": "以色列 0.96MB/s e0827a",
-    "id": "e0827a3e7ae40972dc869816fe9308a6162664a88fac3587ed2a70bc0bb7552c",
-    "region": "IL",
-    "type": "http",
-    "mbps": 0.9623,
-    "mbps_each_round": [
-      1.38,
-      0.7963,
-      0.9623
-    ],
-    "connection_successes": 4,
-    "connection_attempts": 5,
-    "https_ms": 1820.5,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "立陶宛 1.18MB/s f3ef25",
-    "id": "f3ef25d501cd97482667884c288becdbb8d5d9c719e2eb2eab290a099970426a",
-    "region": "LT",
-    "type": "vless",
-    "mbps": 1.177,
-    "mbps_each_round": [
-      1.323,
-      1.177,
-      1.1253
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2110,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "free18/v2ray"
-    ]
-  },
-  {
-    "name": "立陶宛 1.13MB/s bd1f06",
-    "id": "bd1f06b6920704f19ff4214f760387b1193fb3da296309dbe7bb0d7b004ab0ac",
-    "region": "LT",
-    "type": "vless",
-    "mbps": 1.1253,
-    "mbps_each_round": [
-      1.0988,
-      1.3162,
-      1.1253
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 4109,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1390,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
       "previous_generation_retest",
-      "Barabama/merged",
-      "free18/v2ray",
-      "Ruk1ng001/clash",
-      "Surfboardv2ray/tg",
-      "ALIILAPRO/v2ray",
-      "Barabama/merged.txt",
-      "FreeHarbor/all"
-    ]
-  },
-  {
-    "name": "拉脱维亚 2.22MB/s c6a61d",
-    "id": "c6a61db3a714a52c3252fc262757345754808d82c2d367f9ea19ac619885167f",
-    "region": "LV",
-    "type": "http",
-    "mbps": 2.2167,
-    "mbps_each_round": [
-      1.5754,
-      2.2167,
-      3.8778
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1344,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
       "Ruk1ng001/clash"
     ]
   },
   {
-    "name": "墨西哥 1.89MB/s 213d6d",
-    "id": "213d6d05888afa26d3879aed5e8dab4a92026257d383af7401f7c717296aa81e",
-    "region": "MX",
-    "type": "http",
-    "mbps": 1.8895,
+    "name": "新加坡 1.56MB/s 1dd0c1",
+    "id": "1dd0c103af8c3af2a66ed589d1ccacc53f0f643b7438a0b0eb78016767410a6d",
+    "region": "SG",
+    "type": "vmess",
+    "mbps": 1.5564,
     "mbps_each_round": [
-      0.537,
-      1.8895,
-      2.0725
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1015,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "墨西哥 1.57MB/s ab32ce",
-    "id": "ab32ce35f3e99a84ea88a28315615d84e26640649f3057ca32dd065af17c0347",
-    "region": "MX",
-    "type": "http",
-    "mbps": 1.5705,
-    "mbps_each_round": [
-      1.5705,
-      1.5804,
-      1.3913
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1172,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash"
-    ]
-  },
-  {
-    "name": "墨西哥 1.34MB/s 43f82d",
-    "id": "43f82dc97a00d1713a34cbd2914726d92b06fa9290062011e602a3cad7deec6d",
-    "region": "MX",
-    "type": "http",
-    "mbps": 1.3403,
-    "mbps_each_round": [
-      1.7841,
-      0.4683,
-      1.3403
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1187,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash"
-    ]
-  },
-  {
-    "name": "墨西哥 0.82MB/s 58fd6b",
-    "id": "58fd6b3999db11443b5f8ad1fd1d39819bb660229f1875d4266f0806a70e5ba5",
-    "region": "MX",
-    "type": "socks5",
-    "mbps": 0.8192,
-    "mbps_each_round": [
-      0.8192,
-      0.8519,
-      0.583
+      1.5564,
+      1.6842,
+      1.2897
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 1625,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "longyang1233/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "荷兰 2.13MB/s a54afb",
-    "id": "a54afbcffc81e38c804b008f9a48793fc7ebffac0d5d140aa0d905fbb81ce3df",
-    "region": "NL",
-    "type": "http",
-    "mbps": 2.1333,
-    "mbps_each_round": [
-      1.0178,
-      2.2656,
-      2.1333
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1328,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "荷兰 1.80MB/s b30390",
-    "id": "b30390c53b6d3c7fb6ff8ad8c707e6b6e169dad48665f4ba1999e23210070bb1",
-    "region": "NL",
-    "type": "vless",
-    "mbps": 1.803,
-    "mbps_each_round": [
-      1.803,
-      2.0645,
-      1.199
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1313,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "free18/v2ray",
       "Ruk1ng001/clash",
-      "cgp/list.txt",
+      "Ruk1ng001/v2ray",
+      "ALIILAPRO/v2ray"
+    ]
+  },
+  {
+    "name": "新加坡 1.14MB/s 76317e",
+    "id": "76317e10a90fb68c5d03ba721b61f3755680062ba743d2f10bd8a28a4db0762d",
+    "region": "SG",
+    "type": "http",
+    "mbps": 1.1429,
+    "mbps_each_round": [
+      1.1429,
+      0.9923,
+      1.2962
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 2391,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "台湾 8.83MB/s 60b3b6",
+    "id": "60b3b676a3ffa6bd659430ceef2cd9118a4e99aa388a1c33feb7b73b05643585",
+    "region": "TW",
+    "type": "anytls",
+    "mbps": 8.83,
+    "mbps_each_round": [
+      3.8499,
+      8.83,
+      9.3132
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 172,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Barabama/cfmem",
+      "ermaozi/get_subscribe",
+      "ermaozi01/clash"
+    ]
+  },
+  {
+    "name": "台湾 5.56MB/s 71ea94",
+    "id": "71ea944c4df1f7d3c46c8a9accb669283297269c636afd47cf979af9a447a8af",
+    "region": "TW",
+    "type": "anytls",
+    "mbps": 5.5633,
+    "mbps_each_round": [
+      3.658,
+      5.5633,
+      8.6862
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 171,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Barabama/cfmem",
+      "Barabama/datiya",
+      "ripaojiedian/clash",
+      "ermaozi/get_subscribe",
+      "ermaozi01/clash"
+    ]
+  },
+  {
+    "name": "台湾 3.39MB/s 9e668f",
+    "id": "9e668fbde0ac4a5dfb387d48640291297f28e0ecbfd71337cb746840520d722b",
+    "region": "TW",
+    "type": "anytls",
+    "mbps": 3.3913,
+    "mbps_each_round": [
+      1.5468,
+      3.3913,
+      4.0
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 157,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Barabama/datiya",
+      "ripaojiedian/clash",
+      "ermaozi/get_subscribe",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "台湾 3.33MB/s 5b5df3",
+    "id": "5b5df324945424f00a9c281129cb334ceef05978bd65a0bd748b7ab9fbd81d75",
+    "region": "TW",
+    "type": "http",
+    "mbps": 3.325,
+    "mbps_each_round": [
+      3.325,
+      3.1032,
+      3.3913
+    ],
+    "connection_successes": 4,
+    "connection_attempts": 5,
+    "https_ms": 469.0,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "台湾 1.33MB/s a32415",
+    "id": "a32415b97dbe095250c3fac5d30f9bee5f9c368cd8d4ecbcac42551d8969883e",
+    "region": "TW",
+    "type": "http",
+    "mbps": 1.3265,
+    "mbps_each_round": [
+      1.1453,
+      1.3265,
+      1.4798
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 422,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "台湾 0.93MB/s ae849a",
+    "id": "ae849a0cc1b3e73fc360ff9251ba1d56babd82353ed1653fdc34ac38d0143fcc",
+    "region": "TW",
+    "type": "http",
+    "mbps": 0.9275,
+    "mbps_each_round": [
+      0.936,
+      0.0969,
+      0.9275
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 2015,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "塞浦路斯 1.74MB/s 918468",
+    "id": "91846808ab2448a2f70acf023399e57ac35f5a3862f7f845da68b521772b118d",
+    "region": "CY",
+    "type": "vless",
+    "mbps": 1.7414,
+    "mbps_each_round": [
+      1.7414,
+      1.8353,
+      1.6051
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1297,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash",
       "FreeHarbor/all"
     ]
   },
   {
-    "name": "荷兰 1.75MB/s 36b371",
-    "id": "36b37104f798f46a0a700512ea73bb99e58df61e81e877054b23d58c2de2302d",
-    "region": "NL",
-    "type": "http",
-    "mbps": 1.7532,
+    "name": "德国 2.53MB/s 083b92",
+    "id": "083b925d2f7e17de1adc302e150b39671aacb68aad71e8b30b8498ab0bb1ccd4",
+    "region": "DE",
+    "type": "ss",
+    "mbps": 2.5349,
     "mbps_each_round": [
-      1.7532,
-      1.7841,
-      0.5901
+      2.4977,
+      2.6118,
+      2.5349
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1469,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 687,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "ermaozi/get_subscribe",
       "Ruk1ng001/clash",
-      "zhangkai/passcro"
+      "Ruk1ng001/v2ray",
+      "node-sub-zixf"
     ]
   },
   {
-    "name": "荷兰 1.74MB/s e59533",
-    "id": "e595337173d9847ed60cbf18be0eba931392d289decb53283e268982c73d7da7",
-    "region": "NL",
-    "type": "http",
-    "mbps": 1.7414,
+    "name": "德国 1.97MB/s 0203d2",
+    "id": "0203d2f14c8e9705a1723adf606927e8ef9ac0755beb5164182b6d90773fd553",
+    "region": "DE",
+    "type": "vless",
+    "mbps": 1.969,
     "mbps_each_round": [
-      0.1558,
-      1.7656,
-      1.7414
+      1.969,
+      1.6842,
+      2.5221
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1422,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "ermaozi/get_subscribe",
-      "Ruk1ng001/clash",
-      "zhangkai/passcro"
-    ]
-  },
-  {
-    "name": "荷兰 1.69MB/s 63229a",
-    "id": "63229acdca95a1d9dbb8f39d86cdd3bc296e79b19d3cb11039c77f8d7c857e46",
-    "region": "NL",
-    "type": "http",
-    "mbps": 1.6899,
-    "mbps_each_round": [
-      0.9127,
-      1.7715,
-      1.6899
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1360,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Barabama/merged"
-    ]
-  },
-  {
-    "name": "荷兰 1.64MB/s fea813",
-    "id": "fea813fe083afb6ba3b13ae66295a84764015112850c7a8091f18e14aa3be970",
-    "region": "NL",
-    "type": "http",
-    "mbps": 1.636,
-    "mbps_each_round": [
-      1.6622,
-      1.636,
-      1.2704
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1422,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged"
-    ]
-  },
-  {
-    "name": "荷兰 1.63MB/s b6e2ee",
-    "id": "b6e2eec673edaea077d3cfb524dedb8f2cc0f995078467303bb6d3e349c811d5",
-    "region": "NL",
-    "type": "http",
-    "mbps": 1.6307,
-    "mbps_each_round": [
-      1.6307,
-      0,
-      1.6515
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1375,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 735,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
       "Ruk1ng001/clash"
     ]
   },
   {
-    "name": "荷兰 1.59MB/s d75b1e",
-    "id": "d75b1e444d12f622596b27c3dbcfbe14365e413258c8a1ee2628ca4d1a9058f4",
-    "region": "NL",
+    "name": "德国 1.88MB/s f0be55",
+    "id": "f0be55f2f27b2dac7b7b45bb0b7ff3e0f815ebec6e97e8eaae5b84a2a5387199",
+    "region": "DE",
     "type": "http",
-    "mbps": 1.5901,
+    "mbps": 1.8753,
     "mbps_each_round": [
-      1.5901,
-      1.61,
-      0
+      1.8753,
+      1.8353,
+      1.8962
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1296,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1204,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "previous_generation_retest",
-      "ermaozi/get_subscribe",
-      "Ruk1ng001/clash",
-      "zhangkai/passcro"
-    ]
-  },
-  {
-    "name": "荷兰 1.55MB/s baf84e",
-    "id": "baf84e42936a0f2253d2354e75d7c43b42b8e7fb127af6bf8d530cd9324a9b68",
-    "region": "NL",
-    "type": "http",
-    "mbps": 1.5471,
-    "mbps_each_round": [
-      1.5471,
-      1.561,
-      0
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1422,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "荷兰 1.54MB/s 112c55",
-    "id": "112c55e722239a053a99ba2fa1fb7e73bbf5256e31c216650df919356114ee7b",
-    "region": "NL",
-    "type": "http",
-    "mbps": 1.5376,
-    "mbps_each_round": [
-      1.5376,
-      1.4671,
-      1.5516
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1406,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "ermaozi/get_subscribe",
-      "Ruk1ng001/clash",
-      "zhangkai/passcro"
-    ]
-  },
-  {
-    "name": "荷兰 1.53MB/s 3930a7",
-    "id": "3930a7d3ba7fded19c07f3456f294016c4b85f1d1658b59b6f0a25033f104438",
-    "region": "NL",
-    "type": "http",
-    "mbps": 1.5285,
-    "mbps_each_round": [
-      1.5285,
-      1.1277,
-      1.5705
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1531,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "荷兰 1.51MB/s e9b681",
-    "id": "e9b681d002abe60e678c671a00402f58245b3c1db5161566795c6e3a2c955e41",
-    "region": "NL",
-    "type": "http",
-    "mbps": 1.5057,
-    "mbps_each_round": [
-      0.8114,
-      1.5057,
-      1.6677
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1344,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
       "Barabama/merged"
     ]
   },
   {
-    "name": "荷兰 1.43MB/s 24fc3c",
-    "id": "24fc3c778538338d0fe4a0db56ce3b069159c0f0edf7c29b20a81756e85796cf",
-    "region": "NL",
+    "name": "德国 1.46MB/s ec5131",
+    "id": "ec5131c60aadfe4c3d2d0b2c8d08bf450ba3d53d7a2fd83ca9f164b334e9cfb6",
+    "region": "DE",
     "type": "http",
-    "mbps": 1.4301,
+    "mbps": 1.4631,
     "mbps_each_round": [
-      1.4301,
-      1.5468,
-      1.1131
+      1.4631,
+      1.4422,
+      1.5468
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 1312,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "荷兰 1.40MB/s 0b0921",
-    "id": "0b09216685554c5c13b8c8070a886a0debd1fd4a3f521e8eb246a6467c6abba1",
-    "region": "NL",
-    "type": "http",
-    "mbps": 1.4028,
-    "mbps_each_round": [
-      1.5238,
-      1.3727,
-      1.4028
-    ],
-    "connection_successes": 4,
-    "connection_attempts": 5,
-    "https_ms": 1601.5,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "荷兰 1.25MB/s b288fe",
-    "id": "b288fe3b20cbf83dfebe4fc178a746c87822b7cd79d9ec081a2693d41a239dfd",
-    "region": "NL",
-    "type": "http",
-    "mbps": 1.2549,
-    "mbps_each_round": [
-      1.2549,
-      1.1328,
-      1.28
-    ],
-    "connection_successes": 4,
-    "connection_attempts": 5,
-    "https_ms": 1359.0,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
       "Barabama/merged"
     ]
   },
   {
-    "name": "荷兰 1.18MB/s faaf59",
-    "id": "faaf59d2e35f868f78c126a50e35649b4c072a69021911861332ddf6c39daef2",
-    "region": "NL",
+    "name": "德国 1.31MB/s 61aee7",
+    "id": "61aee77527d4f97cce56eb7bb8fcd8ce994883dacd57e2c58d52982f83176861",
+    "region": "DE",
     "type": "http",
-    "mbps": 1.177,
+    "mbps": 1.3128,
     "mbps_each_round": [
-      0,
-      1.177,
-      1.4503
+      1.3128,
+      0.3017,
+      1.5901
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1453,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1218,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "previous_generation_retest",
-      "ermaozi/get_subscribe",
-      "Ruk1ng001/clash",
-      "zhangkai/passcro"
+      "Barabama/merged"
     ]
   },
   {
-    "name": "荷兰 0.98MB/s 36c7b9",
-    "id": "36c7b9b3c840843320860116adef17e77362e1b697e245a6fe84edde2c93d04b",
-    "region": "NL",
+    "name": "德国 1.25MB/s ffb6a2",
+    "id": "ffb6a2690f1df7f82b2d0a1268fc2bb051cd1dfc459c61d44dc025406a04a14c",
+    "region": "DE",
     "type": "http",
-    "mbps": 0.9809,
+    "mbps": 1.252,
     "mbps_each_round": [
-      1.2833,
-      0.3207,
-      0.9809
+      1.0557,
+      1.7715,
+      1.252
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1547,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1218,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "德国 1.10MB/s c962fb",
+    "id": "c962fb34cd4b6e046db9c7fa18f8f4cb86c90c5bbf0cd43eb39cc8dc039b6dcc",
+    "region": "DE",
+    "type": "http",
+    "mbps": 1.101,
+    "mbps_each_round": [
+      1.101,
+      1.1378,
+      0.7914
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1344,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged"
     ]
   },
   {
-    "name": "荷兰 0.97MB/s e23b21",
-    "id": "e23b212291f03aa782eb123fc93b536137fbe02e21bc0a52f710e0e41bda8bd9",
-    "region": "NL",
-    "type": "http",
-    "mbps": 0.9679,
-    "mbps_each_round": [
-      0.9679,
-      0,
-      1.6786
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1375,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "荷兰 0.94MB/s 56e7d1",
-    "id": "56e7d12d2f34c3ba3c5c87f3ff41642a25ef19bb323ae4ccf110e1a027a29e29",
-    "region": "NL",
-    "type": "http",
-    "mbps": 0.9378,
-    "mbps_each_round": [
-      1.2962,
-      0.9378,
-      0.2286
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1079,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash"
-    ]
-  },
-  {
-    "name": "荷兰 0.65MB/s d06619",
-    "id": "d06619c4c49ef623e7c489632c3f9227f7a7a844e9ce2282f84b16d52ae455ad",
-    "region": "NL",
+    "name": "德国 0.52MB/s 37da13",
+    "id": "37da132e4fdf0b59f517698808a3ec567b2bdc8bbaec563954fc2180df54f31a",
+    "region": "DE",
     "type": "vless",
-    "mbps": 0.649,
+    "mbps": 0.5175,
     "mbps_each_round": [
-      0.9143,
-      0,
-      0.649
+      0.3191,
+      0.5175,
+      0.6516
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 3703,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 671,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "previous_generation_retest",
       "Barabama/merged",
       "free18/v2ray",
       "Ruk1ng001/clash",
@@ -1604,782 +491,101 @@
     ]
   },
   {
-    "name": "菲律宾 2.29MB/s 6f0ac7",
-    "id": "6f0ac79953003bfeabf7a9bcf2e42cd69bafd3a7c9afa8454a06377bcb6304b1",
-    "region": "PH",
-    "type": "socks5",
-    "mbps": 2.2857,
-    "mbps_each_round": [
-      2.2857,
-      1.7841,
-      2.3704
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1344,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "菲律宾 1.95MB/s 7c6a28",
-    "id": "7c6a2819222834a3e320a18d909e33391ff2b0b1618bce52653c2e4c25a8b746",
-    "region": "PH",
-    "type": "socks5",
-    "mbps": 1.9469,
-    "mbps_each_round": [
-      1.8753,
-      2.2857,
-      1.9469
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1375,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "波兰 1.23MB/s 6156b7",
-    "id": "6156b7602263a9772112ecb7598c257dd16c2defc8144702e62afc302c8a5118",
-    "region": "PL",
-    "type": "http",
-    "mbps": 1.2338,
-    "mbps_each_round": [
-      1.2338,
-      0,
-      1.2642
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1562,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "罗马尼亚 2.01MB/s eefd2a",
-    "id": "eefd2a29045c138a22975b0db66d0dc06316600b6754f1f561bc1b036387b3d9",
-    "region": "RO",
-    "type": "http",
-    "mbps": 2.008,
-    "mbps_each_round": [
-      2.1069,
-      1.9319,
-      2.008
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1406,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "罗马尼亚 1.99MB/s e8241c",
-    "id": "e8241c3aa70d913f54df06d0d173636f132b76fc644725127c625f49ef51468e",
-    "region": "RO",
-    "type": "http",
-    "mbps": 1.992,
-    "mbps_each_round": [
-      1.992,
-      2.0,
-      1.8618
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1437,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "罗马尼亚 1.92MB/s ca20e9",
-    "id": "ca20e9831f74c6d4cacf435f462919bcd65d4038522f4a4e58b8cf171e8d9fb1",
-    "region": "RO",
-    "type": "http",
+    "name": "芬兰 1.92MB/s 8b25a1",
+    "id": "8b25a17fabee354f4cb0ae161674ea70f4f05b350ac118e53be91e614ebd436f",
+    "region": "FI",
+    "type": "vless",
     "mbps": 1.9175,
     "mbps_each_round": [
-      0.6387,
-      1.9249,
-      1.9175
+      1.9175,
+      1.9846,
+      1.8026
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1422,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1219,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "罗马尼亚 0.71MB/s 68bba0",
-    "id": "68bba08c7efebee84d6e4b609c3b2c72bbf97e31636ecf057d10f9f1845d86d5",
-    "region": "RO",
-    "type": "http",
-    "mbps": 0.7082,
-    "mbps_each_round": [
-      0.7082,
-      1.6515,
-      0
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1437,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "罗马尼亚 0.69MB/s 681ab6",
-    "id": "681ab62eb83f43007cbf25f77b960c76d3555239247172523ddf1546463c0088",
-    "region": "RO",
-    "type": "http",
-    "mbps": 0.6882,
-    "mbps_each_round": [
-      0,
-      0.6882,
-      2.0398
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1406,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Barabama/merged"
-    ]
-  },
-  {
-    "name": "俄罗斯 7.02MB/s e9ff95",
-    "id": "e9ff9520fc41264089dc437c8ada696f3031a4de67ec0a708d5c34567ffbef05",
-    "region": "RU",
-    "type": "hysteria2",
-    "mbps": 7.0175,
-    "mbps_each_round": [
-      2.8439,
-      7.0175,
-      8.3945
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 703,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "cgp/list.txt"
-    ]
-  },
-  {
-    "name": "瑞典 0.84MB/s 0d9204",
-    "id": "0d92048c251a47e08c5d1c4842076485be20bd92c9a0dc0207f12693769cbbf3",
-    "region": "SE",
-    "type": "vless",
-    "mbps": 0.838,
-    "mbps_each_round": [
-      0.7529,
-      0.8905,
-      0.838
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1343,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Barabama/merged",
-      "free18/v2ray",
       "Ruk1ng001/clash",
-      "Surfboardv2ray/tg",
-      "FreeHarbor/all"
+      "cgp/list.txt",
+      "peasoft/raw.txt"
     ]
   },
   {
-    "name": "泰国 4.41MB/s 67a05f",
-    "id": "67a05fa2c1837ac91fbb05495ae64df4705cb76ad108a6df8609fc5220e50ed4",
-    "region": "TH",
-    "type": "socks5",
-    "mbps": 4.4126,
-    "mbps_each_round": [
-      4.6976,
-      4.4126,
-      3.7383
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 672,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "longyang1233/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "泰国 4.34MB/s 618051",
-    "id": "618051c20f97445aa2eb77b69d0c411fa7434a2684b229fb303ed3e0328e7e48",
-    "region": "TH",
-    "type": "socks5",
-    "mbps": 4.3384,
-    "mbps_each_round": [
-      4.3384,
-      4.0,
-      4.6566
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 703,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "longyang1233/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "泰国 2.37MB/s b0fe05",
-    "id": "b0fe055524481f9b8e648e510cbd431cea3b3decb21fa906f130e13073d3e7cf",
-    "region": "TH",
-    "type": "socks5",
-    "mbps": 2.3704,
-    "mbps_each_round": [
-      2.3704,
-      1.3195,
-      2.4615
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 704,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "泰国 1.75MB/s 8220be",
-    "id": "8220be61648dbce4d35cb7fbfcb815418e62e9324a37d33fec94765f6088c3e4",
-    "region": "TH",
-    "type": "socks5",
-    "mbps": 1.7475,
-    "mbps_each_round": [
-      1.7475,
-      1.6,
-      1.8157
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2891,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "泰国 1.74MB/s c2e587",
-    "id": "c2e587b0574bdc53747453f3603b27cca67c61e50925022bb0c8e6bd5e389f69",
-    "region": "TH",
-    "type": "socks5",
-    "mbps": 1.7418,
-    "mbps_each_round": [
-      1.7418,
-      1.2017,
-      1.7418
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1609,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "泰国 1.64MB/s 839a0f",
-    "id": "839a0f0e1f8850eb4be2b9431c737c6e46f965851556ddac0b6ba0a1974728c0",
-    "region": "TH",
-    "type": "socks5",
-    "mbps": 1.641,
-    "mbps_each_round": [
-      1.7068,
-      1.5192,
-      1.641
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 3547,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "泰国 1.63MB/s 0cbfd6",
-    "id": "0cbfd6adebadd2cea624eaec48fd872fb777a701e9c042730df64a22337a5f07",
-    "region": "TH",
-    "type": "socks5",
-    "mbps": 1.6254,
-    "mbps_each_round": [
-      1.6254,
-      1.6152,
-      1.7715
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1641,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "泰国 1.49MB/s adb89a",
-    "id": "adb89ae9e14afdbcbb2d512cb5a9e50140810e1e15306198e9e7884944a558d2",
-    "region": "TH",
-    "type": "socks5",
-    "mbps": 1.4884,
-    "mbps_each_round": [
-      1.4301,
-      1.4884,
-      1.5149
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1953,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "泰国 1.32MB/s cbf7a1",
-    "id": "cbf7a1603cac8959504acd52060706c9b9860e566812e12ae7d86bb4ecccffe3",
-    "region": "TH",
-    "type": "socks5",
-    "mbps": 1.3197,
-    "mbps_each_round": [
-      1.3197,
-      1.6357,
-      0.645
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1609,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "泰国 0.89MB/s d27062",
-    "id": "d270623b72dc92d44770de696542be3e13eacdb983d63ac08cf8a1a5399d8272",
-    "region": "TH",
-    "type": "socks5",
-    "mbps": 0.892,
-    "mbps_each_round": [
-      1.2962,
-      0.892,
-      0.7711
-    ],
-    "connection_successes": 4,
-    "connection_attempts": 5,
-    "https_ms": 2641.0,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "longyang1233/clash"
-    ]
-  },
-  {
-    "name": "土耳其 1.78MB/s 65fc33",
-    "id": "65fc332a1285b622e4d039f8d8e49b171f4993408ab97d0173c9064519cfe995",
-    "region": "TR",
+    "name": "法国 4.23MB/s dfd1c7",
+    "id": "dfd1c7a803514a82680c3f456fecf968c6515dddfb5b69b35060cb29b365fe64",
+    "region": "FR",
     "type": "vless",
-    "mbps": 1.7778,
+    "mbps": 4.2306,
     "mbps_each_round": [
-      1.7965,
-      1.7594,
-      1.7778
+      1.3095,
+      4.2306,
+      6.4
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1344,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 688,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
       "Ruk1ng001/clash"
     ]
   },
   {
-    "name": "土耳其 1.42MB/s c6689e",
-    "id": "c6689ea421e6aab8cb6065c76011ddac282a3331a0223ac0760107781af33472",
-    "region": "TR",
-    "type": "http",
-    "mbps": 1.4222,
+    "name": "法国 3.71MB/s ca7586",
+    "id": "ca758698583b0a8fb2ab1d4520ed60bd13748380d8653c93353c366eec2ed2a9",
+    "region": "FR",
+    "type": "vless",
+    "mbps": 3.7089,
     "mbps_each_round": [
-      1.5329,
-      1.4222,
-      1.3838
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1421,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 4.42MB/s 55af75",
-    "id": "55af7565c1aa01093eb6b5c7fdcc792eb32ea584880f0ff0be666e38ec96496c",
-    "region": "US",
-    "type": "http",
-    "mbps": 4.415,
-    "mbps_each_round": [
-      2.3923,
-      4.415,
-      4.6539
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1156,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 4.41MB/s d2aa72",
-    "id": "d2aa7293a048c8974a2fd055a0c1255be73889bb1a88450e12e46965d2c583bd",
-    "region": "US",
-    "type": "http",
-    "mbps": 4.4126,
-    "mbps_each_round": [
-      2.9261,
-      4.4126,
-      4.8309
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1250,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 4.30MB/s e8e7a3",
-    "id": "e8e7a31b4558ca3e52e81f7e4eab5d85a288451a64ea42217947fe9ebbedc138",
-    "region": "US",
-    "type": "http",
-    "mbps": 4.3034,
-    "mbps_each_round": [
-      3.1596,
-      4.3034,
+      1.2769,
+      3.7089,
       4.3764
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1234,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 687,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "Ruk1ng001/clash"
+      "previous_generation_retest"
     ]
   },
   {
-    "name": "美国 4.23MB/s 228230",
-    "id": "228230f0e0bedc13405207b4fac27b73fd18304b37804179fdd3ecaecfdc9a82",
-    "region": "US",
-    "type": "http",
-    "mbps": 4.2328,
+    "name": "法国 2.34MB/s 463309",
+    "id": "463309b30a35aa7a1381b7e96dcf4731ac11bfbd63d56ac925546102b2f4970b",
+    "region": "FR",
+    "type": "hysteria2",
+    "mbps": 2.3385,
     "mbps_each_round": [
-      4.0963,
-      4.6539,
-      4.2328
+      1.1962,
+      2.3923,
+      2.3385
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 922,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 484,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "Ruk1ng001/clash"
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Barabama/cfmem",
+      "Barabama/merged.txt"
     ]
   },
   {
-    "name": "美国 4.23MB/s a9d70c",
-    "id": "a9d70c500d8fadbb966aa8a2361f6dcc96bd30292f12beec1c0cb3b6eb597ba1",
-    "region": "US",
+    "name": "法国 2.17MB/s d090cf",
+    "id": "d090cf3d77af2824d13bae96c76e5bcca2252481bd5162a1a463fe4631106f11",
+    "region": "FR",
     "type": "http",
-    "mbps": 4.2306,
+    "mbps": 2.1692,
     "mbps_each_round": [
-      4.2306,
-      4.415,
-      2.994
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1110,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 4.20MB/s 8c44ec",
-    "id": "8c44ec0cfc0504cc6c6b914ffcd6a0a089545424d4e82cb6c2ddeaa29ad67030",
-    "region": "US",
-    "type": "http",
-    "mbps": 4.1973,
-    "mbps_each_round": [
-      3.9101,
-      4.7393,
-      4.1973
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1031,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 4.16MB/s a77a4c",
-    "id": "a77a4cf8b185a830b3043316085f33602e2c1e51f591581c53073f94f134133b",
-    "region": "US",
-    "type": "http",
-    "mbps": 4.1623,
-    "mbps_each_round": [
-      3.7933,
-      4.1623,
-      4.3384
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1266,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 4.06MB/s d08772",
-    "id": "d08772c253f1d38cea97ae0ff6a0ba74b598a12813f7e923401f6467fd09f067",
-    "region": "US",
-    "type": "http",
-    "mbps": 4.063,
-    "mbps_each_round": [
-      2.6255,
-      4.1973,
-      4.063
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1140,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 4.00MB/s 3c4b84",
-    "id": "3c4b84be5064efc47350c318abdd1d926224888715d3c5575b54ff9248190517",
-    "region": "US",
-    "type": "http",
-    "mbps": 4.0,
-    "mbps_each_round": [
-      4.0,
-      4.0,
-      4.0
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1063,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 3.88MB/s 208e0d",
-    "id": "208e0db12b8bd7a2796938227b612ba2af684ff1b5d890f532a3064171618740",
-    "region": "US",
-    "type": "http",
-    "mbps": 3.8797,
-    "mbps_each_round": [
-      3.1032,
-      4.2667,
-      3.8797
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1094,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 3.82MB/s 434cfa",
-    "id": "434cfa7e83f4d9b4d6bedbc74934acc0cd605b10d50c9c2c16c0d51d6905000c",
-    "region": "US",
-    "type": "http",
-    "mbps": 3.8204,
-    "mbps_each_round": [
-      0,
-      3.9702,
-      3.8204
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1281,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 3.76MB/s 39dae2",
-    "id": "39dae27869ae84e6e81b98dffcce93c7a952491290a4d3fbc47b53b91f11723f",
-    "region": "US",
-    "type": "http",
-    "mbps": 3.7647,
-    "mbps_each_round": [
-      3.7647,
-      3.7383,
-      3.9683
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1235,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 3.61MB/s 16c5a4",
-    "id": "16c5a453dbb27d6137101eb0a442f66c8468abf07f9b201aa29d7acb36eaec21",
-    "region": "US",
-    "type": "http",
-    "mbps": 3.6052,
-    "mbps_each_round": [
-      3.6052,
-      2.6255,
-      3.8204
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1516,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 3.44MB/s b1f8b0",
-    "id": "b1f8b008f6e1cb5614babdbc4d7c5da742e116595f8aaee7d6f91614395a33b4",
-    "region": "US",
-    "type": "http",
-    "mbps": 3.4364,
-    "mbps_each_round": [
-      3.658,
-      2.4977,
-      3.4364
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1735,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 3.37MB/s 035bb3",
-    "id": "035bb3f9ab7a5ab22d191ace3487f8ee73aeb400f74f7dbe2de9d8f7f5cac069",
-    "region": "US",
-    "type": "http",
-    "mbps": 3.3684,
-    "mbps_each_round": [
-      3.3684,
-      1.8824,
-      4.4126
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1031,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 3.32MB/s 81d391",
-    "id": "81d3917066b2a0f95311f574073238e1c7895040ff271695d6c45839a35a08f2",
-    "region": "US",
-    "type": "http",
-    "mbps": 3.3236,
-    "mbps_each_round": [
-      3.5305,
-      3.0663,
-      3.3236
+      2.1786,
+      2.1692,
+      1.9469
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 1234,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 3.20MB/s 2f5d31",
-    "id": "2f5d313d6d0665dc022f4e7d07efcd47b9340502263b3b39ae886d747e804fd5",
-    "region": "US",
-    "type": "http",
-    "mbps": 3.2,
-    "mbps_each_round": [
-      3.325,
-      3.1032,
-      3.2
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 969,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "ermaozi/get_subscribe",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 3.18MB/s 41e72f",
-    "id": "41e72fb4749594eeda7f3a36ed0680444c420bf720e476526abb6657b324209e",
-    "region": "US",
-    "type": "http",
-    "mbps": 3.1797,
-    "mbps_each_round": [
-      3.1797,
-      3.1226,
-      3.1797
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 969,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
       "previous_generation_retest",
       "ermaozi/get_subscribe",
@@ -2388,271 +594,1221 @@
     ]
   },
   {
-    "name": "美国 3.10MB/s 42f003",
-    "id": "42f003bc0f360a537b86f9aeb8b4e223a984d2f5a39e93ac9086445c094bb411",
+    "name": "法国 2.08MB/s f90b85",
+    "id": "f90b85865b8683db8b803f9e15254a8eeef28e5846471abe3f218deb3414c4b7",
+    "region": "FR",
+    "type": "http",
+    "mbps": 2.0812,
+    "mbps_each_round": [
+      2.4264,
+      1.4342,
+      2.0812
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1344,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "法国 1.88MB/s e32902",
+    "id": "e32902754b8fc92b7be9b02e22193de43b3dad378fe6d3d55fc8a328205a5f6b",
+    "region": "FR",
+    "type": "http",
+    "mbps": 1.8824,
+    "mbps_each_round": [
+      1.8824,
+      2.0817,
+      1.2962
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1312,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "法国 1.70MB/s 9d17c1",
+    "id": "9d17c1596e07a8c9334ce3fbe6f3ef442d247b07c9469fa9de0f9dc9c8cd4efc",
+    "region": "FR",
+    "type": "http",
+    "mbps": 1.6953,
+    "mbps_each_round": [
+      1.6953,
+      1.9617,
+      1.6895
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1032,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "法国 1.60MB/s 03f798",
+    "id": "03f7987dbd3995fafb302d6126f42d4fdaaa7daed57671900f8f65d33504a397",
+    "region": "FR",
+    "type": "http",
+    "mbps": 1.6,
+    "mbps_each_round": [
+      1.7182,
+      1.6,
+      1.5705
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1235,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "法国 1.59MB/s 092651",
+    "id": "092651c2a4fefc158ddbaef2ad66536c9910a831433514857c42ab406f4b3f0a",
+    "region": "FR",
+    "type": "http",
+    "mbps": 1.5901,
+    "mbps_each_round": [
+      1.7123,
+      1.5901,
+      1.5561
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1204,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "法国 1.59MB/s 2c1528",
+    "id": "2c152857207f261fc968e41a9a9ac5cc48eaa03fb5c18dc34e9f276323919c45",
+    "region": "FR",
+    "type": "http",
+    "mbps": 1.5901,
+    "mbps_each_round": [
+      0.1643,
+      1.5901,
+      1.8349
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1204,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "印尼 3.76MB/s 3dd98b",
+    "id": "3dd98ba43a439f4535c2a2c70152f359d1ae61c0aa5e0ca57ccd55ae5b7bd18c",
+    "region": "ID",
+    "type": "socks5",
+    "mbps": 3.7647,
+    "mbps_each_round": [
+      3.1608,
+      4.0,
+      3.7647
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 688,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "印尼 1.70MB/s c0aaf6",
+    "id": "c0aaf63d5557e4c74dad7b0041ce695c31cd7d3ce3061fa73603d5de638e8bd6",
+    "region": "ID",
+    "type": "socks5",
+    "mbps": 1.6953,
+    "mbps_each_round": [
+      1.6953,
+      1.5851,
+      3.7106
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 687,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "印尼 1.68MB/s 95652e",
+    "id": "95652e00d668f6203f12a77d4fb230b39032cfc07372909ea1c4c22709461dc1",
+    "region": "ID",
+    "type": "socks5",
+    "mbps": 1.6842,
+    "mbps_each_round": [
+      1.6842,
+      3.5556,
+      1.6254
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 641,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "荷兰 3.66MB/s ed1a19",
+    "id": "ed1a191b62c2bce2ce187c8c27b792da921967f3686ffe3d14e0f27d78f14d06",
+    "region": "NL",
+    "type": "vless",
+    "mbps": 3.6563,
+    "mbps_each_round": [
+      1.7598,
+      3.6563,
+      4.063
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 610,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash",
+      "Ruk1ng001/v2ray",
+      "node-sub-zixf",
+      "FreeHarbor/all"
+    ]
+  },
+  {
+    "name": "荷兰 3.39MB/s 500cd4",
+    "id": "500cd4997d42927d5396407df35b1dabe4ceb704eb5b0df3f2abacbc7f930fca",
+    "region": "NL",
+    "type": "vless",
+    "mbps": 3.3913,
+    "mbps_each_round": [
+      1.8153,
+      3.658,
+      3.3913
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 531,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "FreeHarbor/all"
+    ]
+  },
+  {
+    "name": "荷兰 1.89MB/s e416ef",
+    "id": "e416ef8148f1349fb5dd132ff0029518ab43c515a98106b3b30ef24170d23152",
+    "region": "NL",
+    "type": "vless",
+    "mbps": 1.8895,
+    "mbps_each_round": [
+      1.2397,
+      1.9249,
+      1.8895
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1250,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "ermaozi/get_subscribe",
+      "ermaozi/v2ray",
+      "FreeHarbor/all"
+    ]
+  },
+  {
+    "name": "荷兰 1.87MB/s e504b1",
+    "id": "e504b136d2f465cd0c90345c908f4c271bb18fb3fdb01e5300c73923c8130e31",
+    "region": "NL",
+    "type": "http",
+    "mbps": 1.8683,
+    "mbps_each_round": [
+      1.8824,
+      1.8683,
+      1.6464
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1344,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "荷兰 1.80MB/s a402d1",
+    "id": "a402d1af4bb087630901735c13c99499c01c79521d017098e3b7c953f5d05d91",
+    "region": "NL",
+    "type": "http",
+    "mbps": 1.7961,
+    "mbps_each_round": [
+      1.7961,
+      1.5285,
+      1.8091
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1297,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Barabama/merged"
+    ]
+  },
+  {
+    "name": "荷兰 1.70MB/s 05b1ab",
+    "id": "05b1ab29ddeba33fc54658ae41f43af9285d9f7ff904c207880b6b2b64f1e839",
+    "region": "NL",
+    "type": "http",
+    "mbps": 1.6953,
+    "mbps_each_round": [
+      1.3838,
+      1.6953,
+      2.0398
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1344,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Barabama/merged"
+    ]
+  },
+  {
+    "name": "荷兰 1.66MB/s 3653ec",
+    "id": "3653ec2c3671cfbed020d2e7a162df3ef76119ea2a7055255e44114a0d911467",
+    "region": "NL",
+    "type": "http",
+    "mbps": 1.657,
+    "mbps_each_round": [
+      1.8286,
+      0.1091,
+      1.657
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1265,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "ermaozi/get_subscribe",
+      "Ruk1ng001/clash",
+      "zhangkai/passcro"
+    ]
+  },
+  {
+    "name": "荷兰 1.58MB/s f1c97a",
+    "id": "f1c97a9eecb07185ab3fcfe519d6dd02838f55fe1666d4baf2a403c10c923f64",
+    "region": "NL",
+    "type": "http",
+    "mbps": 1.5801,
+    "mbps_each_round": [
+      1.6733,
+      1.3333,
+      1.5801
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1344,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "荷兰 1.52MB/s bbcb8f",
+    "id": "bbcb8f86465999082d9248353606d0fe15ff4726c447fe99de209f51194ac8ac",
+    "region": "NL",
+    "type": "http",
+    "mbps": 1.5195,
+    "mbps_each_round": [
+      1.4755,
+      1.5195,
+      1.5329
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1281,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Barabama/merged",
+      "ermaozi/get_subscribe",
+      "Ruk1ng001/clash",
+      "zhangkai/passcro"
+    ]
+  },
+  {
+    "name": "荷兰 1.45MB/s b288fe",
+    "id": "b288fe3b20cbf83dfebe4fc178a746c87822b7cd79d9ec081a2693d41a239dfd",
+    "region": "NL",
+    "type": "http",
+    "mbps": 1.4506,
+    "mbps_each_round": [
+      1.2308,
+      1.4506,
+      1.7182
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1328,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "荷兰 1.37MB/s 63229a",
+    "id": "63229acdca95a1d9dbb8f39d86cdd3bc296e79b19d3cb11039c77f8d7c857e46",
+    "region": "NL",
+    "type": "http",
+    "mbps": 1.3689,
+    "mbps_each_round": [
+      1.5564,
+      0.979,
+      1.3689
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1359,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged"
+    ]
+  },
+  {
+    "name": "菲律宾 2.23MB/s 6f0ac7",
+    "id": "6f0ac79953003bfeabf7a9bcf2e42cd69bafd3a7c9afa8454a06377bcb6304b1",
+    "region": "PH",
+    "type": "socks5",
+    "mbps": 2.2259,
+    "mbps_each_round": [
+      2.2259,
+      1.7598,
+      2.4264
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1328,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "罗马尼亚 2.08MB/s eefd2a",
+    "id": "eefd2a29045c138a22975b0db66d0dc06316600b6754f1f561bc1b036387b3d9",
+    "region": "RO",
+    "type": "http",
+    "mbps": 2.0812,
+    "mbps_each_round": [
+      2.3488,
+      2.0812,
+      2.0645
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1328,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "罗马尼亚 2.04MB/s d7188d",
+    "id": "d7188d143f8366266c9b0571108047dd517786be5a2c2633c1c9879ad9571f38",
+    "region": "RO",
+    "type": "http",
+    "mbps": 2.0403,
+    "mbps_each_round": [
+      2.0403,
+      2.4852,
+      1.7656
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1344,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Barabama/merged"
+    ]
+  },
+  {
+    "name": "罗马尼亚 1.98MB/s 8a664d",
+    "id": "8a664df92fafde39fd117ba8d8b1798aad9ca45b9972ea7cb18514bb56c8aa60",
+    "region": "RO",
+    "type": "http",
+    "mbps": 1.9768,
+    "mbps_each_round": [
+      1.9768,
+      1.6625,
+      2.4147
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1359,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "罗马尼亚 1.60MB/s 31aa04",
+    "id": "31aa0468b39e86d732e16732c77e5163234aaf2bc784d08d07597313e0268ffb",
+    "region": "RO",
+    "type": "http",
+    "mbps": 1.6,
+    "mbps_each_round": [
+      1.6,
+      2.5991,
+      1.3652
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1344,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "罗马尼亚 1.13MB/s 7139ea",
+    "id": "7139ea686fd069bd82171574cd4df797290dbc8de00e531444f42f2c243d37ed",
+    "region": "RO",
+    "type": "http",
+    "mbps": 1.1327,
+    "mbps_each_round": [
+      0.8038,
+      1.1327,
+      2.0986
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1218,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "俄罗斯 9.31MB/s e9ff95",
+    "id": "e9ff9520fc41264089dc437c8ada696f3031a4de67ec0a708d5c34567ffbef05",
+    "region": "RU",
+    "type": "hysteria2",
+    "mbps": 9.3132,
+    "mbps_each_round": [
+      2.4147,
+      9.3132,
+      11.1266
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 641,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Barabama/cfmem",
+      "Ruk1ng001/clash",
+      "cgp/list.txt",
+      "peasoft/raw.txt",
+      "Barabama/merged.txt"
+    ]
+  },
+  {
+    "name": "瑞典 2.45MB/s 08002f",
+    "id": "08002fbf82c396e91879f439d8041dd57aa22a81d4d9e8a35727f702d1cade4e",
+    "region": "SE",
+    "type": "vless",
+    "mbps": 2.4495,
+    "mbps_each_round": [
+      1.9029,
+      2.4737,
+      2.4495
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1015,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash",
+      "cgp/list.txt",
+      "peasoft/raw.txt",
+      "node-sub-zixf",
+      "FreeHarbor/all"
+    ]
+  },
+  {
+    "name": "泰国 4.61MB/s 618051",
+    "id": "618051c20f97445aa2eb77b69d0c411fa7434a2684b229fb303ed3e0328e7e48",
+    "region": "TH",
+    "type": "socks5",
+    "mbps": 4.6136,
+    "mbps_each_round": [
+      4.7393,
+      4.3384,
+      4.6136
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 687,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "泰国 3.53MB/s 67a05f",
+    "id": "67a05fa2c1837ac91fbb05495ae64df4705cb76ad108a6df8609fc5220e50ed4",
+    "region": "TH",
+    "type": "socks5",
+    "mbps": 3.5305,
+    "mbps_each_round": [
+      3.0476,
+      4.6976,
+      3.5305
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 672,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "泰国 2.55MB/s b0fe05",
+    "id": "b0fe055524481f9b8e648e510cbd431cea3b3decb21fa906f130e13073d3e7cf",
+    "region": "TH",
+    "type": "socks5",
+    "mbps": 2.5478,
+    "mbps_each_round": [
+      2.4852,
+      2.6255,
+      2.5478
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 718,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "美国 4.41MB/s 9f7480",
+    "id": "9f7480fae96159a8182d4168e8572223dc7b06eb8e961cf8f402f265fefa0852",
+    "region": "US",
+    "type": "http",
+    "mbps": 4.4126,
+    "mbps_each_round": [
+      4.4126,
+      4.7421,
+      3.1596
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1156,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 4.30MB/s d08772",
+    "id": "d08772c253f1d38cea97ae0ff6a0ba74b598a12813f7e923401f6467fd09f067",
+    "region": "US",
+    "type": "http",
+    "mbps": 4.3034,
+    "mbps_each_round": [
+      3.3898,
+      4.5714,
+      4.3034
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1234,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 4.27MB/s 0acf24",
+    "id": "0acf2470d8f504f6c67526c16b3e25f49730d5af9a25e20df8c81bb319b363fc",
+    "region": "US",
+    "type": "http",
+    "mbps": 4.2667,
+    "mbps_each_round": [
+      4.0963,
+      4.2667,
+      4.3034
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 969,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 4.16MB/s 6470ec",
+    "id": "6470ec96481b8cdc5c74a58dfa0d43fb753bf35f82b7a1b613a5521a417a68b8",
+    "region": "US",
+    "type": "http",
+    "mbps": 4.1623,
+    "mbps_each_round": [
+      4.3384,
+      4.1623,
+      3.5556
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1109,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 4.16MB/s 55af75",
+    "id": "55af7565c1aa01093eb6b5c7fdcc792eb32ea584880f0ff0be666e38ec96496c",
+    "region": "US",
+    "type": "http",
+    "mbps": 4.1623,
+    "mbps_each_round": [
+      3.8204,
+      4.2328,
+      4.1623
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1078,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "美国 3.85MB/s b16268",
+    "id": "b162687588ff6185226a550323d92bcc9c6152a61bdf45d109ebb9cf8da4a5b4",
+    "region": "US",
+    "type": "http",
+    "mbps": 3.8499,
+    "mbps_each_round": [
+      3.8499,
+      4.1951,
+      3.7933
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1250,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 3.74MB/s e1ee44",
+    "id": "e1ee444b683dc83b913fc9c2c57b19bfb75227c14a96b0f7c24ff557427fc310",
+    "region": "US",
+    "type": "http",
+    "mbps": 3.7383,
+    "mbps_each_round": [
+      3.7647,
+      3.5057,
+      3.7383
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1125,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 3.71MB/s e96be7",
+    "id": "e96be729f7d18ce5251e536d90def9bdf764730c55aef09cb0f8789f6e269096",
+    "region": "US",
+    "type": "http",
+    "mbps": 3.7089,
+    "mbps_each_round": [
+      3.2402,
+      4.1973,
+      3.7089
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1219,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 3.66MB/s 8c44ec",
+    "id": "8c44ec0cfc0504cc6c6b914ffcd6a0a089545424d4e82cb6c2ddeaa29ad67030",
+    "region": "US",
+    "type": "http",
+    "mbps": 3.658,
+    "mbps_each_round": [
+      3.8204,
+      3.658,
+      3.3898
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1141,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "美国 3.63MB/s 208e0d",
+    "id": "208e0db12b8bd7a2796938227b612ba2af684ff1b5d890f532a3064171618740",
+    "region": "US",
+    "type": "http",
+    "mbps": 3.6314,
+    "mbps_each_round": [
+      3.6314,
+      4.5714,
+      2.6394
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1156,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "美国 3.39MB/s 105cca",
+    "id": "105ccac70b518351db04f7de3b9b648d407103e551de1ff1a9d078ceeefabd3b",
+    "region": "US",
+    "type": "http",
+    "mbps": 3.3913,
+    "mbps_each_round": [
+      3.3913,
+      2.6667,
+      3.9683
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1110,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "美国 3.28MB/s 41e72f",
+    "id": "41e72fb4749594eeda7f3a36ed0680444c420bf720e476526abb6657b324209e",
+    "region": "US",
+    "type": "http",
+    "mbps": 3.2827,
+    "mbps_each_round": [
+      3.2827,
+      3.3459,
+      3.0476
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 985,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "ermaozi/get_subscribe",
+      "Ruk1ng001/clash",
+      "zhangkai/passcro"
+    ]
+  },
+  {
+    "name": "美国 3.16MB/s 9ad75d",
+    "id": "9ad75dfc41b55cf5589def377203cbda6feadc8624cd6f75e006fd74d4fe2859",
     "region": "US",
     "type": "vmess",
-    "mbps": 3.1032,
+    "mbps": 3.1608,
+    "mbps_each_round": [
+      3.2,
+      2.7972,
+      3.1608
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1219,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Barabama/cfmem",
+      "ermaozi01/clash",
+      "Ruk1ng001/clash",
+      "Surfboardv2ray/tg",
+      "ALIILAPRO/v2ray",
+      "Barabama/merged.txt"
+    ]
+  },
+  {
+    "name": "美国 3.14MB/s 81d391",
+    "id": "81d3917066b2a0f95311f574073238e1c7895040ff271695d6c45839a35a08f2",
+    "region": "US",
+    "type": "http",
+    "mbps": 3.141,
     "mbps_each_round": [
       3.141,
+      3.3913,
+      2.547
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1265,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "美国 3.10MB/s 2f5d31",
+    "id": "2f5d313d6d0665dc022f4e7d07efcd47b9340502263b3b39ae886d747e804fd5",
+    "region": "US",
+    "type": "http",
+    "mbps": 3.1032,
+    "mbps_each_round": [
+      3.0476,
+      3.1797,
+      3.1032
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1016,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "ermaozi/get_subscribe",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 3.10MB/s b79e1f",
+    "id": "b79e1fe26d2d8d3001f803bad4cd2eeb6f4aec96b1577b6e63454d93fa25ebde",
+    "region": "US",
+    "type": "http",
+    "mbps": 3.1032,
+    "mbps_each_round": [
+      3.2,
       3.1032,
       3.0663
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1000,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash",
-      "Ruk1ng001/v2ray",
-      "ALIILAPRO/v2ray"
-    ]
-  },
-  {
-    "name": "美国 3.10MB/s 9f7480",
-    "id": "9f7480fae96159a8182d4168e8572223dc7b06eb8e961cf8f402f265fefa0852",
-    "region": "US",
-    "type": "http",
-    "mbps": 3.102,
-    "mbps_each_round": [
-      2.0398,
-      3.4602,
-      3.102
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1125,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1016,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
       "Ruk1ng001/clash"
     ]
   },
   {
-    "name": "美国 3.05MB/s 9ad75d",
-    "id": "9ad75dfc41b55cf5589def377203cbda6feadc8624cd6f75e006fd74d4fe2859",
-    "region": "US",
-    "type": "vmess",
-    "mbps": 3.0476,
-    "mbps_each_round": [
-      3.0476,
-      2.994,
-      3.1226
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1172,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Barabama/merged",
-      "Barabama/cfmem",
-      "ermaozi01/clash",
-      "Ruk1ng001/clash",
-      "Surfboardv2ray/tg",
-      "ALIILAPRO/v2ray",
-      "node-sub-zixf",
-      "Barabama/merged.txt"
-    ]
-  },
-  {
-    "name": "美国 2.99MB/s ffd220",
-    "id": "ffd2207581903713e602e20d44e84da2cdc9333c326f228c6be90d90601a018a",
-    "region": "US",
-    "type": "vmess",
-    "mbps": 2.994,
-    "mbps_each_round": [
-      2.994,
-      3.2,
-      2.8923
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1109,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash",
-      "Ruk1ng001/v2ray",
-      "ALIILAPRO/v2ray"
-    ]
-  },
-  {
-    "name": "美国 2.98MB/s cf30e3",
-    "id": "cf30e399fe90335471c7c25bcfbfb80bd66a6ab5285b537ef059e3bf1da5d653",
-    "region": "US",
-    "type": "vmess",
-    "mbps": 2.9773,
-    "mbps_each_round": [
-      3.012,
-      2.9773,
-      2.5982
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1219,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Barabama/merged",
-      "Barabama/cfmem",
-      "ermaozi01/clash",
-      "Ruk1ng001/clash",
-      "Surfboardv2ray/tg",
-      "ALIILAPRO/v2ray",
-      "Barabama/merged.txt"
-    ]
-  },
-  {
-    "name": "美国 2.91MB/s abeee6",
-    "id": "abeee6758380778e4ed70ca8dc72a29707b995ee1b3d4821f17f931d6048a9fd",
+    "name": "美国 3.08MB/s 434cfa",
+    "id": "434cfa7e83f4d9b4d6bedbc74934acc0cd605b10d50c9c2c16c0d51d6905000c",
     "region": "US",
     "type": "http",
-    "mbps": 2.9091,
+    "mbps": 3.084,
     "mbps_each_round": [
-      2.7379,
-      2.9091,
-      3.9683
+      2.4615,
+      3.084,
+      4.1623
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1375,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1094,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
+      "previous_generation_retest",
       "Ruk1ng001/clash"
     ]
   },
   {
-    "name": "美国 2.89MB/s ade950",
-    "id": "ade9504d0be3a4ff5b27ee709fe1d849df906a1005b97cc30d550a8e6673657e",
-    "region": "US",
-    "type": "http",
-    "mbps": 2.8933,
-    "mbps_each_round": [
-      2.994,
-      2.8933,
-      2.7672
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1312,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 2.89MB/s f2259b",
+    "name": "美国 3.07MB/s f2259b",
     "id": "f2259bdf17e20b5879a8b337e39dbbb5f473e835d4a1a9564b2139bd839dc2e9",
     "region": "US",
     "type": "vmess",
-    "mbps": 2.8923,
+    "mbps": 3.0663,
     "mbps_each_round": [
-      2.7529,
-      2.9597,
-      2.8923
+      3.2613,
+      2.9762,
+      3.0663
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1188,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1110,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "ALIILAPRO/v2ray"
+    ]
+  },
+  {
+    "name": "美国 3.07MB/s abeee6",
+    "id": "abeee6758380778e4ed70ca8dc72a29707b995ee1b3d4821f17f931d6048a9fd",
+    "region": "US",
+    "type": "http",
+    "mbps": 3.0651,
+    "mbps_each_round": [
+      3.0651,
+      3.4364,
+      1.7841
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1062,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 3.03MB/s dd0ccf",
+    "id": "dd0ccf95ae714d7a7b5c5892095f919615281dca3011551ed7c74f4cacd77d96",
+    "region": "US",
+    "type": "http",
+    "mbps": 3.0292,
+    "mbps_each_round": [
+      3.7106,
+      3.0292,
+      2.1972
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 938,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 3.03MB/s ffd220",
+    "id": "ffd2207581903713e602e20d44e84da2cdc9333c326f228c6be90d90601a018a",
+    "region": "US",
+    "type": "vmess",
+    "mbps": 3.0292,
+    "mbps_each_round": [
+      2.994,
+      3.0292,
+      3.0476
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1062,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Barabama/cfmem",
+      "ALIILAPRO/v2ray",
+      "Barabama/merged.txt"
+    ]
+  },
+  {
+    "name": "美国 3.00MB/s 736398",
+    "id": "736398a0e0863c9acade717809425a27f9ea42596da4fe6a91090084b2b750d9",
+    "region": "US",
+    "type": "vmess",
+    "mbps": 2.9951,
+    "mbps_each_round": [
+      2.9951,
+      2.9091,
+      3.0651
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1078,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
       "Ruk1ng001/clash",
       "Ruk1ng001/v2ray"
     ]
   },
   {
-    "name": "美国 2.89MB/s 105cca",
-    "id": "105ccac70b518351db04f7de3b9b648d407103e551de1ff1a9d078ceeefabd3b",
+    "name": "美国 2.91MB/s f2170d",
+    "id": "f2170db405ede745654fa70556f85e7741bb9682d590b8cc2af8061db2ffe08b",
     "region": "US",
     "type": "http",
-    "mbps": 2.8923,
+    "mbps": 2.9091,
     "mbps_each_round": [
-      2.7826,
-      2.9091,
-      2.8923
+      4.0,
+      2.4977,
+      2.9091
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1219,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1172,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
       "Ruk1ng001/clash"
     ]
   },
   {
-    "name": "美国 2.34MB/s fa30aa",
-    "id": "fa30aa455d0f51ee5c2b23e6625956bbefaff5a1a19f6d82b9d5a7b410ea1383",
+    "name": "美国 2.89MB/s 42f003",
+    "id": "42f003bc0f360a537b86f9aeb8b4e223a984d2f5a39e93ac9086445c094bb411",
+    "region": "US",
+    "type": "vmess",
+    "mbps": 2.8933,
+    "mbps_each_round": [
+      2.8933,
+      3.2402,
+      2.7672
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1234,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "ALIILAPRO/v2ray"
+    ]
+  },
+  {
+    "name": "美国 2.61MB/s 0510d3",
+    "id": "0510d310cea19504fdcb39440c68d03ba6e32cae7fe05fed63051dadd62be1ae",
     "region": "US",
     "type": "http",
-    "mbps": 2.3378,
+    "mbps": 2.6118,
     "mbps_each_round": [
-      2.3378,
-      2.3378,
-      1.9617
+      1.9394,
+      2.6118,
+      4.4543
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1062,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 2.57MB/s 549267",
+    "id": "549267a6171f86c89043d02591265e44a1eda55d06a1f8be206356b2a0691d01",
+    "region": "US",
+    "type": "vless",
+    "mbps": 2.5723,
+    "mbps_each_round": [
+      0.9571,
+      2.5723,
+      3.3473
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 859,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Barabama/merged",
+      "free18/v2ray",
+      "Ruk1ng001/clash",
+      "Barabama/merged.txt"
+    ]
+  },
+  {
+    "name": "美国 2.46MB/s 16c5a4",
+    "id": "16c5a453dbb27d6137101eb0a442f66c8468abf07f9b201aa29d7acb36eaec21",
+    "region": "US",
+    "type": "http",
+    "mbps": 2.4615,
+    "mbps_each_round": [
+      2.56,
+      2.4502,
+      2.4615
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1157,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 2.35MB/s b12a2c",
+    "id": "b12a2c4ad4d44cfd06252b3096bd10ebae74adf08dbebd1777fc249b7e351973",
+    "region": "US",
+    "type": "http",
+    "mbps": 2.3481,
+    "mbps_each_round": [
+      3.8204,
+      2.2962,
+      2.3481
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1188,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 2.26MB/s 8c441a",
+    "id": "8c441ac1b3cdc642d599333da866615c2ba13e2055124625678b9782001e5be0",
+    "region": "US",
+    "type": "http",
+    "mbps": 2.2554,
+    "mbps_each_round": [
+      2.0645,
+      2.4147,
+      2.2554
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 1047,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "previous_generation_retest",
-      "Barabama/merged"
+      "previous_generation_retest"
     ]
   },
   {
-    "name": "美国 2.17MB/s 22235e",
-    "id": "22235eb724fbbdb5a3ec494b7a1bc9c150a0f9dfd59831b80d895e08984e9998",
+    "name": "美国 2.25MB/s 6b31c0",
+    "id": "6b31c04f889a628e173b28b96322b96d0cc9182bb89a2918a51de5b4ed04648f",
     "region": "US",
     "type": "http",
-    "mbps": 2.1692,
+    "mbps": 2.2453,
     "mbps_each_round": [
-      2.1972,
-      1.6625,
-      2.1692
+      1.7532,
+      2.3599,
+      2.2453
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1032,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 2.16MB/s 12a108",
-    "id": "12a1085d67adf3eda3c200908e5c07ed0ec7fa784feebb3db712f661070ad650",
-    "region": "US",
-    "type": "http",
-    "mbps": 2.1604,
-    "mbps_each_round": [
-      2.1604,
-      2.0398,
-      2.1786
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1078,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1031,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
       "previous_generation_retest",
       "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 2.14MB/s e8d215",
-    "id": "e8d21567296cc5a1a24652ac4658df5def3ead0581712af8e13c35b3ab3f8d33",
-    "region": "US",
-    "type": "http",
-    "mbps": 2.1419,
-    "mbps_each_round": [
-      2.2069,
-      2.1419,
-      1.8618
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 985,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged"
     ]
   },
   {
@@ -2662,75 +1818,57 @@
     "type": "http",
     "mbps": 2.1333,
     "mbps_each_round": [
-      2.1243,
-      2.1511,
-      2.1333
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1031,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 2.13MB/s 48fa67",
-    "id": "48fa671f524590e3e63fa5ad2f84b81f0bbbfc6f0cb3cd1cfacad8b9b93a333f",
-    "region": "US",
-    "type": "http",
-    "mbps": 2.1333,
-    "mbps_each_round": [
-      2.4155,
+      2.0,
       2.1333,
-      2.0156
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1046,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 2.12MB/s d9518b",
-    "id": "d9518b17ab6a4b5697fabb492b9b52c8184560c37f180044bb246758ec119e41",
-    "region": "US",
-    "type": "http",
-    "mbps": 2.1243,
-    "mbps_each_round": [
-      2.1243,
-      2.1333,
-      2.0645
+      2.1972
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 1032,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "Barabama/merged"
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
     ]
   },
   {
-    "name": "美国 2.10MB/s 518e03",
-    "id": "518e0351a46f247694ac224770c543864d86819d41c582df4cc0a1909cf5c344",
+    "name": "美国 2.12MB/s 48fa67",
+    "id": "48fa671f524590e3e63fa5ad2f84b81f0bbbfc6f0cb3cd1cfacad8b9b93a333f",
     "region": "US",
     "type": "http",
-    "mbps": 2.0981,
+    "mbps": 2.1248,
     "mbps_each_round": [
-      2.0981,
-      2.2266,
-      2.0812
+      2.1069,
+      2.2359,
+      2.1248
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1031,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1062,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
       "previous_generation_retest",
-      "Barabama/merged"
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 2.12MB/s 92bc2e",
+    "id": "92bc2ecd9e4a5a2f70a334c8417d2c01cf805566150687dd403007ff9a6eaf14",
+    "region": "US",
+    "type": "http",
+    "mbps": 2.1158,
+    "mbps_each_round": [
+      2.1158,
+      2.1069,
+      2.1419
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1032,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
     ]
   },
   {
@@ -2738,506 +1876,399 @@
     "id": "55e5dd49492880bc9ecbd1114296f877095b8eace919d54f3dfb157088888a9a",
     "region": "US",
     "type": "http",
-    "mbps": 2.0981,
+    "mbps": 2.0986,
     "mbps_each_round": [
-      1.1691,
-      2.0981,
-      2.1333
+      2.1243,
+      2.0398,
+      2.0986
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1031,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "https_ms": 1047,
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
+      "previous_generation_retest",
       "Ruk1ng001/clash"
     ]
   },
   {
-    "name": "美国 2.09MB/s fb5e2f",
-    "id": "fb5e2fef577d8a962633882ef50d3e3c1adc347f984f4c64d81fe7570392435d",
+    "name": "美国 2.09MB/s 5882b4",
+    "id": "5882b41c079329d8ceb9cbdca218911cb6cb109e2047fced54623f0de5053115",
     "region": "US",
     "type": "http",
     "mbps": 2.0899,
     "mbps_each_round": [
-      1.8157,
-      2.2359,
+      1.6103,
+      2.1692,
       2.0899
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1046,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 2.09MB/s b91c8c",
-    "id": "b91c8c4449b5eb53268392174d5985a15a400332a818274938589af591b6051a",
-    "region": "US",
-    "type": "http",
-    "mbps": 2.0899,
-    "mbps_each_round": [
-      2.0899,
-      2.2069,
-      2.0238
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1079,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 2.02MB/s 92bc2e",
-    "id": "92bc2ecd9e4a5a2f70a334c8417d2c01cf805566150687dd403007ff9a6eaf14",
-    "region": "US",
-    "type": "http",
-    "mbps": 2.0156,
-    "mbps_each_round": [
-      2.0,
-      2.0156,
-      2.0315
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1000,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 2.02MB/s 3410b9",
-    "id": "3410b96343cbe3db973138d82f6594aa9df13df06821deecf2757d6c092d8a8f",
-    "region": "US",
-    "type": "http",
-    "mbps": 2.0156,
-    "mbps_each_round": [
-      2.0156,
-      2.2069,
-      1.5468
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
     "https_ms": 1015,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged"
-    ]
-  },
-  {
-    "name": "美国 2.01MB/s 8c441a",
-    "id": "8c441ac1b3cdc642d599333da866615c2ba13e2055124625678b9782001e5be0",
-    "region": "US",
-    "type": "http",
-    "mbps": 2.008,
-    "mbps_each_round": [
-      1.8753,
-      2.008,
-      2.0156
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1031,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 1.99MB/s 6b31c0",
-    "id": "6b31c04f889a628e173b28b96322b96d0cc9182bb89a2918a51de5b4ed04648f",
-    "region": "US",
-    "type": "http",
-    "mbps": 1.992,
-    "mbps_each_round": [
-      1.842,
-      2.2753,
-      1.992
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1015,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 1.97MB/s 5882b4",
-    "id": "5882b41c079329d8ceb9cbdca218911cb6cb109e2047fced54623f0de5053115",
-    "region": "US",
-    "type": "http",
-    "mbps": 1.969,
-    "mbps_each_round": [
-      1.969,
-      1.7182,
-      2.0075
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1046,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 1.92MB/s 02fc4c",
-    "id": "02fc4c8e383f9c96859f9fbc5ee9aa85bb6287e8181f9574988a9e9b40f63ed5",
-    "region": "US",
-    "type": "http",
-    "mbps": 1.9249,
-    "mbps_each_round": [
-      1.6254,
-      1.9249,
-      2.1972
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1125,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Barabama/merged"
-    ]
-  },
-  {
-    "name": "美国 1.74MB/s bd7b13",
-    "id": "bd7b137f5799310319198c4d5317fbcfbd37eb260da4746dba557f267d0b2f8f",
-    "region": "US",
-    "type": "http",
-    "mbps": 1.7418,
-    "mbps_each_round": [
-      1.9319,
-      1.6152,
-      1.7418
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1032,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 1.71MB/s 73b649",
-    "id": "73b6493c16c0bdff2562e30d680fed884b6b994b2ad941a81f415e43eeea940d",
-    "region": "US",
-    "type": "vmess",
-    "mbps": 1.7123,
-    "mbps_each_round": [
-      1.3617,
-      1.7123,
-      1.7238
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 937,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "anaer/Sub",
-      "ts-sf/fly_2",
-      "ermaozi/get_subscribe",
-      "free18/v2ray",
-      "Ruk1ng001/clash",
-      "mfuu/sub",
-      "cgp/list.yml",
-      "cgp/list.txt",
-      "ALIILAPRO/v2ray",
-      "ermaozi/v2ray",
-      "node-sub-zixf"
-    ]
-  },
-  {
-    "name": "美国 1.48MB/s 025b49",
-    "id": "025b49208b04f6086b1afa4e6a745df8f6511d5ac74e3536ce1e9aa64dba4065",
-    "region": "US",
-    "type": "vmess",
-    "mbps": 1.484,
-    "mbps_each_round": [
-      1.3654,
-      1.484,
-      1.7778
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2187,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash",
-      "Ruk1ng001/v2ray",
-      "ALIILAPRO/v2ray"
-    ]
-  },
-  {
-    "name": "美国 1.48MB/s 7c4e28",
-    "id": "7c4e28899b3ffabe3137e0e8f129f2f81b5480659a62675fce820c638b03da17",
-    "region": "US",
-    "type": "vmess",
-    "mbps": 1.4755,
-    "mbps_each_round": [
-      1.6307,
-      1.3027,
-      1.4755
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 937,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "anaer/Sub",
-      "Ruk1ng001/clash",
-      "mfuu/sub",
-      "node-sub-zixf"
-    ]
-  },
-  {
-    "name": "美国 1.42MB/s 2caead",
-    "id": "2caead23bc7eb63ec89d28bf5b2ada3795c3c9450c9c3a455430dbc37db8876d",
-    "region": "US",
-    "type": "http",
-    "mbps": 1.4182,
-    "mbps_each_round": [
-      0.2115,
-      1.4628,
-      1.4182
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1422,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 1.32MB/s 11ceb0",
-    "id": "11ceb00286adeade1bca61b63311ecbaf968e7f456459d8002921a24096e9980",
-    "region": "US",
-    "type": "hysteria",
-    "mbps": 1.316,
-    "mbps_each_round": [
-      0.903,
-      1.316,
-      1.3162
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1922,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Barabama/cfmem",
-      "ermaozi01/clash"
-    ]
-  },
-  {
-    "name": "美国 1.22MB/s a96daa",
-    "id": "a96daa72a49a62778a8bcca7fab4094eabd800de71f701ee341a0a580699b4c5",
-    "region": "US",
-    "type": "hysteria",
-    "mbps": 1.2219,
-    "mbps_each_round": [
-      1.0756,
-      1.2219,
-      1.261
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1937,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Barabama/cfmem",
-      "ermaozi01/clash"
-    ]
-  },
-  {
-    "name": "美国 1.13MB/s 1ac64b",
-    "id": "1ac64b8daad4621b2bcd2acd16934aeb7cdec21b64e9c0463d93f69567f78329",
-    "region": "US",
-    "type": "hysteria",
-    "mbps": 1.1327,
-    "mbps_each_round": [
-      0,
-      1.1327,
-      1.2219
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2078,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 1.04MB/s da79e5",
-    "id": "da79e5e93f64cd55939336a7fcdcf899eeaa63a08e6616e25421936607aef327",
-    "region": "US",
-    "type": "socks5",
-    "mbps": 1.0449,
-    "mbps_each_round": [
-      0.9942,
-      1.0449,
-      2.0481
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1313,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 0.94MB/s 4d8b2a",
-    "id": "4d8b2a7e74c6076188946fdf67c05017c99e13fe9045073e60bbb52db70cafc2",
-    "region": "US",
-    "type": "hysteria",
-    "mbps": 0.9378,
-    "mbps_each_round": [
-      0.7975,
-      0.9378,
-      1.177
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2078,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 0.93MB/s 991a69",
-    "id": "991a697efcafb59ccafa93222cf4b0a15cf539582486dc6b1d701193a9804092",
-    "region": "US",
-    "type": "http",
-    "mbps": 0.9293,
-    "mbps_each_round": [
-      3.7106,
-      0.9293,
-      0
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1188,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 0.79MB/s 39e04e",
-    "id": "39e04ec1a5a45f16a5a4b57e03ebd983f50494ed9fe36024077ebc189807a32c",
-    "region": "US",
-    "type": "socks5",
-    "mbps": 0.7853,
-    "mbps_each_round": [
-      1.5656,
-      0.6684,
-      0.7853
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1703,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "longyang1233/clash",
-      "Ruk1ng001/clash"
-    ]
-  },
-  {
-    "name": "美国 0.76MB/s 6a7a68",
-    "id": "6a7a68e2017343caa1a0f9709fbbb5fc75180e960c4916eec934aefa03b36785",
-    "region": "US",
-    "type": "vless",
-    "mbps": 0.7586,
-    "mbps_each_round": [
-      0.1762,
-      0.7586,
-      0.7816
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1922,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "free18/v2ray",
-      "Ruk1ng001/clash",
-      "peasoft/raw.txt",
-      "node-sub-zixf"
-    ]
-  },
-  {
-    "name": "越南 4.57MB/s e30c86",
-    "id": "e30c86f1c83e3496016cd305074f328f6a76826be041709219748f6cd45165f8",
-    "region": "VN",
-    "type": "socks5",
-    "mbps": 4.5714,
-    "mbps_each_round": [
-      5.5058,
-      4.1973,
-      4.5714
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 625,
-    "tested_at": "2026-12-10T15:07:27+08:00",
-    "source": [
-      "previous_generation_retest",
-      "longyang1233/clash"
-    ]
-  },
-  {
-    "name": "越南 3.97MB/s 3653ef",
-    "id": "3653ef24f1b9c05b20d72f903069d68c86c2ea02444b964069e6b0e451f5a207",
-    "region": "VN",
-    "type": "socks5",
-    "mbps": 3.9702,
-    "mbps_each_round": [
-      3.9702,
-      4.0942,
-      3.7106
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 703,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
       "previous_generation_retest"
     ]
   },
   {
-    "name": "越南 3.56MB/s 7d58f0",
-    "id": "7d58f0af1557b7668c000cd5250691ecdc868c8fb37b2dbbebb9358be4831823",
-    "region": "VN",
-    "type": "socks5",
-    "mbps": 3.5556,
+    "name": "美国 2.07MB/s 518e03",
+    "id": "518e0351a46f247694ac224770c543864d86819d41c582df4cc0a1909cf5c344",
+    "region": "US",
+    "type": "http",
+    "mbps": 2.0725,
     "mbps_each_round": [
-      3.5556,
-      3.0852,
-      3.7915
+      1.9617,
+      2.0725,
+      2.3276
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1063,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged"
+    ]
+  },
+  {
+    "name": "美国 2.03MB/s 22235e",
+    "id": "22235eb724fbbdb5a3ec494b7a1bc9c150a0f9dfd59831b80d895e08984e9998",
+    "region": "US",
+    "type": "http",
+    "mbps": 2.032,
+    "mbps_each_round": [
+      2.032,
+      1.9541,
+      2.3488
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1047,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged"
+    ]
+  },
+  {
+    "name": "美国 2.01MB/s e8d215",
+    "id": "e8d21567296cc5a1a24652ac4658df5def3ead0581712af8e13c35b3ab3f8d33",
+    "region": "US",
+    "type": "http",
+    "mbps": 2.008,
+    "mbps_each_round": [
+      1.7418,
+      2.3269,
+      2.008
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1047,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "美国 1.98MB/s bd7b13",
+    "id": "bd7b137f5799310319198c4d5317fbcfbd37eb260da4746dba557f267d0b2f8f",
+    "region": "US",
+    "type": "http",
+    "mbps": 1.9768,
+    "mbps_each_round": [
+      1.7598,
+      2.0812,
+      1.9768
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1031,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 1.97MB/s 3410b9",
+    "id": "3410b96343cbe3db973138d82f6594aa9df13df06821deecf2757d6c092d8a8f",
+    "region": "US",
+    "type": "http",
+    "mbps": 1.969,
+    "mbps_each_round": [
+      2.1333,
+      1.969,
+      1.7536
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1047,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "美国 1.90MB/s fb5e2f",
+    "id": "fb5e2fef577d8a962633882ef50d3e3c1adc347f984f4c64d81fe7570392435d",
+    "region": "US",
+    "type": "http",
+    "mbps": 1.9029,
+    "mbps_each_round": [
+      2.1517,
+      1.9029,
+      1.6051
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1062,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 1.90MB/s bdedf5",
+    "id": "bdedf5ccbcdd2f09774dd2ccff1649ceb7f258a76cd186902ebbd310bcf41d3a",
+    "region": "US",
+    "type": "http",
+    "mbps": 1.8962,
+    "mbps_each_round": [
+      1.9465,
+      1.4714,
+      1.8962
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1047,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 1.84MB/s d9518b",
+    "id": "d9518b17ab6a4b5697fabb492b9b52c8184560c37f180044bb246758ec119e41",
+    "region": "US",
+    "type": "http",
+    "mbps": 1.8416,
+    "mbps_each_round": [
+      2.0731,
+      1.8416,
+      1.8157
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1000,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged"
+    ]
+  },
+  {
+    "name": "美国 1.82MB/s 2caead",
+    "id": "2caead23bc7eb63ec89d28bf5b2ada3795c3c9450c9c3a455430dbc37db8876d",
+    "region": "US",
+    "type": "http",
+    "mbps": 1.8157,
+    "mbps_each_round": [
+      1.8157,
+      2.2857,
+      1.4342
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1313,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "美国 1.80MB/s 12a108",
+    "id": "12a1085d67adf3eda3c200908e5c07ed0ec7fa784feebb3db712f661070ad650",
+    "region": "US",
+    "type": "http",
+    "mbps": 1.8026,
+    "mbps_each_round": [
+      1.8026,
+      2.0986,
+      1.7715
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1031,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 1.80MB/s b91c8c",
+    "id": "b91c8c4449b5eb53268392174d5985a15a400332a818274938589af591b6051a",
+    "region": "US",
+    "type": "http",
+    "mbps": 1.8026,
+    "mbps_each_round": [
+      1.6625,
+      1.8026,
+      2.032
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1031,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "美国 1.64MB/s fa30aa",
+    "id": "fa30aa455d0f51ee5c2b23e6625956bbefaff5a1a19f6d82b9d5a7b410ea1383",
+    "region": "US",
+    "type": "http",
+    "mbps": 1.6357,
+    "mbps_each_round": [
+      1.6357,
+      2.3276,
+      1.4711
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1031,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "美国 1.20MB/s 860f87",
+    "id": "860f8753e7f29e9393b31d434e21a2c9a86ea533770865238e561fc79bbee93c",
+    "region": "US",
+    "type": "vless",
+    "mbps": 1.1962,
+    "mbps_each_round": [
+      0.7817,
+      1.1962,
+      1.6103
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1234,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "ermaozi/get_subscribe",
+      "Ruk1ng001/clash",
+      "cgp/list.txt",
+      "ermaozi/v2ray",
+      "peasoft/raw.txt",
+      "FreeHarbor/all"
+    ]
+  },
+  {
+    "name": "美国 0.92MB/s 7c4e28",
+    "id": "7c4e28899b3ffabe3137e0e8f129f2f81b5480659a62675fce820c638b03da17",
+    "region": "US",
+    "type": "vmess",
+    "mbps": 0.916,
+    "mbps_each_round": [
+      0.3317,
+      0.9343,
+      0.916
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 875,
-    "tested_at": "2026-12-10T15:07:27+08:00",
+    "tested_at": "2026-12-11T11:46:50+08:00",
     "source": [
-      "longyang1233/clash",
+      "previous_generation_retest",
+      "anaer/Sub",
+      "ermaozi/get_subscribe",
+      "Ruk1ng001/clash",
+      "mfuu/sub",
+      "ermaozi/v2ray",
+      "node-sub-zixf"
+    ]
+  },
+  {
+    "name": "越南 4.23MB/s 3653ef",
+    "id": "3653ef24f1b9c05b20d72f903069d68c86c2ea02444b964069e6b0e451f5a207",
+    "region": "VN",
+    "type": "socks5",
+    "mbps": 4.2328,
+    "mbps_each_round": [
+      4.4919,
+      4.2306,
+      4.2328
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 657,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "越南 4.13MB/s e30c86",
+    "id": "e30c86f1c83e3496016cd305074f328f6a76826be041709219748f6cd45165f8",
+    "region": "VN",
+    "type": "socks5",
+    "mbps": 4.128,
+    "mbps_each_round": [
+      2.7826,
+      4.128,
+      4.2328
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 656,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest"
+    ]
+  },
+  {
+    "name": "越南 1.83MB/s fcc3c5",
+    "id": "fcc3c52b900225eb9e7d780b72c0cf4d72223e338b0ab85e0c339b28e7c64a9a",
+    "region": "VN",
+    "type": "socks5",
+    "mbps": 1.8349,
+    "mbps_each_round": [
+      1.3333,
+      3.5072,
+      1.8349
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 687,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ]
+  },
+  {
+    "name": "越南 1.59MB/s 7d58f0",
+    "id": "7d58f0af1557b7668c000cd5250691ecdc868c8fb37b2dbbebb9358be4831823",
+    "region": "VN",
+    "type": "socks5",
+    "mbps": 1.5851,
+    "mbps_each_round": [
+      1.3988,
+      1.5851,
+      1.9319
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 672,
+    "tested_at": "2026-12-11T11:46:50+08:00",
+    "source": [
+      "previous_generation_retest",
       "Ruk1ng001/clash"
     ]
   }
