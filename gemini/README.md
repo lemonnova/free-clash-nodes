@@ -15,12 +15,12 @@
 
 1. 协议：VLESS+TCP+TLS、VLESS+TCP+Reality、VMess+TCP+TLS、Trojan、Shadowsocks（无插件）；拒绝 ws/grpc/h2 传输与 skip-cert-verify。
 2. 出口地区在官方名单内（按上面的口径分组），**以 Google 自己判定的地区为准**，见第 8 条。
-3. 从本机直连节点端口 8 次 TCP 握手全部成功，平均 RTT < 300ms。
+3. 从本机直连节点端口 8 次 TCP 握手全部成功，平均 RTT < 350ms。
 4. 经节点隧道完成到 www.gstatic.com:443 的 TLS 握手。
 5. 空闲 90 秒后仍能发出请求（模拟流式长连接）：存活 90s 记 S，75–89s 记 A。
 6. gstatic.com/generate_204 连续 10 次全部返回 204。
 7. 业务探测 daily-cloudcode-pa.googleapis.com 返回 401/403/404，确认请求到达 Google 而不是被地区拦截。
-8. Google 视角地区判定：经节点请求 YouTube 首页，连读两次 `INNERTUBE_CONTEXT_GL`，两次一致且属于官方名单；同时 www.google.com 不得 302 到 google.com.hk。取不到、两次不一致、或落在名单外（例如 GL=RU）的节点一律剔除——这类节点 IP 库显示在美/欧，Gemini 却按俄罗斯等地区拒绝服务。`GL=US` 是 Google 对没有本地版的地区的回退值，此时改看 IP 库国家，两种口径都得在名单内。
+8. Google 视角地区判定：经节点请求 YouTube 首页，连续采样 3 次 `INNERTUBE_CONTEXT_GL` 取多数票，多数票成立且属于官方名单；同时 www.google.com 不得 302 到 google.com.hk。取不到、票数不成立、或落在名单外（例如 GL=RU）的节点一律剔除——这类节点 IP 库显示在美/欧，Gemini 却按俄罗斯等地区拒绝服务。`GL=US` 是 Google 对没有本地版的地区的回退值，此时改看 IP 库国家，两种口径都得在名单内。
 
 ## 用法
 
