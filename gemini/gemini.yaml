@@ -185,9 +185,39 @@ proxies:
     short-id: 217d9020b82aa769
   name: 德国-AS58212-13
 proxy-groups:
+- name: GEMINI-自动
+  type: url-test
+  interval: 300
+  tolerance: 50
+  proxies: &id001
+  - 美国-AS26666-01
+  - 芬兰-AS58065-02
+  - 爱沙尼亚-AS219095-03
+  - 瑞典-AS214640-04
+  - 美国-AS26666-05
+  - 荷兰-AS218736-06
+  - 瑞士-AS51852-07
+  - 塞浦路斯-AS202448-08
+  - 爱沙尼亚-AS58065-09
+  - 芬兰-AS31389-10
+  - 西班牙-AS58065-11
+  - 爱沙尼亚-AS58065-12
+  - 德国-AS58212-13
+  url: https://www.gstatic.com/generate_204
+  lazy: true
+  expected-status: 204
+- name: GEMINI-稳定
+  type: fallback
+  interval: 180
+  proxies: *id001
+  url: https://www.gstatic.com/generate_204
+  lazy: true
+  expected-status: 204
 - name: GEMINI
   type: select
   proxies:
+  - GEMINI-自动
+  - GEMINI-稳定
   - 美国-AS26666-01
   - 芬兰-AS58065-02
   - 爱沙尼亚-AS219095-03
@@ -201,22 +231,7 @@ proxy-groups:
   - 西班牙-AS58065-11
   - 爱沙尼亚-AS58065-12
   - 德国-AS58212-13
-- name: GEMINI-通用
-  type: select
-  proxies:
-  - 美国-AS26666-01
-  - 芬兰-AS58065-02
-  - 爱沙尼亚-AS219095-03
-  - 瑞典-AS214640-04
-  - 美国-AS26666-05
-  - 荷兰-AS218736-06
-  - 瑞士-AS51852-07
-  - 塞浦路斯-AS202448-08
-  - 爱沙尼亚-AS58065-09
-  - 芬兰-AS31389-10
-  - 西班牙-AS58065-11
-  - 爱沙尼亚-AS58065-12
-  - 德国-AS58212-13
+  - DIRECT
 rules:
 - DOMAIN-SUFFIX,ai.google.dev,GEMINI
 - DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com,GEMINI

@@ -1,6 +1,6 @@
 # Gemini / Antigravity 免费节点清单
 
-更新：2026-12-11 14:15（UTC+8）
+更新：2026-12-11 14:35（UTC+8）
 
 节点：**13** 条 —— 通用 **13** 条，仅 Antigravity **0** 条。
 
@@ -24,9 +24,9 @@
 ## 用法
 
 - Clash / mihomo：直接导入本文件，规则已内置，不需要额外下载 geosite.dat。
-- GEMINI：全部节点；GEMINI-通用：Gemini API 与 Antigravity 都能用；GEMINI-仅Antigravity：只给 Antigravity 用。
-- 分流规则（60 条）：Gemini / Antigravity / AI Studio / DeepMind 等 50 个域名走 GEMINI，另加 Google 登录与静态资源（accounts、gstatic、googleusercontent、oauth2、www.googleapis 等）9 条，其余流量 **MATCH,DIRECT** 直连。规则取自 MetaCubeX geosite google-gemini 清单（2026-12-11），已全部展开成 DOMAIN-SUFFIX。
-- 想并入自己的主配置：把 proxies 里的节点、GEMINI 组和 rules 段一起复制过去，组名保持 GEMINI 即可；不要把 MATCH,DIRECT 放在已有规则前面。
+- 组结构（三层，与 ACL4SSR 这类成熟订阅同一思路）：`GEMINI` 是入口 select，只负责选策略；真正测速的是两个策略组——`GEMINI-自动`（url-test，每 5 分钟挑当前延迟最低的节点）和 `GEMINI-稳定`（fallback，钉住一条直到它失效，适合长连接和流式输出，避免中途换出口 IP）；最后才是具体节点。想追最快选「自动」，想不断流选「稳定」，想固定某条就在下面直接挑。只有出现港澳这类「仅 Antigravity」节点时才会多一个 `GEMINI-仅Antigravity`。规则统一指向 `GEMINI`。
+- 分流规则（60 条）：Gemini / Antigravity / AI Studio / DeepMind 等 50 个 AI 域名走 GEMINI（存在港澳节点时，其中 4 个 Antigravity 专用域名先走 `GEMINI-仅Antigravity`，因为 Gemini API 在港澳不可用），另加 Google 登录与静态资源（accounts、gstatic、googleusercontent、oauth2、www.googleapis 等）9 条，其余流量 **MATCH,DIRECT** 直连。规则取自 MetaCubeX geosite google-gemini 清单（2026-12-11），已全部展开成 DOMAIN-SUFFIX。
+- 想并入自己的主配置：把 proxies 里的节点、`GEMINI-自动` / `GEMINI-稳定` / `GEMINI`（有港澳节点时再加 `GEMINI-仅Antigravity`）以及 rules 段一起复制过去，组名保持 GEMINI 即可；不要把 MATCH,DIRECT 放在已有规则前面。
 - v2rayN 等客户端：本清单是 Clash 配置，不包含分享链接。
 
 ## 说明
