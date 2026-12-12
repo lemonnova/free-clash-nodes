@@ -3,73 +3,18 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- server: 165.231.104.218
-  port: 8443
-  type: vless
-  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
-  tls: true
-  alpn:
-  - h2
-  flow: xtls-rprx-vision
-  servername: api-v2.adhara.gripe
-  client-fingerprint: firefox
-  network: tcp
+- type: ss
+  server: 193.106.222.179
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: qrtTmEdrNMXl2Fwrug5Juz7LsBDSq3dF
   udp: true
-  name: 🇬🇧 英国 01
-- type: vless
-  server: 199.19.77.70
-  port: 443
-  udp: true
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  tls: true
-  servername: da1c91t.es2.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
-  flow: xtls-rprx-vision
-  name: 🇬🇧 英国 02
-- type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
-  sni: 6d0d3ct.se5.h1clayd.shop
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-  name: 🇸🇪 瑞典 03
+  name: 🇬🇧 英国 <1MB/s dbae57
 proxy-groups:
-- name: ⚡ 自动·最快
-  type: url-test
-  interval: 300
-  tolerance: 50
-  proxies: &id001
-  - 🇬🇧 英国 01
-  - 🇬🇧 英国 02
-  - 🇸🇪 瑞典 03
-  url: https://www.gstatic.com/generate_204
-  lazy: true
-  expected-status: 204
-- name: 🛡 稳定·不换
-  type: fallback
-  interval: 180
-  proxies: *id001
-  url: https://www.gstatic.com/generate_204
-  lazy: true
-  expected-status: 204
 - name: 🚀 Gemini
   type: select
   proxies:
-  - ⚡ 自动·最快
-  - 🛡 稳定·不换
-  - 🇬🇧 英国 01
-  - 🇬🇧 英国 02
-  - 🇸🇪 瑞典 03
+  - 🇬🇧 英国 <1MB/s dbae57
   - DIRECT
 rules:
 - DOMAIN-SUFFIX,ai.google.dev,🚀 Gemini

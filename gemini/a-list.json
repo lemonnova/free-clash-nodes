@@ -1,56 +1,33 @@
 {
-  "stamp": "2026-12-12 04:43",
-  "source_report": "automation\\output\\gemini\\scan-20261212-old350.json",
+  "stamp": "20261212-170748",
+  "source_report": "D:\\dsh-workspace\\clash-pool\\automation\\output\\gemini\\scan-20261212-170749.json",
   "counts": {
-    "total": 3,
-    "api": 3,
+    "total": 1,
+    "api": 1,
     "anti": 0
   },
   "records": [
     {
-      "name": "🇬🇧 英国 01",
-      "type": "vless",
-      "server": "165.231.104.218",
-      "port": 8443,
+      "name": "🇬🇧 英国 <1MB/s dbae57",
+      "type": "ss",
+      "server": "193.106.222.179",
+      "port": 1080,
       "country": "GB",
       "country_gl": "GB",
-      "asn": null,
+      "asn": "AS210644",
       "scope": "api",
-      "verdict": "S",
-      "rtt_ms": 293,
+      "verdict": "A",
+      "rtt_ms": 279,
+      "ttfb_p50_ms": 890,
+      "ttfb_p90_ms": 2000,
+      "mbps": 0.493,
+      "mbps_band": "<1",
       "keepalive_s": 90,
+      "keepalive_cycles": 2,
       "gstatic": "10/10",
-      "business": "401_pass"
-    },
-    {
-      "name": "🇬🇧 英国 02",
-      "type": "vless",
-      "server": "199.19.77.70",
-      "port": 443,
-      "country": "GB",
-      "country_gl": "GB",
-      "asn": "AS58065",
-      "scope": "api",
-      "verdict": "S",
-      "rtt_ms": 322,
-      "keepalive_s": 90,
-      "gstatic": "10/10",
-      "business": "401_pass"
-    },
-    {
-      "name": "🇸🇪 瑞典 03",
-      "type": "vless",
-      "server": "196.196.148.227",
-      "port": 443,
-      "country": "SE",
-      "country_gl": "SE",
-      "asn": "AS214640",
-      "scope": "api",
-      "verdict": "S",
-      "rtt_ms": 332,
-      "keepalive_s": 90,
-      "gstatic": "10/10",
-      "business": "401_pass"
+      "business": "401_pass",
+      "measured_at": "2026-12-12T17:15:44+08:00",
+      "verified_from": "hangzhou-mobile"
     }
   ]
 }
