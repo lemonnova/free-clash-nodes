@@ -1,122 +1,96 @@
 # 当日节点测试结果
 
-检测时间：2026-12-12T07:30:01+08:00（北京时间）。
+检测时间：2026-12-12T18:56:00+08:00（北京时间）。
 速度为三轮含失败零值的中位下行；HTTPS 耗时包含连接和读取，不是 Ping。
 来源一栏列出抓到该节点的公开订阅仓库；完整链接见 [SOURCES.md](SOURCES.md)。
 
 | 节点 | 实测地区 | 中位 MB/s | 三轮 MB/s | 连接成功 | HTTPS ms | 来源 |
 |---|---|---:|---|---:|---:|---|
-| 香港 6-10MB/s a2d62b | HK | 7.207 | 4.742 / 7.207 / 10.243 | 5/5 | 110 | Barabama/merged、Barabama/cfmem、Barabama/datiya、ripaojiedian/clash、ermaozi/get_subscribe、ermaozi01/clash、Ruk1ng001/clash |
-| 香港 6-10MB/s 26505a | HK | 7.111 | 6.650 / 9.143 / 7.111 | 5/5 | 171 | 上代复测、Barabama/merged、Barabama/cfmem、Barabama/datiya、ripaojiedian/clash、ermaozi/get_subscribe、ermaozi01/clash、Ruk1ng001/clash |
-| 日本 1-3MB/s 22ea64 | JP | 2.535 | 2.142 / 2.535 / 2.653 | 5/5 | 1125 | 上代复测 |
-| 日本 1-3MB/s 2e9ac4 | JP | 2.450 | 2.450 / 2.266 / 2.535 | 5/5 | 1125 | 上代复测 |
-| 日本 1-3MB/s 5df748 | JP | 2.151 | 2.151 / 1.939 / 2.613 | 5/5 | 1094 | 上代复测 |
-| 日本 1-3MB/s 2da025 | JP | 2.057 | 2.057 / 1.946 / 2.404 | 5/5 | 1047 | 上代复测 |
-| 新加坡 1-3MB/s bd1c51 | SG | 1.848 | 1.842 / 1.848 / 1.977 | 5/5 | 1328 | 上代复测、Ruk1ng001/clash |
-| 新加坡 1-3MB/s fc164d | SG | 1.524 | 0.977 / 1.524 / 1.662 | 5/5 | 1593 | Ruk1ng001/clash |
-| 台湾 6-10MB/s 71ea94 | TW | 9.840 | 4.785 / 9.840 / 11.645 | 5/5 | 172 | 上代复测、Barabama/merged、Barabama/datiya、ripaojiedian/clash、ermaozi/get_subscribe、ermaozi01/clash |
-| 台湾 6-10MB/s 60b3b6 | TW | 9.490 | 8.256 / 11.905 / 9.490 | 5/5 | 157 | 上代复测、Barabama/merged、Barabama/cfmem、ermaozi/get_subscribe、ermaozi01/clash |
-| 台湾 3-6MB/s 31c635 | TW | 5.450 | 5.122 / 15.038 / 5.450 | 5/5 | 172 | Barabama/merged、Barabama/cfmem、Barabama/datiya、ripaojiedian/clash、ermaozi/get_subscribe、Ruk1ng001/clash |
-| 台湾 3-6MB/s 9e668f | TW | 4.695 | 2.207 / 4.695 / 7.648 | 5/5 | 156 | 上代复测、Barabama/merged、Barabama/datiya、ripaojiedian/clash、ermaozi/get_subscribe、Ruk1ng001/clash |
-| 台湾 <1MB/s ae849a | TW | 0.834 | 0.834 / 0.805 / 1.028 | 5/5 | 2422 | 上代复测、Ruk1ng001/clash |
-| 德国 6-10MB/s 9bf9d1 | DE | 9.852 | 2.783 / 9.852 / 10.884 | 5/5 | 593 | SoulBoy/free-nodes-clash、farshid78/all |
-| 德国 6-10MB/s 02e9b5 | DE | 8.820 | 2.338 / 8.820 / 10.457 | 5/5 | 500 | Barabama/merged.txt、SoulBoy/free-nodes-clash、farshid78/all |
-| 德国 1-3MB/s 61aee7 | DE | 1.985 | 1.985 / 0.776 / 2.032 | 4/5 | 1297.5 | 上代复测、Barabama/merged |
-| 德国 1-3MB/s f0be55 | DE | 1.876 | 1.897 / 0.000 / 1.876 | 5/5 | 1203 | 上代复测、Barabama/merged |
-| 德国 1-3MB/s b0ee5b | DE | 1.556 | 1.018 / 2.246 / 1.556 | 5/5 | 1109 | peasoft/NoMoreWalls、mahdibland/Eternity、Barabama/merged、ermaozi/get_subscribe、free18/v2ray、Ruk1ng001/clash、Ruk1ng001/v2ray、mfuu/sub、cgp/list.yml、cgp/list.txt、Surfboardv2ray/tg、peasoft/raw.txt、Barabama/merged.txt、Pawdroid/sub、SoulBoy/free-nodes-clash、farshid78/all |
-| 德国 <1MB/s ffb6a2 | DE | 0.738 | 0.216 / 1.939 / 0.738 | 4/5 | 1133.0 | 上代复测、Ruk1ng001/clash |
-| 芬兰 1-3MB/s b8904a | FI | 2.008 | 1.954 / 2.008 / 2.255 | 5/5 | 1297 | FreeHarbor/all |
-| 法国 6-10MB/s 463309 | FR | 6.400 | 2.169 / 6.400 / 10.050 | 5/5 | 485 | 上代复测、Barabama/merged、Barabama/cfmem、Barabama/merged.txt |
-| 法国 1-3MB/s d090cf | FR | 1.962 | 2.031 / 1.962 / 1.925 | 5/5 | 1312 | 上代复测、ermaozi/get_subscribe、Ruk1ng001/clash、zhangkai/passcro |
-| 法国 1-3MB/s 03f798 | FR | 1.679 | 1.679 / 1.690 / 1.556 | 5/5 | 1203 | 上代复测、Ruk1ng001/clash |
-| 法国 1-3MB/s 092651 | FR | 1.571 | 1.571 / 1.657 / 1.528 | 5/5 | 1187 | 上代复测、Ruk1ng001/clash |
-| 法国 1-3MB/s 583674 | FR | 1.358 | 1.358 / 1.369 / 1.228 | 5/5 | 1203 | Barabama/merged |
-| 印尼 3-6MB/s 95652e | ID | 3.765 | 3.765 / 1.759 / 4.301 | 5/5 | 672 | 上代复测、longyang1233/clash、Ruk1ng001/clash |
-| 印尼 1-3MB/s 3dd98b | ID | 1.939 | 2.560 / 1.939 / 1.816 | 5/5 | 687 | 上代复测、longyang1233/clash、Ruk1ng001/clash |
-| 立陶宛 1-3MB/s 9a10f0 | LT | 2.031 | 2.031 / 2.548 / 1.862 | 5/5 | 1187 | Ruk1ng001/clash |
-| 荷兰 1-3MB/s a402d1 | NL | 2.207 | 2.073 / 2.207 / 2.783 | 5/5 | 1360 | 上代复测、Barabama/merged |
-| 荷兰 1-3MB/s e416ef | NL | 1.842 | 1.842 / 1.790 / 1.903 | 5/5 | 1312 | 上代复测、ermaozi/get_subscribe、cgp/list.txt、ALIILAPRO/v2ray、peasoft/raw.txt、node-sub-zixf、FreeHarbor/all、farshid78/all |
-| 荷兰 1-3MB/s 63229a | NL | 1.796 | 1.903 / 1.533 / 1.796 | 5/5 | 1218 | 上代复测、Barabama/merged |
-| 荷兰 1-3MB/s a25e0b | NL | 1.784 | 1.784 / 1.684 / 1.896 | 5/5 | 1344 | Barabama/merged |
-| 荷兰 1-3MB/s 5c6db1 | NL | 1.747 | 1.747 / 1.772 / 1.528 | 5/5 | 1328 | Ruk1ng001/clash |
-| 荷兰 1-3MB/s e9b681 | NL | 1.741 | 1.575 / 1.741 / 1.918 | 5/5 | 1219 | Barabama/merged |
-| 荷兰 1-3MB/s f3dd62 | NL | 1.575 | 1.575 / 1.615 / 1.552 | 5/5 | 1375 | Ruk1ng001/clash |
-| 荷兰 1-3MB/s 0bc1f2 | NL | 1.520 | 1.547 / 1.180 / 1.520 | 5/5 | 1297 | Barabama/merged |
-| 荷兰 1-3MB/s 199999 | NL | 1.467 | 1.467 / 1.625 / 1.355 | 5/5 | 1266 | ermaozi/get_subscribe、cgp/list.txt、peasoft/raw.txt、node-sub-zixf、Barabama/merged.txt、SoulBoy/free-nodes-clash |
-| 荷兰 1-3MB/s bbcb8f | NL | 1.463 | 1.480 / 0.975 / 1.463 | 5/5 | 1390 | 上代复测、Barabama/merged、ermaozi/get_subscribe、Ruk1ng001/clash、zhangkai/passcro |
-| 荷兰 1-3MB/s b288fe | NL | 1.225 | 1.778 / 1.148 / 1.225 | 4/5 | 1391.0 | 上代复测、Ruk1ng001/clash |
-| 菲律宾 1-3MB/s 6f0ac7 | PH | 2.498 | 2.485 / 2.498 / 2.548 | 5/5 | 1235 | 上代复测、longyang1233/clash、Ruk1ng001/clash |
-| 菲律宾 1-3MB/s 7c6a28 | PH | 1.954 | 2.133 / 1.652 / 1.954 | 5/5 | 1406 | longyang1233/clash、Ruk1ng001/clash |
-| 波兰 1-3MB/s a3b1ac | PL | 1.222 | 0.000 / 1.561 / 1.222 | 5/5 | 1391 | Ruk1ng001/clash |
-| 罗马尼亚 1-3MB/s ca20e9 | RO | 2.370 | 2.426 / 0.711 / 2.370 | 5/5 | 1328 | Barabama/merged、Ruk1ng001/clash |
-| 罗马尼亚 1-3MB/s 600af0 | RO | 2.090 | 2.392 / 2.090 / 1.748 | 5/5 | 1312 | Barabama/merged、Ruk1ng001/clash |
-| 罗马尼亚 1-3MB/s ab27eb | RO | 2.040 | 2.040 / 2.056 / 1.506 | 5/5 | 1406 | Barabama/merged、Ruk1ng001/clash |
-| 罗马尼亚 1-3MB/s d7188d | RO | 1.822 | 2.255 / 1.822 / 0.886 | 5/5 | 1406 | 上代复测、Barabama/merged |
-| 罗马尼亚 1-3MB/s 887841 | RO | 1.816 | 0.797 / 2.485 / 1.816 | 5/5 | 1359 | Ruk1ng001/clash |
-| 罗马尼亚 1-3MB/s eefd2a | RO | 1.166 | 1.166 / 2.000 / 0.693 | 5/5 | 1328 | 上代复测、Ruk1ng001/clash |
-| 罗马尼亚 1-3MB/s 92a1c8 | RO | 1.014 | 0.352 / 1.014 / 1.939 | 5/5 | 1391 | Ruk1ng001/clash |
-| 罗马尼亚 <1MB/s df4d88 | RO | 0.683 | 0.683 / 0.673 / 2.124 | 5/5 | 1281 | Ruk1ng001/clash |
-| 俄罗斯 6-10MB/s 21350b | RU | 8.989 | 2.381 / 8.989 / 11.380 | 5/5 | 703 | ermaozi/get_subscribe |
-| 泰国 1-3MB/s c9f46c | TH | 2.723 | 2.680 / 3.181 / 2.723 | 5/5 | 906 | longyang1233/clash |
-| 泰国 1-3MB/s 32a52d | TH | 2.328 | 2.328 / 2.438 / 1.115 | 5/5 | 844 | longyang1233/clash |
-| 泰国 1-3MB/s 67a05f | TH | 1.796 | 2.142 / 0.000 / 1.796 | 5/5 | 703 | 上代复测、longyang1233/clash、Ruk1ng001/clash |
-| 泰国 1-3MB/s b0fe05 | TH | 1.538 | 1.538 / 1.561 / 1.502 | 5/5 | 688 | 上代复测 |
-| 泰国 <1MB/s 618051 | TH | 0.565 | 2.548 / 0.565 / 0.547 | 5/5 | 687 | 上代复测、longyang1233/clash、Ruk1ng001/clash |
-| 美国 3-6MB/s 55af75 | US | 4.338 | 4.303 / 4.338 / 4.875 | 5/5 | 1109 | 上代复测 |
-| 美国 3-6MB/s e96be7 | US | 4.267 | 4.162 / 4.267 / 4.571 | 5/5 | 1047 | 上代复测、Ruk1ng001/clash |
-| 美国 3-6MB/s 208e0d | US | 4.065 | 3.792 / 4.065 / 4.413 | 5/5 | 1032 | 上代复测 |
-| 美国 3-6MB/s e1ee44 | US | 3.939 | 2.829 / 3.939 / 4.301 | 5/5 | 1250 | 上代复测、Ruk1ng001/clash |
-| 美国 3-6MB/s 25f90f | US | 3.908 | 1.707 / 3.908 / 4.231 | 5/5 | 1141 | Ruk1ng001/clash |
-| 美国 3-6MB/s 7f43e4 | US | 3.658 | 3.737 / 3.658 / 2.752 | 5/5 | 1250 | Ruk1ng001/clash |
-| 美国 3-6MB/s b12a2c | US | 3.656 | 3.631 / 3.656 / 4.303 | 5/5 | 1281 | 上代复测、Ruk1ng001/clash |
-| 美国 3-6MB/s 549267 | US | 3.436 | 1.293 / 3.436 / 3.968 | 5/5 | 922 | 上代复测、Barabama/merged、free18/v2ray、Ruk1ng001/clash、ALIILAPRO/v2ray、Barabama/merged.txt、FreeHarbor/all、farshid78/all |
-| 美国 3-6MB/s 1c3048 | US | 3.414 | 4.063 / 3.414 / 2.876 | 5/5 | 1187 | Ruk1ng001/clash |
-| 美国 3-6MB/s f2170d | US | 3.346 | 4.233 / 3.346 / 2.860 | 5/5 | 1047 | 上代复测、Ruk1ng001/clash |
-| 美国 3-6MB/s 2f5d31 | US | 3.303 | 3.303 / 3.261 / 3.303 | 5/5 | 985 | 上代复测、ermaozi/get_subscribe、Ruk1ng001/clash |
-| 美国 3-6MB/s b79e1f | US | 3.240 | 3.303 / 3.240 / 3.030 | 5/5 | 984 | 上代复测、Ruk1ng001/clash |
-| 美国 3-6MB/s ecb79a | US | 3.181 | 3.181 / 4.096 / 3.048 | 5/5 | 1266 | Ruk1ng001/clash |
-| 美国 3-6MB/s f2259b | US | 3.180 | 3.180 / 3.103 / 3.200 | 5/5 | 1094 | 上代复测、ALIILAPRO/v2ray、farshid78/all |
-| 美国 3-6MB/s 41e72f | US | 3.141 | 3.141 / 3.261 / 3.141 | 5/5 | 1016 | 上代复测、ermaozi/get_subscribe、Ruk1ng001/clash、zhangkai/passcro |
-| 美国 3-6MB/s 0510d3 | US | 3.141 | 2.797 / 3.880 / 3.141 | 5/5 | 1047 | 上代复测、Ruk1ng001/clash |
-| 美国 3-6MB/s 736398 | US | 3.123 | 3.161 / 3.084 / 3.123 | 5/5 | 1219 | 上代复测、Ruk1ng001/clash、Ruk1ng001/v2ray、ALIILAPRO/v2ray、farshid78/all |
-| 美国 3-6MB/s a77a4c | US | 3.048 | 3.048 / 3.878 / 2.860 | 5/5 | 1078 | Ruk1ng001/clash |
-| 美国 3-6MB/s ffd220 | US | 3.012 | 3.221 / 3.012 / 2.925 | 4/5 | 1109.5 | 上代复测、Barabama/merged、Barabama/cfmem、ALIILAPRO/v2ray、Barabama/merged.txt、farshid78/all |
-| 美国 1-3MB/s 42f003 | US | 2.994 | 2.994 / 3.141 / 2.943 | 5/5 | 1188 | 上代复测、ALIILAPRO/v2ray、farshid78/all |
-| 美国 1-3MB/s c64667 | US | 2.960 | 2.573 / 3.908 / 2.960 | 5/5 | 1156 | Ruk1ng001/clash |
-| 美国 1-3MB/s 9ad75d | US | 2.943 | 2.943 / 3.084 / 2.753 | 5/5 | 1141 | 上代复测、Barabama/merged、Barabama/cfmem、ts-sf/fly_1、ermaozi01/clash、Ruk1ng001/clash、Surfboardv2ray/tg、ALIILAPRO/v2ray、Barabama/merged.txt、farshid78/all |
-| 美国 1-3MB/s c6ee99 | US | 2.909 | 2.829 / 2.909 / 4.571 | 5/5 | 1046 | Ruk1ng001/clash |
-| 美国 1-3MB/s 2223d3 | US | 2.327 | 1.450 / 2.382 / 2.327 | 5/5 | 891 | longyang1233/clash |
-| 美国 1-3MB/s 73572c | US | 2.265 | 2.143 / 2.265 / 2.438 | 5/5 | 1047 | 上代复测、Ruk1ng001/clash |
-| 美国 1-3MB/s 6b31c0 | US | 2.179 | 1.712 / 2.179 / 2.317 | 5/5 | 1062 | 上代复测、Ruk1ng001/clash |
-| 美国 1-3MB/s bdedf5 | US | 2.151 | 2.245 / 2.073 / 2.151 | 5/5 | 1031 | 上代复测、Ruk1ng001/clash |
-| 美国 1-3MB/s 12a108 | US | 2.143 | 2.107 / 2.143 / 2.255 | 5/5 | 1046 | 上代复测、Ruk1ng001/clash |
-| 美国 1-3MB/s fb5e2f | US | 2.133 | 2.133 / 2.160 / 2.008 | 5/5 | 1031 | 上代复测、Barabama/merged、Ruk1ng001/clash |
-| 美国 1-3MB/s 5882b4 | US | 2.124 | 2.151 / 2.124 / 2.073 | 5/5 | 1047 | 上代复测 |
-| 美国 1-3MB/s 3410b9 | US | 2.116 | 2.217 / 1.992 / 2.116 | 5/5 | 1046 | 上代复测 |
-| 美国 1-3MB/s 92bc2e | US | 2.107 | 2.226 / 2.000 / 2.107 | 5/5 | 1047 | 上代复测、Ruk1ng001/clash |
-| 美国 1-3MB/s 8c441a | US | 2.107 | 1.759 / 2.217 / 2.107 | 5/5 | 1062 | 上代复测 |
-| 美国 1-3MB/s 22235e | US | 2.098 | 2.090 / 2.098 / 2.256 | 5/5 | 1047 | 上代复测、Barabama/merged |
-| 美国 1-3MB/s b91c8c | US | 2.090 | 2.125 / 2.016 / 2.090 | 5/5 | 1047 | 上代复测、Ruk1ng001/clash |
-| 美国 1-3MB/s bd7b13 | US | 2.081 | 2.081 / 2.133 / 1.955 | 5/5 | 1078 | 上代复测、Ruk1ng001/clash |
-| 美国 1-3MB/s d9518b | US | 2.073 | 2.007 / 2.073 / 2.275 | 5/5 | 1047 | 上代复测 |
-| 美国 1-3MB/s 55e5dd | US | 2.040 | 2.048 / 2.040 / 1.610 | 5/5 | 1031 | 上代复测、Ruk1ng001/clash |
-| 美国 1-3MB/s 518e03 | US | 2.016 | 2.016 / 2.133 / 1.992 | 5/5 | 1047 | 上代复测、Barabama/merged |
-| 美国 1-3MB/s e8d215 | US | 2.008 | 1.977 / 2.008 / 2.160 | 5/5 | 1016 | 上代复测 |
-| 美国 1-3MB/s 48fa67 | US | 2.008 | 2.016 / 2.008 / 2.000 | 5/5 | 1047 | 上代复测、Ruk1ng001/clash |
-| 美国 1-3MB/s fa30aa | US | 2.000 | 2.073 / 2.000 / 1.932 | 5/5 | 1078 | 上代复测 |
-| 美国 1-3MB/s 7c4e28 | US | 1.848 | 1.848 / 1.970 / 0.929 | 5/5 | 891 | 上代复测、anaer/Sub、peasoft/NoMoreWalls、ermaozi/get_subscribe、Ruk1ng001/clash、mfuu/sub、cgp/list.yml、cgp/list.txt、ermaozi/v2ray、peasoft/raw.txt、node-sub-zixf、SoulBoy/free-nodes-clash |
-| 美国 1-3MB/s e906c2 | US | 1.790 | 1.790 / 1.835 / 1.246 | 5/5 | 1078 | longyang1233/clash |
-| 美国 1-3MB/s 4cbb54 | US | 1.766 | 2.133 / 1.766 / 0.981 | 5/5 | 1203 | longyang1233/clash、Ruk1ng001/clash |
-| 越南 3-6MB/s e30c86 | VN | 4.742 | 3.506 / 5.333 / 4.742 | 5/5 | 656 | 上代复测 |
-| 越南 3-6MB/s 3653ef | VN | 4.162 | 4.162 / 3.939 / 4.923 | 5/5 | 657 | 上代复测 |
-| 越南 3-6MB/s fcc3c5 | VN | 3.048 | 4.130 / 3.048 / 1.595 | 5/5 | 703 | 上代复测、Ruk1ng001/clash |
-| 越南 1-3MB/s 7d58f0 | VN | 1.778 | 1.561 / 2.064 / 1.778 | 5/5 | 703 | 上代复测、longyang1233/clash、Ruk1ng001/clash |
+| 香港 1-3MB/s a2d62b | HK | 1.101 | 1.101 / 1.365 / 0.371 | 5/5 | 141 | 上代复测、Barabama/merged、Barabama/cfmem、Barabama/datiya、ripaojiedian/clash、ermaozi/get_subscribe、ermaozi01/clash、Ruk1ng001/clash |
+| 日本 1-3MB/s 5df748 | JP | 2.023 | 1.730 / 2.338 / 2.023 | 5/5 | 1984 | 上代复测 |
+| 日本 1-3MB/s 22ea64 | JP | 1.862 | 2.296 / 1.862 / 1.028 | 5/5 | 1984 | 上代复测 |
+| 日本 1-3MB/s 2e9ac4 | JP | 1.556 | 1.078 / 1.917 / 1.556 | 5/5 | 2578 | 上代复测 |
+| 日本 1-3MB/s 2da025 | JP | 1.463 | 1.882 / 1.243 / 1.463 | 5/5 | 2016 | 上代复测 |
+| 日本 1-3MB/s acffde | JP | 1.024 | 1.024 / 0.284 / 1.605 | 5/5 | 391 | Ruk1ng001/clash |
+| 台湾 1-3MB/s 79cc83 | TW | 1.355 | 1.631 / 1.355 / 0.364 | 5/5 | 1110 | Ruk1ng001/clash |
+| 台湾 <1MB/s 71ea94 | TW | 0.597 | 0.376 / 0.597 / 1.467 | 5/5 | 375 | 上代复测、Barabama/merged、Barabama/datiya、ripaojiedian/clash、ermaozi/get_subscribe、ermaozi01/clash |
+| 德国 1-3MB/s 1bb680 | DE | 1.575 | 1.575 / 1.446 / 1.855 | 5/5 | 1328 | ermaozi/get_subscribe、Ruk1ng001/clash、zhangkai/passcro |
+| 德国 1-3MB/s bc3a96 | DE | 1.506 | 0.700 / 1.506 / 1.646 | 5/5 | 1375 | Surfboardv2ray/tg |
+| 德国 1-3MB/s 61aee7 | DE | 1.502 | 0.813 / 1.502 / 1.506 | 4/5 | 1242.0 | 上代复测、Barabama/merged |
+| 德国 1-3MB/s ec5131 | DE | 1.480 | 1.463 / 1.480 / 1.515 | 5/5 | 1312 | Barabama/merged |
+| 德国 1-3MB/s ffb6a2 | DE | 1.426 | 1.426 / 1.340 / 1.620 | 5/5 | 1250 | 上代复测、Ruk1ng001/clash |
+| 法国 1-3MB/s 583674 | FR | 1.615 | 1.712 / 1.020 / 1.615 | 5/5 | 1188 | 上代复测、Barabama/merged |
+| 印尼 3-6MB/s 3dd98b | ID | 3.683 | 3.683 / 4.162 / 3.530 | 5/5 | 688 | 上代复测、longyang1233/clash、Ruk1ng001/clash |
+| 印尼 1-3MB/s 95652e | ID | 1.855 | 1.855 / 3.850 / 1.668 | 5/5 | 719 | 上代复测、longyang1233/clash、Ruk1ng001/clash |
+| 荷兰 1-3MB/s fbe78e | NL | 2.064 | 2.064 / 1.493 / 2.510 | 4/5 | 1031.0 | farshid78/all |
+| 荷兰 1-3MB/s a402d1 | NL | 1.962 | 1.862 / 2.000 / 1.962 | 5/5 | 1406 | 上代复测、Barabama/merged |
+| 荷兰 1-3MB/s a25e0b | NL | 1.903 | 1.925 / 1.903 / 1.274 | 5/5 | 1391 | 上代复测、Barabama/merged |
+| 荷兰 1-3MB/s 63229a | NL | 1.784 | 1.784 / 1.882 / 1.754 | 4/5 | 1031.5 | 上代复测、Barabama/merged |
+| 荷兰 1-3MB/s 3653ec | NL | 1.766 | 1.903 / 1.766 / 1.446 | 5/5 | 1312 | ermaozi/get_subscribe、Ruk1ng001/clash、zhangkai/passcro |
+| 荷兰 1-3MB/s 36b371 | NL | 1.724 | 1.724 / 1.636 / 1.742 | 5/5 | 1328 | Barabama/merged、ermaozi/get_subscribe、Ruk1ng001/clash、zhangkai/passcro |
+| 荷兰 1-3MB/s bbcb8f | NL | 1.701 | 1.538 / 1.701 / 1.772 | 5/5 | 1296 | 上代复测、Barabama/merged、ermaozi/get_subscribe、Ruk1ng001/clash、zhangkai/passcro |
+| 荷兰 1-3MB/s e9b681 | NL | 1.610 | 1.610 / 2.048 / 1.484 | 4/5 | 1258.0 | 上代复测、Barabama/merged |
+| 荷兰 1-3MB/s 641579 | NL | 1.561 | 1.796 / 1.138 / 1.561 | 5/5 | 1282 | ermaozi/get_subscribe、Ruk1ng001/clash、zhangkai/passcro |
+| 荷兰 1-3MB/s 5c6db1 | NL | 1.488 | 1.488 / 1.542 / 1.488 | 5/5 | 1312 | 上代复测、Ruk1ng001/clash |
+| 荷兰 1-3MB/s f3dd62 | NL | 1.450 | 1.442 / 1.450 / 1.497 | 5/5 | 1344 | 上代复测、Ruk1ng001/clash |
+| 菲律宾 1-3MB/s 7c6a28 | PH | 2.338 | 2.286 / 2.338 / 2.370 | 5/5 | 1344 | 上代复测、longyang1233/clash、Ruk1ng001/clash |
+| 波兰 <1MB/s f92409 | PL | 0.972 | 0.743 / 1.538 / 0.972 | 5/5 | 891 | farshid78/all |
+| 罗马尼亚 1-3MB/s df4d88 | RO | 2.024 | 1.917 / 2.276 / 2.024 | 5/5 | 1265 | 上代复测、Ruk1ng001/clash |
+| 罗马尼亚 1-3MB/s bb6fe7 | RO | 2.024 | 2.359 / 2.024 / 2.007 | 5/5 | 1359 | Ruk1ng001/clash |
+| 罗马尼亚 1-3MB/s 78cf50 | RO | 1.961 | 1.961 / 1.939 / 1.977 | 5/5 | 1391 | Barabama/merged、Ruk1ng001/clash |
+| 罗马尼亚 1-3MB/s ab27eb | RO | 1.939 | 1.796 / 1.939 / 2.266 | 5/5 | 1328 | 上代复测、Barabama/merged、Ruk1ng001/clash |
+| 罗马尼亚 1-3MB/s 600af0 | RO | 1.932 | 2.098 / 1.138 / 1.932 | 5/5 | 1391 | 上代复测、Barabama/merged、Ruk1ng001/clash |
+| 罗马尼亚 1-3MB/s d7188d | RO | 1.875 | 2.116 / 1.875 / 0.686 | 5/5 | 1359 | 上代复测、Barabama/merged |
+| 罗马尼亚 1-3MB/s eefd2a | RO | 1.822 | 1.977 / 1.822 / 1.547 | 5/5 | 1328 | 上代复测、Ruk1ng001/clash |
+| 罗马尼亚 1-3MB/s ca20e9 | RO | 1.430 | 0.799 / 1.430 / 1.992 | 5/5 | 1235 | 上代复测、Barabama/merged、Ruk1ng001/clash |
+| 俄罗斯 6-10MB/s 1115ae | RU | 7.874 | 2.275 / 7.874 / 11.142 | 5/5 | 656 | Ruk1ng001/clash、cgp/list.txt、peasoft/raw.txt、SoulBoy/free-nodes-clash |
+| 俄罗斯 1-3MB/s bbc5e2 | RU | 1.835 | 1.869 / 1.835 / 1.816 | 5/5 | 1328 | free18/v2ray |
+| 泰国 3-6MB/s 67a05f | TH | 4.530 | 4.530 / 4.376 / 4.785 | 5/5 | 672 | 上代复测、longyang1233/clash、Ruk1ng001/clash |
+| 泰国 3-6MB/s 618051 | TH | 4.452 | 4.197 / 4.452 / 4.698 | 5/5 | 703 | 上代复测、longyang1233/clash、Ruk1ng001/clash |
+| 泰国 1-3MB/s b0fe05 | TH | 2.317 | 2.438 / 2.188 / 2.317 | 5/5 | 703 | 上代复测 |
+| 泰国 1-3MB/s 32a52d | TH | 1.316 | 1.267 / 1.316 / 2.007 | 5/5 | 1157 | 上代复测、longyang1233/clash |
+| 美国 3-6MB/s b16268 | US | 4.698 | 3.507 / 4.698 / 4.831 | 5/5 | 1016 | Ruk1ng001/clash |
+| 美国 3-6MB/s 55af75 | US | 4.376 | 3.483 / 4.376 / 4.614 | 5/5 | 1032 | 上代复测 |
+| 美国 3-6MB/s 6470ec | US | 4.303 | 3.161 / 4.739 / 4.303 | 5/5 | 1016 | Ruk1ng001/clash |
+| 美国 3-6MB/s e96be7 | US | 4.231 | 4.338 / 4.231 / 3.738 | 5/5 | 1063 | 上代复测、Ruk1ng001/clash |
+| 美国 3-6MB/s 9f7480 | US | 4.063 | 2.892 / 4.063 / 4.162 | 5/5 | 1187 | Ruk1ng001/clash |
+| 美国 3-6MB/s 8e8876 | US | 3.939 | 4.197 / 2.813 / 3.939 | 5/5 | 1078 | Ruk1ng001/clash |
+| 美国 3-6MB/s 434cfa | US | 3.908 | 2.626 / 3.908 / 3.908 | 4/5 | 922.0 | Ruk1ng001/clash |
+| 美国 3-6MB/s d152de | US | 3.658 | 3.658 / 2.723 / 4.533 | 5/5 | 1125 | Ruk1ng001/clash |
+| 美国 3-6MB/s 2f5d31 | US | 3.141 | 3.200 / 3.141 / 3.030 | 5/5 | 1000 | 上代复测、ermaozi/get_subscribe、Ruk1ng001/clash |
+| 美国 3-6MB/s 41e72f | US | 3.123 | 3.180 / 3.123 / 2.994 | 5/5 | 968 | 上代复测、ermaozi/get_subscribe、Ruk1ng001/clash、zhangkai/passcro |
+| 美国 3-6MB/s b79e1f | US | 3.103 | 3.261 / 3.103 / 2.877 | 5/5 | 984 | 上代复测、Ruk1ng001/clash |
+| 美国 3-6MB/s b12a2c | US | 3.048 | 3.368 / 3.048 / 3.048 | 5/5 | 1172 | 上代复测、Ruk1ng001/clash |
+| 美国 3-6MB/s a77a4c | US | 3.030 | 2.639 / 4.492 / 3.030 | 5/5 | 1000 | 上代复测、Ruk1ng001/clash |
+| 美国 1-3MB/s 25f90f | US | 2.426 | 3.683 / 1.809 / 2.426 | 5/5 | 953 | 上代复测、Ruk1ng001/clash |
+| 美国 1-3MB/s 518e03 | US | 2.107 | 2.107 / 2.056 / 2.197 | 5/5 | 1078 | 上代复测、Barabama/merged |
+| 美国 1-3MB/s fb5e2f | US | 2.098 | 1.970 / 2.098 / 2.236 | 5/5 | 1063 | 上代复测、Barabama/merged、Ruk1ng001/clash |
+| 美国 1-3MB/s 8c441a | US | 2.073 | 2.073 / 2.133 / 1.939 | 5/5 | 1109 | 上代复测 |
+| 美国 1-3MB/s 48fa67 | US | 2.064 | 0.297 / 2.064 / 2.255 | 5/5 | 1062 | 上代复测、Ruk1ng001/clash |
+| 美国 1-3MB/s 92bc2e | US | 2.064 | 2.107 / 2.064 / 1.875 | 5/5 | 1078 | 上代复测、Ruk1ng001/clash |
+| 美国 1-3MB/s 12a108 | US | 2.040 | 2.064 / 2.000 / 2.040 | 5/5 | 1078 | 上代复测、Ruk1ng001/clash |
+| 美国 1-3MB/s bd7b13 | US | 2.040 | 2.064 / 0.777 / 2.040 | 5/5 | 1094 | 上代复测、Ruk1ng001/clash |
+| 美国 1-3MB/s 6b31c0 | US | 1.962 | 1.962 / 1.736 / 2.081 | 5/5 | 1063 | 上代复测、Ruk1ng001/clash |
+| 美国 1-3MB/s b91c8c | US | 1.910 | 1.910 / 0.596 / 2.032 | 5/5 | 1094 | 上代复测、Ruk1ng001/clash |
+| 美国 1-3MB/s fa30aa | US | 1.842 | 2.188 / 1.842 / 0.250 | 5/5 | 1094 | 上代复测 |
+| 美国 1-3MB/s 73572c | US | 1.790 | 1.615 / 2.296 / 1.790 | 5/5 | 1078 | 上代复测、Ruk1ng001/clash |
+| 美国 1-3MB/s 5882b4 | US | 1.695 | 1.646 / 1.695 / 1.985 | 5/5 | 1094 | 上代复测 |
+| 美国 1-3MB/s 3410b9 | US | 1.668 | 0.597 / 1.668 / 1.896 | 5/5 | 1047 | 上代复测 |
+| 美国 1-3MB/s d9518b | US | 1.524 | 1.809 / 1.369 / 1.524 | 5/5 | 1109 | 上代复测 |
+| 美国 1-3MB/s e8d215 | US | 1.049 | 1.049 / 0.762 / 1.992 | 5/5 | 1078 | 上代复测 |
+| 美国 <1MB/s bdedf5 | US | 0.981 | 0.981 / 0.274 / 1.977 | 5/5 | 1078 | 上代复测、Ruk1ng001/clash |
+| 美国 <1MB/s b0997a | US | 0.801 | 0.821 / 0.700 / 0.801 | 4/5 | 820.0 | free18/v2ray、Ruk1ng001/clash |
+| 美国 <1MB/s 55e5dd | US | 0.757 | 2.016 / 0.366 / 0.757 | 5/5 | 1079 | 上代复测、Ruk1ng001/clash |
+| 越南 3-6MB/s 3653ef | VN | 4.096 | 4.489 / 3.738 / 4.096 | 5/5 | 656 | 上代复测 |
+| 越南 3-6MB/s e30c86 | VN | 3.737 | 2.877 / 3.737 / 3.908 | 5/5 | 937 | 上代复测 |
+| 越南 3-6MB/s fcc3c5 | VN | 3.413 | 3.303 / 3.413 / 3.658 | 5/5 | 687 | 上代复测、Ruk1ng001/clash |
+| 越南 3-6MB/s 7d58f0 | VN | 3.325 | 3.325 / 1.842 / 4.065 | 5/5 | 735 | 上代复测、longyang1233/clash、Ruk1ng001/clash |
 
 ## 淘汰统计
 
-{"slow_or_download_unstable": 23, "final_recheck_failed": 1, "runtime_untested": 119, "invalid_config": 9, "prescreen_failed_twice": 12078, "connection_or_region_failed": 69, "exit_in_excluded_region": 2}
+{"slow_or_download_unstable": 27, "final_recheck_failed": 2, "runtime_untested": 116, "invalid_config": 9, "prescreen_failed_twice": 12763, "connection_or_region_failed": 57, "exit_in_excluded_region": 2}
 
-下载测试累计读取 3114899042 字节。
-URI 保守导出 34 个，无法无损表达 71 个；完整节点以 YAML 为准。
-其中 v2rayN 可导入 34 个（亚洲 11 个）；http 类节点 v2rayN 不支持该协议，只保留在 YAML 中。
+下载测试累计读取 2433704927 字节。
+URI 保守导出 21 个，无法无损表达 58 个；完整节点以 YAML 为准。
+其中 v2rayN 可导入 21 个（亚洲 6 个）；http 类节点 v2rayN 不支持该协议，只保留在 YAML 中。
 本轮按出口地区排除 0 个（排除地区：CN）。
