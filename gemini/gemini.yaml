@@ -3,18 +3,24 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- type: ss
-  server: 193.106.222.179
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: qrtTmEdrNMXl2Fwrug5Juz7LsBDSq3dF
+- server: 202.144.192.76
+  port: 13779
+  type: vless
+  uuid: 928e6cce-8ced-4243-9a48-a6642edd09b0
   udp: true
-  name: 🇬🇧 英国 <1MB/s dbae57
+  tls: true
+  servername: tesla.com
+  reality-opts:
+    public-key: llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg
+    short-id: af1bdd293097b664
+  client-fingerprint: random
+  network: tcp
+  name: 🇯🇵 日本 3-6MB/s fa0849
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
-  - 🇬🇧 英国 <1MB/s dbae57
+  - 🇯🇵 日本 3-6MB/s fa0849
   - DIRECT
 rules:
 - DOMAIN-SUFFIX,ai.google.dev,🚀 Gemini

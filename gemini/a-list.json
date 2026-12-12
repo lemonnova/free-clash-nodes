@@ -1,32 +1,33 @@
 {
-  "stamp": "20261212-170748",
-  "source_report": "D:\\dsh-workspace\\clash-pool\\automation\\output\\gemini\\scan-20261212-170749.json",
+  "stamp": "20261212-212741",
+  "source_report": "D:\\dsh-workspace\\clash-pool\\automation\\output\\gemini\\scan-20261212-212741.json",
   "counts": {
     "total": 1,
     "api": 1,
-    "anti": 0
+    "anti": 0,
+    "backup": 0
   },
   "records": [
     {
-      "name": "🇬🇧 英国 <1MB/s dbae57",
-      "type": "ss",
-      "server": "193.106.222.179",
-      "port": 1080,
-      "country": "GB",
-      "country_gl": "GB",
-      "asn": "AS210644",
+      "name": "🇯🇵 日本 3-6MB/s fa0849",
+      "type": "vless",
+      "server": "202.144.192.76",
+      "port": 13779,
+      "country": "JP",
+      "country_gl": "JP",
+      "asn": "AS63916",
       "scope": "api",
-      "verdict": "A",
-      "rtt_ms": 279,
-      "ttfb_p50_ms": 890,
-      "ttfb_p90_ms": 2000,
-      "mbps": 0.493,
-      "mbps_band": "<1",
+      "verdict": "S",
+      "rtt_ms": 78,
+      "ttfb_p50_ms": 484,
+      "ttfb_p90_ms": 531,
+      "mbps": 3.887,
+      "mbps_band": "3-6",
       "keepalive_s": 90,
       "keepalive_cycles": 2,
       "gstatic": "10/10",
       "business": "401_pass",
-      "measured_at": "2026-12-12T17:15:44+08:00",
+      "measured_at": "2026-12-12T21:40:07+08:00",
       "verified_from": "hangzhou-mobile"
     }
   ]
