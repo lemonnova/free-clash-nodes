@@ -3,6 +3,20 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+- server: 177.1.187.228
+  port: 8443
+  type: vless
+  uuid: 9a97725d-12f6-4b67-9153-37d7130799f7
+  tls: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs
+  servername: partners.gosuslugi.ru
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+  name: 🇫🇷 法国 <1MB/s 04126a
 - server: 202.144.192.76
   port: 13779
   type: vless
@@ -15,12 +29,17 @@ proxies:
     short-id: af1bdd293097b664
   client-fingerprint: random
   network: tcp
-  name: 🇯🇵 日本 3-6MB/s fa0849
+  name: 🇯🇵 日本 3-6MB/s fa0849 · 备用
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
-  - 🇯🇵 日本 3-6MB/s fa0849
+  - 🇫🇷 法国 <1MB/s 04126a
+  - DIRECT
+- name: 🛟 备用
+  type: select
+  proxies:
+  - 🇯🇵 日本 3-6MB/s fa0849 · 备用
   - DIRECT
 rules:
 - DOMAIN-SUFFIX,ai.google.dev,🚀 Gemini

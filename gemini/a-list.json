@@ -1,34 +1,48 @@
 {
-  "stamp": "20261213-040501",
-  "source_report": "D:\\dsh-workspace\\clash-pool\\automation\\output\\gemini\\scan-20261213-040502.json",
+  "stamp": "20261213-100501",
+  "source_report": "D:\\dsh-workspace\\clash-pool\\automation\\output\\gemini\\scan-20261213-100502.json",
   "counts": {
-    "total": 1,
+    "total": 2,
     "api": 1,
     "anti": 0,
-    "backup": 0
+    "backup": 1
   },
   "records": [
     {
-      "name": "🇯🇵 日本 3-6MB/s fa0849",
+      "name": "🇫🇷 法国 <1MB/s 04126a",
       "type": "vless",
-      "server": "202.144.192.76",
-      "port": 13779,
-      "country": "JP",
-      "country_gl": "JP",
-      "asn": "AS63916",
+      "server": "177.1.187.228",
+      "port": 8443,
+      "country": "FR",
+      "country_gl": "FR",
+      "asn": "AS63023",
       "scope": "api",
       "verdict": "A",
-      "rtt_ms": 78,
-      "ttfb_p50_ms": 688,
-      "ttfb_p90_ms": 812,
-      "mbps": 3.272,
-      "mbps_band": "3-6",
+      "rtt_ms": 266,
+      "ttfb_p50_ms": 1031,
+      "ttfb_p90_ms": 1219,
+      "mbps": 0.949,
+      "mbps_band": "<1",
       "keepalive_s": 90,
       "keepalive_cycles": 2,
       "gstatic": "10/10",
       "business": "401_pass",
-      "measured_at": "2026-12-13T04:21:26+08:00",
+      "measured_at": "2026-12-13T10:21:05+08:00",
       "verified_from": "hangzhou-mobile"
+    },
+    {
+      "name": "🇯🇵 日本 3-6MB/s fa0849 · 备用",
+      "role": "backup",
+      "backup_reason": "previous_round",
+      "type": "vless",
+      "server": "202.144.192.76",
+      "port": 13779,
+      "country": "JP",
+      "mbps": 3.272,
+      "mbps_band": "3-6",
+      "carried_rounds": 1,
+      "gstatic": "None/None",
+      "measured_at": "2026-12-13T10:19:29+08:00"
     }
   ]
 }
