@@ -1491,6 +1491,68 @@
       "username": "qT46DZLv",
       "password": "jHsK2gqs",
       "name": "越南 1-3MB/s 7d58f0"
+    },
+    {
+      "type": "ss",
+      "server": "13.114.133.3",
+      "port": 443,
+      "cipher": "aes-256-cfb",
+      "password": "amazonskr05",
+      "udp": true,
+      "name": "🇯🇵 日本 6-10MB/s 266f89"
+    },
+    {
+      "type": "ss",
+      "server": "3.38.108.70",
+      "port": 443,
+      "cipher": "aes-256-cfb",
+      "password": "amazonskr05",
+      "udp": true,
+      "name": "🇰🇷 韩国 6-10MB/s fe3da1"
+    },
+    {
+      "type": "ss",
+      "server": "43.206.212.100",
+      "port": 443,
+      "cipher": "aes-256-cfb",
+      "password": "amazonskr05",
+      "udp": true,
+      "name": "🇯🇵 日本 6-10MB/s 72ceca"
+    },
+    {
+      "type": "ss",
+      "server": "18.225.77.180",
+      "port": 443,
+      "cipher": "aes-256-cfb",
+      "password": "amazonskr05",
+      "udp": true,
+      "name": "🇺🇸 美国 1-3MB/s 79369c"
+    },
+    {
+      "type": "ss",
+      "server": "3.15.21.206",
+      "port": 443,
+      "cipher": "aes-256-cfb",
+      "password": "amazonskr05",
+      "udp": true,
+      "name": "🇺🇸 美国 1-3MB/s 0a92b7"
+    },
+    {
+      "server": "31.58.212.10",
+      "port": 443,
+      "type": "vless",
+      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "eng.milas.top",
+      "reality-opts": {
+        "public-key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
+        "short-id": "4fa44664f6a566d3"
+      },
+      "client-fingerprint": "firefox",
+      "network": "tcp",
+      "name": "🇦🇪 AE 1-3MB/s 3ccdbe"
     }
   ],
   "proxy-groups": [
@@ -1533,10 +1595,13 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选",
-        "网页优先",
-        "🌐 谷歌可用"
+        "🇯🇵 日本 6-10MB/s 266f89",
+        "🇰🇷 韩国 6-10MB/s fe3da1",
+        "🇯🇵 日本 6-10MB/s 72ceca",
+        "🇺🇸 美国 1-3MB/s 79369c",
+        "🇺🇸 美国 1-3MB/s 0a92b7",
+        "🇦🇪 AE 1-3MB/s 3ccdbe",
+        "手动选择"
       ]
     },
     {
@@ -2315,10 +2380,24 @@
   },
   "x-dsh-gemini": {
     "version": 1,
-    "stamp": "",
-    "api": [],
+    "stamp": "20261214-060501",
+    "api": [
+      "🇯🇵 日本 6-10MB/s 266f89",
+      "🇰🇷 韩国 6-10MB/s fe3da1",
+      "🇯🇵 日本 6-10MB/s 72ceca",
+      "🇺🇸 美国 1-3MB/s 79369c",
+      "🇺🇸 美国 1-3MB/s 0a92b7",
+      "🇦🇪 AE 1-3MB/s 3ccdbe"
+    ],
     "backup": [],
-    "added": [],
+    "added": [
+      "🇯🇵 日本 6-10MB/s 266f89",
+      "🇰🇷 韩国 6-10MB/s fe3da1",
+      "🇯🇵 日本 6-10MB/s 72ceca",
+      "🇺🇸 美国 1-3MB/s 79369c",
+      "🇺🇸 美国 1-3MB/s 0a92b7",
+      "🇦🇪 AE 1-3MB/s 3ccdbe"
+    ],
     "main_count": 140
   }
 }
