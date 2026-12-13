@@ -1493,21 +1493,21 @@
       "name": "越南 1-3MB/s 7d58f0"
     },
     {
-      "server": "vl.001.node-for-bigairport.com",
+      "server": "vl.003.node-for-bigairport.com",
       "port": 443,
       "type": "vless",
       "uuid": "b4f9985b-2809-4e20-89d0-9255107ee4a1",
       "udp": true,
       "tls": true,
       "flow": "xtls-rprx-vision",
-      "servername": "ap-northeast-1.console.aws.amazon.com",
+      "servername": "ap-southeast-1.console.aws.amazon.com",
       "reality-opts": {
-        "public-key": "VL5j9kQhFLzOJPGFe-E9Oa7ltcsv5ist9T5b8S4ePxQ",
-        "short-id": "1d9611f4d99ed34f"
+        "public-key": "KmmZZzr5A4q44IshA9ut-dmk_a4rj-tsdqWoheFs2jg",
+        "short-id": "0b0dd3c7"
       },
-      "client-fingerprint": "safari",
+      "client-fingerprint": "chrome",
       "network": "tcp",
-      "name": "🇯🇵 日本 6-10MB/s 0eae3a"
+      "name": "🇸🇬 新加坡 1-3MB/s c17cdd"
     }
   ],
   "proxy-groups": [
@@ -1550,7 +1550,7 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "🇯🇵 日本 6-10MB/s 0eae3a",
+        "🇸🇬 新加坡 1-3MB/s c17cdd",
         "手动选择"
       ]
     },
@@ -2330,13 +2330,13 @@
   },
   "x-dsh-gemini": {
     "version": 1,
-    "stamp": "20261213-200501",
+    "stamp": "20261214-000501",
     "api": [
-      "🇯🇵 日本 6-10MB/s 0eae3a"
+      "🇸🇬 新加坡 1-3MB/s c17cdd"
     ],
     "backup": [],
     "added": [
-      "🇯🇵 日本 6-10MB/s 0eae3a"
+      "🇸🇬 新加坡 1-3MB/s c17cdd"
     ],
     "main_count": 140
   }
