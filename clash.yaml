@@ -1493,6 +1493,56 @@
       "name": "越南 1-3MB/s 7d58f0"
     },
     {
+      "server": "vl.027.node-for-bigairport.com",
+      "port": 443,
+      "type": "vless",
+      "uuid": "b4f9985b-2809-4e20-89d0-9255107ee4a1",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "ap-northeast-2.console.aws.amazon.com",
+      "reality-opts": {
+        "public-key": "2a9IE87YZrm1dsNWDqxF3eUiDcU0FOAfb9tQZb0AJhg",
+        "short-id": "7a633511"
+      },
+      "client-fingerprint": "firefox",
+      "network": "tcp",
+      "name": "🇰🇷 韩国 6-10MB/s 53f289"
+    },
+    {
+      "server": "vl.005.node-for-bigairport.com",
+      "port": 443,
+      "type": "vless",
+      "uuid": "b4f9985b-2809-4e20-89d0-9255107ee4a1",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "us-west-2.console.aws.amazon.com",
+      "reality-opts": {
+        "public-key": "-mfTYsZrNua6VlZPaMEV71rejbPyQ_7OmUqfF2pZWmw",
+        "short-id": "d0de44"
+      },
+      "client-fingerprint": "safari",
+      "network": "tcp",
+      "name": "🇺🇸 美国 1-3MB/s 8f6797"
+    },
+    {
+      "alpn": [
+        "h2",
+        "http/1.1"
+      ],
+      "client-fingerprint": "firefox",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "port": 443,
+      "server": "de9.hagrid-connected.com",
+      "servername": "de9.hagrid-connected.com",
+      "tls": true,
+      "type": "vless",
+      "uuid": "27edfb48-0339-4158-a0d3-049878f1958c",
+      "name": "🇩🇪 德国 1-3MB/s 093a02"
+    },
+    {
       "server": "177.1.187.228",
       "port": 8443,
       "type": "vless",
@@ -1507,7 +1557,7 @@
       "client-fingerprint": "firefox",
       "network": "tcp",
       "udp": true,
-      "name": "🇫🇷 法国 <1MB/s 04126a"
+      "name": "🇫🇷 法国 <1MB/s 04126a · 备用"
     }
   ],
   "proxy-groups": [
@@ -1550,7 +1600,9 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "🇫🇷 法国 <1MB/s 04126a",
+        "🇰🇷 韩国 6-10MB/s 53f289",
+        "🇺🇸 美国 1-3MB/s 8f6797",
+        "🇩🇪 德国 1-3MB/s 093a02",
         "🛟 Gemini 备用",
         "手动选择"
       ]
@@ -1559,7 +1611,7 @@
       "name": "🛟 Gemini 备用",
       "type": "select",
       "proxies": [
-        "日本 1-3MB/s fa0849"
+        "🇫🇷 法国 <1MB/s 04126a · 备用"
       ]
     },
     {
@@ -2338,15 +2390,20 @@
   },
   "x-dsh-gemini": {
     "version": 1,
-    "stamp": "20261213-100501",
+    "stamp": "20261213-160501",
     "api": [
-      "🇫🇷 法国 <1MB/s 04126a"
+      "🇰🇷 韩国 6-10MB/s 53f289",
+      "🇺🇸 美国 1-3MB/s 8f6797",
+      "🇩🇪 德国 1-3MB/s 093a02"
     ],
     "backup": [
-      "日本 1-3MB/s fa0849"
+      "🇫🇷 法国 <1MB/s 04126a · 备用"
     ],
     "added": [
-      "🇫🇷 法国 <1MB/s 04126a"
+      "🇰🇷 韩国 6-10MB/s 53f289",
+      "🇺🇸 美国 1-3MB/s 8f6797",
+      "🇩🇪 德国 1-3MB/s 093a02",
+      "🇫🇷 法国 <1MB/s 04126a · 备用"
     ],
     "main_count": 140
   }

@@ -3,6 +3,47 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
+- server: vl.027.node-for-bigairport.com
+  port: 443
+  type: vless
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: ap-northeast-2.console.aws.amazon.com
+  reality-opts:
+    public-key: 2a9IE87YZrm1dsNWDqxF3eUiDcU0FOAfb9tQZb0AJhg
+    short-id: 7a633511
+  client-fingerprint: firefox
+  network: tcp
+  name: 🇰🇷 韩国 6-10MB/s 53f289
+- server: vl.005.node-for-bigairport.com
+  port: 443
+  type: vless
+  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: us-west-2.console.aws.amazon.com
+  reality-opts:
+    public-key: -mfTYsZrNua6VlZPaMEV71rejbPyQ_7OmUqfF2pZWmw
+    short-id: d0de44
+  client-fingerprint: safari
+  network: tcp
+  name: 🇺🇸 美国 1-3MB/s 8f6797
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  network: tcp
+  port: 443
+  server: de9.hagrid-connected.com
+  servername: de9.hagrid-connected.com
+  tls: true
+  type: vless
+  uuid: 27edfb48-0339-4158-a0d3-049878f1958c
+  name: 🇩🇪 德国 1-3MB/s 093a02
 - server: 177.1.187.228
   port: 8443
   type: vless
@@ -16,30 +57,19 @@ proxies:
   client-fingerprint: firefox
   network: tcp
   udp: true
-  name: 🇫🇷 法国 <1MB/s 04126a
-- server: 202.144.192.76
-  port: 13779
-  type: vless
-  uuid: 928e6cce-8ced-4243-9a48-a6642edd09b0
-  udp: true
-  tls: true
-  servername: tesla.com
-  reality-opts:
-    public-key: llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg
-    short-id: af1bdd293097b664
-  client-fingerprint: random
-  network: tcp
-  name: 🇯🇵 日本 3-6MB/s fa0849 · 备用
+  name: 🇫🇷 法国 <1MB/s 04126a · 备用
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
-  - 🇫🇷 法国 <1MB/s 04126a
+  - 🇰🇷 韩国 6-10MB/s 53f289
+  - 🇺🇸 美国 1-3MB/s 8f6797
+  - 🇩🇪 德国 1-3MB/s 093a02
   - DIRECT
 - name: 🛟 备用
   type: select
   proxies:
-  - 🇯🇵 日本 3-6MB/s fa0849 · 备用
+  - 🇫🇷 法国 <1MB/s 04126a · 备用
   - DIRECT
 rules:
 - DOMAIN-SUFFIX,ai.google.dev,🚀 Gemini
