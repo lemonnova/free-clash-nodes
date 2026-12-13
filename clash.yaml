@@ -1491,6 +1491,23 @@
       "username": "qT46DZLv",
       "password": "jHsK2gqs",
       "name": "越南 1-3MB/s 7d58f0"
+    },
+    {
+      "server": "177.1.187.228",
+      "port": 8443,
+      "type": "vless",
+      "uuid": "9a97725d-12f6-4b67-9153-37d7130799f7",
+      "tls": true,
+      "packet-encoding": "xudp",
+      "flow": "xtls-rprx-vision",
+      "reality-opts": {
+        "public-key": "8QllTLlQlOvZ6K6gJX6uSlhXQ-4jkPa_EmNnPQ2yGVs"
+      },
+      "servername": "partners.gosuslugi.ru",
+      "client-fingerprint": "firefox",
+      "network": "tcp",
+      "udp": true,
+      "name": "🇫🇷 法国 <1MB/s 04126a"
     }
   ],
   "proxy-groups": [
@@ -1527,6 +1544,22 @@
         "美国优选",
         "🌐 谷歌可用",
         "DIRECT"
+      ]
+    },
+    {
+      "name": "🚀 Gemini",
+      "type": "select",
+      "proxies": [
+        "🇫🇷 法国 <1MB/s 04126a",
+        "🛟 Gemini 备用",
+        "手动选择"
+      ]
+    },
+    {
+      "name": "🛟 Gemini 备用",
+      "type": "select",
+      "proxies": [
+        "日本 1-3MB/s fa0849"
       ]
     },
     {
@@ -2011,6 +2044,20 @@
     "IP-CIDR6,::1/128,DIRECT,no-resolve",
     "IP-CIDR6,fc00::/7,DIRECT,no-resolve",
     "IP-CIDR6,fe80::/10,DIRECT,no-resolve",
+    "DOMAIN-SUFFIX,gemini.google.com,🚀 Gemini",
+    "DOMAIN-SUFFIX,gemini.google,🚀 Gemini",
+    "DOMAIN-SUFFIX,gemini.gstatic.com,🚀 Gemini",
+    "DOMAIN-SUFFIX,bard.google.com,🚀 Gemini",
+    "DOMAIN-SUFFIX,aistudio.google.com,🚀 Gemini",
+    "DOMAIN-SUFFIX,ai.studio,🚀 Gemini",
+    "DOMAIN-SUFFIX,ai.google.dev,🚀 Gemini",
+    "DOMAIN-SUFFIX,makersuite.google.com,🚀 Gemini",
+    "DOMAIN-SUFFIX,generativelanguage.googleapis.com,🚀 Gemini",
+    "DOMAIN-SUFFIX,geminiweb-pa.clients.google.com,🚀 Gemini",
+    "DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,🚀 Gemini",
+    "DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com,🚀 Gemini",
+    "DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com,🚀 Gemini",
+    "DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,🚀 Gemini",
     "DOMAIN,browser-intake-datadoghq.com,手动选择",
     "DOMAIN,chat.openai.com.cdn.cloudflare.net,手动选择",
     "DOMAIN,openai-api.arkoselabs.com,手动选择",
@@ -2288,5 +2335,19 @@
     "license_file": "rules/LICENSE",
     "modification": "Added routing policies and local/CN/final rules; derived configuration under GPL-2.0, without warranty.",
     "modified_at": "2026-12-13T00:58:45.924973+00:00"
+  },
+  "x-dsh-gemini": {
+    "version": 1,
+    "stamp": "20261213-100501",
+    "api": [
+      "🇫🇷 法国 <1MB/s 04126a"
+    ],
+    "backup": [
+      "日本 1-3MB/s fa0849"
+    ],
+    "added": [
+      "🇫🇷 法国 <1MB/s 04126a"
+    ],
+    "main_count": 140
   }
 }

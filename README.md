@@ -129,3 +129,9 @@ HTTPS 加密内容不会因 HTTP/SOCKS 代理就自动变成明文；代理仍�
 
 如果想在 v2rayN 里用全部协议（含 http），可以改用 mihomo 内核：「服务器 → 从剪贴板导入批量URL」不合适，正确做法是「订阅分组 → 添加」，把 `clash.yaml` 地址填进去并勾选 mihomo 内核，v2rayN 会按自定义配置加载。
 
+<!-- dsh-gemini-v1 -->
+## Gemini 独立选线
+
+导入主订阅 clash.yaml 即可使用。Gemini 网页、AI Studio 与生成式 API 走「🚀 Gemini」。普通 Google 搜索、账号登录、YouTube 和 ChatGPT 沿用主订阅原规则。可在 Gemini 组切回「手动选择」。备用只供手选，不计入本轮合格数。本轮无专项合格线路时，Gemini 默认跟随主订阅的手动选择。此时组内可选的普通分组均未通过专项确认。实测为匿名连通和性能检查，不保证登录后可用。
+
+普通节点和测速证据仍见 sub/nodes.yaml、alive.json 和 NODES.md。专项新增线路只加入主订阅，不混入地区、普通优选或亚洲子清单。原独立订阅 gemini/gemini.yaml 保留。
