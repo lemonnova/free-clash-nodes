@@ -1,12 +1,12 @@
 {
-  "run_id": "20261212-212555-15630e",
-  "generated_at": "2026-12-12T21:25:55+08:00",
+  "run_id": "20261213-073001-81dc69",
+  "generated_at": "2026-12-13T07:30:01+08:00",
   "status": "measured",
   "sources": [
     {
       "name": "anaer/Sub",
       "url": "https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml",
-      "checked_at": "2026-12-12T21:25:58+08:00",
+      "checked_at": "2026-12-13T07:30:04+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"8e8fb4c8f687ed38059eb4c39c9531cb2e078b6f8b6d90a5a08353f3d9191e36\"",
@@ -17,18 +17,18 @@
     {
       "name": "peasoft/NoMoreWalls",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
-      "checked_at": "2026-12-12T21:25:58+08:00",
+      "checked_at": "2026-12-13T07:30:04+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"66ad6efd7df683d381d702f4d89978ac588f20e438c3bfb762eb031f4310d8d7\"",
-      "bytes": 433587,
-      "parsed": 111,
-      "sha256": "3248424b26773ed8d96409f390fdaa934da80df5ae84f8d3bf6ea2508ae7b4d0"
+      "etag": "\"d92de5ae929971f2c298282dd257caeeb0d2576df61fa90c365ef2eea596fb30\"",
+      "bytes": 435771,
+      "parsed": 119,
+      "sha256": "d7e5f6d369b9eca0c92e79fed6152cde5209c5ccd29fd2e3cca6a08c2cd58ed2"
     },
     {
       "name": "mahdibland/Eternity",
       "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.yml",
-      "checked_at": "2026-12-12T21:25:58+08:00",
+      "checked_at": "2026-12-13T07:30:04+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"567e9b23356b011a2b5b8dcc24bfcd846e6e25abab053788955661acf0890441\"",
@@ -39,26 +39,27 @@
     {
       "name": "mahdibland/merged",
       "url": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/merged.yaml",
-      "checked_at": "2026-12-12T21:25:58+08:00",
+      "checked_at": "2026-12-13T07:30:04+08:00",
       "ok": false,
       "error": "HTTPError",
-      "parsed": 0
+      "parsed": 0,
+      "http_status": 404
     },
     {
       "name": "Barabama/merged",
       "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml",
-      "checked_at": "2026-12-12T21:25:58+08:00",
+      "checked_at": "2026-12-13T07:30:04+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"fbc67569dd50b0332d7de2bec916d233ac60d026dbf314722dbfda8dcab86604\"",
-      "bytes": 581342,
-      "parsed": 1539,
-      "sha256": "66898527186c9f22020ca5ad442ff4e10fb8bb392741b138d116b6bd82d3f81f"
+      "etag": "\"c8e84b088c8a225a84e1b3f98fe76290ba8a96301f831f3ed239025118ba0cc0\"",
+      "bytes": 620249,
+      "parsed": 1621,
+      "sha256": "0d3e901d9e0088480d15a99f3a9ced3a7700755487800c549f71b1586328685f"
     },
     {
       "name": "Barabama/fxrj",
       "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/fxrj.yaml",
-      "checked_at": "2026-12-12T21:25:58+08:00",
+      "checked_at": "2026-12-13T07:30:04+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"0273b3bbe0c29b8de160c4abc7dad5f4fe72dec0116d9d61e10215ecd29e9f46\"",
@@ -69,29 +70,29 @@
     {
       "name": "Barabama/cfmem",
       "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml",
-      "checked_at": "2026-12-12T21:25:58+08:00",
+      "checked_at": "2026-12-13T07:30:05+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"b98687e9e096ded1f7f6cffcae8a9caba6d068ac20372c0efa03b70b2a44d339\"",
-      "bytes": 17635,
-      "parsed": 60,
-      "sha256": "61c2a7e934123eeacff5d44199a5d5153fe2a0448128e41e60ae1e2c45c9a512"
+      "etag": "\"36e84bde0354b9a80081df552e1c0004461b8a6f128b97d1e6be9fc8b3686fc0\"",
+      "bytes": 9456,
+      "parsed": 32,
+      "sha256": "216f7870583c801eadc5eb5a9a56e7c636b569d814b689d205915d512c83c63b"
     },
     {
       "name": "Barabama/datiya",
       "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/datiya.yaml",
-      "checked_at": "2026-12-12T21:25:58+08:00",
+      "checked_at": "2026-12-13T07:30:05+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"38bc6a20386367794279e1288746e21385fde7b248c7d6cd5f580cd4fce054e8\"",
-      "bytes": 18693,
-      "parsed": 55,
-      "sha256": "3fa0dfd3b0f5339e9f20930ad8d0c60ea6a324e8909f757e3d9c4aa046895702"
+      "etag": "\"70cca2c46997b772d1bd4194ad99f65ec9d8f256b4aa330a6b5cde99d1996ff9\"",
+      "bytes": 19292,
+      "parsed": 56,
+      "sha256": "4bde633a20f0e6fbc931f4054800cdc50a7a38ce72de446f72c0da21492cd77f"
     },
     {
       "name": "ripaojiedian/clash",
       "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash",
-      "checked_at": "2026-12-12T21:25:58+08:00",
+      "checked_at": "2026-12-13T07:30:06+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"59eb7187afc9eea1735e3072982e4621314dc2349f216327c44add23270e1d77\"",
@@ -102,7 +103,7 @@
     {
       "name": "ts-sf/fly",
       "url": "https://raw.githubusercontent.com/ts-sf/fly/main/clash",
-      "checked_at": "2026-12-12T21:25:58+08:00",
+      "checked_at": "2026-12-13T07:30:06+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"08a5fe8618a53a072dbfff297bf21dfa31807254d9f63bc8fbc0e50f15269a15\"",
@@ -113,7 +114,7 @@
     {
       "name": "ts-sf/fly_1",
       "url": "https://raw.githubusercontent.com/ts-sf/fly/main/addition/clash_1",
-      "checked_at": "2026-12-12T21:25:59+08:00",
+      "checked_at": "2026-12-13T07:30:06+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"c9d1bdd6a73aaea5307207c37f58240a72f9fbddf4f782c5c57cdfa211f39a83\"",
@@ -124,7 +125,7 @@
     {
       "name": "ts-sf/fly_2",
       "url": "https://raw.githubusercontent.com/ts-sf/fly/main/addition/clash_2",
-      "checked_at": "2026-12-12T21:25:59+08:00",
+      "checked_at": "2026-12-13T07:30:06+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"7825368e15d5a6c3c458d9b0e592a9e1464955483529a64883ac0262134c7306\"",
@@ -135,7 +136,7 @@
     {
       "name": "ermaozi/get_subscribe",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
-      "checked_at": "2026-12-12T21:25:59+08:00",
+      "checked_at": "2026-12-13T07:30:06+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"879afaea6984baf1935b02aef1285c3e271e6226bcd8c6609da371a055a125ab\"",
@@ -146,7 +147,7 @@
     {
       "name": "ermaozi01/clash",
       "url": "https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml",
-      "checked_at": "2026-12-12T21:25:59+08:00",
+      "checked_at": "2026-12-13T07:30:06+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"bf3b3879107224d7139b34c99f6a644b6b5ea37bd84f356639d54da53a034f5c\"",
@@ -157,7 +158,7 @@
     {
       "name": "free18/v2ray",
       "url": "https://raw.githubusercontent.com/free18/v2ray/main/c.yaml",
-      "checked_at": "2026-12-12T21:26:00+08:00",
+      "checked_at": "2026-12-13T07:30:07+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"7bf4d4724cf1ba4eea533216032bb90b0d6f7ad21671222a8c034242acf3dbdd\"",
@@ -168,18 +169,18 @@
     {
       "name": "longyang1233/clash",
       "url": "https://raw.githubusercontent.com/longyang1233/free-nodes-sub/main/clash.yaml",
-      "checked_at": "2026-12-12T21:26:01+08:00",
+      "checked_at": "2026-12-13T07:30:07+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"b1296a2e07793e4eec061556838ae603894edb9560e1e42c737285c2fcab1521\"",
-      "bytes": 10964,
-      "parsed": 55,
-      "sha256": "77d1643a235ce48d6006bd017aefcee0f6ffe3891da7d317bbedc28282f9b8dc"
+      "etag": "\"02c7eb536f5e2a3dd0e58dae55f1da5c58e91fc1650fbe5412de422f0939ab4f\"",
+      "bytes": 10260,
+      "parsed": 51,
+      "sha256": "28d4dbe92ebe79f7f86434e2cc821f89b54063bc429aac14b9d1100974d14dbc"
     },
     {
       "name": "Ruk1ng001/clash",
       "url": "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml",
-      "checked_at": "2026-12-12T21:26:01+08:00",
+      "checked_at": "2026-12-13T07:30:07+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"43f85e6002cbbf2347441f569c5281771bbb508ae580ed3f9cf5d56d860d1ee2\"",
@@ -190,7 +191,7 @@
     {
       "name": "Ruk1ng001/v2ray",
       "url": "https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/v2ray",
-      "checked_at": "2026-12-12T21:26:02+08:00",
+      "checked_at": "2026-12-13T07:30:08+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"74979295e337eed0f741fb07dd0e43fd53a87606813ea29a63d1f7de14045217\"",
@@ -201,7 +202,7 @@
     {
       "name": "mfuu/sub.yaml",
       "url": "https://raw.githubusercontent.com/mfuu/v2ray/master/sub.yaml",
-      "checked_at": "2026-12-12T21:26:03+08:00",
+      "checked_at": "2026-12-13T07:30:08+08:00",
       "ok": false,
       "last_modified": null,
       "etag": "\"1bb643e4701cc9cc96b263cce4f15fe2e1dcdd89b102389d4335d3db4f5756ba\"",
@@ -212,7 +213,7 @@
     {
       "name": "mfuu/sub",
       "url": "https://raw.githubusercontent.com/mfuu/v2ray/master/sub",
-      "checked_at": "2026-12-12T21:26:03+08:00",
+      "checked_at": "2026-12-13T07:30:08+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"672e63de74e69d4b5566d66d7027442c5e20844abece9ca440a07bc817cac861\"",
@@ -223,67 +224,69 @@
     {
       "name": "cgp/list.yml",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
-      "checked_at": "2026-12-12T21:26:03+08:00",
+      "checked_at": "2026-12-13T07:30:08+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"8cbedab6da9db4374f4c9b05feb0133c6c479862f8b9755fc153d738a149d163\"",
-      "bytes": 433587,
-      "parsed": 111,
-      "sha256": "e966d513cd565f58d5333ade028d027ef3f0ac572535b5a23aff61c36a4e5829"
+      "etag": "\"5642a960688bac60d57ae0a92ab2c23fd9c2b5a36736bf4d4ad4b81696e5c81a\"",
+      "bytes": 435771,
+      "parsed": 119,
+      "sha256": "42bd7102a9160b700f0d12382f69f1237971b5c6ee4d0d9121f47b3c692d2e73"
     },
     {
       "name": "cgp/list.txt",
       "url": "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt",
-      "checked_at": "2026-12-12T21:26:03+08:00",
+      "checked_at": "2026-12-13T07:30:09+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"c49d646a856899be016d7e754698a92f933dbb2bf8a9983050812dc4209f753b\"",
-      "bytes": 77516,
-      "parsed": 311,
-      "sha256": "eb1b59bc0aac815865f0f760abd3ccab84cb9f94245621aedd09380575a36bbb"
+      "etag": "\"5bb0e26bd108cb6fb895a369a6e56f8d897790750e01f74afa3515f1e1e51cb9\"",
+      "bytes": 72512,
+      "parsed": 293,
+      "sha256": "0afd87b86776af434eee2e775f3a854aa9d935667635caf724e4a42c6dbcc2be"
     },
     {
       "name": "snakem982/source",
       "url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/sub.yaml",
-      "checked_at": "2026-12-12T21:26:03+08:00",
+      "checked_at": "2026-12-13T07:30:09+08:00",
       "ok": false,
       "error": "HTTPError",
-      "parsed": 0
+      "parsed": 0,
+      "http_status": 404
     },
     {
       "name": "snakem982/source2",
       "url": "https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash.yaml",
-      "checked_at": "2026-12-12T21:26:03+08:00",
+      "checked_at": "2026-12-13T07:30:09+08:00",
       "ok": false,
       "error": "HTTPError",
-      "parsed": 0
+      "parsed": 0,
+      "http_status": 404
     },
     {
       "name": "Surfboardv2ray/tg",
       "url": "https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/mixed",
-      "checked_at": "2026-12-12T21:26:04+08:00",
+      "checked_at": "2026-12-13T07:30:09+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"2a6c6ff55e59133a4dac9d580bf37b954a2c3b4e0389b8f5bd47bbd5e5fe122f\"",
-      "bytes": 2648489,
-      "parsed": 4452,
-      "sha256": "ee46bc05bf33b33aa2651879e8cd39530a18a5a3bada9f73fb33260e57b209d9"
+      "etag": "\"bf784ec4ed403898cd59516a30b4eb24fe95a983806018533b8be3b2e9dfe1be\"",
+      "bytes": 2693509,
+      "parsed": 4576,
+      "sha256": "fa8625bd5f85db0970a208ba25ac063e0fc2f8df5809d297f1b051073c51196b"
     },
     {
       "name": "ALIILAPRO/v2ray",
       "url": "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/server.txt",
-      "checked_at": "2026-12-12T21:26:04+08:00",
+      "checked_at": "2026-12-13T07:30:09+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"31f0d65ca3365994a9326ab88460052f09e2f9f2a75f70dd1e1739b45a155db3\"",
-      "bytes": 2002924,
-      "parsed": 5520,
-      "sha256": "ee896a6b06fd0a01fe6b3d1b3a1a172f6e901aaef2967cf7266bf8b796018f23"
+      "etag": "\"4ebee67955d4a4d9a2c10e1ee9a21b06c0a1797346820e6d78f41bf388e1a12f\"",
+      "bytes": 2004302,
+      "parsed": 5526,
+      "sha256": "35de4d426f67606d5478508ce2a3b6c257c3564b1436df2ec380fec892fe03cf"
     },
     {
       "name": "w1770/longterm",
       "url": "https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/Long_term_subscription_num",
-      "checked_at": "2026-12-12T21:26:04+08:00",
+      "checked_at": "2026-12-13T07:30:10+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"b86faedc8bbbcc9d47ce6af474febcfa3551784949b30760dc4216334965e58f\"",
@@ -294,7 +297,7 @@
     {
       "name": "ermaozi/v2ray",
       "url": "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt",
-      "checked_at": "2026-12-12T21:26:04+08:00",
+      "checked_at": "2026-12-13T07:30:10+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"1966105331ed3de098f2627b84e395a3f97ee05d2941c3f9c63df65eb0159ef0\"",
@@ -305,18 +308,18 @@
     {
       "name": "peasoft/raw.txt",
       "url": "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
-      "checked_at": "2026-12-12T21:26:04+08:00",
+      "checked_at": "2026-12-13T07:30:10+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"acedb4f10ae0d17e7bb64ceb8dd728d690a3373e30a35646f496787062e754ad\"",
-      "bytes": 78488,
-      "parsed": 314,
-      "sha256": "87cd2762ad0af37a6c4a3490a048e45d78dac9c2d2c0f439c0b1d32b3aee69ff"
+      "etag": "\"408710d42ceedcf0167544e1d5d4de988741f881e308a66d1f53096aa3cc2059\"",
+      "bytes": 71472,
+      "parsed": 290,
+      "sha256": "8315a2c178b3238bc0f1b35f3996f255e55ec105942197075047dfd0f2e25aa8"
     },
     {
       "name": "ZywChannel/free",
       "url": "https://raw.githubusercontent.com/ZywChannel/free/main/sub",
-      "checked_at": "2026-12-12T21:26:04+08:00",
+      "checked_at": "2026-12-13T07:30:10+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"ab058ad0f564e26d8b04a3f7ee158bf91e92bc7d5d552005172d484c69e675db\"",
@@ -327,7 +330,7 @@
     {
       "name": "ts-sf/v2",
       "url": "https://raw.githubusercontent.com/ts-sf/fly/main/v2",
-      "checked_at": "2026-12-12T21:26:04+08:00",
+      "checked_at": "2026-12-13T07:30:11+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"75f631aa6a8d67e06f681157a83c81944ba58ab189917450d70759c7d331fcb1\"",
@@ -338,7 +341,7 @@
     {
       "name": "ts-sf/fly_3",
       "url": "https://raw.githubusercontent.com/ts-sf/fly/main/addition/clash_3",
-      "checked_at": "2026-12-12T21:26:05+08:00",
+      "checked_at": "2026-12-13T07:30:11+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"4d53363b6d0b9a05afe8139c43b0230ed682a05acecf1a8826d2bf54dec45226\"",
@@ -349,18 +352,18 @@
     {
       "name": "roosterkid/vless",
       "url": "https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt",
-      "checked_at": "2026-12-12T21:26:05+08:00",
+      "checked_at": "2026-12-13T07:30:11+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"f55de451b3da23f656d61d4da76a1ea35ad8d6c884a367d9b93c39c6f7ef035e\"",
-      "bytes": 18510,
-      "parsed": 7,
-      "sha256": "9d4ad23bac25b2815facdd5d5c97684b727aa8c7ce54be3c0e8c613303ef2966"
+      "etag": "\"c4803123d892fedca1eb53c31c250a720a809482461a9958c321deec9142d262\"",
+      "bytes": 16584,
+      "parsed": 6,
+      "sha256": "2ed17f01e1591a355cd5aead605ca002b852dde92810e08e1c43dae0c411fad5"
     },
     {
       "name": "Kwinshadow/tg",
       "url": "https://raw.githubusercontent.com/Kwinshadow/TelegramV2rayCollector/main/sublinks/mix.txt",
-      "checked_at": "2026-12-12T21:26:05+08:00",
+      "checked_at": "2026-12-13T07:30:11+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"e0ea59a0d17b1da7e2c51f9ab27477a53d33cf24a617d33bf7bb001d5d518ad9\"",
@@ -371,7 +374,7 @@
     {
       "name": "zhangkai/passcro",
       "url": "https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml",
-      "checked_at": "2026-12-12T21:26:05+08:00",
+      "checked_at": "2026-12-13T07:30:11+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"3518832f3706b13c179baf20844079fc1f43869414a92306a3580c638020f91e\"",
@@ -382,7 +385,7 @@
     {
       "name": "freefq/free",
       "url": "https://raw.githubusercontent.com/freefq/free/master/v2",
-      "checked_at": "2026-12-12T21:26:05+08:00",
+      "checked_at": "2026-12-13T07:30:12+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"f91108cf12a39837ba22494873d85b6470ea0cef5e23ae5372106b9e48465ae6\"",
@@ -393,7 +396,7 @@
     {
       "name": "node-sub-zixf",
       "url": "https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/v2ray.txt",
-      "checked_at": "2026-12-12T21:26:05+08:00",
+      "checked_at": "2026-12-13T07:30:12+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"e56c506ce6983a6718928930c69553b0543a9fefa2cfb7470f2915f130283948\"",
@@ -404,40 +407,40 @@
     {
       "name": "Barabama/merged.txt",
       "url": "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt",
-      "checked_at": "2026-12-12T21:26:05+08:00",
+      "checked_at": "2026-12-13T07:30:12+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"0cd595976159ee5f958fda8ecfa773c283a960b34cb9e9d5dafee6d8af8a0a37\"",
-      "bytes": 293192,
-      "parsed": 1010,
-      "sha256": "4499a00eec8d50f272455ef41c5821423edb4bb86368bdc93e6aa94cb2d1a887"
+      "etag": "\"beb0a91c0ab329ad2c0ddad0ab17b729906d89794f58a9f65040176f3c3eb40e\"",
+      "bytes": 321215,
+      "parsed": 1112,
+      "sha256": "4769c694014117932fc2d5428d06cfbd9874c1d6b0c7696ca0391dc4b7704bf4"
     },
     {
       "name": "FreeHarbor/all",
       "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt",
-      "checked_at": "2026-12-12T21:26:05+08:00",
+      "checked_at": "2026-12-13T07:30:12+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"1f7ecb97c6d7e8170b6c7029a3ce05e5e4fac9dd1ef1fd2b7a8ef708e3e6fe68\"",
-      "bytes": 82862,
-      "parsed": 299,
-      "sha256": "eef8ef2e274cf562dabaf646b72e33d21c2b027b1071ed165ce069c5ef334b61"
+      "etag": "\"65ffc23454d9d464675396eb4a9d5bdfe52501fc054681247e5e3281b1476082\"",
+      "bytes": 83285,
+      "parsed": 290,
+      "sha256": "ba33e60f66113eb95a3b5bc78f57c3e05c19f424d1f414105f37a29f1cc3c783"
     },
     {
       "name": "FreeHarbor/best",
       "url": "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt",
-      "checked_at": "2026-12-12T21:26:05+08:00",
+      "checked_at": "2026-12-13T07:30:12+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"385dfc51e603d88a5b92bc85ff8344a3ac308b4680d1c954db45925d8ac796b9\"",
-      "bytes": 7145,
-      "parsed": 17,
-      "sha256": "dfeaa8d3ef3a90c73edabada89c70369293eaf83e9287fabdb7b31a79165aa1c"
+      "etag": "\"c866fa3dcecefe5d0089dd43b4af67737f6f41f6ddf2e960580738bf154a5256\"",
+      "bytes": 7630,
+      "parsed": 14,
+      "sha256": "ccf639011169c6a27e803f0d3d730a331d3a0cfc370eebd0a2ea7a6b78e4adac"
     },
     {
       "name": "ripaojiedian/sub",
       "url": "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub",
-      "checked_at": "2026-12-12T21:26:06+08:00",
+      "checked_at": "2026-12-13T07:30:13+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"53514052172b902120e1051fcc85428e8d04e93e8595cefe2007d2bf8ba6d033\"",
@@ -448,40 +451,40 @@
     {
       "name": "Pawdroid/sub",
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
-      "checked_at": "2026-12-12T21:26:06+08:00",
+      "checked_at": "2026-12-13T07:30:13+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"6f17e309213ed6f790994e147d1a3465106fa4d216c384d195d65f8835fc060c\"",
-      "bytes": 1896,
-      "parsed": 6,
-      "sha256": "0ecd27cae2e447590d31f5a61d3c15baa370ca9cb21006d34372b95feb3f5ff6"
+      "etag": "\"59c8f67ad37b0c5d9c0846adbda4107559e997d53dd1fb564817363e1a705ce5\"",
+      "bytes": 2620,
+      "parsed": 9,
+      "sha256": "2cfe40c1ba2f79b3c7719560da4aa0834c2fd3d1496ae3aba0850d6c2ac6fd9c"
     },
     {
       "name": "Pawdroid/sub_ja",
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_ja",
-      "checked_at": "2026-12-12T21:26:06+08:00",
+      "checked_at": "2026-12-13T07:30:14+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"f1fbace5acc33bb8597d14cc6deb257cd0efeed23563c02ea8a920aacfbada2c\"",
-      "bytes": 5240,
+      "etag": "\"120758c1dfd5fc5f1d48c1cf4d973d27d6036dfc21370612fbb66e54c51bd27c\"",
+      "bytes": 6604,
       "parsed": 20,
-      "sha256": "f1ca9cf37a4adf44e51f73b19f3eba0c90fe9ab3fcfb9e7df81f7d6f1a7e0ac7"
+      "sha256": "2357f96b8a71e77236b70a95a3242af4c84a69db9ff40339d9e7c634ef0d5933"
     },
     {
       "name": "Pawdroid/sub_ko",
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_ko-KR",
-      "checked_at": "2026-12-12T21:26:06+08:00",
+      "checked_at": "2026-12-13T07:30:14+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"1f72d90833fe4117d2779e23d0e617f49a5ceaacce20b20bf0bf65d5c6b71035\"",
-      "bytes": 4964,
+      "etag": "\"d731faacb2139d8b57b1f493f1a97ead544d7df10a105899db4a45167cb3228d\"",
+      "bytes": 5336,
       "parsed": 20,
-      "sha256": "0331132c6d098661e80232933c26723ae50c4cd97471362bceeef8b3c3b6bc18"
+      "sha256": "b3739d6e5cd04f3c449405eafe2b588e0d1d1f8c69792718ff3953cfede697b7"
     },
     {
       "name": "SoulBoy/free-nodes-clash",
       "url": "https://raw.githubusercontent.com/SoulBoy-01/free-nodes-clash/main/clash.yaml",
-      "checked_at": "2026-12-12T21:26:06+08:00",
+      "checked_at": "2026-12-13T07:30:14+08:00",
       "ok": true,
       "last_modified": null,
       "etag": "\"0b1d0a1941710377ec940f68a880e7fba33a0bceb3bafc4e142fd770a3c99243\"",
@@ -492,18 +495,29 @@
     {
       "name": "farshid78/all",
       "url": "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/all/clash.yaml",
-      "checked_at": "2026-12-12T21:26:06+08:00",
+      "checked_at": "2026-12-13T07:30:14+08:00",
       "ok": true,
       "last_modified": null,
-      "etag": "\"32d6d6e905b56dd399cc2b8a928fb086042dd125ec0e0cf0020bdfcf8198eb89\"",
-      "bytes": 4129567,
-      "parsed": 10089,
-      "sha256": "92dac390a0ef8728a3ce6f6a139c42c14ef413d9f7361e438390c38e4a3ca188"
+      "etag": "\"076d06f81ad8feb9b29a722b2d93c2dfa8abd9aa9c7a0cae637173161ec9d375\"",
+      "bytes": 4129434,
+      "parsed": 10098,
+      "sha256": "c9ed06d19dd9d99004562011e522d98d2d6ab2ca65344d5495297d196d8b8c66"
+    },
+    {
+      "name": "amirkma/proxykma",
+      "url": "https://raw.githubusercontent.com/amirkma/proxykma/HEAD/mix.txt",
+      "checked_at": "2026-12-13T07:30:14+08:00",
+      "ok": true,
+      "last_modified": null,
+      "etag": "\"3db77af10104627c8e40b54bb0f9da83d5bb800c20430567abe7962401d18a3e\"",
+      "bytes": 99047,
+      "parsed": 83,
+      "sha256": "8627d9cfa3d0d613ebb0f247ca41220943b39c63aa5c73090410d42dfc8d3998"
     },
     {
       "name": "aiboboxx/clashfree",
-      "url": "https://raw.githubusercontent.com/aiboboxx/clashfree/main/clash20261212.yml",
-      "checked_at": "2026-12-12T21:26:06+08:00",
+      "url": "https://raw.githubusercontent.com/aiboboxx/clashfree/main/clash20261213.yml",
+      "checked_at": "2026-12-13T07:30:14+08:00",
       "ok": false,
       "last_modified": null,
       "etag": "\"b346a8eb32074ca392bc3287b6af8502f45938aaa8a638be359c853864e961d8\"",
@@ -513,57 +527,61 @@
     }
   ],
   "stats": {
-    "sources_live": 42,
-    "sources_total": 47,
-    "raw": 32994,
-    "unique": 13107,
-    "valid": 1918,
-    "invalid": 9,
-    "prescreen_alive": 302,
-    "prescreen_skipped": 11189,
-    "prescreen_batches": 7,
-    "prescreen_seconds": 79.6,
+    "sources_live": 43,
+    "sources_total": 48,
+    "raw": 33344,
+    "unique": 13411,
+    "valid": 808,
+    "invalid": 48,
+    "prescreen_alive": 288,
+    "prescreen_skipped": 12603,
+    "prescreen_batches": 3,
+    "prescreen_seconds": 58.8,
     "prescreen_sanity_retries": 0,
-    "connection_qualified": 217,
-    "speed_tested": 133,
-    "accepted": 126,
-    "asia_accepted": 13,
+    "us_connected": 81,
+    "connection_qualified": 239,
+    "speed_tested": 202,
+    "accepted": 193,
+    "asia_accepted": 14,
     "regions": {
-      "HK": 1,
-      "JP": 8,
-      "TW": 1,
-      "KR": 1,
-      "SG": 2,
+      "HK": 2,
+      "TW": 2,
+      "JP": 7,
+      "SG": 3,
+      "US": 64,
       "RU": 2,
-      "VN": 3,
-      "ID": 1,
-      "TH": 5,
-      "US": 42,
-      "DE": 6,
-      "NL": 20,
-      "RO": 24,
-      "PH": 2,
-      "TR": 1,
-      "FR": 3,
-      "PL": 1,
-      "MX": 1,
       "FI": 1,
+      "DE": 12,
+      "VN": 4,
+      "TH": 11,
+      "NL": 29,
+      "LT": 2,
+      "FR": 7,
+      "PH": 1,
+      "RO": 30,
+      "PL": 3,
+      "EE": 1,
+      "TR": 1,
+      "ES": 2,
+      "ID": 2,
+      "GB": 1,
+      "MX": 5,
       "BR": 1
     },
-    "google_ok": 85,
-    "google_fail": 41,
+    "google_ok": 146,
+    "google_fail": 47,
+    "google_untested": 0,
     "rejected_reasons": {
-      "slow_or_download_unstable": 36,
-      "final_recheck_failed": 2,
-      "runtime_untested": 53,
-      "invalid_config": 9,
-      "prescreen_skipped_dead_endpoint": 11189,
-      "prescreen_failed": 1607,
-      "exit_in_excluded_region": 2,
-      "connection_or_region_failed": 83
+      "slow_or_download_unstable": 45,
+      "final_recheck_failed": 1,
+      "invalid_config": 48,
+      "prescreen_skipped_dead_endpoint": 12603,
+      "prescreen_failed": 472,
+      "connection_or_region_failed": 47,
+      "exit_in_excluded_region": 2
     }
   },
-  "budget_bytes_used": 3106911247,
+  "budget_bytes_used": 4787832181,
   "discovery": {
     "status": "not_due",
     "proxy": {
@@ -584,37 +602,366 @@
     ]
   },
   "excluded_by_region": 0,
-  "finished_at": "2026-12-12T22:45:55+08:00",
-  "config_generated_at": "2026-12-12T14:45:55.250624+00:00",
+  "finished_at": "2026-12-13T08:58:45+08:00",
+  "quality": {
+    "version": 1,
+    "final_count": 140,
+    "google_pass": 107,
+    "google_fail": 33,
+    "google_untested": 0,
+    "known_exits": 140,
+    "unknown_exits": 0,
+    "groups": {
+      "网页优先": 12,
+      "视频优先": 19,
+      "亚洲优选": 5,
+      "美国优选": 19
+    },
+    "selected_distinct": 31,
+    "active_sources": 43,
+    "contributing_sources": 22,
+    "no_current_label": 13,
+    "by_source": {
+      "ALIILAPRO/v2ray": {
+        "kept": 2,
+        "sole": 0,
+        "asia": 0,
+        "google": 1,
+        "selected": 0
+      },
+      "Barabama/cfmem": {
+        "kept": 3,
+        "sole": 0,
+        "asia": 1,
+        "google": 2,
+        "selected": 1
+      },
+      "Barabama/datiya": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "Barabama/fxrj": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "Barabama/merged": {
+        "kept": 39,
+        "sole": 15,
+        "asia": 3,
+        "google": 33,
+        "selected": 5
+      },
+      "Barabama/merged.txt": {
+        "kept": 6,
+        "sole": 0,
+        "asia": 0,
+        "google": 5,
+        "selected": 1
+      },
+      "FreeHarbor/all": {
+        "kept": 3,
+        "sole": 0,
+        "asia": 1,
+        "google": 3,
+        "selected": 0
+      },
+      "FreeHarbor/best": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "Kwinshadow/tg": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "Pawdroid/sub": {
+        "kept": 1,
+        "sole": 0,
+        "asia": 0,
+        "google": 1,
+        "selected": 0
+      },
+      "Pawdroid/sub_ja": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "Pawdroid/sub_ko": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "Ruk1ng001/clash": {
+        "kept": 90,
+        "sole": 50,
+        "asia": 5,
+        "google": 62,
+        "selected": 15
+      },
+      "Ruk1ng001/v2ray": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "SoulBoy/free-nodes-clash": {
+        "kept": 2,
+        "sole": 0,
+        "asia": 0,
+        "google": 2,
+        "selected": 1
+      },
+      "Surfboardv2ray/tg": {
+        "kept": 4,
+        "sole": 0,
+        "asia": 0,
+        "google": 3,
+        "selected": 2
+      },
+      "ZywChannel/free": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "amirkma/proxykma": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "anaer/Sub": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "cgp/list.txt": {
+        "kept": 6,
+        "sole": 0,
+        "asia": 0,
+        "google": 6,
+        "selected": 3
+      },
+      "cgp/list.yml": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "ermaozi/get_subscribe": {
+        "kept": 20,
+        "sole": 2,
+        "asia": 2,
+        "google": 20,
+        "selected": 5
+      },
+      "ermaozi/v2ray": {
+        "kept": 3,
+        "sole": 0,
+        "asia": 0,
+        "google": 3,
+        "selected": 1
+      },
+      "ermaozi01/clash": {
+        "kept": 3,
+        "sole": 0,
+        "asia": 1,
+        "google": 2,
+        "selected": 1
+      },
+      "farshid78/all": {
+        "kept": 13,
+        "sole": 5,
+        "asia": 1,
+        "google": 12,
+        "selected": 2
+      },
+      "free18/v2ray": {
+        "kept": 6,
+        "sole": 0,
+        "asia": 0,
+        "google": 6,
+        "selected": 1
+      },
+      "freefq/free": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "longyang1233/clash": {
+        "kept": 17,
+        "sole": 3,
+        "asia": 1,
+        "google": 6,
+        "selected": 1
+      },
+      "mahdibland/Eternity": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "mfuu/sub": {
+        "kept": 1,
+        "sole": 0,
+        "asia": 0,
+        "google": 1,
+        "selected": 1
+      },
+      "node-sub-zixf": {
+        "kept": 5,
+        "sole": 0,
+        "asia": 0,
+        "google": 5,
+        "selected": 2
+      },
+      "peasoft/NoMoreWalls": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "peasoft/raw.txt": {
+        "kept": 6,
+        "sole": 0,
+        "asia": 0,
+        "google": 6,
+        "selected": 3
+      },
+      "ripaojiedian/clash": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "ripaojiedian/sub": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "roosterkid/vless": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "ts-sf/fly": {
+        "kept": 1,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "ts-sf/fly_1": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "ts-sf/fly_2": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "ts-sf/fly_3": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "ts-sf/v2": {
+        "kept": 1,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "w1770/longterm": {
+        "kept": 0,
+        "sole": 0,
+        "asia": 0,
+        "google": 0,
+        "selected": 0
+      },
+      "zhangkai/passcro": {
+        "kept": 10,
+        "sole": 0,
+        "asia": 0,
+        "google": 10,
+        "selected": 1
+      }
+    }
+  },
+  "exit_dedup": {
+    "before": 177,
+    "after": 140,
+    "duplicates": 37,
+    "shared_exits": 28,
+    "compared_with_history": 46
+  },
+  "config_generated_at": "2026-12-13T00:58:45.924973+00:00",
   "rules_revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
   "rules_fetched_at": "2026-12-09T20:53:45+08:00",
   "measurement_reused": false,
   "artifacts": {
     "clash.yaml": {
       "stale": false,
-      "count": 110,
-      "last_success": "2026-12-12T21:25:55+08:00"
+      "count": 140,
+      "last_success": "2026-12-13T07:30:01+08:00"
     },
     "sub/nodes.yaml": {
       "stale": false,
-      "count": 110,
-      "last_success": "2026-12-12T21:25:55+08:00"
+      "count": 140,
+      "last_success": "2026-12-13T07:30:01+08:00"
     },
     "sub/asia.yaml": {
       "stale": false,
-      "count": 12,
-      "last_success": "2026-12-12T21:25:55+08:00"
+      "count": 13,
+      "last_success": "2026-12-13T07:30:01+08:00"
     },
     "sub/asia-fast.yaml": {
       "stale": false,
-      "count": 5,
-      "last_success": "2026-12-12T21:25:55+08:00"
+      "count": 9,
+      "last_success": "2026-12-13T07:30:01+08:00"
     }
   },
   "uri_exported": 0,
-  "uri_omitted": 110,
+  "uri_omitted": 140,
   "v2rayn_exported": 0,
   "v2rayn_asia_exported": 0,
   "measurement_status": "completed",
-  "last_success": "2026-12-12T21:25:55+08:00"
+  "last_success": "2026-12-13T07:30:01+08:00"
 }

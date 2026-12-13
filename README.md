@@ -1,12 +1,12 @@
 # 每日免费 Clash 节点池
 
-最后成功检测：2026-12-12T21:25:55+08:00（北京时间）
-配置构建时间：2026-12-12T14:45:55.250624+00:00；规则版本：0b6897dc17e0c513d25449c935a9694818e32f0c。
+最后成功检测：2026-12-13T07:30:01+08:00（北京时间）
+配置构建时间：2026-12-13T00:58:45.924973+00:00；规则版本：0b6897dc17e0c513d25449c935a9694818e32f0c。
 
 四份 YAML 内置 OpenAI、Telegram、YouTube 规则：本地直连，服务走手动选择，中国直连，其余走手动选择。
 服务列表含共享域名、ASN 及进程规则，可能覆盖相关服务以外的流量；Mihomo 首次使用 ASN/GEOIP 时可能下载数据库。
 规则源、GPL-2.0 许可与修改声明见 [rules/SOURCES.md](rules/SOURCES.md) 和 [rules/DERIVED_CONFIGS.md](rules/DERIVED_CONFIGS.md)。
-合格 110 个；港日新韩台澳 12 个。
+合格 140 个；港日新韩台澳 13 个。
 
 连接至少 4/5 成功且覆盖两个 HTTPS 目标；三轮下载中位数至少 0.5 MB/s，高速组至少 2.0 MB/s。
 本机杭州移动直测；抓取可以经本地代理，节点测试不经该上游代理。
@@ -27,26 +27,26 @@
 状态看 [status.json](status.json)，实测看 [NODES.md](NODES.md)，来源看 [SOURCES.md](SOURCES.md)。
 ## 节点从哪里来
 
-这里**没有任何自建节点**。本轮从下列公开的免费订阅仓库抓取了候选（42 个源成功），在本机逐个实测连通和三轮下载速度，只收录合格者。节点由各来源仓库的作者或其上游抓取、分享，版权归原作者所有；本仓库只做筛选、测速和重新发布，不运营、不担保任何节点。
+这里**没有任何自建节点**。本轮从下列公开的免费订阅仓库抓取了候选（43 个源成功），在本机逐个实测连通和三轮下载速度，只收录合格者。节点由各来源仓库的作者或其上游抓取、分享，版权归原作者所有；本仓库只做筛选、测速和重新发布，不运营、不担保任何节点。
 
 | 来源仓库 | 本轮可解析节点 |
 |---|---:|
-| [farshid78/all](https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/all/clash.yaml) | 10089 |
-| [ALIILAPRO/v2ray](https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/server.txt) | 5520 |
-| [Surfboardv2ray/tg](https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/mixed) | 4452 |
+| [farshid78/all](https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/all/clash.yaml) | 10098 |
+| [ALIILAPRO/v2ray](https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/server.txt) | 5526 |
+| [Surfboardv2ray/tg](https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/mixed) | 4576 |
 | [anaer/Sub](https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml) | 1793 |
+| [Barabama/merged](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml) | 1621 |
 | [Barabama/fxrj](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/fxrj.yaml) | 1589 |
-| [Barabama/merged](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml) | 1539 |
 | [SoulBoy/free-nodes-clash](https://raw.githubusercontent.com/SoulBoy-01/free-nodes-clash/main/clash.yaml) | 1334 |
-| [Barabama/merged.txt](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt) | 1010 |
+| [Barabama/merged.txt](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt) | 1112 |
 | [node-sub-zixf](https://raw.githubusercontent.com/chenzhihan1751-cyber/node-sub-zixf/main/sub/v2ray.txt) | 822 |
 | [w1770/longterm](https://raw.githubusercontent.com/w1770946466/Auto_proxy/main/Long_term_subscription_num) | 551 |
 | [Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml) | 379 |
 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml) | 346 |
-| [peasoft/raw.txt](https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt) | 314 |
-| [cgp/list.txt](https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt) | 311 |
 | [free18/v2ray](https://raw.githubusercontent.com/free18/v2ray/main/c.yaml) | 301 |
-| [FreeHarbor/all](https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt) | 299 |
+| [cgp/list.txt](https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.txt) | 293 |
+| [peasoft/raw.txt](https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt) | 290 |
+| [FreeHarbor/all](https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt) | 290 |
 | [ZywChannel/free](https://raw.githubusercontent.com/ZywChannel/free/main/sub) | 215 |
 | [mahdibland/Eternity](https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.yml) | 201 |
 | [ts-sf/fly](https://raw.githubusercontent.com/ts-sf/fly/main/clash) | 200 |
@@ -55,30 +55,39 @@
 | [ts-sf/v2](https://raw.githubusercontent.com/ts-sf/fly/main/v2) | 200 |
 | [ts-sf/fly_3](https://raw.githubusercontent.com/ts-sf/fly/main/addition/clash_3) | 200 |
 | [mfuu/sub](https://raw.githubusercontent.com/mfuu/v2ray/master/sub) | 130 |
-| [peasoft/NoMoreWalls](https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml) | 111 |
-| [cgp/list.yml](https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml) | 111 |
+| [peasoft/NoMoreWalls](https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml) | 119 |
+| [cgp/list.yml](https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml) | 119 |
 | [Kwinshadow/tg](https://raw.githubusercontent.com/Kwinshadow/TelegramV2rayCollector/main/sublinks/mix.txt) | 83 |
-| [Barabama/cfmem](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml) | 60 |
-| [Barabama/datiya](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/datiya.yaml) | 55 |
-| [longyang1233/clash](https://raw.githubusercontent.com/longyang1233/free-nodes-sub/main/clash.yaml) | 55 |
+| [amirkma/proxykma](https://raw.githubusercontent.com/amirkma/proxykma/HEAD/mix.txt) | 83 |
+| [Barabama/datiya](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/datiya.yaml) | 56 |
+| [longyang1233/clash](https://raw.githubusercontent.com/longyang1233/free-nodes-sub/main/clash.yaml) | 51 |
 | [ermaozi/v2ray](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt) | 46 |
+| [Barabama/cfmem](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml) | 32 |
 | [ermaozi01/clash](https://raw.githubusercontent.com/ermaozi01/free_clash_vpn/main/subscribe/clash.yml) | 30 |
 | [Ruk1ng001/v2ray](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/v2ray) | 27 |
 | [zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml) | 27 |
 | [Pawdroid/sub_ja](https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_ja) | 20 |
 | [Pawdroid/sub_ko](https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/sub_ko-KR) | 20 |
 | [ripaojiedian/clash](https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash) | 18 |
-| [FreeHarbor/best](https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt) | 17 |
 | [freefq/free](https://raw.githubusercontent.com/freefq/free/master/v2) | 14 |
+| [FreeHarbor/best](https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/best.txt) | 14 |
 | [ripaojiedian/sub](https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub) | 13 |
-| [roosterkid/vless](https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt) | 7 |
-| [Pawdroid/sub](https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub) | 6 |
+| [Pawdroid/sub](https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub) | 9 |
+| [roosterkid/vless](https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt) | 6 |
 
 每个节点具体来自哪些源见 [SOURCES.md](SOURCES.md) 的「节点出处」表和 [NODES.md](NODES.md) 的「来源」列；alive.json 每条记录的 `source` 字段是同一信息的机器可读形式。来源标为「上代复测」表示该节点本轮不是从上游订阅重新抓到的，而是来自上一轮已发布池、本轮实测仍合格。
 
-分组结构：第一组 `手动选择` 是总入口，里面只列各地区组（有可用节点时还有 `🌐 谷歌可用`），点进去再选该地区的节点。所有组都是手动选择，没有按延迟自动切换的组，重新导入不会自己改掉你选中的节点。地区组内按实测速度从快到慢排列，默认停在最快那条——那只是初始默认值，不是自动切换；同一地区里能直连 google.com 的排在不能直连的前面，所以停在第一条时更可能打得开谷歌。
+从 `手动选择` 进入地区组、优选组或 `🌐 谷歌可用`。所有组均为手动选择。地区内优先展示谷歌可达、五次连接成功且三轮下载均达标的节点，再考虑响应时间和下载下限。
+
+同一实测出口只保留一条线路。优先本轮连通、三轮下载和响应表现，条件相近时参考本机近期测速。不依据地区、域名或入口地址猜测出口。
+
+四个手动优选组都要求双目标连接 5/5、谷歌检查通过，且三轮下载均达标。网页优先要求 HTTPS 中位耗时、谷歌响应都不超过 1 秒，每轮至少 0.5 MB/s。视频优先要求两项耗时都不超过 1.5 秒，每轮至少 2 MB/s。亚洲优选取港、日、新、韩、台、澳，两项耗时都不超过 1.5 秒，每轮至少 0.5 MB/s。美国优选只看实测美国出口，两项耗时都不超过 1.5 秒，每轮至少 1 MB/s，优先稳定的高速线路。各优选组内同一已知出口只取一条。没有符合条件的节点时隐藏该组。这些结果只反映检测时的网络表现，视频平台和 AI 服务可用性需另行确认。
+
+本轮主订阅的优选数量为 网页优先 12 条、视频优先 19 条、亚洲优选 5 条、美国优选 19 条。
+
 `🌐 谷歌可用` 把本轮实测能连通 `www.google.com/generate_204` 的节点单独收在一起；它只是选路捷径，网络环境不同不代表你那里也通。
-节点名称格式为「中文地区 + 速度档 + 稳定身份」，例如 `香港 1-3MB/s 20d737`；速度只写成粗档位（<1、1-3、3-6、6-10、10+ MB/s，边界值归上一档），同一档内重测不会改名——名字一变，你手动选中的那条就失效了。精确中位速度见 NODES.md 的「中位 MB/s」列和 alive.json 的 mbps 字段。只有节点被淘汰、实测出口地区改变，或速度跨到另一个档位时，这个名字才会消失；客户端记住的旧名字消失时，该组会回落到第一条（该地区最快）。
+**Clash/Verge 里显示的延迟不等于谷歌可达**：客户端的延迟测试默认打 `www.gstatic.com/generate_204`，而本仓库的谷歌判定打 `www.google.com/generate_204`，两者在出口侧可以完全不同的命运——实测过延迟一两百毫秒、gstatic 正常，但 google.com 的 443 一个字节都不回的节点。想让客户端显示的延迟直接代表谷歌可达性，请把测试 URL 改成 `https://www.google.com/generate_204`。
+节点名称格式为「中文地区 + 速度档 + 稳定身份」，例如 `香港 1-3MB/s 20d737`；速度只写成粗档位（<1、1-3、3-6、6-10、10+ MB/s，边界值归上一档），同一档内重测不会改名——名字一变，你手动选中的那条就失效了。精确中位速度见 NODES.md 的「中位 MB/s」列和 alive.json 的 mbps 字段。只有节点被淘汰、实测出口地区改变，或速度跨到另一个档位时，这个名字才会消失；客户端记住的旧名字消失时，该组可能回落到第一条。
 URI/Base64 只携带节点，不包含分流规则。统计的是导出条数，不是 v2rayN 客户端在线实测数。
 VLESS/VMess 若要求跳过 TLS 证书校验，不列入分享链接：不降低客户端安全设置，也不把原配置的成绩当作链接的成绩。
 出口地区为中国大陆的节点一律不收录（对翻墙无用，且会把流量绕回本地），统计见 status.json 的 excluded_by_region。
