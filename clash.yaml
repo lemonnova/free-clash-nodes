@@ -1493,24 +1493,7 @@
       "name": "越南 1-3MB/s 7d58f0"
     },
     {
-      "server": "vl.027.node-for-bigairport.com",
-      "port": 443,
-      "type": "vless",
-      "uuid": "b4f9985b-2809-4e20-89d0-9255107ee4a1",
-      "udp": true,
-      "tls": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "ap-northeast-2.console.aws.amazon.com",
-      "reality-opts": {
-        "public-key": "2a9IE87YZrm1dsNWDqxF3eUiDcU0FOAfb9tQZb0AJhg",
-        "short-id": "7a633511"
-      },
-      "client-fingerprint": "firefox",
-      "network": "tcp",
-      "name": "🇰🇷 韩国 3-6MB/s 53f289"
-    },
-    {
-      "server": "vl.026.node-for-bigairport.com",
+      "server": "vl.001.node-for-bigairport.com",
       "port": 443,
       "type": "vless",
       "uuid": "b4f9985b-2809-4e20-89d0-9255107ee4a1",
@@ -1519,38 +1502,12 @@
       "flow": "xtls-rprx-vision",
       "servername": "ap-northeast-1.console.aws.amazon.com",
       "reality-opts": {
-        "public-key": "EBUEGanSWZvGrqoeqOaX4M-2K1mf-UU6iPizhSfYnBc",
-        "short-id": "518e5beb"
+        "public-key": "VL5j9kQhFLzOJPGFe-E9Oa7ltcsv5ist9T5b8S4ePxQ",
+        "short-id": "1d9611f4d99ed34f"
       },
-      "client-fingerprint": "firefox",
+      "client-fingerprint": "safari",
       "network": "tcp",
-      "name": "🇯🇵 日本 1-3MB/s bd232b"
-    },
-    {
-      "server": "51.44.168.156",
-      "port": 443,
-      "type": "ss",
-      "cipher": "2022-blake3-chacha20-poly1305",
-      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
-      "udp": true,
-      "name": "🇩🇪 德国 1-3MB/s ce8818"
-    },
-    {
-      "server": "2.27.202.110",
-      "port": 8443,
-      "type": "vless",
-      "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
-      "udp": true,
-      "tls": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "qqq.oxaeprivett.online",
-      "reality-opts": {
-        "public-key": "8UHlz5Ih6x8v2_3-d63cHDxI2HwoAbJIwOzNqunY9Uc",
-        "short-id": "fbcbe39a1765a63d"
-      },
-      "client-fingerprint": "randomized",
-      "network": "tcp",
-      "name": "🇩🇪 德国 <1MB/s 1587eb"
+      "name": "🇯🇵 日本 6-10MB/s 0eae3a"
     }
   ],
   "proxy-groups": [
@@ -1593,10 +1550,7 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "🇰🇷 韩国 3-6MB/s 53f289",
-        "🇯🇵 日本 1-3MB/s bd232b",
-        "🇩🇪 德国 1-3MB/s ce8818",
-        "🇩🇪 德国 <1MB/s 1587eb",
+        "🇯🇵 日本 6-10MB/s 0eae3a",
         "手动选择"
       ]
     },
@@ -2376,19 +2330,13 @@
   },
   "x-dsh-gemini": {
     "version": 1,
-    "stamp": "20261213-180501",
+    "stamp": "20261213-200501",
     "api": [
-      "🇰🇷 韩国 3-6MB/s 53f289",
-      "🇯🇵 日本 1-3MB/s bd232b",
-      "🇩🇪 德国 1-3MB/s ce8818",
-      "🇩🇪 德国 <1MB/s 1587eb"
+      "🇯🇵 日本 6-10MB/s 0eae3a"
     ],
     "backup": [],
     "added": [
-      "🇰🇷 韩国 3-6MB/s 53f289",
-      "🇯🇵 日本 1-3MB/s bd232b",
-      "🇩🇪 德国 1-3MB/s ce8818",
-      "🇩🇪 德国 <1MB/s 1587eb"
+      "🇯🇵 日本 6-10MB/s 0eae3a"
     ],
     "main_count": 140
   }
