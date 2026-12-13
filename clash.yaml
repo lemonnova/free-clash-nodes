@@ -1491,23 +1491,6 @@
       "username": "qT46DZLv",
       "password": "jHsK2gqs",
       "name": "越南 1-3MB/s 7d58f0"
-    },
-    {
-      "server": "vl.003.node-for-bigairport.com",
-      "port": 443,
-      "type": "vless",
-      "uuid": "b4f9985b-2809-4e20-89d0-9255107ee4a1",
-      "udp": true,
-      "tls": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "ap-southeast-1.console.aws.amazon.com",
-      "reality-opts": {
-        "public-key": "KmmZZzr5A4q44IshA9ut-dmk_a4rj-tsdqWoheFs2jg",
-        "short-id": "0b0dd3c7"
-      },
-      "client-fingerprint": "chrome",
-      "network": "tcp",
-      "name": "🇸🇬 新加坡 1-3MB/s c17cdd"
     }
   ],
   "proxy-groups": [
@@ -1550,8 +1533,10 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "🇸🇬 新加坡 1-3MB/s c17cdd",
-        "手动选择"
+        "手动选择",
+        "美国优选",
+        "网页优先",
+        "🌐 谷歌可用"
       ]
     },
     {
@@ -2330,14 +2315,10 @@
   },
   "x-dsh-gemini": {
     "version": 1,
-    "stamp": "20261214-000501",
-    "api": [
-      "🇸🇬 新加坡 1-3MB/s c17cdd"
-    ],
+    "stamp": "",
+    "api": [],
     "backup": [],
-    "added": [
-      "🇸🇬 新加坡 1-3MB/s c17cdd"
-    ],
+    "added": [],
     "main_count": 140
   }
 }
