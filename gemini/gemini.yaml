@@ -3,30 +3,31 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  network: tcp
+- server: 103.56.219.242
   port: 443
-  reality-opts:
-    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
-    short-id: 296654cee8d6832e
-  server: 204.138.145.163
-  servername: www.microsoft.com
-  tls: true
   type: vless
-  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
-  name: 🇺🇸 美国 <1MB/s c3a380
+  uuid: c6216cae-2895-4289-bd19-f1aafb8319ef
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.apple.com
+  reality-opts:
+    public-key: XPYDkIriMjoMkMynC1H0p4eRs2-6-Jrwl9iUwHcjQxQ
+    short-id: 34f8e58be7d7693c
+  client-fingerprint: chrome
+  network: tcp
+  name: 🇯🇵 日本 3-6MB/s 215334
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇺🇸 美国 <1MB/s c3a380
+  - 🇯🇵 日本 3-6MB/s 215334
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇺🇸 美国 <1MB/s c3a380
+  - 🇯🇵 日本 3-6MB/s 215334
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
