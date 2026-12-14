@@ -3,66 +3,38 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- type: ss
-  server: 43.206.212.100
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-  udp: true
-  name: 🇯🇵 日本 6-10MB/s 72ceca
-- type: ss
-  server: 13.114.133.3
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-  udp: true
-  name: 🇯🇵 日本 6-10MB/s 266f89
-- type: ss
-  server: 3.38.108.70
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-  udp: true
-  name: 🇰🇷 韩国 6-10MB/s fe3da1
-- type: ss
-  server: 3.15.21.206
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-  udp: true
-  name: 🇺🇸 美国 1-3MB/s 0a92b7
-- type: ss
-  server: 18.225.77.180
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-  udp: true
-  name: 🇺🇸 美国 1-3MB/s 79369c
-- server: 31.58.212.10
-  port: 443
-  type: vless
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-  udp: true
-  tls: true
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  servername: eng.milas.top
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  client-fingerprint: firefox
   network: tcp
-  name: 🇦🇪 AE 1-3MB/s 3ccdbe
+  port: 443
+  reality-opts:
+    public-key: SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s
+    short-id: 296654cee8d6832e
+  server: 204.138.145.163
+  servername: www.microsoft.com
+  tls: true
+  type: vless
+  uuid: 9e92bb57-2332-4c30-bb97-f269a94e53a3
+  name: 🇺🇸 美国 <1MB/s c3a380
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
-  - 🇯🇵 日本 6-10MB/s 72ceca
-  - 🇯🇵 日本 6-10MB/s 266f89
-  - 🇰🇷 韩国 6-10MB/s fe3da1
-  - 🇺🇸 美国 1-3MB/s 0a92b7
-  - 🇺🇸 美国 1-3MB/s 79369c
-  - 🇦🇪 AE 1-3MB/s 3ccdbe
+  - 🔄 Gemini 故障切换
+  - 🇺🇸 美国 <1MB/s c3a380
   - DIRECT
+- name: 🔄 Gemini 故障切换
+  type: url-test
+  proxies:
+  - 🇺🇸 美国 <1MB/s c3a380
+  hidden: true
+  url: https://gemini.google.com/app
+  expected-status: 200/204
+  timeout: 6000
+  tolerance: 30000
+  lazy: true
+  interval: 180
+  max-failed-times: 2
 rules:
 - DOMAIN-SUFFIX,ai.google.dev,🚀 Gemini
 - DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com,🚀 Gemini

@@ -132,6 +132,6 @@ HTTPS 加密内容不会因 HTTP/SOCKS 代理就自动变成明文；代理仍�
 <!-- dsh-gemini-v1 -->
 ## Gemini 独立选线
 
-导入主订阅 clash.yaml 即可使用。Gemini 网页、AI Studio 与生成式 API 走「🚀 Gemini」。普通 Google 搜索、账号登录、YouTube 和 ChatGPT 沿用主订阅原规则。可在 Gemini 组切回「手动选择」。备用只供手选，不计入本轮合格数。本轮无专项合格线路时，Gemini 默认跟随主订阅的手动选择。此时组内可选的普通分组均未通过专项确认。实测为匿名连通和性能检查，不保证登录后可用。
+导入主订阅 clash.yaml 即可使用。Gemini 网页、AI Studio 与生成式 API 走「🚀 Gemini」。普通 Google 搜索、账号登录、YouTube 和 ChatGPT 沿用主订阅原规则。通过新版专项复核后默认使用「🔄 Gemini 故障切换」。可手选一条线路，也可切回「手动选择」。健康检查在使用时约每 3 分钟进行一次。备用只供手选，不计入本轮合格数。本轮无专项合格线路时，Gemini 默认跟随主订阅的手动选择。此时组内可选的普通分组均未通过专项确认。实测为匿名连通和性能检查，不保证登录后可用。
 
 普通节点和测速证据仍见 sub/nodes.yaml、alive.json 和 NODES.md。专项新增线路只加入主订阅，不混入地区、普通优选或亚洲子清单。原独立订阅 gemini/gemini.yaml 保留。
