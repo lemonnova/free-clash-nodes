@@ -1792,23 +1792,6 @@
       "username": "qT46DZLv",
       "password": "jHsK2gqs",
       "name": "越南 1-3MB/s 7d58f0"
-    },
-    {
-      "server": "103.56.219.242",
-      "port": 443,
-      "type": "vless",
-      "uuid": "c6216cae-2895-4289-bd19-f1aafb8319ef",
-      "udp": true,
-      "tls": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "www.apple.com",
-      "reality-opts": {
-        "public-key": "XPYDkIriMjoMkMynC1H0p4eRs2-6-Jrwl9iUwHcjQxQ",
-        "short-id": "34f8e58be7d7693c"
-      },
-      "client-fingerprint": "chrome",
-      "network": "tcp",
-      "name": "🇯🇵 日本 3-6MB/s 215334"
     }
   ],
   "proxy-groups": [
@@ -1851,25 +1834,11 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "🔄 Gemini 故障切换",
-        "🇯🇵 日本 3-6MB/s 215334",
-        "手动选择"
+        "手动选择",
+        "美国优选",
+        "网页优先",
+        "🌐 谷歌可用"
       ]
-    },
-    {
-      "name": "🔄 Gemini 故障切换",
-      "type": "url-test",
-      "proxies": [
-        "🇯🇵 日本 3-6MB/s 215334"
-      ],
-      "hidden": true,
-      "url": "https://gemini.google.com/app",
-      "expected-status": "200/204",
-      "timeout": 6000,
-      "tolerance": 30000,
-      "lazy": true,
-      "interval": 180,
-      "max-failed-times": 2
     },
     {
       "name": "香港",
@@ -2740,15 +2709,11 @@
     "modified_at": "2026-12-14T17:49:17+08:00"
   },
   "x-dsh-gemini": {
-    "version": 2,
-    "stamp": "20261215-000502",
-    "api": [
-      "🇯🇵 日本 3-6MB/s 215334"
-    ],
+    "version": 1,
+    "stamp": "",
+    "api": [],
     "backup": [],
-    "added": [
-      "🇯🇵 日本 3-6MB/s 215334"
-    ],
+    "added": [],
     "main_count": 172
   }
 }
