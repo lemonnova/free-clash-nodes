@@ -1792,22 +1792,6 @@
       "username": "qT46DZLv",
       "password": "jHsK2gqs",
       "name": "越南 1-3MB/s 7d58f0"
-    },
-    {
-      "client-fingerprint": "chrome",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "port": 443,
-      "reality-opts": {
-        "public-key": "SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s",
-        "short-id": "296654cee8d6832e"
-      },
-      "server": "204.138.145.163",
-      "servername": "www.microsoft.com",
-      "tls": true,
-      "type": "vless",
-      "uuid": "9e92bb57-2332-4c30-bb97-f269a94e53a3",
-      "name": "🇺🇸 美国 <1MB/s c3a380"
     }
   ],
   "proxy-groups": [
@@ -1850,25 +1834,11 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "🔄 Gemini 故障切换",
-        "🇺🇸 美国 <1MB/s c3a380",
-        "手动选择"
+        "手动选择",
+        "美国优选",
+        "网页优先",
+        "🌐 谷歌可用"
       ]
-    },
-    {
-      "name": "🔄 Gemini 故障切换",
-      "type": "url-test",
-      "proxies": [
-        "🇺🇸 美国 <1MB/s c3a380"
-      ],
-      "hidden": true,
-      "url": "https://gemini.google.com/app",
-      "expected-status": "200/204",
-      "timeout": 6000,
-      "tolerance": 30000,
-      "lazy": true,
-      "interval": 180,
-      "max-failed-times": 2
     },
     {
       "name": "香港",
@@ -2731,15 +2701,11 @@
     "modified_at": "2026-12-14T01:10:15.455739+00:00"
   },
   "x-dsh-gemini": {
-    "version": 2,
-    "stamp": "20261214-100501",
-    "api": [
-      "🇺🇸 美国 <1MB/s c3a380"
-    ],
+    "version": 1,
+    "stamp": "",
+    "api": [],
     "backup": [],
-    "added": [
-      "🇺🇸 美国 <1MB/s c3a380"
-    ],
+    "added": [],
     "main_count": 172
   }
 }
