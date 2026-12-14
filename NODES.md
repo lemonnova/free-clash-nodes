@@ -190,6 +190,6 @@
 {"slow_or_download_unstable": 59, "final_recheck_failed": 4, "invalid_config": 46, "prescreen_skipped_dead_endpoint": 11282, "prescreen_failed": 1091, "connection_or_region_failed": 32}
 
 下载测试累计读取 5373659326 字节。
-URI 保守导出 0 个，无法无损表达 172 个；完整节点以 YAML 为准。
-其中 v2rayN 可导入 0 个（亚洲 0 个）；http 类节点 v2rayN 不支持该协议，只保留在 YAML 中。
+URI 保守导出 54 个，无法无损表达 118 个；完整节点以 YAML 为准。
+其中 v2rayN 可导入 54 个（亚洲 17 个）；http 类节点 v2rayN 不支持该协议，只保留在 YAML 中。
 本轮按出口地区排除 0 个（排除地区：CN）。

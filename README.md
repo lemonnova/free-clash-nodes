@@ -1,8 +1,8 @@
 # 每日免费 Clash 节点池
 
 最后成功检测：2026-12-14T07:30:01+08:00（北京时间）
-配置构建时间：2026-12-14T01:10:15.455739+00:00；规则版本：0b6897dc17e0c513d25449c935a9694818e32f0c。
-
+配置构建时间：2026-12-14T17:49:17+08:00；规则版本：0b6897dc17e0c513d25449c935a9694818e32f0c。
+本次重新导出订阅，沿用上次实测结果和检测时间。
 四份 YAML 内置 OpenAI、Telegram、YouTube 规则：本地直连，服务走手动选择，中国直连，其余走手动选择。
 服务列表含共享域名、ASN 及进程规则，可能覆盖相关服务以外的流量；Mihomo 首次使用 ASN/GEOIP 时可能下载数据库。
 规则源、GPL-2.0 许可与修改声明见 [rules/SOURCES.md](rules/SOURCES.md) 和 [rules/DERIVED_CONFIGS.md](rules/DERIVED_CONFIGS.md)。
@@ -118,12 +118,12 @@ HTTPS 加密内容不会因 HTTP/SOCKS 代理就自动变成明文；代理仍�
 
 ## v2rayN / v2rayNG 订阅
 
-`sub/v2rayn.b64` 是 base64 订阅（0 个节点），`sub/v2rayn-asia.b64` 只含港日新韩台澳（0 个）。导入方式：v2rayN 里「订阅 → 订阅分组设置 → 添加」，地址填下表任意一条，类型选 **Base64**，确定后右键更新订阅。
+`sub/v2rayn.b64` 是 base64 订阅（54 个节点），`sub/v2rayn-asia.b64` 只含港日新韩台澳（17 个）。导入方式：v2rayN 里「订阅 → 订阅分组设置 → 添加」，地址填下表任意一条，类型选 **Base64**，确定后右键更新订阅。
 
 | 订阅 | 地址 |
 |---|---|
-| sub/v2rayn.b64 | 当前没有合格节点 |
-| sub/v2rayn-asia.b64 | 当前没有合格节点 |
+| sub/v2rayn.b64 | https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64 |
+| sub/v2rayn-asia.b64 | https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64 |
 
 只包含 v2rayN 认得的 7 种协议（vmess / vless / trojan / ss / socks5 / hysteria2 / anytls）。`http`、`https` 节点不在其中——v2rayN 的 `FmtHandler.ResolveConfig` 没有该协议分支，导入了也只会提示不支持；这类节点仍然完整保留在 `clash.yaml` 里。
 
@@ -132,6 +132,6 @@ HTTPS 加密内容不会因 HTTP/SOCKS 代理就自动变成明文；代理仍�
 <!-- dsh-gemini-v1 -->
 ## Gemini 独立选线
 
-导入主订阅 clash.yaml 即可使用。Gemini 网页、AI Studio 与生成式 API 走「🚀 Gemini」。普通 Google 搜索、账号登录、YouTube 和 ChatGPT 沿用主订阅原规则。通过新版专项复核后默认使用「🔄 Gemini 故障切换」。可手选一条线路，也可切回「手动选择」。健康检查在使用时约每 3 分钟进行一次。备用只供手选，不计入本轮合格数。本轮无专项合格线路时，Gemini 默认跟随主订阅的手动选择。此时组内可选的普通分组均未通过专项确认。实测为匿名连通和性能检查，不保证登录后可用。
+导入主订阅 clash.yaml 即可使用。Gemini 网页、AI Studio、生成式 API、Antigravity 和 Cloud Code 的核心请求都走「🚀 Gemini」。普通 Google 搜索、账号登录、YouTube 和 ChatGPT 沿用主订阅原规则。通过新版专项复核后默认使用「🔄 Gemini 故障切换」。可手选一条线路，也可切回「手动选择」。健康检查在使用时约每 3 分钟进行一次。备用只供手选，不计入本轮合格数。本轮无专项合格线路时，Gemini 默认跟随主订阅的手动选择。此时组内可选的普通分组均未通过专项确认。实测为匿名连通和性能检查，不保证登录后可用。
 
 普通节点和测速证据仍见 sub/nodes.yaml、alive.json 和 NODES.md。专项新增线路只加入主订阅，不混入地区、普通优选或亚洲子清单。原独立订阅 gemini/gemini.yaml 保留。

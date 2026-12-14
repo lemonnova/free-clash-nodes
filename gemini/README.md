@@ -42,7 +42,7 @@
 
 - Clash / mihomo：直接导入本文件，规则已内置，不需要额外下载 geosite.dat。
 - 默认选「🔄 Gemini 故障切换」。使用时约每 3 分钟检查一次 Gemini 网页，新连接可转到健康的合格线路。仅有一条合格线路时没有第二条专项路线可以接替。手动点选具体节点会固定使用该线路，重新点选故障切换即可恢复。备用、直连和仅 Antigravity 线路不参与自动选择。同地区最多放 2 条。
-- 分流规则（60 条）：Gemini / Antigravity / AI Studio / DeepMind 等 50 个 AI 域名走 `🚀 Gemini`（存在港澳节点时，其中 4 个 Antigravity 专用域名先走 `🧭 仅 Antigravity`，因为 Gemini API 在港澳不可用），另加 Google 登录与静态资源（accounts、gstatic、googleusercontent、oauth2、www.googleapis 等）9 条，其余流量 **MATCH,DIRECT** 直连。规则取自 MetaCubeX geosite google-gemini 清单（2026-12-11），已全部展开成 DOMAIN-SUFFIX。
+- 共 60 条分流规则。Gemini、Antigravity、Cloud Code、AI Studio 和 DeepMind 等 50 个 AI 域名统一走 `🚀 Gemini`。港澳分组保留为手选参考，不自动接管 Antigravity。独立订阅另含 9 条 Google 登录和静态资源规则，其余流量 **MATCH,DIRECT** 直连。域名参考 MetaCubeX geosite google-gemini 清单（2026-12-11）。
 - 节点名 = `国旗 地区 速度档 身份前缀`，例如 `🇬🇧 英国 1-3MB/s 4af200`。身份前缀来自节点本身，**重排不会改名**；只有节点被淘汰换成另一条，或它的速度真的跨了档位，名字才会变——速度写成档位就是为了让手选能长期记住。
 - 主订阅 clash.yaml 已集成 Gemini 选线。使用主订阅可保留 ChatGPT 和其他网站原有的分流。
 - v2rayN 等客户端：本清单是 Clash 配置，不包含分享链接。
