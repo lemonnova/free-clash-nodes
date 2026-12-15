@@ -3,30 +3,31 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  network: tcp
+- server: 109.66.98.59
   port: 443
-  server: de9.hagrid-connected.com
-  servername: de9.hagrid-connected.com
-  tls: true
   type: vless
-  uuid: 27edfb48-0339-4158-a0d3-049878f1958c
-  name: 🇩🇪 德国 <1MB/s 093a02
+  uuid: 90b92c89-a06d-4e83-8ea9-75f95bdb3824
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: e9cc2et.se-p1.hopnode.icu
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  client-fingerprint: firefox
+  network: tcp
+  name: 🇸🇪 瑞典 1-3MB/s 0a91a9
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇩🇪 德国 <1MB/s 093a02
+  - 🇸🇪 瑞典 1-3MB/s 0a91a9
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇩🇪 德国 <1MB/s 093a02
+  - 🇸🇪 瑞典 1-3MB/s 0a91a9
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
