@@ -3,31 +3,30 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- server: 103.56.219.242
-  port: 443
-  type: vless
-  uuid: c6216cae-2895-4289-bd19-f1aafb8319ef
-  udp: true
-  tls: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
   flow: xtls-rprx-vision
-  servername: www.apple.com
-  reality-opts:
-    public-key: XPYDkIriMjoMkMynC1H0p4eRs2-6-Jrwl9iUwHcjQxQ
-    short-id: 34f8e58be7d7693c
-  client-fingerprint: chrome
   network: tcp
-  name: 🇯🇵 日本 3-6MB/s 215334
+  port: 443
+  server: de9.hagrid-connected.com
+  servername: de9.hagrid-connected.com
+  tls: true
+  type: vless
+  uuid: 27edfb48-0339-4158-a0d3-049878f1958c
+  name: 🇩🇪 德国 <1MB/s 093a02
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇯🇵 日本 3-6MB/s 215334
+  - 🇩🇪 德国 <1MB/s 093a02
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇯🇵 日本 3-6MB/s 215334
+  - 🇩🇪 德国 <1MB/s 093a02
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
