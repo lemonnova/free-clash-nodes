@@ -9,64 +9,13 @@
   },
   "proxies": [
     {
-      "password": "c06066fd-e1d4-4bbc-9b7d-b8933d7476c5",
-      "port": 55102,
-      "server": "h1.woyaosongwaimai.top",
-      "skip-cert-verify": true,
-      "sni": "atlhk2.jueduibupao.top",
-      "type": "anytls",
-      "name": "香港 10+MB/s 9221c1"
-    },
-    {
       "server": "56481.df6h451rh.xin",
       "port": 443,
       "type": "anytls",
       "password": "2902c46c8493",
       "sni": "images.ctfassets.net",
       "skip-cert-verify": true,
-      "name": "香港 3-6MB/s 9deaae"
-    },
-    {
-      "type": "anytls",
-      "server": "ibsdsf.df6h451rh.xin",
-      "port": 443,
-      "password": "2902c46c8493",
-      "tls": true,
-      "servername": "docs.microsoft.com",
-      "sni": "docs.microsoft.com",
-      "skip-cert-verify": true,
-      "name": "香港 6-10MB/s 26505a"
-    },
-    {
-      "type": "http",
-      "server": "43.99.60.244",
-      "port": 8089,
-      "udp": true,
-      "name": "香港 <1MB/s e0bead"
-    },
-    {
-      "password": "6666",
-      "port": 6666,
-      "server": "8.210.222.7",
-      "type": "socks5",
-      "username": "6666",
-      "name": "香港 3-6MB/s 5cc06d"
-    },
-    {
-      "type": "http",
-      "server": "203.86.122.227",
-      "port": 3128,
-      "udp": true,
-      "name": "香港 1-3MB/s b85a9b"
-    },
-    {
-      "password": "exaxgqkKkd0TAMrCxeonWg==",
-      "port": 443,
-      "server": "jpgmo102-cdn-route.couldflare-cdn.com",
-      "tls": true,
-      "type": "http",
-      "username": "mrwdfNTD8M79LCukCieldrqZWqs=",
-      "name": "日本 6-10MB/s d024d2"
+      "name": "香港 1-3MB/s 9deaae"
     },
     {
       "port": 443,
@@ -74,49 +23,7 @@
       "tls": true,
       "type": "http",
       "username": "bnVsbDpudWxs",
-      "name": "日本 3-6MB/s 89b798"
-    },
-    {
-      "port": 443,
-      "server": "fan.587475.xyz",
-      "sni": "fan.587475.xyz",
-      "tls": true,
-      "type": "http",
-      "name": "日本 3-6MB/s a87d2f"
-    },
-    {
-      "server": "202.144.192.76",
-      "port": 13779,
-      "type": "vless",
-      "uuid": "928e6cce-8ced-4243-9a48-a6642edd09b0",
-      "udp": true,
-      "tls": true,
-      "servername": "tesla.com",
-      "reality-opts": {
-        "public-key": "llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg",
-        "short-id": "af1bdd293097b664"
-      },
-      "client-fingerprint": "random",
-      "network": "tcp",
-      "name": "日本 3-6MB/s fa0849"
-    },
-    {
-      "type": "socks5",
-      "server": "103.248.150.66",
-      "port": 42000,
-      "udp": true,
-      "username": "paZFN3JA",
-      "password": "EGJDy5Kg",
-      "name": "日本 1-3MB/s 22ea64"
-    },
-    {
-      "password": "EGJDy5Kg",
-      "port": 42000,
-      "server": "103.248.150.50",
-      "skip-cert-verify": true,
-      "type": "socks5",
-      "username": "paZFN3JA",
-      "name": "日本 1-3MB/s 2da025"
+      "name": "日本 <1MB/s 89b798"
     },
     {
       "type": "socks5",
@@ -129,6 +36,22 @@
     },
     {
       "type": "socks5",
+      "server": "103.248.150.84",
+      "port": 42000,
+      "username": "x0dM1dTw",
+      "password": "ZWCdC3C1",
+      "name": "日本 1-3MB/s 680ace"
+    },
+    {
+      "type": "socks5",
+      "server": "103.248.150.30",
+      "port": 42000,
+      "username": "x0dM1dTw",
+      "password": "ZWCdC3C1",
+      "name": "日本 1-3MB/s e8afea"
+    },
+    {
+      "type": "socks5",
       "server": "103.248.150.238",
       "port": 42000,
       "udp": true,
@@ -137,13 +60,22 @@
       "name": "日本 1-3MB/s 5df748"
     },
     {
-      "password": "c06066fd-e1d4-4bbc-9b7d-b8933d7476c5",
-      "port": 55014,
-      "server": "h1.woyaosongwaimai.top",
+      "password": "EGJDy5Kg",
+      "port": 42000,
+      "server": "103.248.150.50",
       "skip-cert-verify": true,
-      "sni": "atlkr1.jueduibupao.top",
-      "type": "anytls",
-      "name": "韩国 1-3MB/s eab828"
+      "type": "socks5",
+      "username": "paZFN3JA",
+      "name": "日本 1-3MB/s 2da025"
+    },
+    {
+      "type": "socks5",
+      "server": "103.248.150.66",
+      "port": 42000,
+      "udp": true,
+      "username": "paZFN3JA",
+      "password": "EGJDy5Kg",
+      "name": "日本 1-3MB/s 22ea64"
     },
     {
       "port": 1080,
@@ -152,21 +84,23 @@
       "name": "韩国 <1MB/s 403b48"
     },
     {
+      "password": "",
+      "port": 1090,
+      "server": "121.169.46.116",
+      "skip-cert-verify": true,
+      "type": "socks5",
+      "username": "T2clM0QlM0Q6",
+      "udp": true,
+      "name": "韩国 1-3MB/s 8988e0"
+    },
+    {
       "port": 8443,
       "server": "66.42.49.247",
       "skip-cert-verify": true,
       "sni": "66.42.49.247",
       "tls": true,
       "type": "http",
-      "name": "新加坡 3-6MB/s df9b4b"
-    },
-    {
-      "password": "c0a34a",
-      "port": 62000,
-      "server": "66.80.2.252",
-      "type": "socks5",
-      "username": "usereb7d",
-      "name": "新加坡 1-3MB/s bd1c51"
+      "name": "新加坡 1-3MB/s df9b4b"
     },
     {
       "port": 443,
@@ -177,11 +111,20 @@
       "name": "新加坡 1-3MB/s 76317e"
     },
     {
+      "port": 443,
+      "server": "154.26.138.236",
+      "skip-cert-verify": true,
+      "tls": true,
       "type": "http",
-      "server": "103.187.147.106",
-      "port": 3128,
-      "udp": true,
-      "name": "新加坡 1-3MB/s b5f726"
+      "name": "新加坡 1-3MB/s e6f1f4"
+    },
+    {
+      "port": 443,
+      "server": "154.26.139.27",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 1-3MB/s e6fd57"
     },
     {
       "server": "er8u54dh.df6h451rh.xin",
@@ -194,49 +137,13 @@
       "name": "台湾 10+MB/s 9e668f"
     },
     {
-      "type": "anytls",
-      "server": "rtifgjdr.df6h451rh.xin",
-      "port": 443,
-      "password": "2902c46c8493",
-      "tls": true,
-      "servername": "docs.microsoft.com",
-      "sni": "docs.microsoft.com",
-      "skip-cert-verify": true,
-      "name": "台湾 10+MB/s 60b3b6"
-    },
-    {
-      "type": "anytls",
-      "server": "a54ge.df6h451rh.xin",
-      "port": 443,
-      "password": "0324fbc29561",
-      "tls": true,
-      "servername": "docs.microsoft.com",
-      "sni": "docs.microsoft.com",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "name": "台湾 10+MB/s 31c635"
-    },
-    {
-      "type": "anytls",
-      "server": "mfjh645drfj1dr6j5.df6h451rh.xin",
-      "port": 443,
-      "password": "0324fbc29561",
-      "tls": true,
-      "servername": "px.ads.linkedin.com",
-      "sni": "px.ads.linkedin.com",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "name": "台湾 6-10MB/s 71ea94"
-    },
-    {
       "password": "exaxgqkKkd0TAMrCxeonWg==",
-      "port": 1443,
-      "server": "twmoon1-cdn-route.couldflare-cdn.com",
-      "sni": "twmoon1-cdn-route.couldflare-cdn.com",
+      "port": 443,
+      "server": "tw4-cdn-route.couldflare-cdn.com",
       "tls": true,
       "type": "http",
       "username": "mrwdfNTD8M79LCukCieldrqZWqs=",
-      "name": "台湾 <1MB/s a32415"
+      "name": "台湾 3-6MB/s 79cc83"
     },
     {
       "type": "anytls",
@@ -247,16 +154,7 @@
       "servername": "tw2.jueduibupao.top",
       "sni": "tw2.jueduibupao.top",
       "skip-cert-verify": true,
-      "name": "台湾 10+MB/s 3db1ae"
-    },
-    {
-      "password": "exaxgqkKkd0TAMrCxeonWg==",
-      "port": 443,
-      "server": "tw4-cdn-route.couldflare-cdn.com",
-      "tls": true,
-      "type": "http",
-      "username": "mrwdfNTD8M79LCukCieldrqZWqs=",
-      "name": "台湾 3-6MB/s 79cc83"
+      "name": "台湾 3-6MB/s 3db1ae"
     }
   ],
   "proxy-groups": [
@@ -280,44 +178,38 @@
       "name": "香港",
       "type": "select",
       "proxies": [
-        "香港 10+MB/s 9221c1",
-        "香港 3-6MB/s 9deaae",
-        "香港 6-10MB/s 26505a",
-        "香港 <1MB/s e0bead",
-        "香港 3-6MB/s 5cc06d",
-        "香港 1-3MB/s b85a9b"
+        "香港 1-3MB/s 9deaae"
       ]
     },
     {
       "name": "日本",
       "type": "select",
       "proxies": [
-        "日本 6-10MB/s d024d2",
-        "日本 3-6MB/s 89b798",
-        "日本 3-6MB/s a87d2f",
-        "日本 3-6MB/s fa0849",
-        "日本 1-3MB/s 22ea64",
-        "日本 1-3MB/s 2da025",
+        "日本 <1MB/s 89b798",
         "日本 1-3MB/s 2e9ac4",
-        "日本 1-3MB/s 5df748"
+        "日本 1-3MB/s 680ace",
+        "日本 1-3MB/s e8afea",
+        "日本 1-3MB/s 5df748",
+        "日本 1-3MB/s 2da025",
+        "日本 1-3MB/s 22ea64"
       ]
     },
     {
       "name": "新加坡",
       "type": "select",
       "proxies": [
-        "新加坡 3-6MB/s df9b4b",
-        "新加坡 1-3MB/s bd1c51",
+        "新加坡 1-3MB/s df9b4b",
         "新加坡 1-3MB/s 76317e",
-        "新加坡 1-3MB/s b5f726"
+        "新加坡 1-3MB/s e6f1f4",
+        "新加坡 1-3MB/s e6fd57"
       ]
     },
     {
       "name": "韩国",
       "type": "select",
       "proxies": [
-        "韩国 1-3MB/s eab828",
-        "韩国 <1MB/s 403b48"
+        "韩国 <1MB/s 403b48",
+        "韩国 1-3MB/s 8988e0"
       ]
     },
     {
@@ -325,101 +217,71 @@
       "type": "select",
       "proxies": [
         "台湾 10+MB/s 9e668f",
-        "台湾 10+MB/s 60b3b6",
-        "台湾 10+MB/s 31c635",
-        "台湾 6-10MB/s 71ea94",
-        "台湾 <1MB/s a32415",
-        "台湾 10+MB/s 3db1ae",
-        "台湾 3-6MB/s 79cc83"
+        "台湾 3-6MB/s 79cc83",
+        "台湾 3-6MB/s 3db1ae"
       ]
     },
     {
       "name": "网页优先",
       "type": "select",
       "proxies": [
-        "香港 3-6MB/s 9deaae",
-        "台湾 6-10MB/s 71ea94",
+        "香港 1-3MB/s 9deaae",
         "台湾 10+MB/s 9e668f",
-        "香港 10+MB/s 9221c1",
-        "台湾 10+MB/s 60b3b6",
-        "日本 6-10MB/s d024d2",
-        "台湾 10+MB/s 31c635",
-        "日本 3-6MB/s 89b798",
-        "日本 3-6MB/s a87d2f",
-        "台湾 <1MB/s a32415",
-        "日本 3-6MB/s fa0849",
-        "新加坡 3-6MB/s df9b4b",
-        "台湾 10+MB/s 3db1ae",
-        "韩国 1-3MB/s eab828",
-        "台湾 3-6MB/s 79cc83"
+        "台湾 3-6MB/s 79cc83",
+        "日本 <1MB/s 89b798",
+        "新加坡 1-3MB/s df9b4b"
       ]
     },
     {
       "name": "视频优先",
       "type": "select",
       "proxies": [
-        "香港 10+MB/s 9221c1",
-        "香港 6-10MB/s 26505a",
         "台湾 10+MB/s 9e668f",
-        "台湾 10+MB/s 60b3b6",
-        "日本 6-10MB/s d024d2",
-        "台湾 10+MB/s 31c635",
-        "日本 3-6MB/s fa0849",
-        "新加坡 3-6MB/s df9b4b",
-        "台湾 10+MB/s 3db1ae",
-        "台湾 6-10MB/s 71ea94",
-        "日本 3-6MB/s 89b798",
-        "香港 3-6MB/s 9deaae"
+        "台湾 3-6MB/s 79cc83",
+        "香港 1-3MB/s 9deaae",
+        "新加坡 1-3MB/s df9b4b",
+        "日本 1-3MB/s e8afea",
+        "日本 1-3MB/s 2e9ac4",
+        "日本 1-3MB/s 5df748"
       ]
     },
     {
       "name": "亚洲优选",
       "type": "select",
       "proxies": [
-        "香港 3-6MB/s 9deaae",
-        "台湾 6-10MB/s 71ea94",
+        "香港 1-3MB/s 9deaae",
         "台湾 10+MB/s 9e668f",
-        "香港 10+MB/s 9221c1",
-        "台湾 10+MB/s 60b3b6",
-        "日本 6-10MB/s d024d2",
-        "台湾 10+MB/s 31c635",
-        "日本 3-6MB/s 89b798",
-        "日本 3-6MB/s a87d2f",
-        "台湾 <1MB/s a32415",
-        "日本 3-6MB/s fa0849",
-        "新加坡 3-6MB/s df9b4b",
-        "台湾 10+MB/s 3db1ae",
-        "韩国 1-3MB/s eab828",
         "台湾 3-6MB/s 79cc83",
+        "日本 <1MB/s 89b798",
+        "新加坡 1-3MB/s df9b4b",
+        "日本 1-3MB/s 2e9ac4",
+        "日本 1-3MB/s 680ace",
+        "日本 1-3MB/s e8afea",
+        "日本 1-3MB/s 2da025",
         "日本 1-3MB/s 22ea64",
-        "新加坡 1-3MB/s bd1c51",
-        "香港 6-10MB/s 26505a"
+        "日本 1-3MB/s 5df748"
       ]
     },
     {
       "name": "🌐 谷歌可用",
       "type": "select",
       "proxies": [
-        "香港 10+MB/s 9221c1",
         "台湾 10+MB/s 9e668f",
-        "台湾 10+MB/s 60b3b6",
-        "日本 6-10MB/s d024d2",
-        "台湾 10+MB/s 31c635",
-        "台湾 6-10MB/s 71ea94",
-        "日本 3-6MB/s 89b798",
-        "香港 3-6MB/s 9deaae",
-        "日本 3-6MB/s a87d2f",
-        "台湾 <1MB/s a32415",
-        "日本 3-6MB/s fa0849",
-        "新加坡 3-6MB/s df9b4b",
-        "台湾 10+MB/s 3db1ae",
-        "韩国 1-3MB/s eab828",
         "台湾 3-6MB/s 79cc83",
-        "日本 1-3MB/s 22ea64",
-        "香港 6-10MB/s 26505a",
-        "新加坡 1-3MB/s bd1c51",
+        "香港 1-3MB/s 9deaae",
+        "新加坡 1-3MB/s df9b4b",
+        "日本 <1MB/s 89b798",
+        "日本 1-3MB/s 2e9ac4",
+        "日本 1-3MB/s 680ace",
+        "日本 1-3MB/s e8afea",
+        "日本 1-3MB/s 5df748",
         "日本 1-3MB/s 2da025",
-        "新加坡 1-3MB/s 76317e"
+        "日本 1-3MB/s 22ea64",
+        "台湾 3-6MB/s 3db1ae",
+        "新加坡 1-3MB/s 76317e",
+        "新加坡 1-3MB/s e6f1f4",
+        "新加坡 1-3MB/s e6fd57",
+        "韩国 <1MB/s 403b48"
       ]
     }
   ],
@@ -710,6 +572,6 @@
     "source": "rules/SOURCES.md",
     "license_file": "rules/LICENSE",
     "modification": "Added routing policies and local/CN/final rules; derived configuration under GPL-2.0, without warranty.",
-    "modified_at": "2026-12-14T17:49:17+08:00"
+    "modified_at": "2026-12-15T01:20:02.418670+00:00"
   }
 }
