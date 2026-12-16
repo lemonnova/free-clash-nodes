@@ -1854,6 +1854,24 @@
       "cipher": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "name": "🇺🇸 美国 1-3MB/s 88e722"
+    },
+    {
+      "type": "vless",
+      "server": "13.125.226.110",
+      "port": 443,
+      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "network": "tcp",
+      "tls": true,
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "nhmotors.co.kr",
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE",
+        "short-id": "e04a526b0b09c765",
+        "support-x25519mlkem768": true
+      },
+      "name": "🇰🇷 韩国 <1MB/s 3d33fb"
     }
   ],
   "proxy-groups": [
@@ -1896,6 +1914,7 @@
       "proxies": [
         "🔄 Gemini 故障切换",
         "🇺🇸 美国 1-3MB/s 88e722",
+        "🇰🇷 韩国 <1MB/s 3d33fb",
         "手动选择"
       ]
     },
@@ -1903,6 +1922,8 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
+        "🇺🇸 美国 1-3MB/s 88e722",
+        "🇰🇷 韩国 <1MB/s 3d33fb",
         "🇺🇸 美国 1-3MB/s 88e722"
       ],
       "hidden": true,
@@ -2800,13 +2821,15 @@
   },
   "x-dsh-gemini": {
     "version": 2,
-    "stamp": "20261217-020501",
+    "stamp": "20261217-040501",
     "api": [
-      "🇺🇸 美国 1-3MB/s 88e722"
+      "🇺🇸 美国 1-3MB/s 88e722",
+      "🇰🇷 韩国 <1MB/s 3d33fb"
     ],
     "backup": [],
     "added": [
-      "🇺🇸 美国 1-3MB/s 88e722"
+      "🇺🇸 美国 1-3MB/s 88e722",
+      "🇰🇷 韩国 <1MB/s 3d33fb"
     ],
     "main_count": 172
   }
