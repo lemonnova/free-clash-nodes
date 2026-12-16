@@ -1846,6 +1846,22 @@
       "udp": true,
       "skip-cert-verify": true,
       "name": "越南 <1MB/s c98dd0"
+    },
+    {
+      "server": "152.233.5.178",
+      "port": 8443,
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "reality-opts": {
+        "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+        "short-id": "d4b7e8c1a9f2b3e5"
+      },
+      "servername": "adfstat.yandex.ru",
+      "client-fingerprint": "random",
+      "network": "tcp",
+      "name": "🇺🇸 美国 1-3MB/s d77eb1"
     }
   ],
   "proxy-groups": [
@@ -1886,11 +1902,25 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选",
-        "网页优先",
-        "🌐 谷歌可用"
+        "🔄 Gemini 故障切换",
+        "🇺🇸 美国 1-3MB/s d77eb1",
+        "手动选择"
       ]
+    },
+    {
+      "name": "🔄 Gemini 故障切换",
+      "type": "url-test",
+      "proxies": [
+        "🇺🇸 美国 1-3MB/s d77eb1"
+      ],
+      "hidden": true,
+      "url": "https://gemini.google.com/app",
+      "expected-status": "200/204",
+      "timeout": 6000,
+      "tolerance": 30000,
+      "lazy": true,
+      "interval": 180,
+      "max-failed-times": 2
     },
     {
       "name": "香港",
@@ -2777,11 +2807,15 @@
     "modified_at": "2026-12-16T01:20:02.359051+00:00"
   },
   "x-dsh-gemini": {
-    "version": 1,
-    "stamp": "",
-    "api": [],
+    "version": 2,
+    "stamp": "20261216-100502",
+    "api": [
+      "🇺🇸 美国 1-3MB/s d77eb1"
+    ],
     "backup": [],
-    "added": [],
+    "added": [
+      "🇺🇸 美国 1-3MB/s d77eb1"
+    ],
     "main_count": 172
   }
 }
