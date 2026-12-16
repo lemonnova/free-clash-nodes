@@ -3,26 +3,23 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- type: ss
-  server: 43.160.158.197
-  port: 18888
-  password: 4b6bc6ca5a8dc860
-  cipher: chacha20-ietf-poly1305
-  udp: true
-  tls: false
-  skip-cert-verify: false
-  name: 🇸🇬 新加坡 3-6MB/s 5c39d5
+- server: 199.189.85.67
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸 美国 1-3MB/s 88e722
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇸🇬 新加坡 3-6MB/s 5c39d5
+  - 🇺🇸 美国 1-3MB/s 88e722
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇸🇬 新加坡 3-6MB/s 5c39d5
+  - 🇺🇸 美国 1-3MB/s 88e722
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
