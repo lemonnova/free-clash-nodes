@@ -1848,20 +1848,13 @@
       "name": "越南 <1MB/s c98dd0"
     },
     {
-      "server": "152.233.5.178",
-      "port": 8443,
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "tls": true,
-      "flow": "xtls-rprx-vision",
-      "reality-opts": {
-        "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-        "short-id": "d4b7e8c1a9f2b3e5"
-      },
-      "servername": "adfstat.yandex.ru",
-      "client-fingerprint": "random",
-      "network": "tcp",
-      "name": "🇺🇸 美国 1-3MB/s d77eb1"
+      "server": "52.30.25.48",
+      "port": 443,
+      "type": "ss",
+      "cipher": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
+      "udp": true,
+      "name": "🇩🇪 德国 1-3MB/s 72c5bc"
     }
   ],
   "proxy-groups": [
@@ -1903,7 +1896,7 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇺🇸 美国 1-3MB/s d77eb1",
+        "🇩🇪 德国 1-3MB/s 72c5bc",
         "手动选择"
       ]
     },
@@ -1911,7 +1904,7 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇺🇸 美国 1-3MB/s d77eb1"
+        "🇩🇪 德国 1-3MB/s 72c5bc"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
@@ -2808,13 +2801,13 @@
   },
   "x-dsh-gemini": {
     "version": 2,
-    "stamp": "20261216-100502",
+    "stamp": "20261216-120502",
     "api": [
-      "🇺🇸 美国 1-3MB/s d77eb1"
+      "🇩🇪 德国 1-3MB/s 72c5bc"
     ],
     "backup": [],
     "added": [
-      "🇺🇸 美国 1-3MB/s d77eb1"
+      "🇩🇪 德国 1-3MB/s 72c5bc"
     ],
     "main_count": 172
   }
