@@ -1846,17 +1846,6 @@
       "udp": true,
       "skip-cert-verify": true,
       "name": "越南 <1MB/s c98dd0"
-    },
-    {
-      "type": "ss",
-      "server": "43.160.158.197",
-      "port": 18888,
-      "password": "4b6bc6ca5a8dc860",
-      "cipher": "chacha20-ietf-poly1305",
-      "udp": true,
-      "tls": false,
-      "skip-cert-verify": false,
-      "name": "🇸🇬 新加坡 3-6MB/s 5c39d5"
     }
   ],
   "proxy-groups": [
@@ -1897,25 +1886,11 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "🔄 Gemini 故障切换",
-        "🇸🇬 新加坡 3-6MB/s 5c39d5",
-        "手动选择"
+        "手动选择",
+        "美国优选",
+        "网页优先",
+        "🌐 谷歌可用"
       ]
-    },
-    {
-      "name": "🔄 Gemini 故障切换",
-      "type": "url-test",
-      "proxies": [
-        "🇸🇬 新加坡 3-6MB/s 5c39d5"
-      ],
-      "hidden": true,
-      "url": "https://gemini.google.com/app",
-      "expected-status": "200/204",
-      "timeout": 6000,
-      "tolerance": 30000,
-      "lazy": true,
-      "interval": 180,
-      "max-failed-times": 2
     },
     {
       "name": "香港",
@@ -2802,15 +2777,11 @@
     "modified_at": "2026-12-16T01:20:02.359051+00:00"
   },
   "x-dsh-gemini": {
-    "version": 2,
-    "stamp": "20261216-160501",
-    "api": [
-      "🇸🇬 新加坡 3-6MB/s 5c39d5"
-    ],
+    "version": 1,
+    "stamp": "",
+    "api": [],
     "backup": [],
-    "added": [
-      "🇸🇬 新加坡 3-6MB/s 5c39d5"
-    ],
+    "added": [],
     "main_count": 172
   }
 }
