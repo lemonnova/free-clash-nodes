@@ -1848,30 +1848,15 @@
       "name": "越南 <1MB/s c98dd0"
     },
     {
-      "server": "199.189.85.67",
-      "port": 19999,
       "type": "ss",
-      "cipher": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "name": "🇺🇸 美国 1-3MB/s 88e722"
-    },
-    {
-      "type": "vless",
-      "server": "13.125.226.110",
-      "port": 443,
-      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
-      "network": "tcp",
-      "tls": true,
+      "server": "43.160.157.206",
+      "port": 18888,
+      "password": "4b6bc6ca5a8dc860",
+      "cipher": "chacha20-ietf-poly1305",
       "udp": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "nhmotors.co.kr",
-      "client-fingerprint": "chrome",
-      "reality-opts": {
-        "public-key": "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE",
-        "short-id": "e04a526b0b09c765",
-        "support-x25519mlkem768": true
-      },
-      "name": "🇰🇷 韩国 <1MB/s 3d33fb"
+      "tls": false,
+      "skip-cert-verify": false,
+      "name": "🇸🇬 新加坡 1-3MB/s 7c5de9"
     }
   ],
   "proxy-groups": [
@@ -1913,8 +1898,7 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇺🇸 美国 1-3MB/s 88e722",
-        "🇰🇷 韩国 <1MB/s 3d33fb",
+        "🇸🇬 新加坡 1-3MB/s 7c5de9",
         "手动选择"
       ]
     },
@@ -1922,9 +1906,7 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇺🇸 美国 1-3MB/s 88e722",
-        "🇰🇷 韩国 <1MB/s 3d33fb",
-        "🇺🇸 美国 1-3MB/s 88e722"
+        "🇸🇬 新加坡 1-3MB/s 7c5de9"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
@@ -2821,15 +2803,13 @@
   },
   "x-dsh-gemini": {
     "version": 2,
-    "stamp": "20261217-040501",
+    "stamp": "20261217-100501",
     "api": [
-      "🇺🇸 美国 1-3MB/s 88e722",
-      "🇰🇷 韩国 <1MB/s 3d33fb"
+      "🇸🇬 新加坡 1-3MB/s 7c5de9"
     ],
     "backup": [],
     "added": [
-      "🇺🇸 美国 1-3MB/s 88e722",
-      "🇰🇷 韩国 <1MB/s 3d33fb"
+      "🇸🇬 新加坡 1-3MB/s 7c5de9"
     ],
     "main_count": 172
   }
