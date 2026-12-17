@@ -1,5 +1,9 @@
 import unittest
+import time
+from threading import Lock
+from urllib.error import HTTPError
 
+from fetch_sources import FetchResult, fetch_many, fetch_one
 from feed_policy import (
     load_feed_catalog,
     normalize_feed_host,
@@ -85,6 +89,94 @@ class RetryPolicyTests(unittest.TestCase):
             with self.subTest(status=status):
                 self.assertFalse(should_retry_status(status, attempt=1, max_attempts=2))
         self.assertFalse(should_retry_status(503, attempt=2, max_attempts=2))
+
+
+class _Response:
+    def __init__(self, status, body=b""):
+        self.status = status
+        self.body = body
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *unused):
+        return False
+
+    def read(self, limit):
+        return self.body[:limit]
+
+
+class FetchTests(unittest.TestCase):
+    source = {"label": "fixture", "url":
+              "https://raw.githubusercontent.com/example/project/main/feed.yaml"}
+
+    def test_fetch_success_is_bounded_and_returns_bytes_in_memory(self):
+        result = fetch_one(self.source, opener=lambda request, timeout: _Response(200, b"feed"),
+                           max_bytes=4, backoff=0, sleep_fn=lambda delay: None)
+        self.assertEqual(result, FetchResult("fixture", self.source["url"], 200, 1, b"feed"))
+
+    def test_retry_transient_http_once_and_never_retry_not_found(self):
+        calls = []
+
+        def retrying_opener(request, timeout):
+            calls.append(request.full_url)
+            if len(calls) == 1:
+                raise HTTPError(request.full_url, 503, "unavailable", None, None)
+            return _Response(200, b"ok")
+
+        result = fetch_one(self.source, opener=retrying_opener, backoff=0,
+                           sleep_fn=lambda delay: None)
+        self.assertTrue(result.ok)
+        self.assertEqual(result.attempts, 2)
+        self.assertEqual(len(calls), 2)
+
+        calls.clear()
+        result = fetch_one(self.source,
+                           opener=lambda request, timeout: (_ for _ in ()).throw(
+                               HTTPError(request.full_url, 404, "missing", None, None)),
+                           backoff=0, sleep_fn=lambda delay: None)
+        self.assertEqual(result.error, "http_404")
+        self.assertEqual(result.attempts, 1)
+
+    def test_network_error_retries_once_and_oversize_response_is_discarded(self):
+        calls = []
+
+        def flaky_opener(request, timeout):
+            calls.append(request.full_url)
+            if len(calls) == 1:
+                raise TimeoutError
+            return _Response(200, b"large")
+
+        result = fetch_one(self.source, opener=flaky_opener, max_bytes=4, backoff=0,
+                           sleep_fn=lambda delay: None)
+        self.assertEqual(result.error, "body_too_large")
+        self.assertEqual(result.body, b"")
+        self.assertEqual(result.attempts, 2)
+
+    def test_parallel_fetch_deduplicates_urls_and_preserves_order(self):
+        sources = (self.source, {"label": "duplicate", "url": self.source["url"]},
+                   {"label": "second", "url":
+                    "https://raw.githubusercontent.com/example/other/main/feed.yaml"})
+        lock = Lock()
+        active = 0
+        maximum = 0
+
+        def opener(request, timeout):
+            nonlocal active, maximum
+            with lock:
+                active += 1
+                maximum = max(maximum, active)
+            time.sleep(0.02)
+            with lock:
+                active -= 1
+            return _Response(200, request.full_url.encode())
+
+        results = fetch_many(sources, opener=opener, workers=2, backoff=0,
+                             sleep_fn=lambda delay: None)
+        self.assertEqual([item.label for item in results], ["fixture", "second"])
+        self.assertEqual(len(results), 2)
+        self.assertGreaterEqual(maximum, 2)
+        self.assertTrue(all(item.ok for item in results))
 
 
 if __name__ == "__main__":
