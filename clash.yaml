@@ -2305,21 +2305,40 @@
       "name": "越南 <1MB/s 4d435d"
     },
     {
-      "server": "87191.sdwan.digitaldashcloud.com",
-      "port": 50175,
       "type": "vless",
-      "uuid": "32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac",
-      "udp": true,
-      "tls": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "api.adidas.com",
-      "reality-opts": {
-        "public-key": "v1uQwWk-IO_5A4jLeLv1wTEFjxtq8UVZc2uRj58To3U",
-        "short-id": "39f91686f6377b"
-      },
-      "client-fingerprint": "chrome",
+      "server": "43.203.206.10",
+      "port": 443,
+      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
       "network": "tcp",
-      "name": "🇮🇹 意大利 1-3MB/s c2ad11"
+      "tls": true,
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "ims.boldkorea.com",
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE",
+        "short-id": "e04a526b0b09c765",
+        "support-x25519mlkem768": true
+      },
+      "name": "🇰🇷 韩国 1-3MB/s 0e8a3b"
+    },
+    {
+      "type": "vless",
+      "server": "18.141.236.119",
+      "port": 443,
+      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "network": "tcp",
+      "tls": true,
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "trends-ic.splunkcloud.com",
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g",
+        "short-id": "819a87bf1651bf44",
+        "support-x25519mlkem768": true
+      },
+      "name": "🇸🇬 新加坡 <1MB/s 282995"
     }
   ],
   "proxy-groups": [
@@ -2365,7 +2384,8 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇮🇹 意大利 1-3MB/s c2ad11",
+        "🇰🇷 韩国 1-3MB/s 0e8a3b",
+        "🇸🇬 新加坡 <1MB/s 282995",
         "手动选择"
       ]
     },
@@ -2373,7 +2393,9 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇮🇹 意大利 1-3MB/s c2ad11"
+        "🇰🇷 韩国 1-3MB/s 0e8a3b",
+        "🇸🇬 新加坡 <1MB/s 282995",
+        "🇰🇷 韩国 1-3MB/s 0e8a3b"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
@@ -3480,13 +3502,15 @@
   },
   "x-dsh-gemini": {
     "version": 2,
-    "stamp": "20261219-040501",
+    "stamp": "20261219-060501",
     "api": [
-      "🇮🇹 意大利 1-3MB/s c2ad11"
+      "🇰🇷 韩国 1-3MB/s 0e8a3b",
+      "🇸🇬 新加坡 <1MB/s 282995"
     ],
     "backup": [],
     "added": [
-      "🇮🇹 意大利 1-3MB/s c2ad11"
+      "🇰🇷 韩国 1-3MB/s 0e8a3b",
+      "🇸🇬 新加坡 <1MB/s 282995"
     ],
     "main_count": 213
   }
