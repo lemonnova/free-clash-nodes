@@ -39,7 +39,7 @@ https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64
 | [clash.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) | Clash / Mihomo 主配置 | 节点、分流规则与 Gemini 选线 |
 | [sub/nodes.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) | 完整实测清单 | 全部合格节点与规则，不含 Gemini 专项选线 |
 | [sub/asia.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) | 亚洲地区 | 港、日、新、韩、台、澳节点 |
-| [sub/asia-fast.yaml（保留旧版）](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) | 亚洲高速筛选 | 以三轮测速中位数筛选的高速节点 |
+| [sub/asia-fast.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) | 亚洲高速筛选 | 以三轮测速中位数筛选的高速节点 |
 | [sub/nodes.txt](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) | URI 文本 | 每行一条节点链接，不包含分流规则 |
 | [sub/nodes.b64](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) | Base64 文本 | 节点链接的 Base64 编码，不包含分流规则 |
 | [sub/v2rayn.b64](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) | v2rayN | Base64 格式的兼容节点 |
@@ -53,7 +53,7 @@ https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64
 
 每天约 07:30（北京时间）尝试运行更新。执行更新的电脑需要开机并联网。任务失败时会保留上一版，并在状态文件标注情况。节点可能在两次检测之间失效。
 
-测试在杭州移动网络完成。每个候选节点须通过双 HTTPS 目标连通检查，五次连接至少成功四次，并通过连续三轮下载测速。最低速度为 0.5 MB/s，高速组门槛为 2 MB/s。详细结果见 [实测清单](https://github.com/lemonnova/free-clash-nodes/blob/main/NODES.md)。
+测试在杭州移动网络完成。每个候选节点须通过双 HTTPS 目标连通检查，五次连接至少成功四次，并通过连续三轮下载测速。最低速度为 0.5 MB/s，高速组门槛为 2.0 MB/s。详细结果见 [实测清单](https://github.com/lemonnova/free-clash-nodes/blob/main/NODES.md)。
 
 本机抓取订阅源时可以使用本地代理，节点测速不经该上游代理。出口地区依据实测结果，来自中国大陆的节点会排除。
 
@@ -86,7 +86,7 @@ GitHub 原始订阅优先。网络无法访问时可尝试第三方转发地址�
 |---|---|
 | `clash.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) |
 | `sub/asia.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) |
-| `sub/asia-fast.yaml` | [备用地址（保留旧版）](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) |
+| `sub/asia-fast.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) |
 | `sub/nodes.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) |
 | `sub/nodes.txt` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) |
 | `sub/nodes.b64` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) |
