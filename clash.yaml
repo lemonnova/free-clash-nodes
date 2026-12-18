@@ -2305,21 +2305,24 @@
       "name": "越南 <1MB/s 4d435d"
     },
     {
-      "server": "87191.sdwan.digitaldashcloud.com",
-      "port": 50175,
-      "type": "vless",
-      "uuid": "32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac",
+      "type": "ss",
+      "server": "84.20.4.84",
+      "port": 19999,
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "cipher": "aes-256-gcm",
       "udp": true,
-      "tls": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "api.adidas.com",
-      "reality-opts": {
-        "public-key": "v1uQwWk-IO_5A4jLeLv1wTEFjxtq8UVZc2uRj58To3U",
-        "short-id": "39f91686f6377b"
-      },
-      "client-fingerprint": "chrome",
-      "network": "tcp",
-      "name": "🇮🇹 意大利 <1MB/s c2ad11"
+      "tls": false,
+      "skip-cert-verify": false,
+      "name": "🇵🇱 波兰 1-3MB/s c5bc76"
+    },
+    {
+      "type": "ss",
+      "server": "206.1.103.76",
+      "port": 1080,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "wApgECv9idx-VpJcR6PbcQ",
+      "udp": true,
+      "name": "🇹🇷 土耳其 <1MB/s 28ae34"
     }
   ],
   "proxy-groups": [
@@ -2365,8 +2368,8 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "美国 1-3MB/s e8c05c",
-        "🇮🇹 意大利 <1MB/s c2ad11",
+        "🇵🇱 波兰 1-3MB/s c5bc76",
+        "🇹🇷 土耳其 <1MB/s 28ae34",
         "手动选择"
       ]
     },
@@ -2374,9 +2377,9 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "美国 1-3MB/s e8c05c",
-        "🇮🇹 意大利 <1MB/s c2ad11",
-        "美国 1-3MB/s e8c05c"
+        "🇵🇱 波兰 1-3MB/s c5bc76",
+        "🇹🇷 土耳其 <1MB/s 28ae34",
+        "🇵🇱 波兰 1-3MB/s c5bc76"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
@@ -3483,14 +3486,15 @@
   },
   "x-dsh-gemini": {
     "version": 2,
-    "stamp": "20261218-140501",
+    "stamp": "20261218-180501",
     "api": [
-      "美国 1-3MB/s e8c05c",
-      "🇮🇹 意大利 <1MB/s c2ad11"
+      "🇵🇱 波兰 1-3MB/s c5bc76",
+      "🇹🇷 土耳其 <1MB/s 28ae34"
     ],
     "backup": [],
     "added": [
-      "🇮🇹 意大利 <1MB/s c2ad11"
+      "🇵🇱 波兰 1-3MB/s c5bc76",
+      "🇹🇷 土耳其 <1MB/s 28ae34"
     ],
     "main_count": 213
   }
