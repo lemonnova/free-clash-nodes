@@ -2347,11 +2347,25 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选",
-        "网页优先",
-        "🌐 谷歌可用"
+        "🔄 Gemini 故障切换",
+        "美国 1-3MB/s e8c05c",
+        "手动选择"
       ]
+    },
+    {
+      "name": "🔄 Gemini 故障切换",
+      "type": "url-test",
+      "proxies": [
+        "美国 1-3MB/s e8c05c"
+      ],
+      "hidden": true,
+      "url": "https://gemini.google.com/app",
+      "expected-status": "200/204",
+      "timeout": 6000,
+      "tolerance": 30000,
+      "lazy": true,
+      "interval": 180,
+      "max-failed-times": 2
     },
     {
       "name": "香港",
@@ -3448,9 +3462,11 @@
     "modified_at": "2026-12-18T01:19:33.218228+00:00"
   },
   "x-dsh-gemini": {
-    "version": 1,
-    "stamp": "",
-    "api": [],
+    "version": 2,
+    "stamp": "20261218-100501",
+    "api": [
+      "美国 1-3MB/s e8c05c"
+    ],
     "backup": [],
     "added": [],
     "main_count": 213
