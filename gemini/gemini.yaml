@@ -4,51 +4,23 @@ mode: rule
 log-level: info
 proxies:
 - type: ss
-  server: 13.229.62.76
-  port: 8443
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  udp: true
-  name: 🇸🇬 新加坡 <1MB/s 3b6ceb
-- type: ss
   server: 43.201.29.93
   port: 8443
   cipher: chacha20-ietf-poly1305
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   udp: true
   name: 🇰🇷 韩国 <1MB/s e726a1
-- type: ss
-  server: 63.33.189.80
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: kK4iTBF9SUDtvcm0HEneotBqAfF38wj6QR1Jdoj+4y8=
-  udp: true
-  name: 🇩🇪 德国 1-3MB/s 055bce
-- type: ss
-  server: 13.37.239.25
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  udp: true
-  name: 🇩🇪 德国 1-3MB/s 92a061
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇸🇬 新加坡 <1MB/s 3b6ceb
   - 🇰🇷 韩国 <1MB/s e726a1
-  - 🇩🇪 德国 1-3MB/s 055bce
-  - 🇩🇪 德国 1-3MB/s 92a061
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇸🇬 新加坡 <1MB/s 3b6ceb
   - 🇰🇷 韩国 <1MB/s e726a1
-  - 🇩🇪 德国 1-3MB/s 055bce
-  - 🇩🇪 德国 1-3MB/s 92a061
-  - 🇸🇬 新加坡 <1MB/s 3b6ceb
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
