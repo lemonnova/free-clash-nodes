@@ -1,7 +1,5 @@
 {
-  "run_id": "20261219-073002-0dfdd6",
   "generated_at": "2026-12-19T07:30:02+08:00",
-  "status": "measured",
   "sources": [
     {
       "name": "anaer/Sub",
@@ -653,11 +651,21 @@
     }
   },
   "budget_bytes_used": 6559609698,
+  "measurement_note": "本次重新导出订阅，沿用上次实测结果和检测时间。",
+  "reexport": {
+    "from": "20261220T025910-gemini-63f5c9",
+    "at": "2026-12-20T03:01:57+08:00",
+    "reason": "export rules changed; measurements reused as-is"
+  },
+  "run_id": "20261219-073002-0dfdd6",
+  "status": "measured",
+  "finished_at": "2026-12-19T09:19:36+08:00",
   "discovery": {
     "status": "not_due"
   },
+  "measurement_status": "completed",
+  "last_success": "2026-12-19T07:30:02+08:00",
   "excluded_by_region": 0,
-  "finished_at": "2026-12-19T09:19:36+08:00",
   "quality": {
     "version": 1,
     "final_count": 265,
@@ -1057,10 +1065,10 @@
     "shared_exits": 2,
     "compared_with_history": 4
   },
-  "config_generated_at": "2026-12-19T01:19:36.425885+00:00",
+  "config_generated_at": "2026-12-19T19:01:57.466497+00:00",
   "rules_revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
   "rules_fetched_at": "2026-12-09T20:53:45+08:00",
-  "measurement_reused": false,
+  "measurement_reused": true,
   "artifacts": {
     "clash.yaml": {
       "stale": false,
@@ -1087,8 +1095,6 @@
   "uri_omitted": 196,
   "v2rayn_exported": 69,
   "v2rayn_asia_exported": 10,
-  "measurement_status": "completed",
-  "last_success": "2026-12-19T07:30:02+08:00",
   "nodes": [
     {
       "id": "9deaae60d497a3b54b5ac4dfb7601924d7fe13c0371004d5192e9d59019a67ea",

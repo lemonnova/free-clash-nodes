@@ -260,6 +260,7 @@
       "name": "香港",
       "type": "select",
       "proxies": [
+        "自动切换 · 香港",
         "香港 6-10MB/s 9221c1",
         "香港 3-6MB/s 5cc06d",
         "香港 1-3MB/s 9deaae",
@@ -270,6 +271,7 @@
       "name": "日本",
       "type": "select",
       "proxies": [
+        "自动切换 · 日本",
         "日本 3-6MB/s f9db21",
         "日本 1-3MB/s 2e9ac4"
       ]
@@ -278,6 +280,7 @@
       "name": "新加坡",
       "type": "select",
       "proxies": [
+        "自动切换 · 新加坡",
         "新加坡 3-6MB/s 4b5fec",
         "新加坡 3-6MB/s a11797",
         "新加坡 1-3MB/s 34cd06",
@@ -296,6 +299,7 @@
       "name": "韩国",
       "type": "select",
       "proxies": [
+        "自动切换 · 韩国",
         "韩国 3-6MB/s eab828"
       ]
     },
@@ -303,6 +307,7 @@
       "name": "台湾",
       "type": "select",
       "proxies": [
+        "自动切换 · 台湾",
         "台湾 10+MB/s 9e668f",
         "台湾 6-10MB/s 71ea94",
         "台湾 3-6MB/s 909a8d",
@@ -396,6 +401,95 @@
         "新加坡 1-3MB/s e6fd57",
         "新加坡 1-3MB/s 0b994a"
       ]
+    },
+    {
+      "name": "自动切换 · 香港",
+      "type": "fallback",
+      "proxies": [
+        "香港 6-10MB/s 9221c1",
+        "香港 3-6MB/s 5cc06d",
+        "香港 1-3MB/s 9deaae",
+        "香港 1-3MB/s a2d62b"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "expected-status": "204",
+      "interval": 120,
+      "timeout": 5000,
+      "lazy": true,
+      "max-failed-times": 2,
+      "hidden": true
+    },
+    {
+      "name": "自动切换 · 日本",
+      "type": "fallback",
+      "proxies": [
+        "日本 3-6MB/s f9db21",
+        "日本 1-3MB/s 2e9ac4"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "expected-status": "204",
+      "interval": 120,
+      "timeout": 5000,
+      "lazy": true,
+      "max-failed-times": 2,
+      "hidden": true
+    },
+    {
+      "name": "自动切换 · 新加坡",
+      "type": "fallback",
+      "proxies": [
+        "新加坡 3-6MB/s 4b5fec",
+        "新加坡 3-6MB/s a11797",
+        "新加坡 1-3MB/s 34cd06",
+        "新加坡 1-3MB/s df9b4b",
+        "新加坡 1-3MB/s d305c1",
+        "新加坡 1-3MB/s 37d604",
+        "新加坡 1-3MB/s e6f1f4",
+        "新加坡 1-3MB/s a705cd",
+        "新加坡 1-3MB/s 53164c",
+        "新加坡 1-3MB/s 76317e",
+        "新加坡 1-3MB/s e6fd57",
+        "新加坡 1-3MB/s 0b994a"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "expected-status": "204",
+      "interval": 120,
+      "timeout": 5000,
+      "lazy": true,
+      "max-failed-times": 2,
+      "hidden": true
+    },
+    {
+      "name": "自动切换 · 韩国",
+      "type": "fallback",
+      "proxies": [
+        "韩国 3-6MB/s eab828"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "expected-status": "204",
+      "interval": 120,
+      "timeout": 5000,
+      "lazy": true,
+      "max-failed-times": 2,
+      "hidden": true
+    },
+    {
+      "name": "自动切换 · 台湾",
+      "type": "fallback",
+      "proxies": [
+        "台湾 10+MB/s 9e668f",
+        "台湾 6-10MB/s 71ea94",
+        "台湾 3-6MB/s 909a8d",
+        "台湾 3-6MB/s 79cc83",
+        "台湾 10+MB/s 60b3b6"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "expected-status": "204",
+      "interval": 120,
+      "timeout": 5000,
+      "lazy": true,
+      "max-failed-times": 2,
+      "hidden": true
     }
   ],
   "rules": [
@@ -685,6 +779,6 @@
     "source": "rules/SOURCES.md",
     "license_file": "rules/LICENSE",
     "modification": "Added routing policies and local/CN/final rules; derived configuration under GPL-2.0, without warranty.",
-    "modified_at": "2026-12-19T01:19:36.425885+00:00"
+    "modified_at": "2026-12-19T19:01:57.466497+00:00"
   }
 }
