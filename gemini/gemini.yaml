@@ -4,49 +4,31 @@ mode: rule
 log-level: info
 proxies:
 - type: vless
-  server: 18.141.236.119
+  server: 43.203.220.186
   port: 443
   uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
   network: tcp
   tls: true
   udp: true
   flow: xtls-rprx-vision
-  servername: trends-ic.splunkcloud.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
-    short-id: 819a87bf1651bf44
-    support-x25519mlkem768: true
-  name: 🇸🇬 新加坡 <1MB/s 282995
-- type: vless
-  server: 43.203.206.10
-  port: 443
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  network: tcp
-  tls: true
-  udp: true
-  flow: xtls-rprx-vision
-  servername: ims.boldkorea.com
+  servername: dentalcloud.kr
   client-fingerprint: chrome
   reality-opts:
     public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
     short-id: e04a526b0b09c765
     support-x25519mlkem768: true
-  name: 🇰🇷 韩国 1-3MB/s 0e8a3b
+  name: 🇰🇷 韩国 <1MB/s b8e987
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇸🇬 新加坡 <1MB/s 282995
-  - 🇰🇷 韩国 1-3MB/s 0e8a3b
+  - 🇰🇷 韩国 <1MB/s b8e987
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇸🇬 新加坡 <1MB/s 282995
-  - 🇰🇷 韩国 1-3MB/s 0e8a3b
-  - 🇸🇬 新加坡 <1MB/s 282995
+  - 🇰🇷 韩国 <1MB/s b8e987
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
