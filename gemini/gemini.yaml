@@ -3,32 +3,24 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- type: vless
-  server: 43.203.220.186
-  port: 443
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  network: tcp
-  tls: true
+- type: ss
+  server: 56.10.176.230
+  port: 8443
+  cipher: chacha20-ietf-poly1305
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   udp: true
-  flow: xtls-rprx-vision
-  servername: dentalcloud.kr
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
-    short-id: e04a526b0b09c765
-    support-x25519mlkem768: true
-  name: 🇰🇷 韩国 <1MB/s b8e987
+  name: 🇸🇬 新加坡 <1MB/s 89d3db
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇰🇷 韩国 <1MB/s b8e987
+  - 🇸🇬 新加坡 <1MB/s 89d3db
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇰🇷 韩国 <1MB/s b8e987
+  - 🇸🇬 新加坡 <1MB/s 89d3db
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
