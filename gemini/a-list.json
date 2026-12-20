@@ -1,6 +1,6 @@
 {
-  "stamp": "20261220-060501",
-  "source_report": "scan-20261220-060503.json",
+  "stamp": "20261220-100501",
+  "source_report": "scan-20261220-100503.json",
   "counts": {
     "total": 1,
     "api": 1,
@@ -9,19 +9,19 @@
   },
   "records": [
     {
-      "name": "🇰🇷 韩国 <1MB/s e726a1",
-      "type": "ss",
-      "server": "43.201.29.93",
-      "port": 8443,
-      "country": "KR",
-      "country_gl": "KR",
+      "name": "🇸🇬 新加坡 <1MB/s 4d6091",
+      "type": "vless",
+      "server": "13.229.203.239",
+      "port": 443,
+      "country": "SG",
+      "country_gl": "SG",
       "asn": "AS16509",
       "scope": "api",
       "verdict": "A",
-      "rtt_ms": 62,
-      "ttfb_p50_ms": 266,
-      "ttfb_p90_ms": 281,
-      "mbps": 0.417,
+      "rtt_ms": 94,
+      "ttfb_p50_ms": 406,
+      "ttfb_p90_ms": 422,
+      "mbps": 0.416,
       "mbps_band": "<1",
       "keepalive_s": 90,
       "keepalive_cycles": 2,
@@ -29,8 +29,8 @@
       "business": "401_pass",
       "web_ok": true,
       "final_web_ok": true,
-      "web_ms": 657,
-      "measured_at": "2026-12-20T06:22:12+08:00",
+      "web_ms": 750,
+      "measured_at": "2026-12-20T10:27:05+08:00",
       "verified_from": "hangzhou-mobile"
     }
   ]
