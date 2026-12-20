@@ -1,5 +1,6 @@
 import unittest
 import time
+import datetime as dt
 from threading import Lock
 from urllib.error import HTTPError
 
@@ -55,10 +56,10 @@ class FeedHostTests(unittest.TestCase):
 class FeedCatalogTests(unittest.TestCase):
     def test_catalog_has_unique_public_urls(self):
         sources = load_feed_catalog()
-        self.assertEqual(len(sources), 13)
+        self.assertEqual(len(sources), 22)
         self.assertEqual(len({source["url"] for source in sources}), len(sources))
         self.assertEqual(sum(s["url"].startswith("https://raw.githubusercontent.com/") for s in sources), 9)
-        self.assertEqual(sum(s["url"].startswith("https://t.me/s/") for s in sources), 4)
+        self.assertEqual(sum(s["url"].startswith("https://t.me/s/") for s in sources), 13)
 
     def test_duplicate_sources_keep_the_first_label(self):
         url = "https://raw.githubusercontent.com/example/project/main/feed.yaml"
@@ -118,6 +119,47 @@ class FetchTests(unittest.TestCase):
         result = fetch_one(self.source, opener=lambda request, timeout: _Response(200, b"feed"),
                            max_bytes=4, backoff=0, sleep_fn=lambda delay: None)
         self.assertEqual(result, FetchResult("fixture", self.source["url"], 200, 1, b"feed"))
+
+    def test_channel_reposts_share_a_single_fetch_and_keep_catalog_order(self):
+        calls = []
+        channels = ["FeedA", "feeda", "FeedB"]
+        sources = [{"label": name, "url": "https://t.me/s/" + name} for name in channels]
+        stamp = dt.datetime.now(dt.timezone.utc).isoformat()
+
+        def opener(request, timeout):
+            url = request.full_url
+            calls.append(url)
+            if url.startswith("https://t.me/"):
+                name = url.split("/")[-1]
+                html = (f'<div data-post="{name}/1"><div class="tgme_widget_message_text">'
+                        '<a href="https://pastee.dev/r/abcdefgh/1">shared</a>'
+                        f'</div><time datetime="{stamp}"></time></div>')
+                return _Response(200, html.encode())
+            self.assertEqual(url, "https://pastee.dev/r/abcdefgh/1")
+            return _Response(200, b"sample_document")
+
+        items = fetch_many(sources, opener=opener, workers=2)
+        self.assertEqual(len(calls), 3)
+        self.assertEqual([row.label for row in items], ["FeedA", "FeedB"])
+        self.assertTrue(all(row.ok and row.documents == (b"sample_document",) for row in items))
+        self.assertNotIn("sample_document", repr(items))
+        self.assertNotIn("abcdefgh", repr(items))
+
+    def test_expired_document_does_not_hide_direct_shares(self):
+        stamp = dt.datetime.now(dt.timezone.utc).isoformat()
+        html = ('<div data-post="FeedA/3"><div class="tgme_widget_message_text">'
+                'ss://fixture.invalid<br><a href="https://pastee.dev/r/abcdefgh/1">expired</a>'
+                f'</div><time datetime="{stamp}"></time></div>')
+
+        def opener(request, timeout):
+            if request.full_url.startswith("https://t.me/"):
+                return _Response(200, html.encode())
+            raise HTTPError(request.full_url, 410, "gone", None, None)
+
+        item = fetch_one({"label": "FeedA", "url": "https://t.me/s/FeedA"}, opener=opener)
+        self.assertTrue(item.ok)
+        self.assertEqual(item.body, b"ss://fixture.invalid")
+        self.assertEqual(item.documents, ())
 
     def test_retry_transient_http_once_and_never_retry_not_found(self):
         calls = []

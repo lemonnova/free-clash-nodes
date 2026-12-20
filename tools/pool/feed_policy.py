@@ -109,11 +109,13 @@ def unique_sources(sources):
         label, url = source.get("label"), source.get("url")
         if not isinstance(label, str) or not label or len(label) > 120:
             raise ValueError("source label is invalid")
-        if not _is_public_raw_url(url) and not public_channel(url):
+        channel = public_channel(url)
+        if not _is_public_raw_url(url) and not channel:
             raise ValueError("source URL must be a public GitHub raw file or Telegram preview")
-        if url not in seen:
+        key = url.casefold() if channel else url
+        if key not in seen:
             result.append({"label": label, "url": url})
-            seen.add(url)
+            seen.add(key)
     return result
 
 
