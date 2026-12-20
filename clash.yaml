@@ -2527,6 +2527,42 @@
       "down": "20",
       "auth-str": "dongtaiwang.com",
       "name": "美国 1-3MB/s 1a9ffd"
+    },
+    {
+      "type": "vless",
+      "server": "13.209.10.226",
+      "port": 443,
+      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "network": "tcp",
+      "tls": true,
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "apuva-kr-appsync-realtime.com",
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE",
+        "short-id": "e04a526b0b09c765",
+        "support-x25519mlkem768": true
+      },
+      "name": "🇰🇷 韩国 <1MB/s 458e5f"
+    },
+    {
+      "type": "vless",
+      "server": "13.212.89.21",
+      "port": 443,
+      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "network": "tcp",
+      "tls": true,
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "social.runnerssoftware.com",
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g",
+        "short-id": "819a87bf1651bf44",
+        "support-x25519mlkem768": true
+      },
+      "name": "🇸🇬 新加坡 <1MB/s 2614a2"
     }
   ],
   "proxy-groups": [
@@ -2563,10 +2599,28 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选",
-        "网页优先"
+        "🔄 Gemini 故障切换",
+        "🇰🇷 韩国 <1MB/s 458e5f",
+        "🇸🇬 新加坡 <1MB/s 2614a2",
+        "手动选择"
       ]
+    },
+    {
+      "name": "🔄 Gemini 故障切换",
+      "type": "url-test",
+      "proxies": [
+        "🇰🇷 韩国 <1MB/s 458e5f",
+        "🇸🇬 新加坡 <1MB/s 2614a2",
+        "🇰🇷 韩国 <1MB/s 458e5f"
+      ],
+      "hidden": true,
+      "url": "https://gemini.google.com/app",
+      "expected-status": "200/204",
+      "timeout": 6000,
+      "tolerance": 30000,
+      "lazy": true,
+      "interval": 180,
+      "max-failed-times": 2
     },
     {
       "name": "香港",
@@ -3977,11 +4031,17 @@
     "modified_at": "2026-12-20T06:08:01.323821+00:00"
   },
   "x-dsh-gemini": {
-    "version": 1,
-    "stamp": "",
-    "api": [],
+    "version": 2,
+    "stamp": "20261221-020501",
+    "api": [
+      "🇰🇷 韩国 <1MB/s 458e5f",
+      "🇸🇬 新加坡 <1MB/s 2614a2"
+    ],
     "backup": [],
-    "added": [],
+    "added": [
+      "🇰🇷 韩国 <1MB/s 458e5f",
+      "🇸🇬 新加坡 <1MB/s 2614a2"
+    ],
     "main_count": 218
   }
 }
