@@ -3,32 +3,31 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- type: vless
-  server: 54.255.200.150
+- server: 84.32.23.68
   port: 443
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  network: tcp
+  type: vless
+  uuid: 432a6c28-d3f3-4738-9324-a94141ae01f4
   tls: true
-  udp: true
   flow: xtls-rprx-vision
-  servername: yinson-orm.uat.ap.enablon.io
-  client-fingerprint: chrome
   reality-opts:
-    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
-    short-id: 819a87bf1651bf44
-    support-x25519mlkem768: true
-  name: 🇸🇬 新加坡 <1MB/s 482c00
+    public-key: mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE
+    short-id: 737ab25e7b629964
+  servername: erast-gold.ru
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+  name: 🇸🇬 新加坡 1-3MB/s f6453d
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇸🇬 新加坡 <1MB/s 482c00
+  - 🇸🇬 新加坡 1-3MB/s f6453d
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇸🇬 新加坡 <1MB/s 482c00
+  - 🇸🇬 新加坡 1-3MB/s f6453d
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
