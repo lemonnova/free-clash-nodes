@@ -2527,23 +2527,6 @@
       "down": "20",
       "auth-str": "dongtaiwang.com",
       "name": "美国 1-3MB/s 1a9ffd"
-    },
-    {
-      "server": "84.32.23.68",
-      "port": 443,
-      "type": "vless",
-      "uuid": "432a6c28-d3f3-4738-9324-a94141ae01f4",
-      "tls": true,
-      "flow": "xtls-rprx-vision",
-      "reality-opts": {
-        "public-key": "mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE",
-        "short-id": "737ab25e7b629964"
-      },
-      "servername": "erast-gold.ru",
-      "client-fingerprint": "firefox",
-      "network": "tcp",
-      "udp": true,
-      "name": "🇸🇬 新加坡 1-3MB/s f6453d"
     }
   ],
   "proxy-groups": [
@@ -2580,25 +2563,10 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "🔄 Gemini 故障切换",
-        "🇸🇬 新加坡 1-3MB/s f6453d",
-        "手动选择"
+        "手动选择",
+        "美国优选",
+        "网页优先"
       ]
-    },
-    {
-      "name": "🔄 Gemini 故障切换",
-      "type": "url-test",
-      "proxies": [
-        "🇸🇬 新加坡 1-3MB/s f6453d"
-      ],
-      "hidden": true,
-      "url": "https://gemini.google.com/app",
-      "expected-status": "200/204",
-      "timeout": 6000,
-      "tolerance": 30000,
-      "lazy": true,
-      "interval": 180,
-      "max-failed-times": 2
     },
     {
       "name": "香港",
@@ -4009,15 +3977,11 @@
     "modified_at": "2026-12-20T06:08:01.323821+00:00"
   },
   "x-dsh-gemini": {
-    "version": 2,
-    "stamp": "20261220-201847",
-    "api": [
-      "🇸🇬 新加坡 1-3MB/s f6453d"
-    ],
+    "version": 1,
+    "stamp": "",
+    "api": [],
     "backup": [],
-    "added": [
-      "🇸🇬 新加坡 1-3MB/s f6453d"
-    ],
+    "added": [],
     "main_count": 218
   }
 }
