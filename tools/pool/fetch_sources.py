@@ -8,7 +8,8 @@ from urllib.error import HTTPError, URLError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 import socket
 
-from feed_policy import should_retry_status, unique_sources
+from feed_policy import public_channel, should_retry_status, unique_sources
+from telegram_feeds import public_uris
 
 
 DEFAULT_TIMEOUT = 12
@@ -59,6 +60,9 @@ def fetch_one(source, *, opener=_OPEN, timeout=DEFAULT_TIMEOUT,
         raise ValueError("backoff is out of range")
 
     entry = entries[0]
+    channel = public_channel(entry["url"])
+    if channel:
+        max_bytes = min(max_bytes, 4 * 1024 * 1024)
     last_status = None
     last_error = "network_error"
     for attempt in range(1, max_attempts + 1):
@@ -74,6 +78,11 @@ def fetch_one(source, *, opener=_OPEN, timeout=DEFAULT_TIMEOUT,
                     if len(body) > max_bytes:
                         return FetchResult(entry["label"], entry["url"], status,
                                            attempt, error="body_too_large")
+                    if channel:
+                        body = public_uris(body, channel)
+                        if not body:
+                            return FetchResult(entry["label"], entry["url"], status,
+                                               attempt, error="no_recent_nodes")
                     return FetchResult(entry["label"], entry["url"], status,
                                        attempt, body=body)
                 last_error = f"http_{status}" if type(status) is int else "http_error"

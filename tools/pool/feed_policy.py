@@ -94,8 +94,13 @@ def _is_public_raw_url(url):
                                        for segment in segments))
 
 
+def public_channel(url):
+    match = re.fullmatch(r'https://t[.]me/s/([A-Za-z][A-Za-z0-9_]{3,31})', url) if isinstance(url, str) else None
+    return match.group(1) if match else None
+
+
 def unique_sources(sources):
-    """Validate public raw URLs and keep the first entry for each URL."""
+    """Only fetch public raw repositories or channel previews."""
     result = []
     seen = set()
     for source in sources:
@@ -104,8 +109,8 @@ def unique_sources(sources):
         label, url = source.get("label"), source.get("url")
         if not isinstance(label, str) or not label or len(label) > 120:
             raise ValueError("source label is invalid")
-        if not _is_public_raw_url(url):
-            raise ValueError("source URL must be a public raw.githubusercontent.com URL")
+        if not _is_public_raw_url(url) and not public_channel(url):
+            raise ValueError("source URL must be a public GitHub raw file or Telegram preview")
         if url not in seen:
             result.append({"label": label, "url": url})
             seen.add(url)

@@ -67,7 +67,7 @@ https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64
 
 YAML 配置包含 OpenAI、Telegram、YouTube 等服务规则。常规流量按本地直连、中国直连及手动选择策略分流。共享域名、ASN 和进程规则可能匹配到相关服务以外的流量。Mihomo 首次使用 ASN 或 GEOIP 规则时可能下载数据库。
 
-客户端显示的延迟与 Google 连通检查采用不同目标时，结果可能不同。仓库使用 `www.google.com/generate_204`。如需让客户端延迟检查对应这一项，请将测试 URL 设为 `https://www.google.com/generate_204`。
+所有节点须经自身线路访问 Google。实测要求 `https://www.google.com/generate_204` 返回 204，且 Google 首页正常打开。地区自动切换也使用这个 204 地址。Gemini 专项另行检查应用页面和长连接。
 
 节点链接只包含节点信息，不包含分流规则。HTTPS 网站内容仍由 TLS 加密，但节点可能看到连接目标、时间和流量大小。请避免在免费节点上使用敏感账号。
 

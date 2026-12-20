@@ -53,12 +53,12 @@ class FeedHostTests(unittest.TestCase):
 
 
 class FeedCatalogTests(unittest.TestCase):
-    def test_catalog_has_unique_public_raw_urls(self):
+    def test_catalog_has_unique_public_urls(self):
         sources = load_feed_catalog()
-        self.assertEqual(len(sources), 8)
-        self.assertEqual(len({source["url"] for source in sources}), 8)
-        self.assertTrue(all(source["url"].startswith(
-            "https://raw.githubusercontent.com/") for source in sources))
+        self.assertEqual(len(sources), 13)
+        self.assertEqual(len({source["url"] for source in sources}), len(sources))
+        self.assertEqual(sum(s["url"].startswith("https://raw.githubusercontent.com/") for s in sources), 9)
+        self.assertEqual(sum(s["url"].startswith("https://t.me/s/") for s in sources), 4)
 
     def test_duplicate_sources_keep_the_first_label(self):
         url = "https://raw.githubusercontent.com/example/project/main/feed.yaml"
@@ -68,6 +68,10 @@ class FeedCatalogTests(unittest.TestCase):
 
     def test_private_or_unexpected_source_urls_are_rejected(self):
         urls = (
+            "https://t.me/+private",
+            "https://t.me/s/public?before=2",
+            "https://t.me/s/public/3",
+            "https://t.me.example.org/s/public",
             "http://raw.githubusercontent.com/example/project/main/feed.yaml",
             "https://user@raw.githubusercontent.com/example/project/main/feed.yaml",
             "https://raw.githubusercontent.com/example/project/main/../secret",

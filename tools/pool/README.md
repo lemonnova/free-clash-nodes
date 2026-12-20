@@ -4,9 +4,9 @@ This directory keeps a small, portable reference implementation for public-feed 
 
 The code validates feed URLs, canonicalizes public IP literals, rejects local or malformed hosts, removes duplicate source URLs, and fetches sources concurrently with one bounded retry for transient failures. It does not store or publish node configurations.
 
-The catalog contains eight additional public feed URLs checked on 2026-12-17. Upstream content, availability, and terms can change. Review each source before use. Repositories with an explicit personal-education-only notice are omitted.
+The catalog includes nine raw GitHub files and four public Telegram previews. For channel previews the parser reads standalone proxy links from posts dated within the last 72 hours. It ignores external subscription links, private invitations and older messages. A preview with no recent links is reported as empty.
 
-These helpers check host syntax and IP scope. They do not establish DNS reachability, node availability, or service quality. A caller must still parse each feed, test candidates, and apply its own publication checks.
+Treat the returned rows as candidates. The published daily pool requires a 204 response from `https://www.google.com/generate_204` and an accessible Google homepage through each node. It excludes failed or untested rows before generating the regional selectors and all URI formats. Gemini has additional page and stability checks.
 
 ## Run the offline tests
 
