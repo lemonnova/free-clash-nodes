@@ -1,0 +1,72 @@
+# 用自己的网络筛选 Clash 线路
+
+[下载复测脚本](https://lemonnova.github.io/free-clash-nodes/tools/client/local_adapt.py) · [自动选线订阅](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) · [查看或对比报告](https://lemonnova.github.io/free-clash-nodes/#local)
+
+发布端在杭州移动测得的速度，未必适用于你正在用的宽带。可以直接导入自动选线版，选「跨区自动」让 Mihomo 每 3 分钟检查最多 36 个候选。要逐条筛选整个订阅，请在实际使用网络上运行 `local_adapt.py`。
+
+## Windows 快速开始
+
+准备 Python 3.12 和较新的 Mihomo 内核。已安装 Clash Verge Rev 时，工具会从 PATH 和常见安装目录寻找 `verge-mihomo.exe`。本项目的原始配置可以直接用 Python 标准库读取。
+
+在脚本所在的文件夹打开终端，按当前网络填写标签。
+
+```powershell
+py -3.12 -B -X utf8 local_adapt.py --label "杭州电信"
+```
+
+如果已将 `.py` 关联到 Python，也可以双击脚本，输入网络名称或按回车跳过。用 Windows 便携版时，解压后双击 `ClashLocal.exe` 即可运行。便携版自带 Python 运行环境，Mihomo 内核由本机提供。
+
+- 下载订阅失败时，可先在浏览器保存 [auto.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml)，再用 `--source auto.yaml` 指定文件。也可将文件拖到便携版程序图标上。
+- 找不到内核时，指定完整路径，例如 `--binary "D:\Clash Verge\verge-mihomo.exe"`。双击运行时也可以把内核文件拖进提示窗口。
+- 在 Clash Verge 的「订阅」页导入生成的本地文件 `clash-local.yaml`。首次使用请选择「手动选择 → 跨区自动」。展开地区组可指定单条线路，点回「自动切换 · 地区名」恢复同地区故障转移。
+- 配置是这次测试的快照。换宽带或线路失效后，重新运行并导入新文件。本轮普通线路全失败时只写报告，已有配置会保留。
+
+## 比较两条宽带
+
+1. 保存一份 `auto.yaml`，复制到两台电脑。尽量在相近时间、相同轮数下全量运行，避免把订阅变化误判成线路差异。
+2. 在各自的网络上执行下面的命令，修改标签和文件名。
+
+```powershell
+py -3.12 -B -X utf8 local_adapt.py --source auto.yaml --label "杭州电信" --output telecom.yaml
+```
+
+3. 在[报告对比页](https://lemonnova.github.io/free-clash-nodes/#local)选择 `telecom.local-report.json`，再点「添加对比」选择另一份报告。页面按地区展示通过条数、受测条数和最低延迟。仅当订阅文件摘要和检测轮数一致、两边都是全量检测时，才显示通过率差值。
+
+报告保留自填标签、完成时间、来源文件 SHA-256、检查数量、失败原因统计和地区汇总。请用网络简称作标签。报告省略节点名、服务器地址、账号、密码和订阅链接。浏览器在本页读取所选文件，清空或关闭页面即可结束对比。生成的 YAML 含完整连接参数，请把 **JSON 报告** 用于比较。
+
+## 检测和排序
+
+- 脚本启动临时 Mihomo 进程，按节点分配仅本机可用的端口。每个请求经指定节点建立 HTTPS 隧道，验证目标证书。测试结束后关闭临时进程，系统代理和当前的 Clash Verge 配置由用户管理。系统级 TUN、VPN 或网关转发可能影响实际出口。
+- 每轮要求 Google `/generate_204` 返回 204，并且 Google 首页返回 200 和正常页面。重定向、异常流量页、证书错误和超时都算失败。首轮通过的节点再测一次。每条线路按两轮 204 耗时中较大的一次排序，节点名称里的 MB/s 仍是发布端的下载测速值。
+- 跨区候选先覆盖地区，再分散共用同一组登录凭据的线路，同时兼顾协议分布。没有登录凭据的线路按协议和服务器区分。地区选择器只在本地区内切换，直连仅供手选。
+- Gemini 专项候选还需通过 `/app` 和 `/?hl=en-GB` 两个匿名网页入口。仅用于 Gemini 的线路单独计入总数。没有通过的专项线路时，Gemini 默认跟随「手动选择」。登录后的服务状态取决于账号和当时的网络环境。
+- 报告里的 TLS 握手失败、超时等表示失败发生的环节。两次实测的时间、网络出口和节点状态都可能影响结果。
+
+## 命令行选项
+
+| 选项 | 用途 |
+|---|---|
+| `--source` | 默认抓取本项目 `sub/auto.yaml`。也支持本项目的主配置、普通节点和亚洲子订阅的本地文件或 HTTPS 地址 |
+| `--binary` | 指定 Mihomo 可执行文件路径 |
+| `--label` | 自填网络名称，最多 40 个字符 |
+| `--output` | 生成的本地配置，默认 `clash-local.yaml` |
+| `--report` | 指定汇总文件，默认与输出配置同名，后缀为 `.local-report.json` |
+| `--workers` | 并发数 1 到 16，默认 6 |
+| `--rounds` | 默认 2 轮，传入 1 可快速初测 |
+| `--max-nodes` | 默认检查全部。传入正整数可先抽测，优先覆盖不同地区 |
+
+在仓库根目录运行离线测试。
+
+```powershell
+py -3.12 -B -X utf8 -m unittest discover -s tools/client
+```
+
+### 自行构建 Windows 便携版
+
+在 Windows x64 的 Python 3.12 虚拟环境内安装 PyInstaller。读取转换过的普通 YAML 时另需 PyYAML。下面的命令在仓库根目录执行。
+
+```powershell
+py -3.12 -m PyInstaller --clean --console --onefile --noupx --name ClashLocal tools/client/local_adapt.py
+```
+
+应用的分流规则和许可见[派生配置说明](../../rules/DERIVED_CONFIGS.md)。

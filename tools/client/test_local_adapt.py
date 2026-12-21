@@ -1,0 +1,218 @@
+"""Offline checks for the local profile generator and its privacy boundary."""
+from contextlib import contextmanager
+import json
+import os
+from pathlib import Path
+import tempfile
+import unittest
+from unittest.mock import patch, MagicMock
+
+import local_adapt as app
+
+
+def group(name, members, kind="select"):
+    return {"name": name, "type": kind, "proxies": members}
+
+
+def fixture():
+    nodes = ["first", "second", "third", "outside", "special"]
+    return {
+        "proxies": [dict(name=n, type="http", server=n + ".example", port=443) for n in nodes],
+        "proxy-groups": [
+            group(app.MANUAL, [app.AUTO, "日本", "美国", "台湾", "亚洲优选", "DIRECT"]),
+            group(app.AUTO, ["first", "second"], "url-test"),
+            group("日本", [app.LOCAL + "日本", "first", "third"]),
+            group(app.LOCAL + "日本", ["first", "third"], "fallback"),
+            group("美国", ["second"]), group("台湾", ["outside"]),
+            group("亚洲优选", ["first", "third"]),
+            group(app.GEMINI, [app.SPECIAL, "special", app.MANUAL]),
+            group(app.SPECIAL, ["special"], "url-test"),
+        ],
+        "rules": ["DOMAIN-SUFFIX,gemini.google.com," + app.GEMINI, "MATCH," + app.MANUAL],
+        "external-controller": "0.0.0.0:1234", "tun": {"enable": True},
+    }
+
+
+def passed(ms, **extra):
+    return dict(reason="", ms=ms, **extra)
+
+
+class LocalProfile(unittest.TestCase):
+    def test_pool_spreads_shared_accounts_and_still_covers_all_regions(self):
+        first = ["hk1", "hk2", "hk3"]
+        second = ["jp1", "jp2"]
+        third = ["sg1"]
+        nodes = [dict(name=n, server=n + ".example", type="ss", password="same")
+                 for n in first + second + third]
+        nodes[2]["password"] = "independent"
+        nodes[4]["password"] = "independent2"
+        with patch.object(app, "MAX_ACTIVE", 4):
+            selected = app.candidates([first, second, third], nodes)
+        self.assertEqual(selected, ["hk1", "jp2", "sg1", "hk3"])
+        self.assertEqual([p["name"] for p in app.sample(fixture(), 3)],
+                         ["first", "second", "outside"])
+        self.assertEqual(app.sample(fixture(), 0), fixture()["proxies"])
+
+    def test_active_limit_and_no_account_server_grouping(self):
+        names = [str(i) for i in range(60)]
+        nodes = [dict(name=n, server=n + ".example", type="http") for n in names]
+        nodes[1]["server"] = nodes[0]["server"]
+        selected = app.candidates([names, ["0"]], nodes)
+        self.assertEqual(len(set(selected)), 36)
+        self.assertNotIn("1", selected)
+        self.assertEqual(selected, app.candidates([names, ["0"]], nodes))
+
+    def test_legacy_specialists_and_challenge_evidence(self):
+        doc = fixture()
+        doc["proxy-groups"].pop()
+        doc["proxy-groups"][-1]["proxies"] = ["special", app.MANUAL]
+        self.assertEqual(app.specialist_names(doc), ["special"])
+        checks = {"first": passed(25), "special": passed(50, gemini=False, gemini_reason="gemini_challenge")}
+        output = app.build_output(doc, checks)
+        summary = app.report(doc, checks, output, "local", 2, "1" * 64)
+        self.assertEqual(summary["failures"], {"gemini_challenge": 1})
+        self.assertEqual(summary["gemini_passed"], 0)
+        self.assertEqual(summary["passed_count"], 1)
+        with patch.object(app.http.client, "HTTPSConnection") as connection:
+            reply = connection.return_value.getresponse.return_value.__enter__.return_value
+            reply.status = 302
+            reply.getheader.return_value = "https://www.google.com/sorry/index"
+            self.assertEqual(app.probe(1234, "gemini.google.com", "/app", 200)[0], "challenge")
+
+    def test_discard_dead_regions_and_repopulate_cross_region_from_all_survivors(self):
+        doc = fixture()
+        checks = {"first": {"reason": "timeout"}, "outside": passed(90), "third": passed(180)}
+        result = app.build_output(doc, checks)
+        groups = {g["name"]: g["proxies"] for g in result["proxy-groups"]}
+        self.assertEqual(groups[app.AUTO], ["outside", "third"])
+        self.assertEqual(groups["日本"], [app.LOCAL + "日本", "third"])
+        self.assertEqual(groups[app.LOCAL + "日本"], ["third"])
+        self.assertNotIn("美国", groups[app.MANUAL])
+        self.assertEqual(groups["亚洲优选"], [app.LOCAL + "亚洲优选", "third"])
+        self.assertEqual(groups[app.GEMINI], [app.MANUAL])
+        self.assertEqual(result["rules"], doc["rules"])
+        self.assertNotIn("external-controller", result)
+        self.assertNotIn("tun", result)
+        self.assertEqual(len(doc["proxies"]), 5)
+
+    def test_local_order_and_specialist_do_not_mix(self):
+        checks = {"first": passed(240), "third": passed(70), "special": passed(25, gemini=True)}
+        result = app.build_output(fixture(), checks)
+        groups = {g["name"]: g["proxies"] for g in result["proxy-groups"]}
+        self.assertEqual(groups[app.AUTO], ["third", "first"])
+        self.assertEqual(groups["日本"], [app.LOCAL + "日本", "third", "first"])
+        self.assertEqual(groups[app.SPECIAL], ["special"])
+        checks["special"]["gemini"] = False
+        result = app.build_output(fixture(), checks)
+        self.assertNotIn("special", [p["name"] for p in result["proxies"]])
+
+    def test_zero_survivors_and_secret_free_report(self):
+        doc = fixture()
+        checks = {"first": {"reason": "204_timeout"}, "special": passed(100, gemini=False)}
+        self.assertIsNone(app.build_output(doc, checks))
+        report = app.report(doc, checks, None, "home", 2, "0" * 64)
+        self.assertEqual(report["passed_count"], 0)
+        self.assertEqual(report["failures"], {"204_timeout": 1, "policy_excluded": 1})
+        self.assertEqual(report["regions"], [{"region": "日本", "tested": 1, "passed": 0, "best_ms": None}])
+        for value in ("first", ".example", "password", "special", "://"):
+            self.assertNotIn(value, json.dumps(report))
+
+    def test_one_network_probe_must_fail_closed(self):
+        for response, status, expected in [
+            (b"<html>Google</html>", 200, ""),
+            (b"<html>Google unusual traffic</html>", 200, "challenge"),
+            (b"<html>Gemini</html>", 200, "unexpected_page"),
+            (b"", 302, "redirect"), (b"", 429, "http_429")
+        ]:
+            with patch.object(app.http.client, "HTTPSConnection") as connection:
+                reply = connection.return_value.getresponse.return_value.__enter__.return_value
+                reply.status = status
+                reply.isclosed.return_value = False
+                reply.read1.side_effect = [response, b""]
+                reason, _ = app.probe(5678, "www.google.com", "/", 200, b"google")
+                self.assertEqual(reason, expected)
+                self.assertEqual(connection.call_args.args, ("127.0.0.1", 5678))
+                connection.return_value.set_tunnel.assert_called_once_with("www.google.com", 443)
+                connection.return_value.close.assert_called_once()
+
+    def test_gemini_entry_redirect_is_a_failure(self):
+        with patch.object(app, "probe", side_effect=[("", 10), ("", 20), ("", 30), ("redirect", 0)]) as read:
+            check = app.check_node(4567, True)
+        self.assertFalse(check["gemini"])
+        self.assertEqual(read.call_args.args[2], "/?hl=en-GB")
+        with patch.object(app, "probe", return_value=("timeout", 0)) as read:
+            self.assertEqual(app.check_node(4567)["reason"], "204_timeout")
+            self.assertEqual(read.call_count, 1)
+
+    def test_retest_only_first_pass_uses_worse_latency_and_both_results(self):
+        @contextmanager
+        def batch(nodes, *args):
+            yield {n["name"]: n["port"] for n in nodes}
+
+        answers = [passed(30), {"reason": "home_tls"}, passed(20), passed(40),
+                   passed(15, gemini=False), passed(80), passed(10),
+                   {"reason": "204_timeout"}, passed(10, gemini=True)]
+        with patch.object(app, "kernel", batch), patch.object(app, "check_node", side_effect=answers) as probe:
+            checks = app.measure(fixture(), None, 1, 2, MagicMock())
+        self.assertEqual(probe.call_count, 9)
+        self.assertEqual(checks["first"]["ms"], 80)
+        self.assertEqual(checks["third"]["ms"], 20)
+        self.assertEqual(checks["outside"]["reason"], "204_timeout")
+        self.assertFalse(checks["special"]["gemini"])
+
+    def test_kernel_start_failure_does_not_leave_process(self):
+        with tempfile.TemporaryDirectory() as temp, patch.object(app.subprocess, "Popen") as mock, \
+                patch.object(app.time, "monotonic", side_effect=[0, 13]):
+            mock.return_value.poll.return_value = None
+            with self.assertRaises(RuntimeError):
+                with app.kernel(fixture()["proxies"][:2], "mihomo", Path(temp), True):
+                    self.fail("unexpected ready")
+            config = json.loads((Path(temp) / "check.yaml").read_bytes())
+            self.assertEqual(len({x["port"] for x in config["listeners"]}), 2)
+            self.assertTrue(all(x["listen"] == "127.0.0.1" for x in config["listeners"]))
+            self.assertEqual(config["rules"], ["MATCH,REJECT"])
+            mock.return_value.terminate.assert_called_once()
+            mock.return_value.wait.assert_called_once()
+
+    def test_all_fail_keeps_existing_config_and_writes_failure_report(self):
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder)/"local.yaml"
+            out.write_bytes(b"prior")
+            with patch.object(app, "binary_path", return_value=Path("mihomo")), \
+                    patch.object(app, "read_source", return_value=app.encode(fixture())), \
+                    patch.object(app, "measure", return_value={"first":{"reason":"204_timeout"}}):
+                self.assertEqual(app.main(["--output", str(out)]), 2)
+            self.assertEqual(out.read_bytes(), b"prior")
+            self.assertEqual(json.loads(out.with_suffix(".local-report.json").read_bytes())["passed_count"], 0)
+
+    def test_malformed_source_and_chaining_are_rejected(self):
+        good = fixture()
+        self.assertEqual(app.load_config(app.encode(good)), good)
+        for field, value in (("dialer-proxy", "other"), ("type", "direct"), ("server", "127.0.0.1"),
+                             ("port", 0), ("name", "second"), ("server", "localhost")):
+            doc = fixture()
+            doc["proxies"][0][field] = value
+            with self.assertRaises(ValueError):
+                app.load_config(app.encode(doc))
+
+    def test_second_file_failure_restores_previous_report(self):
+        with tempfile.TemporaryDirectory() as folder:
+            first, second = Path(folder)/"report", Path(folder)/"profile"
+            first.write_bytes(b"before")
+            second.write_bytes(b"original")
+            replace = os.replace
+
+            def fail(src, dest):
+                if dest == second:
+                    raise PermissionError()
+                replace(src, dest)
+
+            with patch.object(app.os, "replace", side_effect=fail), self.assertRaises(PermissionError):
+                app.write_results({first: b"after", second: b"changed"})
+            self.assertEqual(first.read_bytes(), b"before")
+            self.assertEqual(second.read_bytes(), b"original")
+            self.assertEqual(set(Path(folder).iterdir()), {first, second})
+
+
+if __name__ == "__main__":
+    unittest.main()

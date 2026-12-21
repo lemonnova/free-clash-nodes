@@ -1,0 +1,583 @@
+"""用当前网络独立检查每条线路，生成本机 Clash / Mihomo 配置和汇总报告。"""
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager, ExitStack
+import datetime as dt
+from functools import lru_cache
+import hashlib
+import http.client
+import ipaddress
+from itertools import zip_longest
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import socket
+import ssl
+import subprocess
+import sys
+import tempfile
+import time
+from urllib.parse import urlsplit
+from urllib.request import HTTPRedirectHandler, Request, build_opener
+
+
+DEFAULT_SOURCE = "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml"
+MANUAL = "手动选择"
+AUTO = "跨区自动"
+LOCAL = "自动切换 · "
+GEMINI = "🚀 Gemini"
+SPECIAL = "🔄 Gemini 故障切换"
+SHORTLISTS = {"亚洲优选", "美国优选", "网页优先", "视频优先"}
+GOOGLE = "https://www.google.com/generate_204"
+GEMINI_URL = "https://gemini.google.com/app"
+CHALLENGES = (
+    b"unusual traffic", b"our systems have detected", b'id="captcha-form"',
+    b"<title>just a moment", b"<title>before you continue", b"google.com/sorry/",
+)
+MAX_SOURCE = 16 * 1024 * 1024
+MAX_BODY = 65536
+TIMEOUT = 6
+BATCH_SIZE = 36
+MAX_ACTIVE = 36
+WINDOW_FLAGS = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+PORTABLE = getattr(sys, "frozen", False)
+YAML_DROP = (len(sys.argv) == 2 and not sys.argv[1].startswith("-")
+             and Path(sys.argv[1]).suffix.lower() in (".yaml", ".yml"))
+INTERACTIVE = (__name__ == "__main__" and os.name == "nt" and (len(sys.argv) == 1 or YAML_DROP)
+               and sys.stdin is not None and sys.stdin.isatty())
+
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args):
+        return None
+
+
+def read_source(source):
+    if "://" in source:
+        url = urlsplit(source)
+        if url.scheme != "https" or not url.hostname or url.username or url.password:
+            raise ValueError("远程订阅需使用 HTTPS 地址")
+        request = Request(source, headers={"User-Agent": "free-clash-nodes-local/1"})
+        stream = build_opener(NoRedirect()).open(request, timeout=25)
+    else:
+        stream = Path(source).open("rb")
+    with stream:
+        data = stream.read(MAX_SOURCE + 1)
+    if not data or len(data) > MAX_SOURCE:
+        raise ValueError("订阅为空或超过 16 MiB")
+    return data
+
+
+def load_config(data):
+    """Accept the project's self-contained profiles. Keep control of the test process local."""
+    try:
+        doc = json.loads(data)
+    except (ValueError, RecursionError):
+        try:
+            import yaml
+        except ImportError:
+            raise ValueError("其他 YAML 文件需要 PyYAML。请使用本项目原始订阅或安装 PyYAML") from None
+        try:
+            doc = yaml.load(data, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+        except (yaml.YAMLError, ValueError, RecursionError):
+            raise ValueError("订阅内容无法解析，请检查文件格式") from None
+    if not isinstance(doc, dict) or not isinstance(doc.get("proxies"), list):
+        raise ValueError("请选择本项目的 Clash 完整配置或自动选线版")
+    if not doc["proxies"] or not isinstance(doc.get("proxy-groups"), list):
+        raise ValueError("订阅没有候选节点或地区组")
+    names = set()
+    for item in doc["proxies"] + doc["proxy-groups"]:
+        name = item.get("name") if isinstance(item, dict) else None
+        if not isinstance(name, str) or not name or name in names or name in ("DIRECT", "REJECT"):
+            raise ValueError("节点或组名称缺失、重复或保留")
+        names.add(name)
+    for proxy in doc["proxies"]:
+        host = proxy.get("server")
+        if not isinstance(host, str) or not host or proxy.get("type") not in (
+            "ss", "ssr", "vmess", "vless", "trojan", "http", "socks5", "hysteria",
+            "hysteria2", "tuic", "anytls", "snell", "wireguard", "mieru",
+        ):
+            raise ValueError("订阅包含不支持的节点类型或地址")
+        if any(key in proxy for key in ("dialer-proxy", "interface-name", "routing-mark", "plugin")):
+            raise ValueError("请选择不含上游链路、网卡绑定和插件的公开配置")
+        if type(proxy.get("port")) is not int or not 1 <= proxy["port"] <= 65535:
+            raise ValueError("节点端口无效")
+        try:
+            address = ipaddress.ip_address(host.strip("[]"))
+        except ValueError:
+            host = host.lower().rstrip(".")
+            if "." not in host or not re.fullmatch(r"[\w.-]+", host) or host.endswith(
+                (".localhost", ".local", ".internal", ".lan")
+            ) or re.fullmatch(r"(?:0x[0-9a-f]+|\d+)(?:\.(?:0x[0-9a-f]+|\d+))*", host):
+                raise ValueError("节点地址无效") from None
+        else:
+            target = getattr(address, "ipv4_mapped", None) or address
+            if not target.is_global or target.is_multicast or "%" in host:
+                raise ValueError("节点地址需为公网地址")
+    for group in doc["proxy-groups"]:
+        if group.get("type") not in ("select", "fallback", "url-test") or not isinstance(group.get("proxies"), list):
+            raise ValueError("请使用自带节点的选择组配置")
+        if any(not isinstance(ref, str) or (ref not in names and ref not in ("DIRECT", "REJECT"))
+               for ref in group["proxies"]):
+            raise ValueError("组内存在无效引用")
+    if not doc["proxy-groups"] or doc["proxy-groups"][0]["name"] != MANUAL:
+        raise ValueError("请选择含「手动选择」的主订阅或自动选线版")
+    rules = doc.get("rules")
+    if not isinstance(rules, list) or not all(isinstance(r, str) for r in rules) or rules[-1:] != ["MATCH,手动选择"]:
+        raise ValueError("请选择本项目的规则模式订阅")
+    grouped = regions(doc)
+    if not grouped:
+        raise ValueError("配置中缺少地区组，请选用原始订阅")
+    members = [name for group in grouped.values() for name in group]
+    if len(members) != len(set(members)) or not set(members).issubset(p["name"] for p in doc["proxies"]):
+        raise ValueError("地区组含有重复或无效节点")
+    return doc
+
+
+def binary_path(value):
+    if value:
+        path = Path(value).expanduser()
+        if path.is_file():
+            return path.resolve()
+        raise ValueError("找不到指定的 Mihomo 内核")
+    for name in ("mihomo", "verge-mihomo", "mihomo-windows-amd64-compatible"):
+        path = shutil.which(name + (".exe" if os.name == "nt" else ""))
+        if path:
+            return Path(path).resolve()
+    if os.name == "nt":
+        roots = [Path(os.environ[key]) for key in ("ProgramFiles", "ProgramFiles(x86)", "LOCALAPPDATA")
+                 if os.environ.get(key)]
+        roots.extend((Path("D:/"), Path("C:/")))
+        for root in roots:
+            for folder in ("Clash Verge", "Clash Verge Rev", "Programs/Clash Verge", "Programs/Clash Verge Rev"):
+                path = root / folder / "verge-mihomo.exe"
+                if path.is_file():
+                    return path
+    if INTERACTIVE:
+        chosen = input("请拖入 verge-mihomo.exe 或 mihomo.exe，按回车确认。\n").strip().strip('"')
+        if chosen:
+            return binary_path(chosen)
+    raise ValueError("找不到内核，请用 --binary 指定 verge-mihomo.exe 或 mihomo 的完整路径")
+
+
+@lru_cache(maxsize=1)
+def tls_context():
+    context = ssl.create_default_context()
+    context.set_alpn_protocols(["http/1.1"])
+    return context
+
+
+def probe(port, host, path, expected, keyword=b""):
+    """Explicit CONNECT keeps the SNI, certificate check and destination on the assigned path."""
+    start = time.monotonic()
+    conn = http.client.HTTPSConnection("127.0.0.1", port, context=tls_context(), timeout=TIMEOUT)
+    conn.set_tunnel(host, 443)
+    try:
+        conn.request("GET", path, headers={"Host": host, "User-Agent": "Mozilla/5.0",
+                     "Accept-Encoding": "identity", "Cache-Control": "no-cache"})
+        connection = conn.sock
+        with conn.getresponse() as response:
+            if response.status != expected:
+                if "/sorry/" in str(response.getheader("Location", "")).lower():
+                    return "challenge", 0
+                return "redirect" if 300 <= response.status < 400 else f"http_{response.status}", 0
+            if keyword:
+                body = bytearray()
+                while not response.isclosed() and len(body) < MAX_BODY:
+                    remaining = TIMEOUT - (time.monotonic() - start)
+                    if remaining <= 0:
+                        return "timeout", 0
+                    if connection:
+                        connection.settimeout(remaining)
+                    chunk = response.read1(MAX_BODY - len(body))
+                    if not chunk:
+                        break
+                    body.extend(chunk)
+                page = body.lower()
+                if any(marker in page for marker in CHALLENGES):
+                    return "challenge", 0
+                if b"<html" not in page or keyword not in page:
+                    return "unexpected_page", 0
+        elapsed = time.monotonic() - start
+        if elapsed > TIMEOUT:
+            return "timeout", 0
+        return "", max(1, round(elapsed * 1000))
+    except TimeoutError:
+        return "timeout", 0
+    except ssl.SSLError:
+        return "tls", 0
+    except (http.client.HTTPException, OSError):
+        return "connection", 0
+    finally:
+        conn.close()
+
+
+def check_node(port, specialist=False):
+    reason, delay = probe(port, "www.google.com", "/generate_204", 204)
+    if reason:
+        return {"reason": "204_" + reason}
+    reason, _ = probe(port, "www.google.com", "/", 200, b"google")
+    if reason:
+        return {"reason": "home_" + reason}
+    result = {"reason": "", "ms": delay}
+    if specialist:
+        for path in ("/app", "/?hl=en-GB"):
+            reason, _ = probe(port, "gemini.google.com", path, 200, b"gemini")
+            if reason:
+                break
+        result["gemini"] = not reason
+        if reason:
+            result["gemini_reason"] = "gemini_" + reason
+    return result
+
+
+@contextmanager
+def kernel(nodes, executable, folder, ipv6):
+    """Hold all port reservations until the instant the isolated kernel starts."""
+    with ExitStack() as sockets:
+        listeners, proxies, ports = [], [], {}
+        for i, proxy in enumerate(nodes):
+            sock = sockets.enter_context(socket.socket())
+            sock.bind(("127.0.0.1", 0))
+            port = sock.getsockname()[1]
+            alias = f"node-{i}"
+            ports[proxy["name"]] = port
+            proxies.append(dict(proxy, name=alias))
+            listeners.append({"type": "mixed", "listen": "127.0.0.1", "port": port,
+                              "name": f"check-{i}", "proxy": alias})
+        config = {"proxies": proxies, "listeners": listeners, "rules": ["MATCH,REJECT"],
+                  "mode": "rule", "log-level": "silent", "allow-lan": False, "ipv6": ipv6,
+                  "tcp-concurrent": True, "unified-delay": True, "find-process-mode": "off"}
+        path = folder / "check.yaml"
+        path.write_text(json.dumps(config, ensure_ascii=False), encoding="utf8")
+    proc = subprocess.Popen([str(executable), "-d", str(folder), "-f", str(path)],
+                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                            creationflags=WINDOW_FLAGS)
+    try:
+        waiting = set(ports.values())
+        deadline = time.monotonic() + 12
+        while waiting:
+            if proc.poll() is not None or time.monotonic() >= deadline:
+                raise RuntimeError("Mihomo 测试内核启动失败，请检查版本及节点格式")
+            for port in tuple(waiting):
+                try:
+                    with socket.create_connection(("127.0.0.1", port), timeout=0.15):
+                        waiting.remove(port)
+                except OSError:
+                    break
+            if waiting:
+                time.sleep(0.1)
+        yield ports
+        if proc.poll() is not None:
+            raise RuntimeError("测试内核提前退出，本次结果已丢弃")
+    finally:
+        if proc.poll() is None:
+            proc.terminate()
+            try:
+                proc.wait(timeout=4)
+            except subprocess.TimeoutExpired:
+                proc.kill()
+                proc.wait(timeout=4)
+
+
+def candidates(columns, proxies):
+    """Cover regions first, then spread the risk of shared accounts expiring together."""
+    region = {name: index for index, members in enumerate(columns) for name in members}
+    left = list(dict.fromkeys(name for row in zip_longest(*columns) for name in row if name))
+    families = {}
+    for proxy in proxies:
+        # Compare only in memory. Never include credentials or account hashes in the report.
+        credentials = tuple(str(proxy.get(k) or "") for k in ("uuid", "password", "auth", "username"))
+        identity = credentials if any(credentials) else proxy.get("server", proxy["name"])
+        families[proxy["name"]] = (proxy["type"], identity)
+    family_count, region_count = Counter(), Counter()
+    transports = set()
+
+    def rank(name):
+        area, family = region[name], families[name]
+        return (region_count[area] > 0, family_count[family], region_count[area],
+                (area, family[0]) in transports)
+
+    selected = []
+    while left and len(selected) < MAX_ACTIVE:
+        # min keeps the original local ranking when the priorities are tied.
+        name = min(left, key=rank)
+        left.remove(name)
+        selected.append(name)
+        area, family = region[name], families[name]
+        family_count[family] += 1
+        region_count[area] += 1
+        transports.add((area, family[0]))
+    return selected
+
+
+def sample(doc, limit):
+    """A short test should reach several regions even if the source is sorted by country."""
+    if not limit or limit >= len(doc["proxies"]):
+        return doc["proxies"]
+    columns = list(regions(doc).values())
+    picks = candidates(columns, doc["proxies"])
+    lookup = {p["name"]: p for p in doc["proxies"]}
+    spread = (name for row in zip_longest(*columns) for name in row if name)
+    order = dict.fromkeys([*picks, *spread, *lookup])
+    return [lookup[name] for name in list(order)[:limit]]
+
+
+def specialist_names(doc):
+    groups = {g["name"]: g["proxies"] for g in doc["proxy-groups"]}
+    nodes = {p["name"] for p in doc["proxies"]}
+    # Older profiles exposed verified specialists directly in the Gemini selector.
+    entries = groups.get(SPECIAL, groups.get(GEMINI, []))
+    return [name for name in dict.fromkeys(entries) if name in nodes]
+
+
+def measure(doc, executable, workers, rounds, progress, limit=0):
+    specialists = set(specialist_names(doc))
+    pending = sample(doc, limit)
+    checks = {}
+    tls_context()
+    with tempfile.TemporaryDirectory(prefix="clash-check-") as tmp, ThreadPoolExecutor(workers) as pool:
+        for turn in range(rounds):
+            if not pending:
+                break
+            for pos in range(0, len(pending), BATCH_SIZE):
+                batch = pending[pos:pos + BATCH_SIZE]
+                with kernel(batch, executable, Path(tmp), doc.get("ipv6", True)) as ports:
+                    jobs = {name: pool.submit(check_node, port, name in specialists)
+                            for name, port in ports.items()}
+                    for name, job in jobs.items():
+                        row = job.result()
+                        prior = checks.get(name, {})
+                        if not row["reason"]:
+                            row["ms"] = max(prior.get("ms", 0), row["ms"])
+                            if name in specialists:
+                                row["gemini"] = row["gemini"] and prior.get("gemini", True)
+                                if prior.get("gemini_reason"):
+                                    row["gemini_reason"] = prior["gemini_reason"]
+                        checks[name] = row
+                progress(turn + 1, min(pos + len(batch), len(pending)), len(pending))
+            pending = [p for p in pending if not checks[p["name"]]["reason"]]
+    return checks
+
+
+def regions(doc):
+    groups = {g["name"]: g for g in doc["proxy-groups"]}
+    result = {}
+    for name in groups[MANUAL]["proxies"]:
+        if name in SHORTLISTS or name == AUTO or name not in groups:
+            continue
+        if not re.fullmatch(r"[\u3400-\u9fff]{2,12}|[A-Z]{2}", name):
+            continue
+        group = groups.get(LOCAL + name, groups[name])
+        result[name] = group["proxies"]
+    return result
+
+
+def build_output(doc, checks):
+    """Rebuild selectors bottom-up. Refill cross-region slots from local survivors."""
+    groups = {g["name"]: g for g in doc["proxy-groups"]}
+    geo = regions(doc)
+    surviving = {name for name, row in checks.items() if not row["reason"]}
+    ordinary = {n for members in geo.values() for n in members}
+
+    def ranked(members):
+        return sorted((name for name in members if name in surviving and name in ordinary),
+                      key=lambda n: checks[n]["ms"])
+
+    visible, hidden, columns = [], [], []
+    for name in groups[MANUAL]["proxies"]:
+        if name not in geo and name not in SHORTLISTS:
+            continue
+        members = ranked(geo[name] if name in geo else groups[name]["proxies"])
+        if not members:
+            continue
+        if name in geo:
+            columns.append(members)
+        helper = LOCAL + name
+        visible.append({"name": name, "type": "select", "proxies": [helper, *members]})
+        hidden.append({"name": helper, "type": "fallback", "proxies": members, "hidden": True,
+                       "url": GOOGLE, "expected-status": "204", "timeout": 5000, "interval": 120,
+                       "lazy": True, "max-failed-times": 2})
+    if not columns:
+        return None
+    columns.sort(key=lambda members: checks[members[0]]["ms"])
+    pool = candidates(columns, doc["proxies"])
+    hidden.append({"name": AUTO, "type": "url-test", "proxies": pool, "hidden": True,
+                   "url": GOOGLE, "expected-status": "204", "interval": 180, "lazy": False,
+                   "tolerance": 150, "timeout": 6000, "max-failed-times": 2})
+    menu = [AUTO, *(g["name"] for g in visible)]
+    if "DIRECT" in groups[MANUAL]["proxies"]:
+        menu.append("DIRECT")
+    selectors = [{"name": MANUAL, "type": "select", "proxies": menu}]
+    kept = {n for members in columns for n in members}
+    if GEMINI in groups:
+        api = [n for n in specialist_names(doc)
+               if checks.get(n, {}).get("gemini") is True and n in surviving]
+        choices = [MANUAL]
+        if api:
+            choices = [SPECIAL, *api, MANUAL]
+            kept.update(api)
+            hidden.append({"name": SPECIAL, "type": "url-test", "hidden": True,
+                           "proxies": api + api[:1] if len(api) > 1 else api,
+                           "url": GEMINI_URL, "expected-status": "200/204", "interval": 180,
+                           "timeout": 6000, "tolerance": 30000, "lazy": True, "max-failed-times": 2})
+        else:
+            choices.extend(g["name"] for g in visible if g["name"] in ("美国优选", "网页优先")
+                           and g["name"] in groups[GEMINI]["proxies"])
+        selectors.append({"name": GEMINI, "type": "select", "proxies": choices})
+    allowed = {"DIRECT", "REJECT", *(group["name"] for group in selectors)}
+    for rule in doc["rules"]:
+        parts = rule.split(",")
+        if len(parts) < 2:
+            raise ValueError("分流规则缺少目标")
+        target = parts[-2] if parts[-1] == "no-resolve" else parts[-1]
+        if target not in allowed or parts[0] not in (
+            "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "PROCESS-NAME",
+            "IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP", "MATCH",
+        ):
+            raise ValueError("请选择本项目内置分流规则的配置")
+    result = {key: doc[key] for key in ("mixed-port", "ipv6", "x-routing-rules") if key in doc}
+    result.update({"allow-lan": False, "mode": "rule", "log-level": "warning",
+                   "profile": {"store-selected": True}, "unified-delay": True, "tcp-concurrent": True,
+                   "proxies": [p for p in doc["proxies"] if p["name"] in kept],
+                   "proxy-groups": selectors + visible + hidden, "rules": doc["rules"]})
+    return result
+
+
+def report(doc, checks, output, label, rounds, digest):
+    kept = {p["name"] for p in output["proxies"]} if output else set()
+    counts = []
+    for name, members in regions(doc).items():
+        tested = [n for n in members if n in checks]
+        if not tested:
+            continue
+        delays = [checks[n]["ms"] for n in tested if n in kept]
+        counts.append({"region": name, "tested": len(tested), "passed": len(delays),
+                       "best_ms": min(delays, default=None)})
+    failed = Counter(row["reason"] or row.get("gemini_reason", "policy_excluded")
+                     for name, row in checks.items() if name not in kept)
+    return {
+        "schema": "free-clash-local/v1", "label": label,
+        "checked_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "source_sha256": digest, "source_count": len(doc["proxies"]),
+        "input_count": len(checks), "passed_count": len(kept), "rounds": rounds,
+        "gemini_passed": sum(n in kept and row.get("gemini") is True for n, row in checks.items()),
+        "failures": dict(failed), "regions": counts,
+    }
+
+
+def write_results(files):
+    """Stage beside the destinations, and restore prior files on a replacement failure."""
+    pending = {}
+    saved = {}
+    done = []
+    with ExitStack() as cleanup:
+        for path, data in files.items():
+            path.parent.mkdir(parents=True, exist_ok=True)
+            if path.exists() and not path.is_file():
+                raise ValueError("输出位置须为文件")
+            with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as stream:
+                pending[path] = Path(stream.name)
+                cleanup.callback(pending[path].unlink, missing_ok=True)
+                stream.write(data)
+            if path.exists():
+                with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as stream:
+                    saved[path] = Path(stream.name)
+                    cleanup.callback(saved[path].unlink, missing_ok=True)
+                shutil.copyfile(path, saved[path])
+        try:
+            for path, temporary in pending.items():
+                os.replace(temporary, path)
+                done.append(path)
+        except OSError:
+            for path in reversed(done):
+                if path in saved:
+                    os.replace(saved[path], path)
+                else:
+                    path.unlink(missing_ok=True)
+            raise
+
+
+def progress(turn, checked, count):
+    print(f"第 {turn} 轮 · 已检查 {checked}/{count}", file=sys.stderr, flush=True)
+
+
+def encode(value):
+    return (json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False) + "\n").encode()
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--source", default=DEFAULT_SOURCE, help="本地文件或本项目 HTTPS 订阅")
+    parser.add_argument("--binary", help="Mihomo 或 verge-mihomo.exe 路径")
+    default_dir = Path(sys.executable).parent if PORTABLE and INTERACTIVE else Path.cwd()
+    parser.add_argument("--output", type=Path, default=default_dir / "clash-local.yaml")
+    parser.add_argument("--report", type=Path, help="本地报告，默认与配置保存在一起")
+    parser.add_argument("--label", default="当前网络", help="自填网络标签，如「家中宽带」")
+    parser.add_argument("--max-nodes", type=int, default=0, help="限制本轮检查数量，默认检查全部")
+    parser.add_argument("--workers", type=int, default=6, help="并行检查数，默认 6")
+    parser.add_argument("--rounds", type=int, choices=(1, 2), default=2, help="默认复核首轮通过的线路")
+    args = parser.parse_args(["--source", sys.argv[1]] if argv is None and YAML_DROP else argv)
+    if args.max_nodes < 0 or not 1 <= args.workers <= 16:
+        parser.error("检查数应为非负数，并行数应为 1 到 16")
+    label = args.label.strip()
+    if INTERACTIVE and argv is None:
+        label = input("请输入网络名称，例如杭州电信。直接回车可跳过。\n").strip() or label
+    if not 1 <= len(label) <= 40 or not label.isprintable():
+        parser.error("请使用 1 到 40 个字符的网络标签")
+    dest = args.output.resolve()
+    receipt = (args.report or dest.with_suffix(".local-report.json")).resolve()
+    if dest == receipt:
+        parser.error("输出配置和报告应分别保存")
+    executable = binary_path(args.binary)
+    if executable in (dest, receipt):
+        parser.error("输出位置与 Mihomo 内核冲突")
+    try:
+        data = read_source(args.source)
+    except (OSError, http.client.HTTPException):
+        if not INTERACTIVE or args.source != DEFAULT_SOURCE:
+            raise
+        path = input("订阅下载失败。可将已下载的 auto.yaml 拖入窗口，按回车继续。\n")
+        args.source = path.strip().strip('"')
+        data = read_source(args.source)
+    if "://" not in args.source and Path(args.source).resolve() in (dest, receipt):
+        parser.error("请将源文件、输出配置和报告分别保存")
+    doc = load_config(data)
+    print(f"已读取 {len(doc['proxies'])} 条线路，开始检查 Google 204 和首页。", file=sys.stderr)
+    checks = measure(doc, executable, args.workers, args.rounds, progress, args.max_nodes)
+    output = build_output(doc, checks)
+    digest = hashlib.sha256(data).hexdigest()
+    summary = report(doc, checks, output, label, args.rounds, digest)
+    files = {receipt: encode(summary)}
+    if output:
+        files[dest] = encode(output)
+    write_results(files)
+    print(f"本轮保留 {summary['passed_count']}/{summary['input_count']} 条。报告保存在 {receipt}")
+    if not output:
+        print("本轮没有可用的普通线路。已保留原配置。", file=sys.stderr)
+        return 2
+    print(f"在 Clash Verge 中导入本地配置 {dest}")
+    return 0
+
+
+if __name__ == "__main__":
+    for stream in (sys.stdout, sys.stderr):
+        if stream is not None and not stream.isatty():
+            stream.reconfigure(encoding="utf-8", errors="replace")
+    try:
+        code = main()
+    except (OSError, ValueError, RuntimeError, http.client.HTTPException) as exc:
+        message = str(exc) if isinstance(exc, (ValueError, RuntimeError)) else type(exc).__name__
+        print("检测未完成，请检查订阅和内核。" + message, file=sys.stderr)
+        code = 1
+    except (EOFError, KeyboardInterrupt):
+        print("已取消检测。", file=sys.stderr)
+        code = 130
+    if INTERACTIVE and code != 130:
+        input("按回车退出。")
+    raise SystemExit(code)
