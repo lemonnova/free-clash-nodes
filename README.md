@@ -127,7 +127,7 @@ URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路请使用 Clash 配置
 <!-- dsh-gemini-v1 -->
 ## Gemini 独立选线
 
-本轮有 **2 条**专项线路通过复核。默认使用「🔄 Gemini 故障切换」，也可以在「🚀 Gemini」中手选线路或改为跟随「手动选择」。
+本轮有 **1 条**专项线路通过复核。默认使用「🔄 Gemini 故障切换」，也可以在「🚀 Gemini」中手选线路或改为跟随「手动选择」。
 
 <details>
 <summary>适用服务、健康检查与独立订阅</summary>
