@@ -900,6 +900,15 @@
       "type": "hysteria",
       "up": "100",
       "name": "美国 1-3MB/s 756e4d"
+    },
+    {
+      "type": "ss",
+      "server": "muivpn1.iyooz.ir",
+      "port": 1080,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "wESMQQdpdFbSD7eysPd6rpnAV_k-1eFU",
+      "udp": true,
+      "name": "🇸🇪 瑞典 1-3MB/s 52a219"
     }
   ],
   "proxy-groups": [
@@ -932,10 +941,25 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选",
-        "网页优先"
+        "🔄 Gemini 故障切换",
+        "🇸🇪 瑞典 1-3MB/s 52a219",
+        "手动选择"
       ]
+    },
+    {
+      "name": "🔄 Gemini 故障切换",
+      "type": "url-test",
+      "proxies": [
+        "🇸🇪 瑞典 1-3MB/s 52a219"
+      ],
+      "hidden": true,
+      "url": "https://gemini.google.com/app",
+      "expected-status": "200/204",
+      "timeout": 6000,
+      "tolerance": 30000,
+      "lazy": true,
+      "interval": 180,
+      "max-failed-times": 2
     },
     {
       "name": "香港",
@@ -1769,11 +1793,15 @@
     "modified_at": "2026-12-21T18:35:41.822137+00:00"
   },
   "x-dsh-gemini": {
-    "version": 1,
-    "stamp": "",
-    "api": [],
+    "version": 2,
+    "stamp": "20261222-040501",
+    "api": [
+      "🇸🇪 瑞典 1-3MB/s 52a219"
+    ],
     "backup": [],
-    "added": [],
+    "added": [
+      "🇸🇪 瑞典 1-3MB/s 52a219"
+    ],
     "main_count": 78
   }
 }
