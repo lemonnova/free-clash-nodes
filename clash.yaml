@@ -2699,6 +2699,24 @@
       "type": "hysteria",
       "up": "100",
       "name": "美国 1-3MB/s 756e4d"
+    },
+    {
+      "type": "vless",
+      "server": "56.10.133.160",
+      "port": 443,
+      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "network": "tcp",
+      "tls": true,
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "aws.powerfull.pradmaz.online",
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g",
+        "short-id": "819a87bf1651bf44",
+        "support-x25519mlkem768": true
+      },
+      "name": "🇸🇬 新加坡 <1MB/s 226f21"
     }
   ],
   "proxy-groups": [
@@ -2741,10 +2759,25 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选",
-        "网页优先"
+        "🔄 Gemini 故障切换",
+        "🇸🇬 新加坡 <1MB/s 226f21",
+        "手动选择"
       ]
+    },
+    {
+      "name": "🔄 Gemini 故障切换",
+      "type": "url-test",
+      "proxies": [
+        "🇸🇬 新加坡 <1MB/s 226f21"
+      ],
+      "hidden": true,
+      "url": "https://gemini.google.com/app",
+      "expected-status": "200/204",
+      "timeout": 6000,
+      "tolerance": 30000,
+      "lazy": true,
+      "interval": 180,
+      "max-failed-times": 2
     },
     {
       "name": "香港",
@@ -4301,11 +4334,15 @@
     "modified_at": "2026-12-21T01:19:45.505801+00:00"
   },
   "x-dsh-gemini": {
-    "version": 1,
-    "stamp": "",
-    "api": [],
+    "version": 2,
+    "stamp": "20261221-100501",
+    "api": [
+      "🇸🇬 新加坡 <1MB/s 226f21"
+    ],
     "backup": [],
-    "added": [],
+    "added": [
+      "🇸🇬 新加坡 <1MB/s 226f21"
+    ],
     "main_count": 225
   }
 }
