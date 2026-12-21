@@ -14,6 +14,24 @@ For rotating checks, `telegram_feeds.discovery_page(labels, known_channels, last
 
 Treat the returned rows as candidates. The published daily pool requires a 204 response from `https://www.google.com/generate_204` and an accessible Google homepage through each node. It excludes failed or untested rows before generating the regional selectors and all URI formats. Gemini has additional page and stability checks.
 
+## Telegram quick scan
+
+Run from the repository root with Python 3.10 or later and PyYAML.
+
+    python -m pip install PyYAML
+    python tools/pool/telegram_quick_scan.py
+    python tools/pool/telegram_quick_scan.py --discover --fresh
+
+The default scan reads the catalog's public Telegram channels. Pass space-separated channel names to select a subset. The command prints JSON counts and caches the summary for three minutes in `~/.cache/free-clash-nodes/`. Use `--fresh` for a new scan.
+
+The baseline is the checked-out `clash.yaml`. With `--discover`, the scanner also reads the public GitHub feeds in the catalog, adds them to the baseline, and checks up to 16 additional channels identified from repeated credits. Use `--discover --page 2` when `discovery_pages` shows another batch.
+
+- `all_unique_endpoints` counts distinct Telegram candidates across the selected and discovered channels.
+- `new_vs_baseline` counts candidates missing from the baseline. Check `catalog_feeds_failed` for partial coverage.
+- `new_from_discovery_only` also excludes candidates already in the selected channels. Each new endpoint is credited to its first discovered channel.
+
+The command reads public posts and subscription documents. Connection, Google, and speed checks run separately during publication.
+
 ## Run the offline tests
 
     python -m unittest discover -s tools/pool -v
