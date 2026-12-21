@@ -2699,6 +2699,15 @@
       "type": "hysteria",
       "up": "100",
       "name": "美国 1-3MB/s 756e4d"
+    },
+    {
+      "type": "ss",
+      "server": "18.130.66.14",
+      "port": 443,
+      "cipher": "2022-blake3-chacha20-poly1305",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=",
+      "udp": true,
+      "name": "🇩🇪 德国 1-3MB/s 564ffc"
     }
   ],
   "proxy-groups": [
@@ -2741,10 +2750,25 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选",
-        "网页优先"
+        "🔄 Gemini 故障切换",
+        "🇩🇪 德国 1-3MB/s 564ffc",
+        "手动选择"
       ]
+    },
+    {
+      "name": "🔄 Gemini 故障切换",
+      "type": "url-test",
+      "proxies": [
+        "🇩🇪 德国 1-3MB/s 564ffc"
+      ],
+      "hidden": true,
+      "url": "https://gemini.google.com/app",
+      "expected-status": "200/204",
+      "timeout": 6000,
+      "tolerance": 30000,
+      "lazy": true,
+      "interval": 180,
+      "max-failed-times": 2
     },
     {
       "name": "香港",
@@ -4301,11 +4325,15 @@
     "modified_at": "2026-12-21T05:08:18.590318+00:00"
   },
   "x-dsh-gemini": {
-    "version": 1,
-    "stamp": "",
-    "api": [],
+    "version": 2,
+    "stamp": "20261221-180501",
+    "api": [
+      "🇩🇪 德国 1-3MB/s 564ffc"
+    ],
     "backup": [],
-    "added": [],
+    "added": [
+      "🇩🇪 德国 1-3MB/s 564ffc"
+    ],
     "main_count": 225
   }
 }

@@ -3,32 +3,24 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- type: vless
-  server: 56.10.133.160
+- type: ss
+  server: 18.130.66.14
   port: 443
-  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  network: tcp
-  tls: true
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-  flow: xtls-rprx-vision
-  servername: aws.powerfull.pradmaz.online
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
-    short-id: 819a87bf1651bf44
-    support-x25519mlkem768: true
-  name: 🇸🇬 新加坡 <1MB/s 226f21
+  name: 🇩🇪 德国 1-3MB/s 564ffc
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇸🇬 新加坡 <1MB/s 226f21
+  - 🇩🇪 德国 1-3MB/s 564ffc
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇸🇬 新加坡 <1MB/s 226f21
+  - 🇩🇪 德国 1-3MB/s 564ffc
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
