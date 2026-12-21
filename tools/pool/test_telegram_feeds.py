@@ -1,7 +1,7 @@
 import datetime as dt
 import unittest
 
-from telegram_feeds import parse_preview, public_subscriptions, public_uris, suggest_channels
+from telegram_feeds import discovery_page, parse_preview, public_subscriptions, public_uris, suggest_channels
 
 
 class ChannelPreview(unittest.TestCase):
@@ -91,3 +91,31 @@ class ChannelPreview(unittest.TestCase):
         names += ['mail@somevpn.example @onlyonce_vpn @freebot @random_name'] * 2
         self.assertEqual(suggest_channels(names, ['Known_VPN']), ['new_config','routedpublic'])
         self.assertEqual(suggest_channels(names, ['Known_VPN'],limit=1), ['new_config'])
+
+    def test_rotation_survives_changed_rankings_and_supports_manual_pages(self):
+        labels = [f'@config_{i:02}' for i in range(44) for _ in range(3)]
+        excluded = ['config_03']
+        history = {}
+        pages = []
+        for page in range(1, 4):
+            batch, count = discovery_page(labels, excluded, page=page)
+            self.assertEqual(count, 3)
+            self.assertLessEqual(len(batch), 16)
+            pages.extend(batch)
+        self.assertEqual(len(set(pages)), 43)
+        self.assertNotIn('config_03', pages)
+        first, _ = discovery_page(labels, excluded, limit=50)
+        self.assertEqual(first, pages[:16])
+        history.update(dict.fromkeys(first, 1))
+        labels = list(reversed(labels)) + ['@new_config'] * 10
+        second, _ = discovery_page(labels, excluded, last_checked=history)
+        self.assertEqual(second[0], 'new_config')
+        self.assertFalse(set(first).intersection(second))
+        history.update(dict.fromkeys(second, 2))
+        third, _ = discovery_page(labels, excluded, last_checked=history)
+        self.assertEqual(len(set(first + second + third)), 44)
+        self.assertFalse(set(second).intersection(third))
+        with self.assertRaises(ValueError):
+            discovery_page(labels, excluded, page=4)
+        self.assertEqual(discovery_page(labels, excluded, limit=0), ([], 0))
+        self.assertEqual(discovery_page([], excluded), ([], 0))

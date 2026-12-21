@@ -31,6 +31,28 @@ def suggest_channels(labels, excluded=(), limit=16):
     return [name for name, count in mentions.most_common(limit) if count >= 3]
 
 
+def discovery_page(labels, excluded, limit=16, *, last_checked=None, page=1):
+    """Choose new and least recently checked previews first, breaking ties by mentions."""
+    if type(limit) is not int or limit <= 0:
+        return [], 0
+    size = min(limit, 16)
+    names = suggest_channels(labels, excluded, limit=None)
+    checked = last_checked if isinstance(last_checked, dict) else {}
+
+    def last_day(name):
+        value = checked.get(name)
+        return value if type(value) is int and value > 0 else 0
+
+    names.sort(key=last_day)
+    count = (len(names) + size - 1) // size
+    if not count and page == 1:
+        return [], 0
+    if type(page) is not int or not 1 <= page <= count:
+        raise ValueError(f'choose a discovery page between 1 and {count}' if count else 'no discovery pages')
+    start = (page - 1) * size
+    return names[start:start+size], count
+
+
 @dataclass(frozen=True)
 class Preview:
     recent_posts: int
