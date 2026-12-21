@@ -68,6 +68,8 @@ https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64
 
 每天约 07:30（北京时间）尝试运行更新。执行更新的电脑需要开机并联网。任务失败时会保留上一版，并在状态文件标注情况。节点可能在两次检测之间失效。
 
+普通节点距上次检测满 4 小时后，在下一次成功的 Gemini 定时更新后尝试复核 Google 204 和首页。复核覆盖最近一次完整测速的全部合格节点，恢复连通的线路可以重新入选。下载速度和出口地区保留原测量时间，复核时间与数量见 [运行状态](https://github.com/lemonnova/free-clash-nodes/blob/main/status.json) 的 `google_recheck`。
+
 测试在杭州移动网络完成。每个候选节点须通过双 HTTPS 目标连通检查，五次连接至少成功四次，并通过连续三轮下载测速。最低速度为 0.5 MB/s，高速组门槛为 2.0 MB/s。详细结果见 [实测清单](https://github.com/lemonnova/free-clash-nodes/blob/main/NODES.md)。
 
 本机抓取订阅源时可以使用本地代理，节点测速不经该上游代理。出口地区依据实测结果，来自中国大陆的节点会排除。
