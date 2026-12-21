@@ -1,106 +1,87 @@
-<div align="center">
+<p align="center">
+  <a href="https://lemonnova.github.io/free-clash-nodes/"><img src="docs/images/hero.png" width="100%" alt="每日免费 Clash 节点池 · 同地区自动切换与本机复测"></a>
+</p>
 
-<h1>每日免费 Clash 节点池</h1>
-<p>杭州移动实测 · 本机复测 · 跨网络报告对比</p>
-<p><a href="https://lemonnova.github.io/free-clash-nodes/"><strong>🌐 打开节点池首页，查看状态、筛选结果并复制订阅</strong></a></p>
-<p><a href="https://github.com/lemonnova/free-clash-nodes/blob/main/status.json">运行状态</a>　·　<a href="https://github.com/lemonnova/free-clash-nodes/blob/main/NODES.md">实测清单</a>　·　<a href="https://github.com/lemonnova/free-clash-nodes/blob/main/SOURCES.md">来源审计</a>　·　<a href="https://github.com/lemonnova/free-clash-nodes/tree/main/rules">规则与许可</a></p>
-</div>
+<p align="center">
+  <a href="https://lemonnova.github.io/free-clash-nodes/"><strong>节点池首页</strong></a>　·　<a href="https://lemonnova.github.io/free-clash-nodes/#subscriptions"><strong>复制订阅</strong></a>　·　<a href="https://lemonnova.github.io/free-clash-nodes/#local"><strong>对比网络</strong></a>
+</p>
 
-> 本仓库不运营节点。节点来自公开订阅源，可能随时失效。请勿用免费节点处理敏感账号或重要数据。
+<p align="center">
+  <strong>68 / 225</strong> 条普通线路通过　·　<strong>12</strong> 个地区　·　亚洲高速 <strong>5</strong> 条<br>
+  <sub>Google 检测 · 2026-12-21 21:30（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+</p>
 
 ## 快速使用
 
-### Clash / Mihomo
+点二维码可放大扫码，右键点击列名可复制订阅地址。也可在[网页订阅面板](https://lemonnova.github.io/free-clash-nodes/#subscriptions)一键复制。
 
-在客户端添加一条远程配置订阅，粘贴以下地址。也可以打开网页，使用订阅卡片上的复制按钮。
+<div align="center">
+
+| [跨区自动](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) | [主配置](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) | [v2rayN](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) |
+| :---: | :---: | :---: |
+| <a href="docs/images/auto.png"><img src="docs/images/auto.png" width="196" alt="自动选线版订阅二维码"></a> | <a href="docs/images/clash.png"><img src="docs/images/clash.png" width="196" alt="Clash 主配置订阅二维码"></a> | <a href="docs/images/v2rayn.png"><img src="docs/images/v2rayn.png" width="196" alt="v2rayN订阅二维码"></a> |
+| 延迟择优 | 同区切换 | Base64 |
+
+</div>
+
+**首次使用 Mihomo**，添加远程配置并粘贴自动选线版地址，然后在「手动选择」中点「跨区自动」。
+
+```text
+https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml
+```
+
+<details>
+<summary><strong>订阅选择</strong> · 主配置、亚洲、高速、URI 和 Base64 地址</summary>
+
+**Clash / Mihomo 主配置**
 
 ```text
 https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml
 ```
 
-在「手动选择」里选地区，默认使用该地区第一条健康的线路。展开地区组可指定单个节点，点回「自动切换 · 地区名」即可恢复同地区故障转移。
-
-例如选「美国」后，展开「美国」可选「自动切换 · 美国」或任意美国节点。自动模式按实测顺序检查，全部失效时可手动改选其他地区。Gemini 单独选线。
-
-若多个地区超时，可单独导入[本地自动选线版](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml)，在「手动选择」中选「跨区自动」。Mihomo 在使用端按 Google 204 延迟择优，每 3 分钟复查最多 36 条候选。手选地区后仅在该区切换。
-
-跨区候选先覆盖不同地区，再优先选择登录凭据不同的线路，兼顾地区和协议分布。这样能减少同一组凭据失效时受影响的候选数。无账号的线路按协议和服务器区分。
-
-### 在自己的宽带上复测
-
-发布端使用杭州移动。同一个节点换到杭州电信、联通或校园网，连通性和延迟都可能变化。节点名称里的速度档来自发布端。
-
-1. 在实际使用的电脑上运行[本机复测工具](https://github.com/lemonnova/free-clash-nodes/tree/main/tools/client)。默认逐条检查 Google 204 和首页，首轮通过后再测一轮。专项线路还要检查两个 Gemini 网页入口。
-2. 在 Clash Verge 里导入生成的 `clash-local.yaml`。工具按本机延迟重排地区内的线路，移除没有可用线路的地区。配置是本次快照，换网络后可以重新生成。
-3. 在[报告对比页](https://lemonnova.github.io/free-clash-nodes/#local)选择 `.local-report.json` 查看地区通过数、延迟和失败原因。报告只在浏览器里读取。跨网络比较时，请在两台电脑上使用同一份 YAML 文件、相同轮数，尽量同时完成全量检测。
-
-### v2rayN / v2rayNG
-
-添加订阅时选择 **Base64** 类型。v2rayN 可按下方地址添加订阅分组。
+**v2rayN / v2rayNG**
 
 ```text
 https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64
 ```
 
-只收录 v2rayN 支持的七种协议。HTTP 与 HTTPS 节点请使用 Clash / Mihomo 配置。
+| 文件 | 用途 |
+| --- | --- |
+| [clash.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) | 主配置，按地区选线，含 Gemini 专项分流 |
+| [sub/auto.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) | 自动选线版，支持跨区择优和手选地区 |
+| [sub/nodes.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) | 普通实测节点及分流规则 |
+| [sub/asia.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) | 香港、日本、新加坡、韩国、台湾、澳门 |
+| [sub/asia-fast.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) | 亚洲线路中三轮下载中位数达到 2.0 MB/s 的节点 |
+| [sub/nodes.txt](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) | 每行一条 URI |
+| [sub/nodes.b64](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) | URI 列表的 Base64 编码 |
+| [sub/v2rayn.b64](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) | v2rayN 兼容协议 |
+| [sub/v2rayn-asia.b64](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) | v2rayN 亚洲线路 |
 
-## 订阅选择
+URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路请使用 Clash 配置。需要跳过 TLS 证书验证的 VLESS 和 VMess 线路会从分享链接中排除。
 
-链接可直接打开。需要便捷复制时，请使用[网页订阅面板](https://lemonnova.github.io/free-clash-nodes/)。
+</details>
 
-| 文件 | 适合用途 | 内容说明 |
-|---|---|---|
-| [clash.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) | Clash / Mihomo 主配置 | 节点、分流规则与 Gemini 选线 |
-| [sub/auto.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) | 本地自动选线 | 跨区自动择优、地区和用途组故障转移 |
-| [sub/nodes.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) | 完整实测清单 | 全部合格节点与规则，不含 Gemini 专项选线 |
-| [sub/asia.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) | 亚洲地区 | 港、日、新、韩、台、澳节点 |
-| [sub/asia-fast.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) | 亚洲高速筛选 | 以三轮测速中位数筛选的高速节点 |
-| [sub/nodes.txt](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) | URI 文本 | 每行一条节点链接，不包含分流规则 |
-| [sub/nodes.b64](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) | Base64 文本 | 节点链接的 Base64 编码，不包含分流规则 |
-| [sub/v2rayn.b64](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) | v2rayN | Base64 格式的兼容节点 |
-| [sub/v2rayn-asia.b64](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) | v2rayN 亚洲 | 港、日、新、韩、台、澳节点 |
+## 怎么选线路
 
-订阅条目数与当前节点状态会变化。请以[运行状态](https://github.com/lemonnova/free-clash-nodes/blob/main/status.json)、[实测清单](https://github.com/lemonnova/free-clash-nodes/blob/main/NODES.md)和网页显示为准。
+[![三种选线方式。跨区自动按本机延迟择优，手选地区只在同区切换，指定节点后可点回自动切换。](docs/images/routing.png)](https://lemonnova.github.io/free-clash-nodes/#subscriptions)
 
----
+想固定地区时，在「手动选择」里点地区名。展开该地区可指定单条线路，点回 **自动切换 · 地区名** 恢复同区故障转移。全区失效时，可手动选其他地区。
 
-## 如何抓取与测试
+### 换了网络，很多节点超时？
 
-每天约 07:30（北京时间）尝试运行更新。执行更新的电脑需要开机并联网。任务失败时会保留上一版，并在状态文件标注情况。节点可能在两次检测之间失效。
-
-普通节点距上次检测满 4 小时后，在下一次成功的 Gemini 定时更新后尝试复核 Google 204 和首页。复核覆盖最近一次完整测速的全部合格节点，恢复连通的线路可以重新入选。下载速度和出口地区保留原测量时间，复核时间与数量见 [运行状态](https://github.com/lemonnova/free-clash-nodes/blob/main/status.json) 的 `google_recheck`。
-
-测试在杭州移动网络完成。每个候选节点须通过双 HTTPS 目标连通检查，五次连接至少成功四次，并通过连续三轮下载测速。最低速度为 0.5 MB/s，高速组门槛为 2.0 MB/s。详细结果见 [实测清单](https://github.com/lemonnova/free-clash-nodes/blob/main/NODES.md)。
-
-本机抓取订阅源时可以使用本地代理，节点测速不经该上游代理。出口地区依据实测结果，来自中国大陆的节点会排除。
-
-来源仓库、解析结果及单个节点的出处均见[来源审计](https://github.com/lemonnova/free-clash-nodes/blob/main/SOURCES.md)。节点由各上游作者或其上游维护者发布，本站只做收集、筛选、测速和整理。本轮从公开订阅源抓取候选。
-
----
-
-## 路由与安全说明
-
-YAML 配置包含 OpenAI、Telegram、YouTube 等服务规则。常规流量按本地直连、中国直连及手动选择策略分流。共享域名、ASN 和进程规则可能匹配到相关服务以外的流量。Mihomo 首次使用 ASN 或 GEOIP 规则时可能下载数据库。
-
-所有节点须经自身线路访问 Google。实测要求 `https://www.google.com/generate_204` 返回 204，且 Google 首页正常打开。地区自动切换也使用这个 204 地址。Gemini 专项另行检查应用页面和长连接。
-
-节点链接只包含节点信息，不包含分流规则。HTTPS 网站内容仍由 TLS 加密，但节点可能看到连接目标、时间和流量大小。请避免在免费节点上使用敏感账号。
-
-VLESS 或 VMess 若依赖跳过 TLS 证书校验才可连接，不会被导出为分享链接，以免降低客户端的证书安全设置。
-
-节点名称采用「中文地区 + 速度档 + 稳定身份」，例如 `香港 1-3MB/s 20d737`。速度档为 <1、1-3、3-6、6-10、10+ MB/s，按下限含、上限不含的区间划分。同一档内重测不会改名。精确中位速度见实测清单的「中位 MB/s」列。
-
-规则来源与修改记录见 [规则来源](https://github.com/lemonnova/free-clash-nodes/blob/main/rules/SOURCES.md)、[派生配置说明](https://github.com/lemonnova/free-clash-nodes/blob/main/rules/DERIVED_CONFIGS.md)。GPL-2.0 文本见 [许可文本](https://github.com/lemonnova/free-clash-nodes/blob/main/rules/LICENSE)。
-
-## 国内网络备用入口
-
-GitHub 原始订阅优先。网络无法访问时可尝试第三方转发地址。转发服务可能不可用、限速或缓存旧内容，实际状态以网页和原始订阅为准。
+1. 在实际使用的宽带上运行 [本机复测工具](https://github.com/lemonnova/free-clash-nodes/tree/main/tools/client)，默认检查两轮 Google 204 和首页。
+2. 将生成的 `clash-local.yaml` 导入 Clash Verge。工具会按本机延迟排序，移除没有可用线路的地区。
+3. 在[报告对比页](https://lemonnova.github.io/free-clash-nodes/#local)打开 `.local-report.json`，查看各地区通过数、最低延迟和失败原因。报告只在浏览器本地读取。
 
 <details>
 <summary>查看备用地址和测速筛选细则</summary>
 
-| 文件 | 备用地址 |
-|---|---|
+### 国内网络备用入口
+
+优先使用原始订阅。第三方转发服务可能限速、缓存旧文件或暂时不可用。
+
+| 文件 | 第三方转发 |
+| --- | --- |
 | `clash.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) |
 | `sub/auto.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) |
 | `sub/asia.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) |
@@ -111,31 +92,50 @@ GitHub 原始订阅优先。网络无法访问时可尝试第三方转发地址�
 | `sub/v2rayn.b64` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) |
 | `sub/v2rayn-asia.b64` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) |
 
-备用地址格式为 `https://gh-proxy.com/` 加上对应 GitHub 原始订阅地址。
+### 发布端如何检测
 
-### 优选分组的筛选标准
+| 检查 | 入选条件 |
+| --- | --- |
+| 连接 | 两个 HTTPS 目标，5 次连接至少成功 4 次 |
+| Google | 经节点访问 `https://www.google.com/generate_204` 返回 204，且首页返回正常的 200 页面 |
+| 速度 | 连续三轮下载的中位数至少 0.5 MB/s，亚洲高速组至少 2.0 MB/s |
+| 出口 | 以实测出口判定地区，排除中国大陆出口，同一已知出口保留一条 |
 
-主配置内的优选组会综合连接成功率、Google 可达性、HTTPS 响应和下载表现。亚洲精选范围为港、日、新、韩、台、澳。每次检测的分组数量和节点情况以实测清单为准。
+每天约 07:30（北京时间）尝试完整测速。普通节点距上次检测满 4 小时后，随下一次成功的 Gemini 定时更新尝试复核 Google。复核覆盖上轮完整测速的全部合格节点，恢复连通的线路可重新入选。速度和地区沿用完整测速结果，时间见[实测清单](NODES.md)。任务中断时保留上一版。
 
-### 来源与节点名称
+本轮候选来自公开订阅源。 [来源审计](SOURCES.md)列出公开来源与解析结果。「上代复测」表示曾发布的线路本轮复测后继续入选。抓取可经本地代理，节点测试各自独立连接目标。
 
-节点可能同时出现在多个公开来源中。逐条来源记录见来源审计表，「上代复测」表示节点来自上一轮已发布池，并在本轮重新测试后继续保留。
+节点名称采用「中文地区 + 速度档 + 稳定身份」，例如 `香港 1-3MB/s 20d737`。速度档为 `<1`、`1-3`、`3-6`、`6-10`、`10+ MB/s`，含下限、排除上限。同一档内重测不会改名。精确速度见实测清单的「中位 MB/s」列。
 
-测速速度以三轮结果的中位数记录。节点名称中的速度档为便于识别的区间值，精确值见实测清单。
+跨区自动每 3 分钟用 Google 204 复查最多 36 条候选。候选先覆盖地区，再分散共用账号的线路，兼顾协议分布。无账号线路按协议和服务器区分。普通优选组还参考 HTTPS 响应、下载表现和连接成功率。
 
-## 规则与许可
-
-五份 YAML 配置包含规则的派生内容。修改与再分发说明见 [派生配置说明](https://github.com/lemonnova/free-clash-nodes/blob/main/rules/DERIVED_CONFIGS.md)，上游规则来源见 [规则来源](https://github.com/lemonnova/free-clash-nodes/blob/main/rules/SOURCES.md)，许可文本见 [GPL-2.0](https://github.com/lemonnova/free-clash-nodes/blob/main/rules/LICENSE)。
+比较两条宽带时，请用同一份 YAML、相同轮数，尽量在相近时间完成全量检测。生成的配置是一次快照，换网络后可重新运行工具。Gemini 专项候选还需检查两个网页入口。
 
 </details>
+
+<details>
+<summary>分流规则、使用边界与许可</summary>
+
+配置包含 OpenAI、Telegram 和 YouTube 等服务规则。常规流量按本地直连、中国直连及手动选择分流。共享域名、ASN 和进程规则可能匹配到其他流量。Mihomo 首次使用 ASN 或 GEOIP 规则时可能下载数据库。
+
+五份 YAML 使用派生规则。修改和再分发请参阅[派生配置说明](rules/DERIVED_CONFIGS.md)、[规则来源](rules/SOURCES.md)和 [GPL-2.0 许可](rules/LICENSE)。
+
+</details>
+
+> 节点由公开来源提供，可能随时失效。运营方可以看到连接目标、时间和流量大小，请避免通过免费节点处理敏感账号或重要数据。
 
 <!-- dsh-gemini-v1 -->
 ## Gemini 独立选线
 
-主订阅 `clash.yaml` 内含 Gemini 专项分流。Gemini 网页、AI Studio、生成式 API、Antigravity 和 Cloud Code 的核心请求走「🚀 Gemini」。普通 Google 搜索、账号登录、YouTube 和 ChatGPT 继续使用主配置的常规规则。
+本轮有 **2 条**专项线路通过复核。默认使用「🔄 Gemini 故障切换」，也可以在「🚀 Gemini」中手选线路或改为跟随「手动选择」。
 
-通过专项复核时，Gemini 默认使用「🔄 Gemini 故障切换」。可改为手选单条线路，也可切回「手动选择」。配置使用时约每 3 分钟检查健康状态。备用线路供手动挑选，不计入专项合格线路数量。
+<details>
+<summary>适用服务、健康检查与独立订阅</summary>
 
-如果本轮没有专项合格线路，Gemini 会跟随主配置的手动选择。可选线路此时尚未通过 Gemini 专项确认。测试只验证匿名连通与性能，不能保证登录后的账号或服务可用。
+主配置和自动选线版将 Gemini 网页、AI Studio、生成式 API、Antigravity 和 Cloud Code 的核心请求交给「🚀 Gemini」。普通 Google 搜索、账号登录、YouTube 和 ChatGPT 走常规规则。
 
-普通节点及测速证据见 `sub/nodes.yaml`、`alive.json` 和 `NODES.md`。主订阅 `clash.yaml` 和自动选线版 `sub/auto.yaml` 均收录专项新增线路，供 Gemini 独立选线。另有独立订阅 `gemini/gemini.yaml`。
+有合格线路时，使用中约每 3 分钟检查一次健康状态，备用线路仅供手选。专项复核测试匿名网页访问和长连接，登录后的服务状态还取决于账号与网络环境。
+
+[独立订阅](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/gemini/gemini.yaml) · [专项实测](gemini/README.md) · [普通节点记录](alive.json)
+
+</details>

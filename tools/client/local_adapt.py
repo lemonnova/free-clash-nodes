@@ -527,7 +527,7 @@ def main(argv=None):
         parser.error("检查数应为非负数，并行数应为 1 到 16")
     label = args.label.strip()
     if INTERACTIVE and argv is None:
-        label = input("请输入网络名称，例如杭州电信。直接回车可跳过。\n").strip() or label
+        label = input("请输入网络简称，例如网络 A。直接回车可跳过。\n").strip() or label
     if not 1 <= len(label) <= 40 or not label.isprintable():
         parser.error("请使用 1 到 40 个字符的网络标签")
     dest = args.output.resolve()
