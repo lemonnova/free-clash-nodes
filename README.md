@@ -22,6 +22,8 @@ https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml
 
 例如选「美国」后，展开「美国」可选「自动切换 · 美国」或任意美国节点。自动模式按实测顺序检查，全部失效时可手动改选其他地区。Gemini 单独选线。
 
+若多个地区超时，可单独导入[本地自动选线版](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml)，在「手动选择」中选「跨区自动」。Mihomo 在使用端按 Google 204 延迟择优，每 3 分钟复查最多 36 条不同地区和协议的候选。手选地区后仅在该区切换。
+
 ### v2rayN / v2rayNG
 
 添加订阅时选择 **Base64** 类型。v2rayN 可按下方地址添加订阅分组。
@@ -39,6 +41,7 @@ https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64
 | 文件 | 适合用途 | 内容说明 |
 |---|---|---|
 | [clash.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) | Clash / Mihomo 主配置 | 节点、分流规则与 Gemini 选线 |
+| [sub/auto.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) | 本地自动选线 | 跨区自动择优、地区和用途组故障转移 |
 | [sub/nodes.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) | 完整实测清单 | 全部合格节点与规则，不含 Gemini 专项选线 |
 | [sub/asia.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) | 亚洲地区 | 港、日、新、韩、台、澳节点 |
 | [sub/asia-fast.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) | 亚洲高速筛选 | 以三轮测速中位数筛选的高速节点 |
@@ -87,6 +90,7 @@ GitHub 原始订阅优先。网络无法访问时可尝试第三方转发地址�
 | 文件 | 备用地址 |
 |---|---|
 | `clash.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) |
+| `sub/auto.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) |
 | `sub/asia.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) |
 | `sub/asia-fast.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) |
 | `sub/nodes.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) |
