@@ -903,12 +903,12 @@
     },
     {
       "type": "ss",
-      "server": "muivpn1.iyooz.ir",
-      "port": 1080,
+      "server": "56.10.7.223",
+      "port": 8443,
       "cipher": "chacha20-ietf-poly1305",
-      "password": "wESMQQdpdFbSD7eysPd6rpnAV_k-1eFU",
+      "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
       "udp": true,
-      "name": "🇸🇪 瑞典 1-3MB/s 52a219"
+      "name": "🇸🇬 新加坡 <1MB/s 9daa79"
     }
   ],
   "proxy-groups": [
@@ -942,7 +942,7 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇸🇪 瑞典 1-3MB/s 52a219",
+        "🇸🇬 新加坡 <1MB/s 9daa79",
         "手动选择"
       ]
     },
@@ -950,7 +950,7 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇸🇪 瑞典 1-3MB/s 52a219"
+        "🇸🇬 新加坡 <1MB/s 9daa79"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
@@ -1794,13 +1794,13 @@
   },
   "x-dsh-gemini": {
     "version": 2,
-    "stamp": "20261222-040501",
+    "stamp": "20261222-060501",
     "api": [
-      "🇸🇪 瑞典 1-3MB/s 52a219"
+      "🇸🇬 新加坡 <1MB/s 9daa79"
     ],
     "backup": [],
     "added": [
-      "🇸🇪 瑞典 1-3MB/s 52a219"
+      "🇸🇬 新加坡 <1MB/s 9daa79"
     ],
     "main_count": 78
   }

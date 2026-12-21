@@ -4,23 +4,23 @@ mode: rule
 log-level: info
 proxies:
 - type: ss
-  server: muivpn1.iyooz.ir
-  port: 1080
+  server: 56.10.7.223
+  port: 8443
   cipher: chacha20-ietf-poly1305
-  password: wESMQQdpdFbSD7eysPd6rpnAV_k-1eFU
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   udp: true
-  name: 🇸🇪 瑞典 1-3MB/s 52a219
+  name: 🇸🇬 新加坡 <1MB/s 9daa79
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇸🇪 瑞典 1-3MB/s 52a219
+  - 🇸🇬 新加坡 <1MB/s 9daa79
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇸🇪 瑞典 1-3MB/s 52a219
+  - 🇸🇬 新加坡 <1MB/s 9daa79
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
