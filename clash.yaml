@@ -1122,15 +1122,6 @@
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "name": "美国 1-3MB/s 71b2e9"
-    },
-    {
-      "type": "ss",
-      "server": "13.38.88.146",
-      "port": 443,
-      "cipher": "2022-blake3-chacha20-poly1305",
-      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
-      "udp": true,
-      "name": "🇩🇪 德国 <1MB/s 056388"
     }
   ],
   "proxy-groups": [
@@ -1168,25 +1159,10 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "🔄 Gemini 故障切换",
-        "🇩🇪 德国 <1MB/s 056388",
-        "手动选择"
+        "手动选择",
+        "美国优选",
+        "网页优先"
       ]
-    },
-    {
-      "name": "🔄 Gemini 故障切换",
-      "type": "url-test",
-      "proxies": [
-        "🇩🇪 德国 <1MB/s 056388"
-      ],
-      "hidden": true,
-      "url": "https://gemini.google.com/app",
-      "expected-status": "200/204",
-      "timeout": 6000,
-      "tolerance": 30000,
-      "lazy": true,
-      "interval": 180,
-      "max-failed-times": 2
     },
     {
       "name": "香港",
@@ -2162,15 +2138,11 @@
     "modified_at": "2026-12-22T08:34:52.427667+00:00"
   },
   "x-dsh-gemini": {
-    "version": 2,
-    "stamp": "20261222-200501",
-    "api": [
-      "🇩🇪 德国 <1MB/s 056388"
-    ],
+    "version": 1,
+    "stamp": "",
+    "api": [],
     "backup": [],
-    "added": [
-      "🇩🇪 德国 <1MB/s 056388"
-    ],
+    "added": [],
     "main_count": 100
   }
 }
