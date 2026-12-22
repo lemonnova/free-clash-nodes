@@ -1125,48 +1125,12 @@
     },
     {
       "type": "ss",
-      "server": "18.194.118.168",
-      "port": 443,
-      "cipher": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
-      "udp": true,
-      "name": "🇩🇪 德国 1-3MB/s bb2532"
-    },
-    {
-      "type": "ss",
       "server": "13.38.88.146",
       "port": 443,
       "cipher": "2022-blake3-chacha20-poly1305",
       "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
       "udp": true,
-      "name": "🇩🇪 德国 1-3MB/s 056388"
-    },
-    {
-      "type": "vless",
-      "server": "13.125.198.124",
-      "port": 443,
-      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
-      "network": "tcp",
-      "tls": true,
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "awp-agent.dtsolution.io",
-      "client-fingerprint": "chrome",
-      "reality-opts": {
-        "public-key": "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE",
-        "short-id": "e04a526b0b09c765",
-        "support-x25519mlkem768": true
-      },
-      "name": "🇰🇷 韩国 <1MB/s 79344e"
-    },
-    {
-      "type": "ss",
-      "server": "54.254.173.117",
-      "port": 8443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
-      "udp": true,
-      "name": "🇸🇬 新加坡 <1MB/s 2b9ec0"
+      "name": "🇩🇪 德国 <1MB/s 056388"
     }
   ],
   "proxy-groups": [
@@ -1206,10 +1170,7 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇩🇪 德国 1-3MB/s bb2532",
-        "🇩🇪 德国 1-3MB/s 056388",
-        "🇰🇷 韩国 <1MB/s 79344e",
-        "🇸🇬 新加坡 <1MB/s 2b9ec0",
+        "🇩🇪 德国 <1MB/s 056388",
         "手动选择"
       ]
     },
@@ -1217,11 +1178,7 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇩🇪 德国 1-3MB/s bb2532",
-        "🇩🇪 德国 1-3MB/s 056388",
-        "🇰🇷 韩国 <1MB/s 79344e",
-        "🇸🇬 新加坡 <1MB/s 2b9ec0",
-        "🇩🇪 德国 1-3MB/s bb2532"
+        "🇩🇪 德国 <1MB/s 056388"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
