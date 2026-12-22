@@ -16,17 +16,6 @@
       "tls": true,
       "type": "http",
       "name": "新加坡 3-6MB/s df9b4b"
-    },
-    {
-      "password": "exaxgqkKkd0TAMrCxeonWg==",
-      "port": 443,
-      "server": "tw4-cdn-route.couldflare-cdn.com",
-      "sni": "tw4-cdn-route.couldflare-cdn.com",
-      "tls": true,
-      "type": "http",
-      "username": "mrwdfNTD8M79LCukCieldrqZWqs=",
-      "udp": true,
-      "name": "台湾 3-6MB/s 788061"
     }
   ],
   "proxy-groups": [
@@ -35,7 +24,8 @@
       "type": "select",
       "proxies": [
         "新加坡",
-        "台湾",
+        "视频优先",
+        "亚洲优选",
         "DIRECT"
       ]
     },
@@ -48,11 +38,17 @@
       ]
     },
     {
-      "name": "台湾",
+      "name": "视频优先",
       "type": "select",
       "proxies": [
-        "自动切换 · 台湾",
-        "台湾 3-6MB/s 788061"
+        "新加坡 3-6MB/s df9b4b"
+      ]
+    },
+    {
+      "name": "亚洲优选",
+      "type": "select",
+      "proxies": [
+        "新加坡 3-6MB/s df9b4b"
       ]
     },
     {
@@ -60,20 +56,6 @@
       "type": "fallback",
       "proxies": [
         "新加坡 3-6MB/s df9b4b"
-      ],
-      "url": "https://www.google.com/generate_204",
-      "expected-status": "204",
-      "interval": 120,
-      "timeout": 5000,
-      "lazy": true,
-      "max-failed-times": 2,
-      "hidden": true
-    },
-    {
-      "name": "自动切换 · 台湾",
-      "type": "fallback",
-      "proxies": [
-        "台湾 3-6MB/s 788061"
       ],
       "url": "https://www.google.com/generate_204",
       "expected-status": "204",
@@ -4118,6 +4100,6 @@
     "source": "rules/SOURCES.md",
     "license_file": "rules/LICENSE",
     "modification": "Added service policies, filtered CN domain suffixes, mobile apps, local and GeoIP routing. GPL-2.0, without warranty.",
-    "modified_at": "2026-12-22T16:11:19.657668+00:00"
+    "modified_at": "2026-12-22T20:48:57.651757+00:00"
   }
 }
