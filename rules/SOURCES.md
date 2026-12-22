@@ -2,10 +2,17 @@
 
 作者：blackmatrix7；仓库：https://github.com/blackmatrix7/ios_rule_script
 固定提交：0b6897dc17e0c513d25449c935a9694818e32f0c
-快照获取：2026-12-09T20:53:45+08:00
+快照获取：2026-12-22T15:50:30.074606+00:00
 
 源列表原样保存；许可证全文见 [LICENSE](LICENSE)。
 
-- [OpenAI](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/OpenAI/OpenAI.list)：35 条
-- [Telegram](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Telegram/Telegram.list)：46 条
-- [YouTube](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/YouTube/YouTube.list)：183 条
+- [OpenAI](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/OpenAI/OpenAI.list)  35 条
+- [Telegram](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/Telegram/Telegram.list)  46 条
+- [YouTube](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/YouTube/YouTube.list)  183 条
+- [China](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/China/China.list)  3721 条
+
+## 手机与桌面端的国内直连
+
+订阅内置 China 清单中的国内域名后缀。通用云服务和部分国际站按实际 IP 判断。
+微信支付、小红书短链、抖音和飞书等应用的补充域名参考 [ChinaMaxNoIP](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/ChinaMaxNoIP/ChinaMaxNoIP.list)。
+Google、GitHub 和专项服务优先匹配。其余域名允许解析后按国内 IP 直连，最终交给「手动选择」。
