@@ -1,50 +1,48 @@
 [
   {
-    "name": "香港 6-10MB/s a2d62b",
+    "name": "香港 10+MB/s a2d62b",
     "id": "a2d62b73f7b85710cb52cf82f32ec87f7574c29c2bdbbc8371d2489a47e76b63",
     "region": "HK",
     "type": "anytls",
     "google_ok": true,
-    "google_ms": 266,
-    "mbps": 6.734,
+    "google_ms": 202,
+    "mbps": 11.9048,
     "mbps_each_round": [
-      6.734,
-      10.2433,
-      4.9231
+      6.7397,
+      15.0376,
+      11.9048
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 125,
-    "tested_at": "2026-12-21T08:06:31+08:00",
+    "https_ms": 109,
+    "tested_at": "2026-12-22T07:59:15+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
-      "Barabama/cfmem",
-      "ermaozi/get_subscribe",
       "ermaozi01/clash",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:28:01+08:00",
+    "google_checked_at": "2026-12-22T08:11:12+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "香港 3-6MB/s 9deaae",
+    "name": "香港 6-10MB/s 9deaae",
     "id": "9deaae60d497a3b54b5ac4dfb7601924d7fe13c0371004d5192e9d59019a67ea",
     "region": "HK",
     "type": "anytls",
     "google_ok": true,
-    "google_ms": 282,
-    "mbps": 3.2,
+    "google_ms": 187,
+    "mbps": 6.3241,
     "mbps_each_round": [
-      4.2328,
-      2.925,
-      3.2
+      5.4496,
+      7.7519,
+      6.3241
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 125,
-    "tested_at": "2026-12-21T08:06:27+08:00",
+    "https_ms": 109,
+    "tested_at": "2026-12-22T07:59:13+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
@@ -52,58 +50,109 @@
       "ripaojiedian/clash",
       "ermaozi/get_subscribe"
     ],
-    "google_checked_at": "2026-12-22T02:28:01+08:00",
+    "google_checked_at": "2026-12-22T08:11:12+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "香港 1-3MB/s 26505a",
+    "name": "香港 10+MB/s 26505a",
     "id": "26505ac4eeba267cdc19cd8e193cbfe67c6d6fc1d8776af0b06fac8415a0370e",
     "region": "HK",
     "type": "anytls",
     "google_ok": true,
-    "google_ms": 297,
-    "mbps": 2.265,
+    "google_ms": 594,
+    "mbps": 11.9225,
     "mbps_each_round": [
-      2.1158,
-      2.265,
-      2.5229
+      8.2559,
+      11.9225,
+      14.6252
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 125,
-    "tested_at": "2026-12-21T08:06:20+08:00",
+    "https_ms": 563,
+    "tested_at": "2026-12-22T08:04:22+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
+      "ripaojiedian/clash",
+      "ermaozi/get_subscribe",
       "ermaozi01/clash"
     ],
-    "google_checked_at": "2026-12-22T02:28:01+08:00",
+    "google_checked_at": "2026-12-22T08:11:19+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "日本 1-3MB/s d4ff4c",
-    "id": "d4ff4cd9455f9d541321d988fb17a5b40636876c0a2b8a1d5a3dba97c0cbca9c",
+    "name": "日本 1-3MB/s f7132d",
+    "id": "f7132d64063c5da0467e88ded6afa18a416e3664bfc0323975265cb7a77b1502",
     "region": "JP",
-    "type": "socks5",
+    "type": "anytls",
     "google_ok": true,
-    "google_ms": 1140,
-    "mbps": 2.4038,
+    "google_ms": 468,
+    "mbps": 1.4065,
     "mbps_each_round": [
-      2.4038,
-      2.3168,
-      2.5732
+      3.0476,
+      1.4065,
+      0.8533
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1078,
-    "tested_at": "2026-12-21T08:13:29+08:00",
+    "https_ms": 235,
+    "tested_at": "2026-12-22T08:00:02+08:00",
     "source": [
+      "ermaozi/get_subscribe"
+    ],
+    "google_checked_at": "2026-12-22T08:11:13+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "日本 1-3MB/s 680ace",
+    "id": "680ace8f33968b4da765c9741a8ecf795df52ac006fb22b7448d4fe4fc271856",
+    "region": "JP",
+    "type": "socks5",
+    "google_ok": true,
+    "google_ms": 1015,
+    "mbps": 1.7594,
+    "mbps_each_round": [
+      1.7594,
+      2.547,
+      1.7182
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1047,
+    "tested_at": "2026-12-22T08:05:50+08:00",
+    "source": [
+      "recent_pool_retest"
+    ],
+    "google_checked_at": "2026-12-22T08:11:32+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "新加坡 3-6MB/s df9b4b",
+    "id": "df9b4bb7d137af0bb2ca44d0d0f801fc292fb1c1b4e45eb598c34d93df18390a",
+    "region": "SG",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 467,
+    "mbps": 5.6259,
+    "mbps_each_round": [
+      2.3923,
+      5.6259,
+      6.0241
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1109,
+    "tested_at": "2026-12-22T08:06:43+08:00",
+    "source": [
+      "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:28:10+08:00",
+    "google_checked_at": "2026-12-22T08:11:33+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -113,177 +162,100 @@
     "region": "SG",
     "type": "http",
     "google_ok": true,
-    "google_ms": 2077,
-    "mbps": 1.2962,
+    "google_ms": 1984,
+    "mbps": 1.1378,
     "mbps_each_round": [
-      1.1106,
-      1.2962,
-      1.3027
+      1.4067,
+      1.0098,
+      1.1378
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 2031,
-    "tested_at": "2026-12-21T08:14:20+08:00",
+    "https_ms": 1969,
+    "tested_at": "2026-12-22T08:08:01+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:28:17+08:00",
+    "google_checked_at": "2026-12-22T08:11:45+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "新加坡 1-3MB/s e6f1f4",
-    "id": "e6f1f4721dae7cafb2fdbfbba9940a85e169a564693f0be1ddb5cb174a91934d",
-    "region": "SG",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 2313,
-    "mbps": 1.2833,
-    "mbps_each_round": [
-      1.2833,
-      1.3333,
-      1.219
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2375,
-    "tested_at": "2026-12-21T08:14:41+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged"
-    ],
-    "google_checked_at": "2026-12-22T02:28:25+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "新加坡 1-3MB/s 76317e",
-    "id": "76317e10a90fb68c5d03ba721b61f3755680062ba743d2f10bd8a28a4db0762d",
+    "name": "新加坡 1-3MB/s d59570",
+    "id": "d595701cd276e9e64e25000f7ccddd7b927eecc3e857924d0659795bc17e95bb",
     "region": "SG",
     "type": "http",
     "google_ok": true,
     "google_ms": 2359,
-    "mbps": 1.1716,
+    "mbps": 1.2488,
     "mbps_each_round": [
-      1.1716,
       1.2488,
-      1.1689
+      1.3128,
+      1.0262
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 2437,
-    "tested_at": "2026-12-21T08:15:54+08:00",
+    "https_ms": 2391,
+    "tested_at": "2026-12-22T08:09:20+08:00",
     "source": [
-      "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:28:17+08:00",
+    "google_checked_at": "2026-12-22T08:11:49+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "新加坡 1-3MB/s 0b994a",
-    "id": "0b994a16fb2c727ee146df38003d350d9ee79cb3a3985d3aec94de87c8af2344",
-    "region": "SG",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 2422,
-    "mbps": 1.2581,
-    "mbps_each_round": [
-      1.2581,
-      1.2895,
-      0.6461
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2406,
-    "tested_at": "2026-12-21T08:15:08+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-22T02:28:24+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "新加坡 1-3MB/s e6fd57",
-    "id": "e6fd5725fd30d8d3b10327b65061f984e31bde3cf51986aad4b77ff4c4346000",
-    "region": "SG",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 2547,
-    "mbps": 1.2162,
-    "mbps_each_round": [
-      1.0159,
-      1.2277,
-      1.2162
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2406,
-    "tested_at": "2026-12-21T08:15:31+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged"
-    ],
-    "google_checked_at": "2026-12-22T02:28:24+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "新加坡 6-10MB/s df9b4b",
-    "id": "df9b4bb7d137af0bb2ca44d0d0f801fc292fb1c1b4e45eb598c34d93df18390a",
-    "region": "SG",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 4515,
-    "mbps": 6.0929,
-    "mbps_each_round": [
-      6.2451,
-      6.0241,
-      6.0929
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 484,
-    "tested_at": "2026-12-21T08:11:08+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-22T02:28:09+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "新加坡 1-3MB/s 53164c",
+    "name": "新加坡 <1MB/s 53164c",
     "id": "53164c97f220f347059107033cbe391f461700e15460764a1ed096bebbd73b8f",
     "region": "SG",
     "type": "http",
     "google_ok": true,
-    "google_ms": 3297,
-    "mbps": 1.0963,
+    "google_ms": 2437,
+    "mbps": 0.9922,
     "mbps_each_round": [
-      0.3341,
-      1.0963,
-      1.2928
+      0.9517,
+      0.9922,
+      1.1798
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 2438,
-    "tested_at": "2026-12-21T08:16:21+08:00",
+    "tested_at": "2026-12-22T08:09:45+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:28:26+08:00",
+    "google_checked_at": "2026-12-22T08:11:51+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "新加坡 <1MB/s 0b994a",
+    "id": "0b994a16fb2c727ee146df38003d350d9ee79cb3a3985d3aec94de87c8af2344",
+    "region": "SG",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 2390,
+    "mbps": 0.852,
+    "mbps_each_round": [
+      0.9446,
+      0.852,
+      0.1356
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 2375,
+    "tested_at": "2026-12-22T08:08:57+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:11:47+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -293,47 +265,214 @@
     "region": "TW",
     "type": "http",
     "google_ok": true,
-    "google_ms": 467,
-    "mbps": 4.972,
+    "google_ms": 420,
+    "mbps": 5.9524,
     "mbps_each_round": [
-      4.972,
-      6.1681,
-      4.4519
+      3.4364,
+      6.3241,
+      5.9524
     ],
-    "connection_successes": 5,
+    "connection_successes": 4,
     "connection_attempts": 5,
-    "https_ms": 438,
-    "tested_at": "2026-12-21T08:10:32+08:00",
+    "https_ms": 445.5,
+    "tested_at": "2026-12-22T08:10:50+08:00",
     "source": [
+      "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:28:25+08:00",
+    "google_checked_at": "2026-12-22T08:11:46+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "台湾 3-6MB/s 909a8d",
-    "id": "909a8d192827a8190c90a0d083bb0a8877259de291d7a31a8df4d8c8dd1c5144",
-    "region": "TW",
-    "type": "http",
+    "name": "比利时 1-3MB/s 51fd3e",
+    "id": "51fd3e63c654da2f50296d06d6d6b7f4e5d8c9e612e63aac94a21a59f4487752",
+    "region": "BE",
+    "type": "vless",
     "google_ok": true,
-    "google_ms": 547,
-    "mbps": 3.0476,
+    "google_ms": 1219,
+    "mbps": 2.1333,
     "mbps_each_round": [
-      2.9423,
-      3.5305,
-      3.0476
+      2.1153,
+      2.1698,
+      2.1333
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 438,
-    "tested_at": "2026-12-21T08:10:40+08:00",
+    "https_ms": 1235,
+    "tested_at": "2026-12-22T08:31:38+08:00",
     "source": [
-      "previous_generation_retest",
+      "ermaozi/get_subscribe",
+      "cgp/list.txt",
+      "ermaozi/v2ray",
+      "node-sub-zixf"
+    ],
+    "google_checked_at": "2026-12-22T08:43:45+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "巴西 1-3MB/s f28340",
+    "id": "f28340e5248fe60606beb012be62b6acc250893425f4b547f26ccbbe3d96d604",
+    "region": "BR",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1875,
+    "mbps": 1.3029,
+    "mbps_each_round": [
+      1.3298,
+      1.3029,
+      1.1352
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1829,
+    "tested_at": "2026-12-22T09:04:06+08:00",
+    "source": [
       "Barabama/merged"
     ],
-    "google_checked_at": "2026-12-22T02:28:25+08:00",
+    "google_checked_at": "2026-12-22T09:13:57+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "加拿大 1-3MB/s 16dfaf",
+    "id": "16dfafe80db0276bf580584f450aeff5450f28cd3dd3ce6f6fee791e2c775eab",
+    "region": "CA",
+    "type": "ss",
+    "google_ok": true,
+    "google_ms": 765,
+    "mbps": 2.1517,
+    "mbps_each_round": [
+      2.0398,
+      2.2359,
+      2.1517
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 781,
+    "tested_at": "2026-12-22T08:19:48+08:00",
+    "source": [
+      "peasoft/NoMoreWalls",
+      "cgp/list.yml",
+      "cgp/list.txt",
+      "peasoft/raw.txt",
+      "node-sub-zixf",
+      "farshid78/all",
+      "snakem982/source",
+      "mahdibland/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:20:46+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "加拿大 1-3MB/s 4fdbc7",
+    "id": "4fdbc7f6dbb044bf459042dfeb004aa339d4f89422938e941042e72ed9c7c329",
+    "region": "CA",
+    "type": "ss",
+    "google_ok": true,
+    "google_ms": 765,
+    "mbps": 1.8219,
+    "mbps_each_round": [
+      1.7905,
+      2.056,
+      1.8219
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 735,
+    "tested_at": "2026-12-22T08:18:12+08:00",
+    "source": [
+      "peasoft/NoMoreWalls",
+      "cgp/list.yml",
+      "cgp/list.txt",
+      "peasoft/raw.txt",
+      "node-sub-zixf",
+      "farshid78/all",
+      "snakem982/source",
+      "mahdibland/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:20:34+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "加拿大 1-3MB/s aa8726",
+    "id": "aa87262a786dc8f86fad43fad21b25219b27ee569814d95fe68822542e12b02b",
+    "region": "CA",
+    "type": "ss",
+    "google_ok": true,
+    "google_ms": 765,
+    "mbps": 1.9768,
+    "mbps_each_round": [
+      1.6625,
+      2.1692,
+      1.9768
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 750,
+    "tested_at": "2026-12-22T08:18:34+08:00",
+    "source": [
+      "farshid78/all"
+    ],
+    "google_checked_at": "2026-12-22T08:20:37+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "加拿大 1-3MB/s ab8e4e",
+    "id": "ab8e4e2dae0bb81148489f37b92d9c3cf5988c714b5d8fba8f1737d5e0d5e324",
+    "region": "CA",
+    "type": "vmess",
+    "google_ok": true,
+    "google_ms": 1077,
+    "mbps": 1.61,
+    "mbps_each_round": [
+      1.6303,
+      1.3692,
+      1.61
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1016,
+    "tested_at": "2026-12-22T08:25:38+08:00",
+    "source": [
+      "ermaozi/get_subscribe",
+      "cgp/list.yml",
+      "cgp/list.txt",
+      "ermaozi/v2ray",
+      "node-sub-zixf"
+    ],
+    "google_checked_at": "2026-12-22T08:31:03+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "德国 6-10MB/s f2f6ab",
+    "id": "f2f6ab8592e8998afa42e7d64e6e195ce29fe05a69f3b4438bddc12464e9112d",
+    "region": "DE",
+    "type": "hysteria2",
+    "google_ok": true,
+    "google_ms": 657,
+    "mbps": 8.0,
+    "mbps_each_round": [
+      2.1419,
+      8.0,
+      9.3132
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 656,
+    "tested_at": "2026-12-22T08:15:55+08:00",
+    "source": [
+      "Barabama/merged.txt",
+      "SoulBoy/free-nodes-clash",
+      "farshid78/all"
+    ],
+    "google_checked_at": "2026-12-22T08:20:20+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -343,23 +482,23 @@
     "region": "DE",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1234,
-    "mbps": 1.8286,
+    "google_ms": 1219,
+    "mbps": 1.9249,
     "mbps_each_round": [
-      1.6842,
-      1.8753,
-      1.8286
+      1.9249,
+      1.8286,
+      1.969
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1234,
-    "tested_at": "2026-12-21T09:04:25+08:00",
+    "https_ms": 1203,
+    "tested_at": "2026-12-22T08:29:09+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:31:09+08:00",
+    "google_checked_at": "2026-12-22T08:31:15+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -369,24 +508,25 @@
     "region": "DE",
     "type": "vless",
     "google_ok": true,
-    "google_ms": 954,
-    "mbps": 1.7778,
+    "google_ms": 1140,
+    "mbps": 1.7357,
     "mbps_each_round": [
-      1.6842,
-      1.7778,
-      2.0233
+      1.6254,
+      1.7357,
+      1.8484
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1078,
-    "tested_at": "2026-12-21T08:57:34+08:00",
+    "https_ms": 1094,
+    "tested_at": "2026-12-22T08:27:30+08:00",
     "source": [
       "previous_generation_retest",
       "Surfboardv2ray/tg",
+      "peasoft/raw.txt",
       "Barabama/merged.txt",
       "farshid78/all"
     ],
-    "google_checked_at": "2026-12-22T02:31:09+08:00",
+    "google_checked_at": "2026-12-22T08:31:09+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -396,22 +536,71 @@
     "region": "DE",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1297,
-    "mbps": 2.0075,
+    "google_ms": 1046,
+    "mbps": 1.5332,
     "mbps_each_round": [
-      2.056,
-      1.4184,
-      2.0075
+      1.5332,
+      1.6729,
+      1.2897
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1234,
-    "tested_at": "2026-12-21T09:04:40+08:00",
+    "https_ms": 1188,
+    "tested_at": "2026-12-22T08:28:39+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged"
     ],
-    "google_checked_at": "2026-12-22T02:31:10+08:00",
+    "google_checked_at": "2026-12-22T08:31:12+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "德国 1-3MB/s fd2356",
+    "id": "fd23568ea1ad1deb752fddafc3c69cb0cd772b6b8ec814a6dcd462520a6b937a",
+    "region": "DE",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1140,
+    "mbps": 1.7238,
+    "mbps_each_round": [
+      1.5195,
+      1.7238,
+      1.8219
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1360,
+    "tested_at": "2026-12-22T08:34:30+08:00",
+    "source": [
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:43:54+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "德国 1-3MB/s ac79fd",
+    "id": "ac79fdba8fd2ce9f3556f6f5b4fb82b3b0f193ca1b16764810340855527aa522",
+    "region": "DE",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1484,
+    "mbps": 1.5195,
+    "mbps_each_round": [
+      1.4545,
+      1.542,
+      1.5195
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1484,
+    "tested_at": "2026-12-22T08:48:18+08:00",
+    "source": [
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:57:17+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -421,102 +610,126 @@
     "region": "DE",
     "type": "vless",
     "google_ok": true,
-    "google_ms": 1577,
+    "google_ms": 1342,
     "mbps": 2.0812,
     "mbps_each_round": [
-      1.4383,
-      2.3704,
+      2.1158,
+      2.0725,
       2.0812
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1281,
-    "tested_at": "2026-12-21T09:06:56+08:00",
+    "https_ms": 1531,
+    "tested_at": "2026-12-22T08:50:50+08:00",
     "source": [
+      "previous_generation_retest",
+      "anaer/Sub",
       "Barabama/merged",
       "cgp/list.txt",
       "peasoft/raw.txt",
-      "node-sub-zixf",
       "Barabama/merged.txt",
       "farshid78/all"
     ],
-    "google_checked_at": "2026-12-22T02:31:12+08:00",
+    "google_checked_at": "2026-12-22T08:57:26+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "德国 1-3MB/s e8375e",
+    "name": "德国 1-3MB/s d10ac0",
+    "id": "d10ac001f9d0c1bd5f34dca2a71a44a0a66490e073713418a45e72e3a504d09e",
+    "region": "DE",
+    "type": "vless",
+    "google_ok": true,
+    "google_ms": 1515,
+    "mbps": 1.5708,
+    "mbps_each_round": [
+      1.5146,
+      1.5708,
+      1.6
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1547,
+    "tested_at": "2026-12-22T08:51:25+08:00",
+    "source": [
+      "farshid78/all",
+      "Telegram/proxy_online_net"
+    ],
+    "google_checked_at": "2026-12-22T08:57:30+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "德国 <1MB/s e8375e",
     "id": "e8375e449ea8046589a2cf9d1da58675b4b8f0feb2f44c76917faa601d53f0e4",
     "region": "DE",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1406,
-    "mbps": 1.0059,
+    "google_ms": 1390,
+    "mbps": 0.5577,
     "mbps_each_round": [
-      1.0281,
-      0.1744,
-      1.0059
+      0.2195,
+      0.8797,
+      0.5577
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1375,
-    "tested_at": "2026-12-21T09:12:34+08:00",
+    "https_ms": 1406,
+    "tested_at": "2026-12-22T08:37:58+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:31:13+08:00",
+    "google_checked_at": "2026-12-22T08:44:06+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "法国 1-3MB/s 092651",
-    "id": "092651c2a4fefc158ddbaef2ad66536c9910a831433514857c42ab406f4b3f0a",
-    "region": "FR",
-    "type": "http",
+    "name": "西班牙 1-3MB/s 3429e3",
+    "id": "3429e3d6dc26ee29375008b83e496d62aff9de36887ac47b63002d1daa5ec234",
+    "region": "ES",
+    "type": "vless",
     "google_ok": true,
-    "google_ms": 842,
-    "mbps": 1.6464,
+    "google_ms": 1907,
+    "mbps": 1.7065,
     "mbps_each_round": [
-      1.6464,
-      1.6,
-      1.7656
+      0.5093,
+      1.8622,
+      1.7065
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1234,
-    "tested_at": "2026-12-21T09:04:11+08:00",
+    "https_ms": 1641,
+    "tested_at": "2026-12-22T08:55:21+08:00",
     "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
+      "Barabama/merged.txt"
     ],
-    "google_checked_at": "2026-12-22T02:31:12+08:00",
+    "google_checked_at": "2026-12-22T08:57:45+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "法国 1-3MB/s 67b649",
-    "id": "67b6497e9aa7a0febdfa59413e0ddb39d9eda3b3f24d5066e4c8f29963a800d1",
-    "region": "FR",
-    "type": "http",
+    "name": "芬兰 3-6MB/s 627e9a",
+    "id": "627e9ad6ce0cab9925dd76fb76763d30c3464f6fa74b3081aae469d166a0db52",
+    "region": "FI",
+    "type": "hysteria2",
     "google_ok": true,
-    "google_ms": 1233,
-    "mbps": 1.6464,
+    "google_ms": 530,
+    "mbps": 3.325,
     "mbps_each_round": [
-      1.8223,
-      1.5282,
-      1.6464
+      2.056,
+      3.325,
+      6.2451
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1172,
-    "tested_at": "2026-12-21T09:00:20+08:00",
+    "https_ms": 484,
+    "tested_at": "2026-12-22T08:15:03+08:00",
     "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
+      "farshid78/all"
     ],
-    "google_checked_at": "2026-12-22T02:31:15+08:00",
+    "google_checked_at": "2026-12-22T08:20:16+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -526,46 +739,47 @@
     "region": "FR",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1202,
-    "mbps": 1.636,
+    "google_ms": 1250,
+    "mbps": 1.6464,
     "mbps_each_round": [
-      1.636,
-      1.484,
-      1.8091
+      1.7354,
+      1.6464,
+      1.6201
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1218,
-    "tested_at": "2026-12-21T09:02:54+08:00",
+    "https_ms": 1172,
+    "tested_at": "2026-12-22T08:28:01+08:00",
     "source": [
       "previous_generation_retest",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:31:15+08:00",
+    "google_checked_at": "2026-12-22T08:31:10+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "法国 1-3MB/s cba865",
-    "id": "cba8651844fc9d852e38b6a9553435a903cdf4cb6febc92d6f5cd60ae1d76b62",
+    "name": "法国 1-3MB/s 67b649",
+    "id": "67b6497e9aa7a0febdfa59413e0ddb39d9eda3b3f24d5066e4c8f29963a800d1",
     "region": "FR",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1579,
-    "mbps": 1.5754,
+    "google_ms": 1156,
+    "mbps": 1.6515,
     "mbps_each_round": [
-      0.7664,
-      1.5754,
-      1.842
+      1.8687,
+      1.5561,
+      1.6515
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1406,
-    "tested_at": "2026-12-21T09:15:25+08:00",
+    "https_ms": 1203,
+    "tested_at": "2026-12-22T08:29:25+08:00",
     "source": [
-      "Barabama/merged"
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:31:19+08:00",
+    "google_checked_at": "2026-12-22T08:31:16+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -575,346 +789,349 @@
     "region": "FR",
     "type": "http",
     "google_ok": true,
-    "google_ms": 2061,
-    "mbps": 1.5561,
+    "google_ms": 1204,
+    "mbps": 1.636,
     "mbps_each_round": [
-      1.5561,
-      1.6464,
-      1.5516
+      1.6515,
+      1.5329,
+      1.636
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1187,
-    "tested_at": "2026-12-21T09:01:56+08:00",
+    "https_ms": 1234,
+    "tested_at": "2026-12-22T08:30:39+08:00",
     "source": [
       "previous_generation_retest"
     ],
-    "google_checked_at": "2026-12-22T02:31:16+08:00",
+    "google_checked_at": "2026-12-22T08:31:19+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "立陶宛 1-3MB/s 9be41f",
-    "id": "9be41fc109cb85d925c2022ce9d7cb6f24841b44917803b0d5243d3f37dbf8a5",
-    "region": "LT",
-    "type": "vless",
-    "google_ok": true,
-    "google_ms": 1532,
-    "mbps": 1.9249,
-    "mbps_each_round": [
-      1.9249,
-      1.6677,
-      1.9324
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1391,
-    "tested_at": "2026-12-21T09:14:16+08:00",
-    "source": [
-      "previous_generation_retest"
-    ],
-    "google_checked_at": "2026-12-22T02:31:39+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "荷兰 3-6MB/s 700a02",
-    "id": "700a02b2c879192769d503978f532c0e1fead14c8f6afe1cba132f17a1ef5678",
-    "region": "NL",
-    "type": "vless",
-    "google_ok": true,
-    "google_ms": 1233,
-    "mbps": 3.7106,
-    "mbps_each_round": [
-      2.381,
-      3.7106,
-      6.5628
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 437,
-    "tested_at": "2026-12-21T08:20:55+08:00",
-    "source": [
-      "Barabama/merged",
-      "Ruk1ng001/clash",
-      "Surfboardv2ray/tg",
-      "Barabama/merged.txt",
-      "farshid78/all",
-      "Telegram/proxy_online_net"
-    ],
-    "google_checked_at": "2026-12-22T02:31:53+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "荷兰 1-3MB/s 71cff6",
-    "id": "71cff601da3860e2ce08b6ddae076d0637262aa03adef93b5d2e9bcd0c5fd598",
-    "region": "NL",
+    "name": "法国 1-3MB/s 092651",
+    "id": "092651c2a4fefc158ddbaef2ad66536c9910a831433514857c42ab406f4b3f0a",
+    "region": "FR",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1172,
-    "mbps": 1.701,
+    "google_ms": 1250,
+    "mbps": 1.7532,
     "mbps_each_round": [
-      1.701,
-      1.9034,
-      1.6461
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1328,
-    "tested_at": "2026-12-21T09:10:46+08:00",
-    "source": [
-      "Barabama/merged"
-    ],
-    "google_checked_at": "2026-12-22T02:32:00+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "荷兰 1-3MB/s a54afb",
-    "id": "a54afbcffc81e38c804b008f9a48793fc7ebffac0d5d140aa0d905fbb81ce3df",
-    "region": "NL",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1140,
-    "mbps": 1.7965,
-    "mbps_each_round": [
-      1.7965,
-      1.803,
-      1.5949
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1390,
-    "tested_at": "2026-12-21T09:13:04+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged"
-    ],
-    "google_checked_at": "2026-12-22T02:31:53+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "荷兰 1-3MB/s 63229a",
-    "id": "63229acdca95a1d9dbb8f39d86cdd3bc296e79b19d3cb11039c77f8d7c857e46",
-    "region": "NL",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1311,
-    "mbps": 1.5195,
-    "mbps_each_round": [
-      2.0156,
-      1.5195,
-      1.4065
+      1.7536,
+      1.7532,
+      1.4671
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 1203,
-    "tested_at": "2026-12-21T09:02:25+08:00",
+    "tested_at": "2026-12-22T08:28:55+08:00",
     "source": [
       "previous_generation_retest",
-      "Barabama/merged"
+      "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:31:49+08:00",
+    "google_checked_at": "2026-12-22T08:31:13+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "荷兰 1-3MB/s 771b97",
-    "id": "771b971062acb4fb45116c29a0c80b214db009672288e2df7725a89051e143cb",
-    "region": "NL",
+    "name": "法国 1-3MB/s cba865",
+    "id": "cba8651844fc9d852e38b6a9553435a903cdf4cb6febc92d6f5cd60ae1d76b62",
+    "region": "FR",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1452,
-    "mbps": 1.323,
+    "google_ms": 1625,
+    "mbps": 2.0398,
     "mbps_each_round": [
-      1.323,
-      1.2737,
-      1.6953
+      2.4272,
+      2.0398,
+      1.889
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 1406,
-    "tested_at": "2026-12-21T09:14:49+08:00",
+    "tested_at": "2026-12-22T08:37:10+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged"
     ],
-    "google_checked_at": "2026-12-22T02:31:57+08:00",
+    "google_checked_at": "2026-12-22T08:44:05+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "荷兰 1-3MB/s e9b681",
-    "id": "e9b681d002abe60e678c671a00402f58245b3c1db5161566795c6e3a2c955e41",
-    "region": "NL",
+    "name": "法国 1-3MB/s adc915",
+    "id": "adc91534c85c803ca42eb8603a58bee6c23df124dbd10b54f3ff3de9915a9240",
+    "region": "FR",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1327,
-    "mbps": 1.6149,
+    "google_ms": 1625,
+    "mbps": 1.9617,
     "mbps_each_round": [
-      1.9546,
-      1.6149,
-      0.9791
+      1.1303,
+      1.9846,
+      1.9617
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1235,
-    "tested_at": "2026-12-21T09:05:22+08:00",
+    "https_ms": 1594,
+    "tested_at": "2026-12-22T08:52:47+08:00",
     "source": [
-      "previous_generation_retest",
-      "Barabama/merged"
-    ],
-    "google_checked_at": "2026-12-22T02:31:49+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "荷兰 1-3MB/s 927e73",
-    "id": "927e73528d31045a6dc7dce19e3c9a71f5f93a4936f4924cf52119ed8a37d3a1",
-    "region": "NL",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1468,
-    "mbps": 1.5149,
-    "mbps_each_round": [
-      1.5561,
-      0.9242,
-      1.5149
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1297,
-    "tested_at": "2026-12-21T09:09:14+08:00",
-    "source": [
-      "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:31:57+08:00",
+    "google_checked_at": "2026-12-22T08:57:35+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "荷兰 <1MB/s 588d51",
-    "id": "588d5159148a43f832d01e5c7d5191399762f7fe037f60fe292d263ef0565837",
-    "region": "NL",
-    "type": "http",
+    "name": "法国 1-3MB/s 3539f1",
+    "id": "3539f11bd339a71bcdbbefd8b0470354ffdd6d15c569ebe3cd25ff3579a84352",
+    "region": "FR",
+    "type": "hysteria",
     "google_ok": true,
-    "google_ms": 1437,
-    "mbps": 0.9625,
+    "google_ms": 1858,
+    "mbps": 1.5468,
     "mbps_each_round": [
-      0.8012,
-      1.5851,
-      0.9625
+      1.3952,
+      1.5561,
+      1.5468
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1266,
-    "tested_at": "2026-12-21T09:06:42+08:00",
+    "https_ms": 1860,
+    "tested_at": "2026-12-22T09:05:22+08:00",
     "source": [
-      "previous_generation_retest",
+      "ermaozi/get_subscribe",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T09:14:00+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "法国 <1MB/s a79e8b",
+    "id": "a79e8b4a605193f48f093b3254a0853ba744e91b36c40e82db353b1a1e8c99ad",
+    "region": "FR",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1859,
+    "mbps": 0.6573,
+    "mbps_each_round": [
+      0.627,
+      0.8812,
+      0.6573
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1875,
+    "tested_at": "2026-12-22T09:06:30+08:00",
+    "source": [
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T09:14:05+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "英国 1-3MB/s 641d95",
+    "id": "641d955c5e286e6d725acac219941004c310b5c83e214960f190c27b2831b80d",
+    "region": "GB",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1515,
+    "mbps": 1.4755,
+    "mbps_each_round": [
+      1.4104,
+      1.4755,
+      1.6899
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1500,
+    "tested_at": "2026-12-22T08:14:37+08:00",
+    "source": [
+      "recent_pool_retest"
+    ],
+    "google_checked_at": "2026-12-22T08:20:18+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "英国 1-3MB/s 38a6c4",
+    "id": "38a6c434cd459b6563fe94675cdc59be5b95850ade73f106f27a22dcc3a9e6b4",
+    "region": "GB",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1593,
+    "mbps": 1.2962,
+    "mbps_each_round": [
+      1.6,
+      1.0514,
+      1.2962
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1640,
+    "tested_at": "2026-12-22T08:54:41+08:00",
+    "source": [
       "Barabama/merged"
     ],
-    "google_checked_at": "2026-12-22T02:32:00+08:00",
+    "google_checked_at": "2026-12-22T08:57:42+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "荷兰 1-3MB/s 0b85c0",
-    "id": "0b85c01ef3b48717c66f45e3a6983465961e86ea3ffa56d711c664f2265272fd",
-    "region": "NL",
-    "type": "http",
+    "name": "印尼 1-3MB/s c44ce2",
+    "id": "c44ce217577ac7ebccdffdb6166bb655c0f3e8bb7acd985ee7b07c8a827bf86f",
+    "region": "ID",
+    "type": "socks5",
     "google_ok": true,
-    "google_ms": 1577,
-    "mbps": 1.5103,
+    "google_ms": 890,
+    "mbps": 1.641,
     "mbps_each_round": [
-      1.7238,
-      1.5103,
-      0.6782
+      1.641,
+      1.7123,
+      1.0988
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1328,
-    "tested_at": "2026-12-21T09:10:30+08:00",
+    "https_ms": 1454,
+    "tested_at": "2026-12-22T08:45:54+08:00",
     "source": [
-      "previous_generation_retest",
+      "Barabama/merged",
+      "longyang1233/clash",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:57:10+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "以色列 1-3MB/s b92f39",
+    "id": "b92f391db2c008c2153c6614b8eb35f94121a5437a0eeb24dc56eaff9c6bda97",
+    "region": "IL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1702,
+    "mbps": 1.5656,
+    "mbps_each_round": [
+      1.5656,
+      1.5804,
+      1.5192
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1734,
+    "tested_at": "2026-12-22T09:03:02+08:00",
+    "source": [
       "Barabama/merged"
     ],
-    "google_checked_at": "2026-12-22T02:32:01+08:00",
+    "google_checked_at": "2026-12-22T09:13:53+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "荷兰 1-3MB/s 24fc3c",
-    "id": "24fc3c778538338d0fe4a0db56ce3b069159c0f0edf7c29b20a81756e85796cf",
-    "region": "NL",
-    "type": "http",
+    "name": "墨西哥 1-3MB/s a14ff6",
+    "id": "a14ff65f187f09e30e48f58f452994390cb43bdbe4a54aa1e228aac6b9b4901f",
+    "region": "MX",
+    "type": "socks5",
     "google_ok": true,
-    "google_ms": 1765,
-    "mbps": 1.5901,
+    "google_ms": 1562,
+    "mbps": 1.9249,
     "mbps_each_round": [
-      1.4342,
-      1.5901,
-      1.6622
+      1.9249,
+      1.3369,
+      1.9768
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1359,
-    "tested_at": "2026-12-21T09:11:32+08:00",
+    "https_ms": 1515,
+    "tested_at": "2026-12-22T08:50:08+08:00",
     "source": [
-      "previous_generation_retest"
+      "Barabama/merged",
+      "longyang1233/clash",
+      "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:31:57+08:00",
+    "google_checked_at": "2026-12-22T08:57:29+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "荷兰 1-3MB/s b20af3",
-    "id": "b20af36f71e3a351f9126694238343ed770d1866eb591472b7729e622cbff7b9",
+    "name": "墨西哥 <1MB/s f14895",
+    "id": "f1489547d1c280d5c66bf252179c2cb108b4a437a6773b5df745a8c7ddec5b5d",
+    "region": "MX",
+    "type": "socks5",
+    "google_ok": true,
+    "google_ms": 1750,
+    "mbps": 0.6444,
+    "mbps_each_round": [
+      0.6444,
+      0.8476,
+      0.1967
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 2172,
+    "tested_at": "2026-12-22T09:08:50+08:00",
+    "source": [
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T09:14:11+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 6-10MB/s 8c0d18",
+    "id": "8c0d1831d7b583f37de03721075fe19b0d4421fcc76ac4ce1461e5702228cbaf",
+    "region": "NL",
+    "type": "hysteria2",
+    "google_ok": true,
+    "google_ms": 1015,
+    "mbps": 8.9787,
+    "mbps_each_round": [
+      2.3817,
+      8.9787,
+      9.6618
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 547,
+    "tested_at": "2026-12-22T08:15:09+08:00",
+    "source": [
+      "cgp/list.txt"
+    ],
+    "google_checked_at": "2026-12-22T08:20:18+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s 700a02",
+    "id": "700a02b2c879192769d503978f532c0e1fead14c8f6afe1cba132f17a1ef5678",
     "region": "NL",
     "type": "vless",
     "google_ok": true,
-    "google_ms": 2655,
-    "mbps": 1.8824,
+    "google_ms": 1062,
+    "mbps": 1.0824,
     "mbps_each_round": [
-      1.6103,
-      1.969,
-      1.8824
+      1.0734,
+      1.3913,
+      1.0824
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1422,
-    "tested_at": "2026-12-21T09:16:58+08:00",
+    "https_ms": 657,
+    "tested_at": "2026-12-22T08:16:16+08:00",
     "source": [
-      "previous_generation_retest"
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash",
+      "Surfboardv2ray/tg",
+      "peasoft/raw.txt",
+      "Barabama/merged.txt",
+      "farshid78/all"
     ],
-    "google_checked_at": "2026-12-22T02:31:54+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "荷兰 1-3MB/s 6ea051",
-    "id": "6ea05104ae60c62dead64fe8db993f7339a769299ef72e7c1b4ef81ea348d28c",
-    "region": "NL",
-    "type": "vless",
-    "google_ok": true,
-    "google_ms": 3204,
-    "mbps": 1.8416,
-    "mbps_each_round": [
-      1.8416,
-      1.6307,
-      4.6976
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 500,
-    "tested_at": "2026-12-21T08:21:06+08:00",
-    "source": [
-      "Barabama/merged.txt"
-    ],
-    "google_checked_at": "2026-12-22T02:32:04+08:00",
+    "google_checked_at": "2026-12-22T08:20:22+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -924,23 +1141,278 @@
     "region": "NL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1265,
-    "mbps": 1.1826,
+    "google_ms": 1469,
+    "mbps": 1.5659,
     "mbps_each_round": [
-      1.1826,
-      0.4912,
-      1.5516
+      1.5659,
+      1.5659,
+      1.61
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1438,
-    "tested_at": "2026-12-21T09:18:58+08:00",
+    "https_ms": 1453,
+    "tested_at": "2026-12-22T08:42:32+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:32:03+08:00",
+    "google_checked_at": "2026-12-22T08:44:23+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s 71890a",
+    "id": "71890a6050af9c378d34ea96a461ece2e246211a486153418640470b29d23d81",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1405,
+    "mbps": 1.5238,
+    "mbps_each_round": [
+      1.5238,
+      1.5106,
+      1.5373
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1468,
+    "tested_at": "2026-12-22T08:46:11+08:00",
+    "source": [
+      "Barabama/merged",
+      "ermaozi/get_subscribe",
+      "Ruk1ng001/clash",
+      "zhangkai/passcro",
+      "mahdibland/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:57:09+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s 588d51",
+    "id": "588d5159148a43f832d01e5c7d5191399762f7fe037f60fe292d263ef0565837",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1469,
+    "mbps": 1.5376,
+    "mbps_each_round": [
+      1.4628,
+      1.5516,
+      1.5376
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1437,
+    "tested_at": "2026-12-22T08:40:31+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:44:16+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s b20af3",
+    "id": "b20af36f71e3a351f9126694238343ed770d1866eb591472b7729e622cbff7b9",
+    "region": "NL",
+    "type": "vless",
+    "google_ok": true,
+    "google_ms": 1530,
+    "mbps": 1.9469,
+    "mbps_each_round": [
+      2.0238,
+      1.9469,
+      1.8484
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1453,
+    "tested_at": "2026-12-22T08:44:45+08:00",
+    "source": [
+      "previous_generation_retest"
+    ],
+    "google_checked_at": "2026-12-22T08:57:09+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s a54afb",
+    "id": "a54afbcffc81e38c804b008f9a48793fc7ebffac0d5d140aa0d905fbb81ce3df",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1625,
+    "mbps": 1.4381,
+    "mbps_each_round": [
+      1.0734,
+      1.6464,
+      1.4381
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1594,
+    "tested_at": "2026-12-22T08:52:30+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:57:34+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s 0b85c0",
+    "id": "0b85c01ef3b48717c66f45e3a6983465961e86ea3ffa56d711c664f2265272fd",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1609,
+    "mbps": 1.2191,
+    "mbps_each_round": [
+      1.3298,
+      1.2191,
+      1.0667
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1593,
+    "tested_at": "2026-12-22T08:52:10+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:57:33+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s 927e73",
+    "id": "927e73528d31045a6dc7dce19e3c9a71f5f93a4936f4924cf52119ed8a37d3a1",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1515,
+    "mbps": 1.5195,
+    "mbps_each_round": [
+      1.0448,
+      1.5195,
+      1.5468
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1453,
+    "tested_at": "2026-12-22T08:43:24+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:44:26+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s 71cff6",
+    "id": "71cff601da3860e2ce08b6ddae076d0637262aa03adef93b5d2e9bcd0c5fd598",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1594,
+    "mbps": 1.636,
+    "mbps_each_round": [
+      1.636,
+      1.6786,
+      1.026
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1609,
+    "tested_at": "2026-12-22T08:53:06+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:57:37+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s 771b97",
+    "id": "771b971062acb4fb45116c29a0c80b214db009672288e2df7725a89051e143cb",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1891,
+    "mbps": 1.4755,
+    "mbps_each_round": [
+      1.4755,
+      1.5468,
+      0.9242
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1407,
+    "tested_at": "2026-12-22T08:38:19+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:44:09+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 3-6MB/s 6ea051",
+    "id": "6ea05104ae60c62dead64fe8db993f7339a769299ef72e7c1b4ef81ea348d28c",
+    "region": "NL",
+    "type": "vless",
+    "google_ok": true,
+    "google_ms": 3156,
+    "mbps": 5.3872,
+    "mbps_each_round": [
+      2.1882,
+      5.3872,
+      6.2451
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1984,
+    "tested_at": "2026-12-22T09:07:11+08:00",
+    "source": [
+      "previous_generation_retest",
+      "ermaozi/v2ray",
+      "node-sub-zixf",
+      "Barabama/merged.txt"
+    ],
+    "google_checked_at": "2026-12-22T09:14:07+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s e9b681",
+    "id": "e9b681d002abe60e678c671a00402f58245b3c1db5161566795c6e3a2c955e41",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 3015,
+    "mbps": 1.5015,
+    "mbps_each_round": [
+      1.7241,
+      1.5015,
+      1.4142
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1203,
+    "tested_at": "2026-12-22T08:30:12+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:31:26+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -950,47 +1422,149 @@
     "region": "NL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1469,
-    "mbps": 1.5376,
+    "google_ms": 1422,
+    "mbps": 1.4631,
     "mbps_each_round": [
-      1.5513,
-      1.5376,
-      0.3819
+      1.561,
+      1.4631,
+      0.4929
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1297,
-    "tested_at": "2026-12-21T09:09:53+08:00",
+    "https_ms": 1469,
+    "tested_at": "2026-12-22T08:47:17+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:32:04+08:00",
+    "google_checked_at": "2026-12-22T08:57:13+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "波兰 1-3MB/s 392be7",
+    "name": "荷兰 1-3MB/s 24fc3c",
+    "id": "24fc3c778538338d0fe4a0db56ce3b069159c0f0edf7c29b20a81756e85796cf",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1438,
+    "mbps": 1.2488,
+    "mbps_each_round": [
+      1.2488,
+      0.3586,
+      1.3405
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1625,
+    "tested_at": "2026-12-22T08:53:53+08:00",
+    "source": [
+      "previous_generation_retest"
+    ],
+    "google_checked_at": "2026-12-22T08:57:39+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "菲律宾 1-3MB/s 18c7be",
+    "id": "18c7be6d23fc6e9e37db00cecd27d996d0815ab2e07a50b40a110eaf653cbc9a",
+    "region": "PH",
+    "type": "socks5",
+    "google_ok": true,
+    "google_ms": 1265,
+    "mbps": 2.56,
+    "mbps_each_round": [
+      2.6255,
+      2.56,
+      2.3488
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1438,
+    "tested_at": "2026-12-22T08:41:17+08:00",
+    "source": [
+      "Barabama/merged",
+      "longyang1233/clash",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:44:19+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "菲律宾 1-3MB/s 41892c",
+    "id": "41892c668240ecc80bd683a2de5ddd0c1f706e7e465891648c2082f16a44d9b4",
+    "region": "PH",
+    "type": "socks5",
+    "google_ok": true,
+    "google_ms": 1312,
+    "mbps": 2.1511,
+    "mbps_each_round": [
+      2.1511,
+      2.1248,
+      2.3481
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1281,
+    "tested_at": "2026-12-22T08:33:19+08:00",
+    "source": [
+      "Barabama/merged",
+      "longyang1233/clash",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:43:48+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "波兰 <1MB/s 81c355",
+    "id": "81c3559f25426cc2e7643788d8c6b4e86a6b3e8f55d52868f97cfa0107c5a788",
+    "region": "PL",
+    "type": "vless",
+    "google_ok": true,
+    "google_ms": 1281,
+    "mbps": 0.7519,
+    "mbps_each_round": [
+      0.458,
+      0.7519,
+      1.1082
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1203,
+    "tested_at": "2026-12-22T08:29:56+08:00",
+    "source": [
+      "farshid78/all",
+      "Telegram/proxy_online_net"
+    ],
+    "google_checked_at": "2026-12-22T08:31:18+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "波兰 <1MB/s 392be7",
     "id": "392be785f1c809e86589fd131586aec913015245a4357d5b061605e519e4ed70",
     "region": "PL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1594,
-    "mbps": 1.2833,
+    "google_ms": 1625,
+    "mbps": 0.8983,
     "mbps_each_round": [
-      1.4104,
-      1.2833,
-      1.2191
+      1.3762,
+      0.8983,
+      0.1732
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1437,
-    "tested_at": "2026-12-21T09:18:03+08:00",
+    "https_ms": 1625,
+    "tested_at": "2026-12-22T08:54:21+08:00",
     "source": [
+      "previous_generation_retest",
       "Barabama/merged"
     ],
-    "google_checked_at": "2026-12-22T02:32:08+08:00",
+    "google_checked_at": "2026-12-22T08:57:41+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1000,98 +1574,23 @@
     "region": "RO",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1484,
-    "mbps": 1.889,
+    "google_ms": 1327,
+    "mbps": 2.0731,
     "mbps_each_round": [
-      1.889,
-      1.641,
-      1.918
+      1.9319,
+      2.0812,
+      2.0731
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1266,
-    "tested_at": "2026-12-21T09:06:05+08:00",
+    "https_ms": 1500,
+    "tested_at": "2026-12-22T08:49:15+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:32:15+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "罗马尼亚 1-3MB/s ab27eb",
-    "id": "ab27eb56ffc9d8eb47708675aeeb19d80681e8984c361ddb855059a0e9b03061",
-    "region": "RO",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1452,
-    "mbps": 1.1636,
-    "mbps_each_round": [
-      1.1636,
-      1.0079,
-      2.0238
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1407,
-    "tested_at": "2026-12-21T09:15:45+08:00",
-    "source": [
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-22T02:32:15+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "罗马尼亚 1-3MB/s 78cf50",
-    "id": "78cf50768e4f1f1470288ff6f4cae3c29d3d8c1c91dca01ce3ac6ecd4aa2e410",
-    "region": "RO",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1500,
-    "mbps": 1.9469,
-    "mbps_each_round": [
-      0.9846,
-      2.3378,
-      1.9469
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1391,
-    "tested_at": "2026-12-21T09:14:02+08:00",
-    "source": [
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-22T02:32:12+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "罗马尼亚 <1MB/s 7354ec",
-    "id": "7354ec979027efa9d51b56bc1dddca3f8fc496db52599b259373c9bc000487b7",
-    "region": "RO",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1437,
-    "mbps": 0.8393,
-    "mbps_each_round": [
-      0.5649,
-      0.8393,
-      1.8484
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1391,
-    "tested_at": "2026-12-21T09:13:45+08:00",
-    "source": [
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-22T02:32:11+08:00",
+    "google_checked_at": "2026-12-22T08:57:20+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1101,22 +1600,99 @@
     "region": "RO",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1593,
-    "mbps": 1.9319,
+    "google_ms": 1422,
+    "mbps": 1.9394,
     "mbps_each_round": [
-      1.9319,
-      1.7594,
-      2.1075
+      1.9394,
+      1.9249,
+      1.992
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1312,
-    "tested_at": "2026-12-21T09:10:07+08:00",
+    "https_ms": 1438,
+    "tested_at": "2026-12-22T08:41:30+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:44:20+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s bed3e6",
+    "id": "bed3e62f30a244227375ba9336cf8915ed28688366543dfa17315b5816a8e255",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1406,
+    "mbps": 2.1333,
+    "mbps_each_round": [
+      1.8757,
+      2.3488,
+      2.1333
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1485,
+    "tested_at": "2026-12-22T08:48:31+08:00",
     "source": [
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:32:08+08:00",
+    "google_checked_at": "2026-12-22T08:57:16+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s 4bb5c6",
+    "id": "4bb5c6b596fb286b151a391b1abf7e5b1af4d9617f90a56be0bb65f07e943d03",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1452,
+    "mbps": 1.8219,
+    "mbps_each_round": [
+      1.5851,
+      1.8219,
+      1.9695
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1469,
+    "tested_at": "2026-12-22T08:46:53+08:00",
+    "source": [
+      "Barabama/merged",
+      "ermaozi/get_subscribe",
+      "Ruk1ng001/clash",
+      "mahdibland/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:57:13+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s 35f7c2",
+    "id": "35f7c2fa6776657371750afd41d9c9dca6690454917ba203a100c499bf3e08d1",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1469,
+    "mbps": 1.6622,
+    "mbps_each_round": [
+      1.6622,
+      1.5423,
+      1.9102
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1406,
+    "tested_at": "2026-12-22T08:36:34+08:00",
+    "source": [
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:44:01+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1126,22 +1702,319 @@
     "region": "RO",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1577,
-    "mbps": 1.8549,
+    "google_ms": 1500,
+    "mbps": 1.6895,
     "mbps_each_round": [
-      2.3923,
-      1.8549,
+      1.6895,
+      1.5103,
+      2.1517
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1438,
+    "tested_at": "2026-12-22T08:41:06+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:44:19+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s 26d5d5",
+    "id": "26d5d5b2eb10dba2e07052478fe7c86c7212c4e5ab1392849a2d0a73bf3d0334",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1437,
+    "mbps": 1.6733,
+    "mbps_each_round": [
+      2.0,
+      1.5057,
       1.6733
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 1391,
-    "tested_at": "2026-12-21T09:13:18+08:00",
+    "tested_at": "2026-12-22T08:36:03+08:00",
+    "source": [
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:43:59+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s dacb91",
+    "id": "dacb91f631508bf5e3b6afdabc3813f8434c2f745fb1c523a4e6193b366132df",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1422,
+    "mbps": 2.2857,
+    "mbps_each_round": [
+      2.2857,
+      2.0566,
+      2.3061
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1515,
+    "tested_at": "2026-12-22T08:50:20+08:00",
     "source": [
       "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:57:24+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s 0bc3a4",
+    "id": "0bc3a4d7ca54bd19138b4c72be4ce5f621b1b55601f540bb006ef218a0826335",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1625,
+    "mbps": 1.969,
+    "mbps_each_round": [
+      1.9469,
+      1.969,
+      2.0731
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1500,
+    "tested_at": "2026-12-22T08:49:02+08:00",
+    "source": [
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:57:20+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s ab27eb",
+    "id": "ab27eb56ffc9d8eb47708675aeeb19d80681e8984c361ddb855059a0e9b03061",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1530,
+    "mbps": 2.0238,
+    "mbps_each_round": [
+      1.7354,
+      2.1425,
+      2.0238
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1500,
+    "tested_at": "2026-12-22T08:49:28+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:57:23+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s 2dabf2",
+    "id": "2dabf2784ca2cf09369b0b3cd86b6cf41a3c28e43a30cebeaae1df41bf897f6b",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1547,
+    "mbps": 1.9469,
+    "mbps_each_round": [
+      2.1158,
+      1.9469,
+      1.0711
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1375,
+    "tested_at": "2026-12-22T08:34:47+08:00",
+    "source": [
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:43:56+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s 0f4fe6",
+    "id": "0f4fe63334d9707dccae9ccb2f73301b705951f52d7d77871c781c9d4aae1870",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1484,
+    "mbps": 1.9768,
+    "mbps_each_round": [
+      1.0039,
+      1.9768,
+      2.1604
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1641,
+    "tested_at": "2026-12-22T08:54:58+08:00",
+    "source": [
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:57:41+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s 5e9331",
+    "id": "5e933151c169de7c873d0bc8433ea2b09fdf214ebb6de81f80b5587238d16626",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1577,
+    "mbps": 1.7901,
+    "mbps_each_round": [
+      1.7901,
+      2.0812,
+      0.9625
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1546,
+    "tested_at": "2026-12-22T08:51:08+08:00",
+    "source": [
       "Barabama/merged"
     ],
-    "google_checked_at": "2026-12-22T02:32:08+08:00",
+    "google_checked_at": "2026-12-22T08:57:28+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 <1MB/s 6de6cd",
+    "id": "6de6cd1297d73846d88825dd96a52fcc70d98e28ca5bd37177ffcd148d1fcfe8",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1734,
+    "mbps": 0.9661,
+    "mbps_each_round": [
+      1.5801,
+      0.9661,
+      0.8752
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1359,
+    "tested_at": "2026-12-22T08:34:15+08:00",
+    "source": [
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:43:52+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s dc46a9",
+    "id": "dc46a962617750db383457ced5d16539a68fd49a6e2301cba50ffb0c5f6621e1",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1750,
+    "mbps": 1.9034,
+    "mbps_each_round": [
+      1.9034,
+      0.7852,
+      2.008
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1437,
+    "tested_at": "2026-12-22T08:40:51+08:00",
+    "source": [
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:44:16+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s 2bd4fd",
+    "id": "2bd4fd23db885425b415c225d59de14c2ee473f8355cbe56d2a012d394e0b12f",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1515,
+    "mbps": 1.4381,
+    "mbps_each_round": [
+      1.9394,
+      1.4381,
+      0.7121
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1437,
+    "tested_at": "2026-12-22T08:39:49+08:00",
+    "source": [
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:44:12+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s 78cf50",
+    "id": "78cf50768e4f1f1470288ff6f4cae3c29d3d8c1c91dca01ce3ac6ecd4aa2e410",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1577,
+    "mbps": 1.293,
+    "mbps_each_round": [
+      1.293,
+      2.0899,
+      0.7082
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1390,
+    "tested_at": "2026-12-22T08:35:47+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:43:57+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s 9d7779",
+    "id": "9d777939c578222037e2f78ac9bf71965f1d04a993a1315dcc03f82c5e1ed319",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1500,
+    "mbps": 1.9841,
+    "mbps_each_round": [
+      0.7033,
+      2.1333,
+      1.9841
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1609,
+    "tested_at": "2026-12-22T08:53:27+08:00",
+    "source": [
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:57:38+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1151,46 +2024,97 @@
     "region": "RO",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1546,
-    "mbps": 1.9846,
+    "google_ms": 1547,
+    "mbps": 1.2831,
     "mbps_each_round": [
-      2.0981,
-      1.9846,
-      1.0893
+      0.6827,
+      2.0645,
+      1.2831
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1282,
-    "tested_at": "2026-12-21T09:07:26+08:00",
+    "https_ms": 1406,
+    "tested_at": "2026-12-22T08:36:57+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged"
     ],
-    "google_checked_at": "2026-12-22T02:32:11+08:00",
+    "google_checked_at": "2026-12-22T08:44:02+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "罗马尼亚 <1MB/s dacb91",
-    "id": "dacb91f631508bf5e3b6afdabc3813f8434c2f745fb1c523a4e6193b366132df",
+    "name": "罗马尼亚 <1MB/s a070db",
+    "id": "a070dbe59d38a16612f5b05f2d3417b8fb001a9afcc14fad71ca7f1699780a06",
     "region": "RO",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1655,
-    "mbps": 0.6882,
+    "google_ms": 1608,
+    "mbps": 0.9942,
     "mbps_each_round": [
-      0.6882,
-      1.0644,
-      0.2552
+      0.9942,
+      0.6472,
+      2.1248
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1359,
-    "tested_at": "2026-12-21T09:12:05+08:00",
+    "https_ms": 1438,
+    "tested_at": "2026-12-22T08:42:15+08:00",
     "source": [
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:44:23+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s 7354ec",
+    "id": "7354ec979027efa9d51b56bc1dddca3f8fc496db52599b259373c9bc000487b7",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1562,
+    "mbps": 2.0,
+    "mbps_each_round": [
+      0.5635,
+      2.0,
+      2.0645
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1422,
+    "tested_at": "2026-12-22T08:38:40+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:32:15+08:00",
+    "google_checked_at": "2026-12-22T08:44:09+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 <1MB/s 0ba8a0",
+    "id": "0ba8a056d52c108a5af2566da1bcc43b8d06e56edaf4bcad418b23a9250c6f3b",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1734,
+    "mbps": 0.8193,
+    "mbps_each_round": [
+      0.3864,
+      2.0238,
+      0.8193
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1469,
+    "tested_at": "2026-12-22T08:46:38+08:00",
+    "source": [
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:57:13+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1200,99 +2124,137 @@
     "region": "SE",
     "type": "vmess",
     "google_ok": true,
-    "google_ms": 1156,
-    "mbps": 1.9617,
+    "google_ms": 1092,
+    "mbps": 1.918,
     "mbps_each_round": [
-      2.0,
-      1.9617,
-      1.8549
+      1.9768,
+      1.918,
+      1.8962
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1141,
-    "tested_at": "2026-12-21T08:58:51+08:00",
+    "https_ms": 1266,
+    "tested_at": "2026-12-22T08:33:07+08:00",
     "source": [
+      "previous_generation_retest",
+      "anaer/Sub",
+      "peasoft/NoMoreWalls",
+      "ermaozi/get_subscribe",
+      "cgp/list.yml",
+      "cgp/list.txt",
       "Surfboardv2ray/tg",
       "ALIILAPRO/v2ray",
-      "farshid78/all"
+      "ermaozi/v2ray",
+      "peasoft/raw.txt",
+      "roosterkid/vless",
+      "node-sub-zixf",
+      "farshid78/all",
+      "snakem982/source",
+      "MohammadBahemmat/all"
     ],
-    "google_checked_at": "2026-12-22T02:32:38+08:00",
+    "google_checked_at": "2026-12-22T08:43:48+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "泰国 3-6MB/s 4e1dce",
-    "id": "4e1dce97ced431551d8ade3154736a7f5e7038676c71d2a938e6e62b5caeae67",
+    "name": "泰国 3-6MB/s 60ed4c",
+    "id": "60ed4ca2160b50fcbf5c26253ec4eb948de160806764f7d82195da15b2bf7c28",
     "region": "TH",
     "type": "socks5",
     "google_ok": true,
-    "google_ms": 687,
-    "mbps": 4.1301,
+    "google_ms": 640,
+    "mbps": 4.6566,
     "mbps_each_round": [
-      4.1301,
-      4.3764,
-      3.8778
+      4.3011,
+      4.6566,
+      5.0188
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 672,
-    "tested_at": "2026-12-21T08:19:59+08:00",
+    "https_ms": 703,
+    "tested_at": "2026-12-22T08:17:19+08:00",
     "source": [
-      "recent_pool_retest"
+      "Barabama/merged",
+      "longyang1233/clash",
+      "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:32:47+08:00",
+    "google_checked_at": "2026-12-22T08:20:25+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "泰国 1-3MB/s 6341e3",
-    "id": "6341e382c103762f459fd1af4252ad934d3a5ad97125b2842924f00897115951",
+    "name": "泰国 3-6MB/s 0c181b",
+    "id": "0c181b42ee01c5ef24f8d2e54614bd67f30272c8e3b6a81ca25c191b230fdce4",
     "region": "TH",
     "type": "socks5",
     "google_ok": true,
-    "google_ms": 780,
-    "mbps": 2.994,
+    "google_ms": 858,
+    "mbps": 3.2402,
     "mbps_each_round": [
-      2.994,
-      2.56,
-      3.2206
+      3.2,
+      3.2402,
+      3.5072
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 765,
-    "tested_at": "2026-12-21T08:25:39+08:00",
+    "tested_at": "2026-12-22T08:18:42+08:00",
+    "source": [
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:20:39+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "泰国 3-6MB/s 6341e3",
+    "id": "6341e382c103762f459fd1af4252ad934d3a5ad97125b2842924f00897115951",
+    "region": "TH",
+    "type": "socks5",
+    "google_ok": true,
+    "google_ms": 765,
+    "mbps": 3.325,
+    "mbps_each_round": [
+      3.0476,
+      3.325,
+      3.325
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 765,
+    "tested_at": "2026-12-22T08:19:03+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
       "longyang1233/clash",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:32:47+08:00",
+    "google_checked_at": "2026-12-22T08:20:41+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "泰国 1-3MB/s 4f56f4",
-    "id": "4f56f4e54f9a1e5c12003f3b872e101e466a1666cd1bcf0295b59e9a226c46cd",
+    "name": "泰国 1-3MB/s 3b6c1c",
+    "id": "3b6c1c1030578ebaf09011e70fb421f1d721a02dc3511523b0839c151f401604",
     "region": "TH",
     "type": "socks5",
     "google_ok": true,
-    "google_ms": 1062,
-    "mbps": 2.2359,
+    "google_ms": 1405,
+    "mbps": 2.7091,
     "mbps_each_round": [
-      2.2359,
-      2.4038,
-      2.0731
+      1.5329,
+      2.7091,
+      3.3031
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 781,
-    "tested_at": "2026-12-21T08:28:46+08:00",
+    "https_ms": 766,
+    "tested_at": "2026-12-22T08:19:36+08:00",
     "source": [
-      "Barabama/merged",
-      "longyang1233/clash"
+      "longyang1233/clash",
+      "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:32:47+08:00",
+    "google_checked_at": "2026-12-22T08:20:44+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1302,22 +2264,110 @@
     "region": "TR",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1532,
-    "mbps": 1.5149,
+    "google_ms": 1452,
+    "mbps": 1.5468,
     "mbps_each_round": [
-      1.1824,
-      1.5149,
-      1.6254
+      1.641,
+      1.5468,
+      1.4884
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1422,
-    "tested_at": "2026-12-21T09:17:27+08:00",
+    "https_ms": 1485,
+    "tested_at": "2026-12-22T08:48:48+08:00",
     "source": [
       "previous_generation_retest",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:32:51+08:00",
+    "google_checked_at": "2026-12-22T08:57:19+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 3-6MB/s ac0c40",
+    "id": "ac0c400aeec6da49107057ea275542bee52f14086048a3f81381ac2b3abc82c0",
+    "region": "US",
+    "type": "ss",
+    "google_ok": true,
+    "google_ms": 625,
+    "mbps": 3.435,
+    "mbps_each_round": [
+      3.3913,
+      3.435,
+      3.5072
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 625,
+    "tested_at": "2026-12-22T08:15:24+08:00",
+    "source": [
+      "peasoft/NoMoreWalls",
+      "cgp/list.yml",
+      "cgp/list.txt",
+      "peasoft/raw.txt",
+      "node-sub-zixf",
+      "farshid78/all",
+      "snakem982/source",
+      "MohammadBahemmat/all",
+      "mahdibland/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:20:20+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 3-6MB/s a62bdc",
+    "id": "a62bdc83b5efd533b0e94602291b664214af61f61b56c8205473b50ebc5b0ca5",
+    "region": "US",
+    "type": "ss",
+    "google_ok": true,
+    "google_ms": 609,
+    "mbps": 3.3459,
+    "mbps_each_round": [
+      3.3459,
+      3.2,
+      3.3913
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 578,
+    "tested_at": "2026-12-22T08:15:17+08:00",
+    "source": [
+      "peasoft/NoMoreWalls",
+      "ermaozi/get_subscribe",
+      "cgp/list.yml",
+      "cgp/list.txt",
+      "ermaozi/v2ray",
+      "peasoft/raw.txt",
+      "node-sub-zixf",
+      "farshid78/all",
+      "mahdibland/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:20:19+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 47e373",
+    "id": "47e373c388191a7014ad4f347e3bb3d3154d5065c933aa403143b371486db19f",
+    "region": "US",
+    "type": "ss",
+    "google_ok": true,
+    "google_ms": 733,
+    "mbps": 2.1972,
+    "mbps_each_round": [
+      2.1972,
+      2.2857,
+      1.9695
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 672,
+    "tested_at": "2026-12-22T08:16:34+08:00",
+    "source": [
+      "farshid78/all"
+    ],
+    "google_checked_at": "2026-12-22T08:20:22+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1327,98 +2377,167 @@
     "region": "US",
     "type": "hysteria",
     "google_ok": true,
+    "google_ms": 562,
+    "mbps": 1.0893,
+    "mbps_each_round": [
+      1.0893,
+      1.3095,
+      1.0078
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 547,
+    "tested_at": "2026-12-22T08:11:11+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:11:48+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 5961aa",
+    "id": "5961aadc7c939ed5034cc7acb8a3fc268d52d9001e5bd484c76f028fcfbf5297",
+    "region": "US",
+    "type": "vmess",
+    "google_ok": true,
+    "google_ms": 890,
+    "mbps": 2.6525,
+    "mbps_each_round": [
+      2.7529,
+      2.6394,
+      2.6525
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 922,
+    "tested_at": "2026-12-22T08:23:50+08:00",
+    "source": [
+      "anaer/Sub",
+      "peasoft/NoMoreWalls",
+      "ermaozi/get_subscribe",
+      "cgp/list.yml",
+      "cgp/list.txt",
+      "ALIILAPRO/v2ray",
+      "ermaozi/v2ray",
+      "peasoft/raw.txt",
+      "node-sub-zixf",
+      "farshid78/all",
+      "go4sharing/sub"
+    ],
+    "google_checked_at": "2026-12-22T08:30:55+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s a268ad",
+    "id": "a268ad04fefa14ce19a096459a57c9913f484492cba545df1e67896670aa33e2",
+    "region": "US",
+    "type": "vmess",
+    "google_ok": true,
+    "google_ms": 938,
+    "mbps": 2.6127,
+    "mbps_each_round": [
+      2.6127,
+      2.547,
+      2.6667
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 922,
+    "tested_at": "2026-12-22T08:24:00+08:00",
+    "source": [
+      "ALIILAPRO/v2ray",
+      "farshid78/all"
+    ],
+    "google_checked_at": "2026-12-22T08:30:55+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s e9f346",
+    "id": "e9f3466380cfd47de60d4d3c687839d43361f849b66e1f05849d52bdae4ca9c1",
+    "region": "US",
+    "type": "vmess",
+    "google_ok": true,
     "google_ms": 969,
-    "mbps": 1.5851,
+    "mbps": 2.5221,
     "mbps_each_round": [
-      1.5851,
-      1.7594,
-      1.2249
+      2.5221,
+      2.4737,
+      2.7672
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 531,
-    "tested_at": "2026-12-21T08:21:23+08:00",
+    "https_ms": 922,
+    "tested_at": "2026-12-22T08:24:10+08:00",
     "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
+      "anaer/Sub",
+      "cgp/list.yml",
+      "cgp/list.txt",
+      "ALIILAPRO/v2ray",
+      "roosterkid/vless",
+      "node-sub-zixf",
+      "farshid78/all",
+      "MohammadBahemmat/all"
     ],
-    "google_checked_at": "2026-12-22T02:33:23+08:00",
+    "google_checked_at": "2026-12-22T08:30:57+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "美国 1-3MB/s 5882b4",
-    "id": "5882b41c079329d8ceb9cbdca218911cb6cb109e2047fced54623f0de5053115",
+    "name": "美国 1-3MB/s d3e78b",
+    "id": "d3e78bb179132945c0c55f566c1eca8ebe6e1b719ade4c67c68c2b335aa4bc19",
     "region": "US",
-    "type": "http",
+    "type": "vmess",
     "google_ok": true,
-    "google_ms": 1062,
-    "mbps": 2.2554,
+    "google_ms": 922,
+    "mbps": 1.8286,
     "mbps_each_round": [
-      2.2069,
-      2.2857,
-      2.2554
+      2.3599,
+      1.8286,
+      1.8026
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 969,
-    "tested_at": "2026-12-21T08:45:23+08:00",
+    "https_ms": 921,
+    "tested_at": "2026-12-22T08:23:40+08:00",
     "source": [
-      "previous_generation_retest"
+      "anaer/Sub",
+      "ALIILAPRO/v2ray",
+      "farshid78/all",
+      "go4sharing/sub"
     ],
-    "google_checked_at": "2026-12-22T02:35:15+08:00",
+    "google_checked_at": "2026-12-22T08:30:53+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "美国 1-3MB/s ded36b",
-    "id": "ded36b713617bfdfde6d0e5a0fbce27bef166b4dee4ece0838496634e7326738",
+    "name": "美国 1-3MB/s 2d4030",
+    "id": "2d4030f517cb625740aa2bf1b2dcd70b8ebf624817d29f5fbe3239fc90275bdc",
     "region": "US",
-    "type": "http",
+    "type": "vless",
     "google_ok": true,
-    "google_ms": 1000,
-    "mbps": 2.2453,
+    "google_ms": 797,
+    "mbps": 1.264,
     "mbps_each_round": [
-      2.1882,
-      2.2453,
-      2.2857
+      1.264,
+      1.7297,
+      1.0159
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1032,
-    "tested_at": "2026-12-21T08:53:25+08:00",
+    "https_ms": 906,
+    "tested_at": "2026-12-22T08:23:17+08:00",
     "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Ruk1ng001/clash"
+      "anaer/Sub",
+      "cgp/list.txt",
+      "peasoft/raw.txt",
+      "node-sub-zixf",
+      "snakem982/source"
     ],
-    "google_checked_at": "2026-12-22T02:35:18+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 1-3MB/s bdedf5",
-    "id": "bdedf5ccbcdd2f09774dd2ccff1649ceb7f258a76cd186902ebbd310bcf41d3a",
-    "region": "US",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1047,
-    "mbps": 2.1786,
-    "mbps_each_round": [
-      2.2753,
-      2.1786,
-      2.1333
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1015,
-    "tested_at": "2026-12-21T08:47:03+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-22T02:35:21+08:00",
+    "google_checked_at": "2026-12-22T08:30:53+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1428,303 +2547,23 @@
     "region": "US",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1000,
-    "mbps": 2.1604,
-    "mbps_each_round": [
-      2.1158,
-      2.1604,
-      2.3488
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1032,
-    "tested_at": "2026-12-21T08:53:13+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-22T02:35:23+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 1-3MB/s 6b31c0",
-    "id": "6b31c04f889a628e173b28b96322b96d0cc9182bb89a2918a51de5b4ed04648f",
-    "region": "US",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1016,
-    "mbps": 2.1158,
-    "mbps_each_round": [
-      2.2453,
-      2.1069,
-      2.1158
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1047,
-    "tested_at": "2026-12-21T08:54:31+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-22T02:35:23+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 1-3MB/s b91c8c",
-    "id": "b91c8c4449b5eb53268392174d5985a15a400332a818274938589af591b6051a",
-    "region": "US",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1000,
-    "mbps": 2.0986,
-    "mbps_each_round": [
-      2.0566,
-      2.2161,
-      2.0986
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1031,
-    "tested_at": "2026-12-21T08:51:03+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-22T02:35:23+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 1-3MB/s 518e03",
-    "id": "518e0351a46f247694ac224770c543864d86819d41c582df4cc0a1909cf5c344",
-    "region": "US",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1000,
-    "mbps": 2.0981,
-    "mbps_each_round": [
-      2.0398,
-      2.2459,
-      2.0981
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1031,
-    "tested_at": "2026-12-21T08:49:16+08:00",
-    "source": [
-      "previous_generation_retest"
-    ],
-    "google_checked_at": "2026-12-22T02:35:23+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 1-3MB/s 12a108",
-    "id": "12a1085d67adf3eda3c200908e5c07ed0ec7fa784feebb3db712f661070ad650",
-    "region": "US",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1015,
-    "mbps": 2.1248,
-    "mbps_each_round": [
-      2.2453,
-      2.1248,
-      2.0238
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1032,
-    "tested_at": "2026-12-21T08:53:02+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-22T02:35:25+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 1-3MB/s 7406cb",
-    "id": "7406cbd4047a013bbc74823e8bc51a1cc2daa73bb23a66b985a086ec1a5b5843",
-    "region": "US",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1077,
-    "mbps": 2.1243,
-    "mbps_each_round": [
-      2.0238,
-      2.1425,
-      2.1243
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1047,
-    "tested_at": "2026-12-21T08:54:44+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged"
-    ],
-    "google_checked_at": "2026-12-22T02:35:25+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 1-3MB/s 55e5dd",
-    "id": "55e5dd49492880bc9ecbd1114296f877095b8eace919d54f3dfb157088888a9a",
-    "region": "US",
-    "type": "http",
-    "google_ok": true,
     "google_ms": 1030,
-    "mbps": 2.032,
-    "mbps_each_round": [
-      2.0238,
-      2.1972,
-      2.032
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1047,
-    "tested_at": "2026-12-21T08:54:19+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-22T02:35:25+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 1-3MB/s fb5e2f",
-    "id": "fb5e2fef577d8a962633882ef50d3e3c1adc347f984f4c64d81fe7570392435d",
-    "region": "US",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1062,
-    "mbps": 2.1698,
-    "mbps_each_round": [
-      2.1882,
-      2.1698,
-      2.0233
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1031,
-    "tested_at": "2026-12-21T08:52:49+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-22T02:35:26+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 1-3MB/s 92bc2e",
-    "id": "92bc2ecd9e4a5a2f70a334c8417d2c01cf805566150687dd403007ff9a6eaf14",
-    "region": "US",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1015,
-    "mbps": 2.0645,
+    "mbps": 2.1333,
     "mbps_each_round": [
       2.1333,
-      1.969,
-      2.0645
+      2.1598,
+      2.1333
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1016,
-    "tested_at": "2026-12-21T08:48:13+08:00",
+    "https_ms": 1031,
+    "tested_at": "2026-12-22T08:14:09+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:35:28+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 1-3MB/s 3410b9",
-    "id": "3410b96343cbe3db973138d82f6594aa9df13df06821deecf2757d6c092d8a8f",
-    "region": "US",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1062,
-    "mbps": 2.0476,
-    "mbps_each_round": [
-      1.9546,
-      2.0899,
-      2.0476
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1016,
-    "tested_at": "2026-12-21T08:47:45+08:00",
-    "source": [
-      "previous_generation_retest"
-    ],
-    "google_checked_at": "2026-12-22T02:35:28+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 1-3MB/s e3a32f",
-    "id": "e3a32fdf9c8eddbf06d8cedfd37bf4dc2368ba2579e7e54bbe4f5d1a88f655d8",
-    "region": "US",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 967,
-    "mbps": 2.2069,
-    "mbps_each_round": [
-      1.9465,
-      2.2069,
-      2.2069
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1031,
-    "tested_at": "2026-12-21T08:52:24+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-22T02:35:28+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 1-3MB/s faf754",
-    "id": "faf7540a4cfd1b5ec2eaf60085f7b82241de87315e1344765ec841a48beeba67",
-    "region": "US",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1000,
-    "mbps": 2.1248,
-    "mbps_each_round": [
-      2.1511,
-      2.1248,
-      1.9465
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1031,
-    "tested_at": "2026-12-21T08:52:37+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Barabama/merged"
-    ],
-    "google_checked_at": "2026-12-22T02:35:28+08:00",
+    "google_checked_at": "2026-12-22T08:20:15+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1734,99 +2573,300 @@
     "region": "US",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1062,
-    "mbps": 2.0481,
+    "google_ms": 1047,
+    "mbps": 2.1243,
     "mbps_each_round": [
-      2.0481,
-      2.1692,
-      1.9107
+      2.1698,
+      2.1243,
+      2.1243
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1031,
-    "tested_at": "2026-12-21T08:50:51+08:00",
+    "https_ms": 1047,
+    "tested_at": "2026-12-22T08:26:16+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:35:30+08:00",
+    "google_checked_at": "2026-12-22T08:31:05+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "美国 1-3MB/s 8c441a",
-    "id": "8c441ac1b3cdc642d599333da866615c2ba13e2055124625678b9782001e5be0",
+    "name": "美国 1-3MB/s e738c4",
+    "id": "e738c4584a7882affd12d2b6b8fa98963c80c2b5a56896fca2efee8fa8ae59af",
     "region": "US",
     "type": "http",
     "google_ok": true,
     "google_ms": 1047,
-    "mbps": 1.9465,
+    "mbps": 2.1333,
     "mbps_each_round": [
-      1.9465,
-      2.0238,
-      1.8091
+      2.1333,
+      2.1604,
+      2.1069
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1047,
-    "tested_at": "2026-12-21T08:55:16+08:00",
+    "https_ms": 1015,
+    "tested_at": "2026-12-22T09:16:58+08:00",
     "source": [
-      "previous_generation_retest"
+      "Barabama/merged"
     ],
-    "google_checked_at": "2026-12-22T02:35:30+08:00",
+    "google_checked_at": "2026-12-22T09:19:26+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "美国 1-3MB/s bd7b13",
-    "id": "bd7b137f5799310319198c4d5317fbcfbd37eb260da4746dba557f267d0b2f8f",
+    "name": "美国 1-3MB/s 6b31c0",
+    "id": "6b31c04f889a628e173b28b96322b96d0cc9182bb89a2918a51de5b4ed04648f",
     "region": "US",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1015,
-    "mbps": 1.9394,
+    "google_ms": 1030,
+    "mbps": 2.1158,
     "mbps_each_round": [
+      2.1158,
       2.1069,
-      1.9394,
-      1.8091
+      2.1333
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 1047,
-    "tested_at": "2026-12-21T08:55:40+08:00",
+    "tested_at": "2026-12-22T08:12:42+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:35:31+08:00",
+    "google_checked_at": "2026-12-22T08:20:10+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "美国 1-3MB/s 73572c",
-    "id": "73572c2bb0cb279299ee6910f9972a1d8b9a7f19d2a9d676dcab5a7d1fd41905",
+    "name": "美国 1-3MB/s 55e5dd",
+    "id": "55e5dd49492880bc9ecbd1114296f877095b8eace919d54f3dfb157088888a9a",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1094,
+    "mbps": 2.0981,
+    "mbps_each_round": [
+      2.0899,
+      2.1786,
+      2.0981
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1015,
+    "tested_at": "2026-12-22T08:13:31+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:20:12+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 6d6f02",
+    "id": "6d6f02ddaf14b484bd12a05183194ad5d2810e64b11cc51220754ac887bcba6a",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1047,
+    "mbps": 2.1598,
+    "mbps_each_round": [
+      2.2359,
+      2.1598,
+      2.0566
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1031,
+    "tested_at": "2026-12-22T09:17:23+08:00",
+    "source": [
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T09:19:28+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 92bc2e",
+    "id": "92bc2ecd9e4a5a2f70a334c8417d2c01cf805566150687dd403007ff9a6eaf14",
     "region": "US",
     "type": "http",
     "google_ok": true,
     "google_ms": 1030,
-    "mbps": 2.0,
+    "mbps": 2.0899,
     "mbps_each_round": [
-      2.0,
-      1.6953,
+      2.0566,
+      2.1419,
+      2.0899
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1015,
+    "tested_at": "2026-12-22T08:25:22+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:31:02+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s fb5e2f",
+    "id": "fb5e2fef577d8a962633882ef50d3e3c1adc347f984f4c64d81fe7570392435d",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1045,
+    "mbps": 2.2857,
+    "mbps_each_round": [
+      2.032,
+      2.2962,
+      2.2857
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1062,
+    "tested_at": "2026-12-22T08:13:19+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:20:12+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s ded36b",
+    "id": "ded36b713617bfdfde6d0e5a0fbce27bef166b4dee4ece0838496634e7326738",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1062,
+    "mbps": 2.1333,
+    "mbps_each_round": [
+      2.0238,
+      2.1511,
       2.1333
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
     "https_ms": 1063,
-    "tested_at": "2026-12-21T08:56:57+08:00",
+    "tested_at": "2026-12-22T08:12:15+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:35:32+08:00",
+    "google_checked_at": "2026-12-22T08:20:10+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 86eda7",
+    "id": "86eda7d070a495b907913fa87286dd55a4935bbe719d391bf62e2c3814e28571",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1062,
+    "mbps": 2.0986,
+    "mbps_each_round": [
+      2.0986,
+      2.265,
+      2.0238
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1063,
+    "tested_at": "2026-12-22T09:19:07+08:00",
+    "source": [
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T09:19:33+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 9c58d8",
+    "id": "9c58d8368985e2cde6736402a40ba724ddb1c349409ba38011400fba1975e684",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1047,
+    "mbps": 2.1333,
+    "mbps_each_round": [
+      2.1882,
+      2.1333,
+      2.0075
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1031,
+    "tested_at": "2026-12-22T09:17:51+08:00",
+    "source": [
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T09:19:29+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s b91c8c",
+    "id": "b91c8c4449b5eb53268392174d5985a15a400332a818274938589af591b6051a",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1109,
+    "mbps": 2.0398,
+    "mbps_each_round": [
+      2.2069,
+      1.9695,
+      2.0398
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1031,
+    "tested_at": "2026-12-22T08:13:07+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:20:12+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 518e03",
+    "id": "518e0351a46f247694ac224770c543864d86819d41c582df4cc0a1909cf5c344",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1015,
+    "mbps": 2.1604,
+    "mbps_each_round": [
+      2.1604,
+      1.9617,
+      2.2167
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1031,
+    "tested_at": "2026-12-22T08:13:44+08:00",
+    "source": [
+      "previous_generation_retest"
+    ],
+    "google_checked_at": "2026-12-22T08:20:15+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1836,46 +2876,172 @@
     "region": "US",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1047,
-    "mbps": 2.1604,
+    "google_ms": 1063,
+    "mbps": 2.1425,
     "mbps_each_round": [
-      1.5149,
-      2.1604,
+      2.1425,
+      1.9617,
       2.1604
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1016,
-    "tested_at": "2026-12-21T08:48:40+08:00",
+    "https_ms": 1031,
+    "tested_at": "2026-12-22T08:25:51+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged"
     ],
-    "google_checked_at": "2026-12-22T02:35:33+08:00",
+    "google_checked_at": "2026-12-22T08:31:03+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "美国 1-3MB/s b7b3ba",
-    "id": "b7b3baec689b907cf851e825b6becec30246f19614c8304fd4c3edcd263d6447",
+    "name": "美国 1-3MB/s faf754",
+    "id": "faf7540a4cfd1b5ec2eaf60085f7b82241de87315e1344765ec841a48beeba67",
     "region": "US",
-    "type": "vless",
+    "type": "http",
     "google_ok": true,
-    "google_ms": 1280,
-    "mbps": 2.6525,
+    "google_ms": 1077,
+    "mbps": 1.9394,
     "mbps_each_round": [
-      2.5221,
-      2.6525,
-      2.7529
+      1.9394,
+      1.9249,
+      2.2656
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1063,
-    "tested_at": "2026-12-21T08:57:07+08:00",
+    "https_ms": 1047,
+    "tested_at": "2026-12-22T08:26:41+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:31:06+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 5882b4",
+    "id": "5882b41c079329d8ceb9cbdca218911cb6cb109e2047fced54623f0de5053115",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1015,
+    "mbps": 2.1517,
+    "mbps_each_round": [
+      2.1517,
+      2.2359,
+      1.9175
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1047,
+    "tested_at": "2026-12-22T08:12:03+08:00",
     "source": [
       "previous_generation_retest"
     ],
-    "google_checked_at": "2026-12-22T02:35:13+08:00",
+    "google_checked_at": "2026-12-22T08:20:10+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 8c441a",
+    "id": "8c441ac1b3cdc642d599333da866615c2ba13e2055124625678b9782001e5be0",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1000,
+    "mbps": 1.8757,
+    "mbps_each_round": [
+      2.1876,
+      1.8687,
+      1.8757
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1047,
+    "tested_at": "2026-12-22T08:26:04+08:00",
+    "source": [
+      "previous_generation_retest"
+    ],
+    "google_checked_at": "2026-12-22T08:31:04+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 73572c",
+    "id": "73572c2bb0cb279299ee6910f9972a1d8b9a7f19d2a9d676dcab5a7d1fd41905",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1047,
+    "mbps": 2.1075,
+    "mbps_each_round": [
+      1.8026,
+      2.1075,
+      2.5221
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1062,
+    "tested_at": "2026-12-22T08:26:54+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:31:07+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 12a108",
+    "id": "12a1085d67adf3eda3c200908e5c07ed0ec7fa784feebb3db712f661070ad650",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1063,
+    "mbps": 1.9319,
+    "mbps_each_round": [
+      1.9319,
+      1.6953,
+      2.1698
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1062,
+    "tested_at": "2026-12-22T08:13:57+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-22T08:20:15+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 7406cb",
+    "id": "7406cbd4047a013bbc74823e8bc51a1cc2daa73bb23a66b985a086ec1a5b5843",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1045,
+    "mbps": 1.8223,
+    "mbps_each_round": [
+      1.8223,
+      1.6048,
+      1.918
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1047,
+    "tested_at": "2026-12-22T08:12:30+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T08:20:10+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1885,22 +3051,48 @@
     "region": "US",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1344,
-    "mbps": 1.5376,
+    "google_ms": 1109,
+    "mbps": 1.6729,
     "mbps_each_round": [
-      1.5376,
-      1.5659,
-      1.4884
+      1.7656,
+      1.6729,
+      1.5804
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1172,
-    "tested_at": "2026-12-21T09:00:49+08:00",
+    "https_ms": 1156,
+    "tested_at": "2026-12-22T08:27:46+08:00",
     "source": [
       "previous_generation_retest",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:35:34+08:00",
+    "google_checked_at": "2026-12-22T08:31:09+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s b7b3ba",
+    "id": "b7b3baec689b907cf851e825b6becec30246f19614c8304fd4c3edcd263d6447",
+    "region": "US",
+    "type": "vless",
+    "google_ok": true,
+    "google_ms": 1297,
+    "mbps": 2.5991,
+    "mbps_each_round": [
+      2.3068,
+      2.5991,
+      2.994
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 969,
+    "tested_at": "2026-12-22T08:24:29+08:00",
+    "source": [
+      "previous_generation_retest",
+      "ermaozi/get_subscribe",
+      "ermaozi/v2ray"
+    ],
+    "google_checked_at": "2026-12-22T08:31:00+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1910,21 +3102,23 @@
     "region": "US",
     "type": "hysteria",
     "google_ok": true,
-    "google_ms": 1703,
-    "mbps": 1.7656,
+    "google_ms": 1250,
+    "mbps": 1.7297,
     "mbps_each_round": [
-      1.6048,
-      1.7656,
-      1.7656
+      1.61,
+      1.7297,
+      1.7594
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1266,
-    "tested_at": "2026-12-21T09:05:51+08:00",
+    "https_ms": 1297,
+    "tested_at": "2026-12-22T08:33:35+08:00",
     "source": [
-      "previous_generation_retest"
+      "previous_generation_retest",
+      "Barabama/merged",
+      "Barabama/cfmem"
     ],
-    "google_checked_at": "2026-12-22T02:35:36+08:00",
+    "google_checked_at": "2026-12-22T08:43:51+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1934,23 +3128,23 @@
     "region": "US",
     "type": "hysteria",
     "google_ok": true,
-    "google_ms": 1640,
-    "mbps": 1.7414,
+    "google_ms": 1266,
+    "mbps": 1.6733,
     "mbps_each_round": [
-      1.5901,
-      1.7414,
-      1.7475
+      1.6,
+      1.7065,
+      1.6733
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1297,
-    "tested_at": "2026-12-21T09:08:25+08:00",
+    "https_ms": 1250,
+    "tested_at": "2026-12-22T08:32:21+08:00",
     "source": [
       "previous_generation_retest",
       "Barabama/merged",
       "Barabama/cfmem"
     ],
-    "google_checked_at": "2026-12-22T02:35:36+08:00",
+    "google_checked_at": "2026-12-22T08:43:45+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1960,22 +3154,75 @@
     "region": "US",
     "type": "hysteria",
     "google_ok": true,
-    "google_ms": 1733,
-    "mbps": 1.7532,
+    "google_ms": 1282,
+    "mbps": 1.5952,
     "mbps_each_round": [
-      1.5373,
-      1.7536,
-      1.7532
+      1.5952,
+      1.5901,
+      1.7354
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 1296,
-    "tested_at": "2026-12-21T09:07:58+08:00",
+    "https_ms": 1250,
+    "tested_at": "2026-12-22T08:32:37+08:00",
     "source": [
       "previous_generation_retest",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-22T02:35:41+08:00",
+    "google_checked_at": "2026-12-22T08:43:45+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 034a9b",
+    "id": "034a9bac9b70d74cc71b7c93fca6f0290d439e6ee9d49def14cc044044cd94a1",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1609,
+    "mbps": 1.3095,
+    "mbps_each_round": [
+      1.1582,
+      1.3095,
+      1.4263
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1688,
+    "tested_at": "2026-12-22T09:00:25+08:00",
+    "source": [
+      "Barabama/merged"
+    ],
+    "google_checked_at": "2026-12-22T09:13:46+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 71b2e9",
+    "id": "71b2e91216120d72199c3d296835d5655f1952c95a3ceb020a67c3320b04c176",
+    "region": "US",
+    "type": "vmess",
+    "google_ok": true,
+    "google_ms": 1030,
+    "mbps": 1.497,
+    "mbps_each_round": [
+      1.6254,
+      1.3765,
+      1.497
+    ],
+    "connection_successes": 4,
+    "connection_attempts": 5,
+    "https_ms": 1406.0,
+    "tested_at": "2026-12-22T09:12:14+08:00",
+    "source": [
+      "ermaozi/get_subscribe",
+      "ALIILAPRO/v2ray",
+      "ermaozi/v2ray",
+      "node-sub-zixf",
+      "farshid78/all",
+      "MohammadBahemmat/all"
+    ],
+    "google_checked_at": "2026-12-22T09:14:17+08:00",
     "google_status": 204,
     "google_home_status": 200
   }
