@@ -1421,12 +1421,12 @@
     },
     {
       "type": "ss",
-      "server": "3.36.55.210",
+      "server": "3.36.93.11",
       "port": 8443,
       "cipher": "chacha20-ietf-poly1305",
       "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
       "udp": true,
-      "name": "🇰🇷 韩国 <1MB/s 1b69b6"
+      "name": "🇰🇷 韩国 <1MB/s f46fa5"
     }
   ],
   "proxy-groups": [
@@ -1470,7 +1470,7 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇰🇷 韩国 <1MB/s 1b69b6",
+        "🇰🇷 韩国 <1MB/s f46fa5",
         "手动选择"
       ]
     },
@@ -1478,7 +1478,7 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇰🇷 韩国 <1MB/s 1b69b6"
+        "🇰🇷 韩国 <1MB/s f46fa5"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
