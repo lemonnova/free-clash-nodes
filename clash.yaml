@@ -830,66 +830,12 @@
     },
     {
       "type": "ss",
-      "server": "18.139.206.83",
-      "port": 60626,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "NxEDz6QU8HhUvOVPipyjex",
-      "udp": true,
-      "name": "🇸🇬 新加坡 3-6MB/s deec65"
-    },
-    {
-      "type": "ss",
-      "server": "13.211.199.210",
-      "port": 18173,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "roRRseM8LN8EA9c6z2yWji",
-      "udp": true,
-      "name": "🇦🇺 澳大利亚 1-3MB/s 0b616c"
-    },
-    {
-      "type": "ss",
-      "server": "44.198.255.24",
-      "port": 24048,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "Rp7xq1OsUUsWYFwidJvc0s",
-      "udp": true,
-      "name": "🇺🇸 美国 1-3MB/s a044bf"
-    },
-    {
-      "type": "ss",
-      "server": "18.134.64.125",
-      "port": 46547,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "YirA2MtX0yPRLa3WA1i73R",
-      "udp": true,
-      "name": "🇬🇧 英国 <1MB/s 535082"
-    },
-    {
-      "type": "vless",
-      "server": "54.251.94.53",
-      "port": 443,
-      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
-      "network": "tcp",
-      "tls": true,
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "voices4mekongforests.org",
-      "client-fingerprint": "chrome",
-      "reality-opts": {
-        "public-key": "x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g",
-        "short-id": "819a87bf1651bf44",
-        "support-x25519mlkem768": true
-      },
-      "name": "🇸🇬 新加坡 <1MB/s 44def0"
-    },
-    {
-      "type": "ss",
-      "server": "108.133.99.62",
+      "server": "13.40.18.21",
       "port": 443,
       "cipher": "2022-blake3-chacha20-poly1305",
-      "password": "kmq6zlsEyoXAkqLs2SzKL71SljY2ZKNbdAs/th+y3io=",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=",
       "udp": true,
-      "name": "🇩🇪 德国 <1MB/s 9e9417"
+      "name": "🇩🇪 德国 1-3MB/s d158ef"
     }
   ],
   "proxy-groups": [
@@ -919,12 +865,7 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇸🇬 新加坡 3-6MB/s deec65",
-        "🇦🇺 澳大利亚 1-3MB/s 0b616c",
-        "🇺🇸 美国 1-3MB/s a044bf",
-        "🇬🇧 英国 <1MB/s 535082",
-        "🇸🇬 新加坡 <1MB/s 44def0",
-        "🇩🇪 德国 <1MB/s 9e9417",
+        "🇩🇪 德国 1-3MB/s d158ef",
         "手动选择"
       ]
     },
@@ -932,13 +873,7 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇸🇬 新加坡 3-6MB/s deec65",
-        "🇦🇺 澳大利亚 1-3MB/s 0b616c",
-        "🇺🇸 美国 1-3MB/s a044bf",
-        "🇬🇧 英国 <1MB/s 535082",
-        "🇸🇬 新加坡 <1MB/s 44def0",
-        "🇩🇪 德国 <1MB/s 9e9417",
-        "🇸🇬 新加坡 3-6MB/s deec65"
+        "🇩🇪 德国 1-3MB/s d158ef"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
@@ -5436,23 +5371,13 @@
   },
   "x-dsh-gemini": {
     "version": 2,
-    "stamp": "20261223-040501",
+    "stamp": "20261223-060501",
     "api": [
-      "🇸🇬 新加坡 3-6MB/s deec65",
-      "🇦🇺 澳大利亚 1-3MB/s 0b616c",
-      "🇺🇸 美国 1-3MB/s a044bf",
-      "🇬🇧 英国 <1MB/s 535082",
-      "🇸🇬 新加坡 <1MB/s 44def0",
-      "🇩🇪 德国 <1MB/s 9e9417"
+      "🇩🇪 德国 1-3MB/s d158ef"
     ],
     "backup": [],
     "added": [
-      "🇸🇬 新加坡 3-6MB/s deec65",
-      "🇦🇺 澳大利亚 1-3MB/s 0b616c",
-      "🇺🇸 美国 1-3MB/s a044bf",
-      "🇬🇧 英国 <1MB/s 535082",
-      "🇸🇬 新加坡 <1MB/s 44def0",
-      "🇩🇪 德国 <1MB/s 9e9417"
+      "🇩🇪 德国 1-3MB/s d158ef"
     ],
     "main_count": 77
   }
