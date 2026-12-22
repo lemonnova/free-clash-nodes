@@ -9,18 +9,6 @@
   },
   "proxies": [
     {
-      "type": "anytls",
-      "server": "5641sdds.df6h451rh.xin",
-      "port": 443,
-      "password": "0324fbc29561",
-      "tls": true,
-      "servername": "images.ctfassets.net",
-      "sni": "images.ctfassets.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "name": "香港 10+MB/s a2d62b"
-    },
-    {
       "server": "56481.df6h451rh.xin",
       "port": 443,
       "type": "anytls",
@@ -39,19 +27,6 @@
       "sni": "docs.microsoft.com",
       "skip-cert-verify": true,
       "name": "香港 10+MB/s 26505a"
-    },
-    {
-      "server": "taiji.lol",
-      "port": 51299,
-      "type": "anytls",
-      "password": "1aec6745-e793-4326-9b0a-486175a8adb8",
-      "udp": true,
-      "skip-cert-verify": true,
-      "alpn": [
-        "h2",
-        "http/1.1"
-      ],
-      "name": "日本 1-3MB/s f7132d"
     },
     {
       "type": "socks5",
@@ -138,7 +113,6 @@
       "type": "select",
       "proxies": [
         "自动切换 · 香港",
-        "香港 10+MB/s a2d62b",
         "香港 6-10MB/s 9deaae",
         "香港 10+MB/s 26505a"
       ]
@@ -148,7 +122,6 @@
       "type": "select",
       "proxies": [
         "自动切换 · 日本",
-        "日本 1-3MB/s f7132d",
         "日本 1-3MB/s 680ace"
       ]
     },
@@ -177,8 +150,6 @@
       "type": "select",
       "proxies": [
         "香港 6-10MB/s 9deaae",
-        "香港 10+MB/s a2d62b",
-        "日本 1-3MB/s f7132d",
         "香港 10+MB/s 26505a"
       ]
     },
@@ -187,7 +158,6 @@
       "type": "select",
       "proxies": [
         "香港 10+MB/s 26505a",
-        "香港 10+MB/s a2d62b",
         "香港 6-10MB/s 9deaae",
         "新加坡 3-6MB/s df9b4b"
       ]
@@ -197,8 +167,6 @@
       "type": "select",
       "proxies": [
         "香港 6-10MB/s 9deaae",
-        "香港 10+MB/s a2d62b",
-        "日本 1-3MB/s f7132d",
         "香港 10+MB/s 26505a",
         "日本 1-3MB/s 680ace",
         "新加坡 3-6MB/s df9b4b"
@@ -208,7 +176,6 @@
       "name": "自动切换 · 香港",
       "type": "fallback",
       "proxies": [
-        "香港 10+MB/s a2d62b",
         "香港 6-10MB/s 9deaae",
         "香港 10+MB/s 26505a"
       ],
@@ -224,7 +191,6 @@
       "name": "自动切换 · 日本",
       "type": "fallback",
       "proxies": [
-        "日本 1-3MB/s f7132d",
         "日本 1-3MB/s 680ace"
       ],
       "url": "https://www.google.com/generate_204",
@@ -555,6 +521,6 @@
     "source": "rules/SOURCES.md",
     "license_file": "rules/LICENSE",
     "modification": "Added routing policies and local/CN/final rules; derived configuration under GPL-2.0, without warranty.",
-    "modified_at": "2026-12-22T01:19:33.819531+00:00"
+    "modified_at": "2026-12-22T08:34:52.427667+00:00"
   }
 }

@@ -9,18 +9,6 @@
   },
   "proxies": [
     {
-      "type": "anytls",
-      "server": "5641sdds.df6h451rh.xin",
-      "port": 443,
-      "password": "0324fbc29561",
-      "tls": true,
-      "servername": "images.ctfassets.net",
-      "sni": "images.ctfassets.net",
-      "skip-cert-verify": true,
-      "client-fingerprint": "chrome",
-      "name": "香港 10+MB/s a2d62b"
-    },
-    {
       "server": "56481.df6h451rh.xin",
       "port": 443,
       "type": "anytls",
@@ -80,7 +68,6 @@
       "type": "select",
       "proxies": [
         "自动切换 · 香港",
-        "香港 10+MB/s a2d62b",
         "香港 6-10MB/s 9deaae",
         "香港 10+MB/s 26505a"
       ]
@@ -106,7 +93,6 @@
       "type": "select",
       "proxies": [
         "香港 6-10MB/s 9deaae",
-        "香港 10+MB/s a2d62b",
         "香港 10+MB/s 26505a"
       ]
     },
@@ -115,7 +101,6 @@
       "type": "select",
       "proxies": [
         "香港 10+MB/s 26505a",
-        "香港 10+MB/s a2d62b",
         "香港 6-10MB/s 9deaae",
         "新加坡 3-6MB/s df9b4b"
       ]
@@ -125,7 +110,6 @@
       "type": "select",
       "proxies": [
         "香港 6-10MB/s 9deaae",
-        "香港 10+MB/s a2d62b",
         "香港 10+MB/s 26505a",
         "新加坡 3-6MB/s df9b4b"
       ]
@@ -134,7 +118,6 @@
       "name": "自动切换 · 香港",
       "type": "fallback",
       "proxies": [
-        "香港 10+MB/s a2d62b",
         "香港 6-10MB/s 9deaae",
         "香港 10+MB/s 26505a"
       ],
@@ -462,6 +445,6 @@
     "source": "rules/SOURCES.md",
     "license_file": "rules/LICENSE",
     "modification": "Added routing policies and local/CN/final rules; derived configuration under GPL-2.0, without warranty.",
-    "modified_at": "2026-12-22T01:19:33.819531+00:00"
+    "modified_at": "2026-12-22T08:34:52.427667+00:00"
   }
 }

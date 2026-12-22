@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <strong>125</strong> 条普通线路通过　·　<strong>23</strong> 个地区　·　亚洲高速 <strong>5</strong> 条<br>
-  <sub>Google 检测 · 2026-12-22 09:19（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>100 / 125</strong> 条普通线路通过　·　<strong>19</strong> 个地区　·　亚洲高速 <strong>4</strong> 条<br>
+  <sub>Google 检测 · 2026-12-22 16:34（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速使用
