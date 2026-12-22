@@ -1418,6 +1418,15 @@
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "name": "美国 1-3MB/s 71b2e9"
+    },
+    {
+      "type": "ss",
+      "server": "3.36.55.210",
+      "port": 8443,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "udp": true,
+      "name": "🇰🇷 韩国 <1MB/s 1b69b6"
     }
   ],
   "proxy-groups": [
@@ -1460,10 +1469,25 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选",
-        "网页优先"
+        "🔄 Gemini 故障切换",
+        "🇰🇷 韩国 <1MB/s 1b69b6",
+        "手动选择"
       ]
+    },
+    {
+      "name": "🔄 Gemini 故障切换",
+      "type": "url-test",
+      "proxies": [
+        "🇰🇷 韩国 <1MB/s 1b69b6"
+      ],
+      "hidden": true,
+      "url": "https://gemini.google.com/app",
+      "expected-status": "200/204",
+      "timeout": 6000,
+      "tolerance": 30000,
+      "lazy": true,
+      "interval": 180,
+      "max-failed-times": 2
     },
     {
       "name": "香港",
