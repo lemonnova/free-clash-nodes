@@ -848,6 +848,15 @@
       "type": "hysteria",
       "up": "100",
       "name": "美国 1-3MB/s 756e4d"
+    },
+    {
+      "type": "ss",
+      "server": "108.133.99.62",
+      "port": 443,
+      "cipher": "2022-blake3-chacha20-poly1305",
+      "password": "kmq6zlsEyoXAkqLs2SzKL71SljY2ZKNbdAs/th+y3io=",
+      "udp": true,
+      "name": "🇩🇪 德国 <1MB/s 9e9417"
     }
   ],
   "proxy-groups": [
@@ -877,9 +886,25 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选"
+        "🔄 Gemini 故障切换",
+        "🇩🇪 德国 <1MB/s 9e9417",
+        "手动选择"
       ]
+    },
+    {
+      "name": "🔄 Gemini 故障切换",
+      "type": "url-test",
+      "proxies": [
+        "🇩🇪 德国 <1MB/s 9e9417"
+      ],
+      "hidden": true,
+      "url": "https://gemini.google.com/app",
+      "expected-status": "200/204",
+      "timeout": 6000,
+      "tolerance": 30000,
+      "lazy": true,
+      "interval": 180,
+      "max-failed-times": 2
     },
     {
       "name": "新加坡",
