@@ -822,30 +822,30 @@
     "history_passed": 5,
     "tested_distinct_exits": 234,
     "tested_repeat_exits": 26,
-    "google_ok": 77,
-    "google_fail": 78,
+    "google_ok": 88,
+    "google_fail": 113,
     "google_untested": 0,
     "connection_qualified": 309,
     "speed_tested": 224,
-    "accepted": 77,
-    "asia_accepted": 5,
+    "accepted": 88,
+    "asia_accepted": 8,
     "regions": {
+      "HK": 3,
       "SG": 4,
       "TW": 1,
       "BR": 1,
-      "DE": 5,
-      "FR": 7,
+      "DE": 6,
+      "FI": 1,
+      "FR": 8,
       "GB": 2,
       "IL": 1,
-      "NL": 10,
+      "NL": 12,
       "PL": 1,
-      "RO": 20,
-      "TR": 1,
-      "US": 24
+      "RO": 22,
+      "US": 26
     },
     "rejected_reasons": {
-      "evening_not_qualified": 46,
-      "google_unreachable": 78,
+      "google_unreachable": 113,
       "slow_or_download_unstable": 44,
       "duplicate_exit": 13,
       "final_recheck_failed": 1,
@@ -859,10 +859,10 @@
     "original_accepted": 138
   },
   "budget_bytes_used": 5285360932,
-  "measurement_note": "Google 连通性与首页已复核。出口地区、三轮下载速度和双目标连接沿用最近一次完整实测。",
+  "measurement_note": "晚间两轮 Google 204 与首页均通过才入选，延迟取两轮较慢值。出口地区、三轮下载速度和双目标连接沿用最近一次完整实测。",
   "reexport": {
     "from": "20261222-073001-30582f",
-    "at": "2026-12-23T16:36:53+08:00",
+    "at": "2026-12-23T17:34:35+08:00",
     "reason": "Refresh Google reachability, retain the original download measurements"
   },
   "run_id": "20261222-073001-30582f",
@@ -890,37 +890,36 @@
   "last_success": "2026-12-22T07:30:01+08:00",
   "excluded_by_region": 0,
   "google_recheck": {
-    "started_at": "2026-12-23T16:35:36+08:00",
-    "finished_at": "2026-12-23T16:36:53+08:00",
-    "checked": 79,
-    "passed": 77,
-    "failed": 2,
+    "started_at": "2026-12-23T17:30:01+08:00",
+    "finished_at": "2026-12-23T17:34:35+08:00",
+    "checked": 125,
+    "passed": 88,
+    "failed": 37,
     "baseline_sha256": "3b1cca01af37f66239eb4ac876b70723152048f0c8a01f43374adf39320469b5",
-    "evening_pool": {
-      "finished_at": "2026-12-22T23:35:06+08:00",
-      "passed": 79
-    },
+    "rounds": 2,
+    "first_passed": 89,
+    "confirmation_failed": 1,
     "previous_passed": 77,
     "retained": 76,
-    "recovered": 1
+    "recovered": 12
   },
   "quality": {
     "version": 1,
-    "final_count": 77,
-    "google_pass": 77,
+    "final_count": 88,
+    "google_pass": 88,
     "google_fail": 0,
     "google_untested": 0,
-    "known_exits": 77,
+    "known_exits": 88,
     "unknown_exits": 0,
     "groups": {
-      "网页优先": 0,
-      "视频优先": 11,
-      "亚洲优选": 0,
+      "网页优先": 3,
+      "视频优先": 15,
+      "亚洲优选": 3,
       "美国优选": 21
     },
-    "selected_distinct": 21,
+    "selected_distinct": 25,
     "active_sources": 68,
-    "contributing_sources": 10,
+    "contributing_sources": 15,
     "no_current_label": 7,
     "by_source": {
       "ALIILAPRO/v2ray": {
@@ -945,11 +944,11 @@
         "selected": 0
       },
       "Barabama/datiya": {
-        "kept": 0,
+        "kept": 1,
         "sole": 0,
-        "asia": 0,
-        "google": 0,
-        "selected": 0
+        "asia": 1,
+        "google": 1,
+        "selected": 1
       },
       "Barabama/fxrj": {
         "kept": 0,
@@ -959,17 +958,17 @@
         "selected": 0
       },
       "Barabama/merged": {
-        "kept": 61,
-        "sole": 24,
-        "asia": 5,
-        "google": 61,
-        "selected": 17
+        "kept": 69,
+        "sole": 28,
+        "asia": 8,
+        "google": 69,
+        "selected": 20
       },
       "Barabama/merged.txt": {
-        "kept": 1,
+        "kept": 2,
         "sole": 0,
         "asia": 0,
-        "google": 1,
+        "google": 2,
         "selected": 0
       },
       "FreeHarbor/all": {
@@ -1022,11 +1021,11 @@
         "selected": 0
       },
       "Ruk1ng001/clash": {
-        "kept": 43,
+        "kept": 45,
         "sole": 7,
-        "asia": 5,
-        "google": 43,
-        "selected": 12
+        "asia": 6,
+        "google": 45,
+        "selected": 13
       },
       "Ruk1ng001/v2ray": {
         "kept": 0,
@@ -1211,32 +1210,32 @@
         "selected": 0
       },
       "ermaozi/get_subscribe": {
-        "kept": 3,
+        "kept": 6,
         "sole": 0,
-        "asia": 0,
-        "google": 3,
-        "selected": 0
+        "asia": 2,
+        "google": 6,
+        "selected": 2
       },
       "ermaozi/v2ray": {
-        "kept": 0,
+        "kept": 2,
         "sole": 0,
         "asia": 0,
-        "google": 0,
+        "google": 2,
         "selected": 0
       },
       "ermaozi01/clash": {
-        "kept": 0,
+        "kept": 2,
         "sole": 0,
-        "asia": 0,
-        "google": 0,
-        "selected": 0
+        "asia": 2,
+        "google": 2,
+        "selected": 2
       },
       "farshid78/all": {
-        "kept": 1,
-        "sole": 0,
+        "kept": 2,
+        "sole": 1,
         "asia": 0,
-        "google": 1,
-        "selected": 0
+        "google": 2,
+        "selected": 1
       },
       "free18/v2ray": {
         "kept": 0,
@@ -1302,10 +1301,10 @@
         "selected": 0
       },
       "node-sub-zixf": {
-        "kept": 0,
+        "kept": 1,
         "sole": 0,
         "asia": 0,
-        "google": 0,
+        "google": 1,
         "selected": 0
       },
       "peasoft/NoMoreWalls": {
@@ -1323,11 +1322,11 @@
         "selected": 0
       },
       "ripaojiedian/clash": {
-        "kept": 0,
+        "kept": 2,
         "sole": 0,
-        "asia": 0,
-        "google": 0,
-        "selected": 0
+        "asia": 2,
+        "google": 2,
+        "selected": 2
       },
       "ripaojiedian/sub": {
         "kept": 0,
@@ -1402,49 +1401,49 @@
     }
   },
   "exit_dedup": {
-    "before": 77,
-    "after": 77,
+    "before": 88,
+    "after": 88,
     "duplicates": 0,
     "shared_exits": 0,
     "compared_with_history": 0
   },
-  "config_generated_at": "2026-12-23T08:36:53.894963+00:00",
+  "config_generated_at": "2026-12-23T09:34:35.435489+00:00",
   "rules_revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
   "rules_fetched_at": "2026-12-22T15:50:30.074606+00:00",
   "measurement_reused": true,
   "artifacts": {
     "clash.yaml": {
       "stale": false,
-      "count": 79,
+      "count": 88,
       "last_success": "2026-12-22T07:30:01+08:00"
     },
     "sub/nodes.yaml": {
       "stale": false,
-      "count": 77,
+      "count": 88,
       "last_success": "2026-12-22T07:30:01+08:00"
     },
     "sub/asia.yaml": {
       "stale": false,
-      "count": 5,
+      "count": 8,
       "last_success": "2026-12-22T07:30:01+08:00"
     },
     "sub/asia-fast.yaml": {
       "stale": false,
-      "count": 1,
+      "count": 4,
       "last_success": "2026-12-22T07:30:01+08:00"
     }
   },
-  "uri_exported": 0,
-  "uri_omitted": 77,
-  "v2rayn_exported": 0,
-  "v2rayn_asia_exported": 0,
+  "uri_exported": 4,
+  "uri_omitted": 84,
+  "v2rayn_exported": 4,
+  "v2rayn_asia_exported": 3,
   "gemini": {
-    "stamp": "20261223-160501",
-    "api": 2,
+    "stamp": "",
+    "api": 0,
     "backup": 0,
-    "extra": 2,
-    "ordinary": 77,
-    "total": 79,
-    "policy": "verified"
+    "extra": 0,
+    "ordinary": 88,
+    "total": 88,
+    "policy": "manual"
   }
 }
