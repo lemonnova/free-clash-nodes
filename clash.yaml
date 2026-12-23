@@ -953,6 +953,15 @@
       "username": "null",
       "udp": true,
       "name": "美国 1-3MB/s 034a9b"
+    },
+    {
+      "type": "ss",
+      "server": "43.201.100.65",
+      "port": 8443,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "udp": true,
+      "name": "🇰🇷 韩国 <1MB/s 2b5f22"
     }
   ],
   "proxy-groups": [
@@ -984,10 +993,25 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选",
-        "网页优先"
+        "🔄 Gemini 故障切换",
+        "🇰🇷 韩国 <1MB/s 2b5f22",
+        "手动选择"
       ]
+    },
+    {
+      "name": "🔄 Gemini 故障切换",
+      "type": "url-test",
+      "proxies": [
+        "🇰🇷 韩国 <1MB/s 2b5f22"
+      ],
+      "hidden": true,
+      "url": "https://gemini.google.com/app",
+      "expected-status": "200/204",
+      "timeout": 6000,
+      "tolerance": 30000,
+      "lazy": true,
+      "interval": 180,
+      "max-failed-times": 2
     },
     {
       "name": "香港",
@@ -5551,11 +5575,15 @@
     "modified_at": "2026-12-23T09:34:35.435489+00:00"
   },
   "x-dsh-gemini": {
-    "version": 1,
-    "stamp": "",
-    "api": [],
+    "version": 2,
+    "stamp": "20261223-180501",
+    "api": [
+      "🇰🇷 韩国 <1MB/s 2b5f22"
+    ],
     "backup": [],
-    "added": [],
+    "added": [
+      "🇰🇷 韩国 <1MB/s 2b5f22"
+    ],
     "main_count": 88
   }
 }
