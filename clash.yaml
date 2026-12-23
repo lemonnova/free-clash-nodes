@@ -1071,10 +1071,25 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选",
-        "网页优先"
+        "🔄 Gemini 故障切换",
+        "德国 1-3MB/s ffb16e",
+        "手动选择"
       ]
+    },
+    {
+      "name": "🔄 Gemini 故障切换",
+      "type": "url-test",
+      "proxies": [
+        "德国 1-3MB/s ffb16e"
+      ],
+      "hidden": true,
+      "url": "https://gemini.google.com/app",
+      "expected-status": "200/204",
+      "timeout": 6000,
+      "tolerance": 30000,
+      "lazy": true,
+      "interval": 180,
+      "max-failed-times": 2
     },
     {
       "name": "新加坡",
@@ -5683,9 +5698,11 @@
     "modified_at": "2026-12-23T13:43:42.379305+00:00"
   },
   "x-dsh-gemini": {
-    "version": 1,
-    "stamp": "",
-    "api": [],
+    "version": 2,
+    "stamp": "20261223-220501",
+    "api": [
+      "德国 1-3MB/s ffb16e"
+    ],
     "backup": [],
     "added": [],
     "main_count": 95
