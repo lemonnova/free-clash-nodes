@@ -822,12 +822,12 @@
     "history_passed": 5,
     "tested_distinct_exits": 234,
     "tested_repeat_exits": 26,
-    "google_ok": 88,
-    "google_fail": 113,
+    "google_ok": 87,
+    "google_fail": 114,
     "google_untested": 0,
     "connection_qualified": 309,
     "speed_tested": 224,
-    "accepted": 88,
+    "accepted": 87,
     "asia_accepted": 8,
     "regions": {
       "HK": 3,
@@ -839,13 +839,13 @@
       "FR": 8,
       "GB": 2,
       "IL": 1,
-      "NL": 12,
+      "NL": 11,
       "PL": 1,
       "RO": 22,
       "US": 26
     },
     "rejected_reasons": {
-      "google_unreachable": 113,
+      "google_unreachable": 114,
       "slow_or_download_unstable": 44,
       "duplicate_exit": 13,
       "final_recheck_failed": 1,
@@ -862,7 +862,7 @@
   "measurement_note": "晚间两轮 Google 204 与首页均通过才入选，延迟取两轮较慢值。出口地区、三轮下载速度和双目标连接沿用最近一次完整实测。",
   "reexport": {
     "from": "20261222-073001-30582f",
-    "at": "2026-12-23T17:34:35+08:00",
+    "at": "2026-12-23T19:04:36+08:00",
     "reason": "Refresh Google reachability, retain the original download measurements"
   },
   "run_id": "20261222-073001-30582f",
@@ -890,36 +890,36 @@
   "last_success": "2026-12-22T07:30:01+08:00",
   "excluded_by_region": 0,
   "google_recheck": {
-    "started_at": "2026-12-23T17:30:01+08:00",
-    "finished_at": "2026-12-23T17:34:35+08:00",
+    "started_at": "2026-12-23T19:00:01+08:00",
+    "finished_at": "2026-12-23T19:04:36+08:00",
     "checked": 125,
-    "passed": 88,
-    "failed": 37,
+    "passed": 87,
+    "failed": 38,
     "baseline_sha256": "3b1cca01af37f66239eb4ac876b70723152048f0c8a01f43374adf39320469b5",
     "rounds": 2,
-    "first_passed": 89,
+    "first_passed": 88,
     "confirmation_failed": 1,
-    "previous_passed": 77,
-    "retained": 76,
-    "recovered": 12
+    "previous_passed": 88,
+    "retained": 87,
+    "recovered": 0
   },
   "quality": {
     "version": 1,
-    "final_count": 88,
-    "google_pass": 88,
+    "final_count": 87,
+    "google_pass": 87,
     "google_fail": 0,
     "google_untested": 0,
-    "known_exits": 88,
+    "known_exits": 87,
     "unknown_exits": 0,
     "groups": {
-      "网页优先": 3,
-      "视频优先": 15,
+      "网页优先": 2,
+      "视频优先": 14,
       "亚洲优选": 3,
       "美国优选": 21
     },
-    "selected_distinct": 25,
+    "selected_distinct": 24,
     "active_sources": 68,
-    "contributing_sources": 15,
+    "contributing_sources": 14,
     "no_current_label": 7,
     "by_source": {
       "ALIILAPRO/v2ray": {
@@ -965,10 +965,10 @@
         "selected": 20
       },
       "Barabama/merged.txt": {
-        "kept": 2,
+        "kept": 1,
         "sole": 0,
         "asia": 0,
-        "google": 2,
+        "google": 1,
         "selected": 0
       },
       "FreeHarbor/all": {
@@ -1217,10 +1217,10 @@
         "selected": 2
       },
       "ermaozi/v2ray": {
-        "kept": 2,
+        "kept": 1,
         "sole": 0,
         "asia": 0,
-        "google": 2,
+        "google": 1,
         "selected": 0
       },
       "ermaozi01/clash": {
@@ -1235,7 +1235,7 @@
         "sole": 1,
         "asia": 0,
         "google": 2,
-        "selected": 1
+        "selected": 0
       },
       "free18/v2ray": {
         "kept": 0,
@@ -1301,10 +1301,10 @@
         "selected": 0
       },
       "node-sub-zixf": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
+        "google": 0,
         "selected": 0
       },
       "peasoft/NoMoreWalls": {
@@ -1401,25 +1401,25 @@
     }
   },
   "exit_dedup": {
-    "before": 88,
-    "after": 88,
+    "before": 87,
+    "after": 87,
     "duplicates": 0,
     "shared_exits": 0,
     "compared_with_history": 0
   },
-  "config_generated_at": "2026-12-23T09:34:35.435489+00:00",
+  "config_generated_at": "2026-12-23T11:04:36.146073+00:00",
   "rules_revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
   "rules_fetched_at": "2026-12-22T15:50:30.074606+00:00",
   "measurement_reused": true,
   "artifacts": {
     "clash.yaml": {
       "stale": false,
-      "count": 89,
+      "count": 87,
       "last_success": "2026-12-22T07:30:01+08:00"
     },
     "sub/nodes.yaml": {
       "stale": false,
-      "count": 88,
+      "count": 87,
       "last_success": "2026-12-22T07:30:01+08:00"
     },
     "sub/asia.yaml": {
@@ -1434,16 +1434,16 @@
     }
   },
   "uri_exported": 4,
-  "uri_omitted": 84,
+  "uri_omitted": 83,
   "v2rayn_exported": 4,
   "v2rayn_asia_exported": 3,
   "gemini": {
-    "stamp": "20261223-180501",
-    "api": 1,
+    "stamp": "",
+    "api": 0,
     "backup": 0,
-    "extra": 1,
-    "ordinary": 88,
-    "total": 89,
-    "policy": "verified"
+    "extra": 0,
+    "ordinary": 87,
+    "total": 87,
+    "policy": "manual"
   }
 }
