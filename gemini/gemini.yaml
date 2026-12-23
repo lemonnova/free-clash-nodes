@@ -4,23 +4,33 @@ mode: rule
 log-level: info
 proxies:
 - type: ss
-  server: 13.40.18.21
+  server: 3.252.124.215
   port: 443
   cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  password: a032LgNyaZc3DlJDZDVI3a8E91kS8M815CYFv1Z+lJM=
   udp: true
-  name: 🇩🇪 德国 1-3MB/s d158ef
+  name: 🇩🇪 德国 1-3MB/s 6545a5
+- type: ss
+  server: 3.71.166.125
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  name: 🇩🇪 德国 1-3MB/s 8c1434
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇩🇪 德国 1-3MB/s d158ef
+  - 🇩🇪 德国 1-3MB/s 6545a5
+  - 🇩🇪 德国 1-3MB/s 8c1434
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇩🇪 德国 1-3MB/s d158ef
+  - 🇩🇪 德国 1-3MB/s 6545a5
+  - 🇩🇪 德国 1-3MB/s 8c1434
+  - 🇩🇪 德国 1-3MB/s 6545a5
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
