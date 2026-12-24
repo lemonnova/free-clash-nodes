@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <strong>79 / 100</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>0</strong> 条<br>
-  <sub>Google 晚间两轮复核 · 2026-12-24 17:33（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>81 / 100</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>0</strong> 条<br>
+  <sub>Google 晚间两轮复核 · 2026-12-24 19:03（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速使用
@@ -131,7 +131,7 @@ URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路请使用 Clash 配置
 <!-- dsh-gemini-v1 -->
 ## Gemini 独立选线
 
-本轮有 **2 条**专项线路通过复核。默认使用「🔄 Gemini 故障切换」，也可以在「🚀 Gemini」中手选线路或改为跟随「手动选择」。
+本轮有 **1 条**专项线路通过复核。默认使用「🔄 Gemini 故障切换」，也可以在「🚀 Gemini」中手选线路或改为跟随「手动选择」。
 
 <details>
 <summary>适用服务、健康检查与独立订阅</summary>

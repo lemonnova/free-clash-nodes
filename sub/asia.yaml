@@ -10,15 +10,6 @@
   "proxies": [
     {
       "port": 443,
-      "server": "154.26.138.233",
-      "skip-cert-verify": true,
-      "sni": "154.26.138.233",
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 1-3MB/s 0b994a"
-    },
-    {
-      "port": 443,
       "server": "154.26.138.78",
       "skip-cert-verify": true,
       "sni": "154.26.138.78",
@@ -34,6 +25,15 @@
       "type": "http",
       "udp": true,
       "name": "新加坡 1-3MB/s d59570"
+    },
+    {
+      "port": 443,
+      "server": "154.26.138.233",
+      "skip-cert-verify": true,
+      "sni": "154.26.138.233",
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 1-3MB/s 0b994a"
     },
     {
       "password": "null",
@@ -77,9 +77,9 @@
       "type": "select",
       "proxies": [
         "自动切换 · 新加坡",
-        "新加坡 1-3MB/s 0b994a",
         "新加坡 1-3MB/s 53164c",
         "新加坡 1-3MB/s d59570",
+        "新加坡 1-3MB/s 0b994a",
         "新加坡 1-3MB/s c65833",
         "新加坡 1-3MB/s e6f1f4",
         "新加坡 1-3MB/s 37d604"
@@ -89,9 +89,9 @@
       "name": "自动切换 · 新加坡",
       "type": "fallback",
       "proxies": [
-        "新加坡 1-3MB/s 0b994a",
         "新加坡 1-3MB/s 53164c",
         "新加坡 1-3MB/s d59570",
+        "新加坡 1-3MB/s 0b994a",
         "新加坡 1-3MB/s c65833",
         "新加坡 1-3MB/s e6f1f4",
         "新加坡 1-3MB/s 37d604"
@@ -4139,6 +4139,6 @@
     "source": "rules/SOURCES.md",
     "license_file": "rules/LICENSE",
     "modification": "Added service policies, filtered CN domain suffixes, mobile apps, local and GeoIP routing. GPL-2.0, without warranty.",
-    "modified_at": "2026-12-24T09:33:49.638187+00:00"
+    "modified_at": "2026-12-24T11:03:38.738783+00:00"
   }
 }
