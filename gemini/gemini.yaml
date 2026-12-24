@@ -9,18 +9,18 @@ proxies:
   cipher: 2022-blake3-chacha20-poly1305
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
   udp: true
-  name: 🇩🇪 德国 <1MB/s cadc02
+  name: 🇩🇪 德国 1-3MB/s cadc02
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇩🇪 德国 <1MB/s cadc02
+  - 🇩🇪 德国 1-3MB/s cadc02
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇩🇪 德国 <1MB/s cadc02
+  - 🇩🇪 德国 1-3MB/s cadc02
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
