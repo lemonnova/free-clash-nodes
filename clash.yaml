@@ -830,6 +830,15 @@
     },
     {
       "type": "ss",
+      "server": "54.247.210.198",
+      "port": 443,
+      "cipher": "2022-blake3-chacha20-poly1305",
+      "password": "1D5X8ualiJ/ce/3+wgcKASZlj+OC7zIoHYUUkTuQ3N8=",
+      "udp": true,
+      "name": "🇩🇪 德国 1-3MB/s c490e0"
+    },
+    {
+      "type": "ss",
       "server": "3.8.5.227",
       "port": 443,
       "cipher": "2022-blake3-chacha20-poly1305",
@@ -863,6 +872,7 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
+        "🇩🇪 德国 1-3MB/s c490e0",
         "🇩🇪 德国 1-3MB/s cadc02",
         "手动选择"
       ]
@@ -871,7 +881,9 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇩🇪 德国 1-3MB/s cadc02"
+        "🇩🇪 德国 1-3MB/s c490e0",
+        "🇩🇪 德国 1-3MB/s cadc02",
+        "🇩🇪 德国 1-3MB/s c490e0"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
@@ -5347,12 +5359,14 @@
   },
   "x-dsh-gemini": {
     "version": 2,
-    "stamp": "20261224-160502",
+    "stamp": "20261224-180501",
     "api": [
+      "🇩🇪 德国 1-3MB/s c490e0",
       "🇩🇪 德国 1-3MB/s cadc02"
     ],
     "backup": [],
     "added": [
+      "🇩🇪 德国 1-3MB/s c490e0",
       "🇩🇪 德国 1-3MB/s cadc02"
     ],
     "main_count": 79
