@@ -24,6 +24,7 @@
       "type": "select",
       "proxies": [
         "台湾",
+        "网页优先",
         "视频优先",
         "亚洲优选",
         "DIRECT"
@@ -34,6 +35,13 @@
       "type": "select",
       "proxies": [
         "自动切换 · 台湾",
+        "台湾 3-6MB/s 79cc83"
+      ]
+    },
+    {
+      "name": "网页优先",
+      "type": "select",
+      "proxies": [
         "台湾 3-6MB/s 79cc83"
       ]
     },
@@ -4100,6 +4108,6 @@
     "source": "rules/SOURCES.md",
     "license_file": "rules/LICENSE",
     "modification": "Added service policies, filtered CN domain suffixes, mobile apps, local and GeoIP routing. GPL-2.0, without warranty.",
-    "modified_at": "2026-12-24T15:33:34.201279+00:00"
+    "modified_at": "2026-12-24T22:39:35.571787+00:00"
   }
 }
