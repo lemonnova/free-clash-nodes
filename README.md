@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <strong>102</strong> 条普通线路通过　·　<strong>12</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br>
-  <sub>Google 检测 · 2026-12-24 21:29（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>96 / 102</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>0</strong> 条<br>
+  <sub>Google 晚间两轮复核 · 2026-12-24 21:43（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速使用
@@ -53,7 +53,7 @@ https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64
 | [sub/auto.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) | 自动选线版，支持跨区择优和手选地区 |
 | [sub/nodes.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) | 普通实测节点及分流规则 |
 | [sub/asia.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) | 香港、日本、新加坡、韩国、台湾、澳门 |
-| [sub/asia-fast.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) | 亚洲线路中三轮下载中位数达到 2.0 MB/s 的节点 |
+| 本轮暂无合格节点 | 亚洲线路中三轮下载中位数达到 2.0 MB/s 的节点 |
 | [sub/nodes.txt](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) | 每行一条 URI |
 | [sub/nodes.b64](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) | URI 列表的 Base64 编码 |
 | [sub/v2rayn.b64](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) | v2rayN 兼容协议 |
@@ -87,7 +87,7 @@ URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路请使用 Clash 配置
 | `clash.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) |
 | `sub/auto.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) |
 | `sub/asia.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) |
-| `sub/asia-fast.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) |
+| `sub/asia-fast.yaml` | 本轮暂无合格节点 |
 | `sub/nodes.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) |
 | `sub/nodes.txt` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) |
 | `sub/nodes.b64` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) |
@@ -131,7 +131,7 @@ URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路请使用 Clash 配置
 <!-- dsh-gemini-v1 -->
 ## Gemini 独立选线
 
-本轮有 **1 条**专项线路通过复核。默认使用「🔄 Gemini 故障切换」，也可以在「🚀 Gemini」中手选线路或改为跟随「手动选择」。
+本轮暂无通过专项复核的线路，Gemini 默认跟随「手动选择」。
 
 <details>
 <summary>适用服务、健康检查与独立订阅</summary>
