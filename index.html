@@ -411,9 +411,15 @@
             byId('statusCardTitle').textContent = recheck.rounds === 2 ? '普通节点 · 晚间两轮复核' : '普通节点 · Google 复核';
             const evening = recheck.rounds === 2 ? recheck : recheck.evening_pool;
             const eveningTime = evening?.finished_at && dateText(evening.finished_at);
-            if (eveningTime && Number.isInteger(evening.passed)) {
+            if (eveningTime && Number.isSafeInteger(evening.passed) && evening.passed >= 0) {
               const last = byId('eveningResult');
               last.textContent = eveningTime + ' 晚间复核通过 ' + num(evening.passed) + ' 条。';
+              const { previous_passed: previous, retained, recovered } = evening;
+              if ([previous, retained, recovered].every(n => Number.isSafeInteger(n) && n >= 0) &&
+                  previous > 0 && retained <= previous && retained + recovered === evening.passed) {
+                last.textContent += '上一版 ' + num(previous) + ' 条中保留 ' + num(retained) + ' 条' +
+                  (recovered ? '，另有 ' + num(recovered) + ' 条恢复可用。' : '。');
+              }
               if (recheck.rounds !== 2 && formatted && recheck.checked === evening.passed && Number.isInteger(recheck.passed)) {
                 last.textContent += formatted + ' 复测时，其中 ' + num(recheck.passed) + ' 条仍能访问 Google。';
               }
@@ -438,7 +444,17 @@
           const artifacts = data.artifacts || {};
           for (const { row, path } of subscriptions) {
             let count = artifacts[path]?.count;
-            if (path === 'sub/auto.yaml') count = gemini.total ?? artifacts['clash.yaml']?.count;
+            if (path === 'sub/auto.yaml') {
+              count = gemini.total ?? artifacts['clash.yaml']?.count;
+              const auto = data.auto_selection;
+              if (Number.isInteger(auto?.candidates) && auto.candidates > 0 && auto.candidates <= Math.min(36, count) &&
+                  Number.isInteger(auto.regions) && auto.regions > 0 && auto.regions <= auto.candidates &&
+                  Number.isInteger(auto.returning) && auto.returning >= 0 && auto.returning <= auto.candidates) {
+                row.querySelector('.sub-desc').textContent =
+                  num(auto.regions) + ' 个地区的 ' + num(auto.candidates) + ' 条自动候选中，' +
+                  num(auto.returning) + ' 条连续入选且三轮达标';
+              }
+            }
             if (path === 'sub/v2rayn.b64') count = data.v2rayn_exported;
             if (count === 0) {
               row.querySelector('.sub-actions').hidden = true;

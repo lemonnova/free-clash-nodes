@@ -303,10 +303,11 @@ def kernel(nodes, executable, folder, ipv6):
                 proc.wait(timeout=4)
 
 
-def candidates(columns, proxies):
-    """Cover regions first, then spread the risk of shared accounts expiring together."""
+def candidates(columns, proxies, *, preferred=()):
+    """Cover regions and spread accounts before applying any shortlist preference."""
     region = {name: index for index, members in enumerate(columns) for name in members}
     left = list(dict.fromkeys(name for row in zip_longest(*columns) for name in row if name))
+    preferred = set(preferred).intersection(region)
     families = {}
     for proxy in proxies:
         # Compare only in memory. Never include credentials or account hashes in the report.
@@ -314,12 +315,15 @@ def candidates(columns, proxies):
         identity = credentials if any(credentials) else proxy.get("server", proxy["name"])
         families[proxy["name"]] = (proxy["type"], identity)
     family_count, region_count = Counter(), Counter()
-    transports = set()
+    transports, protocols = set(), set()
 
     def rank(name):
         area, family = region[name], families[name]
-        return (region_count[area] > 0, family_count[family], region_count[area],
-                (area, family[0]) in transports)
+        # A large returning cohort can share a protocol. Give other protocols
+        # a first slot before filling the rest with previously tested routes.
+        history = (family[0] in protocols, name not in preferred) if preferred else ()
+        return (region_count[area] > 0, family_count[family], *history,
+                region_count[area], (area, family[0]) in transports)
 
     selected = []
     while left and len(selected) < MAX_ACTIVE:
@@ -331,6 +335,7 @@ def candidates(columns, proxies):
         family_count[family] += 1
         region_count[area] += 1
         transports.add((area, family[0]))
+        protocols.add(family[0])
     return selected
 
 
@@ -339,7 +344,9 @@ def sample(doc, limit):
     if not limit or limit >= len(doc["proxies"]):
         return doc["proxies"]
     columns = list(regions(doc).values())
-    picks = candidates(columns, doc["proxies"])
+    shortlist = next((g["proxies"] for g in doc["proxy-groups"]
+                      if g["name"] == AUTO and g.get("type") == "url-test"), ())
+    picks = candidates(columns, doc["proxies"], preferred=shortlist)
     lookup = {p["name"]: p for p in doc["proxies"]}
     spread = (name for row in zip_longest(*columns) for name in row if name)
     order = dict.fromkeys([*picks, *spread, *lookup])

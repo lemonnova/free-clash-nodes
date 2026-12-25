@@ -87,6 +87,26 @@ class LocalProfile(unittest.TestCase):
         self.assertNotIn("1", selected)
         self.assertEqual(selected, app.candidates([names, ["0"]], nodes))
 
+    def test_shortlist_balances_regions_accounts_and_protocols_before_history(self):
+        columns = [["new", "repeat", "shared", "other"], ["second"], ["third"]]
+        nodes = [dict(name=n, type="http", server=n + ".example")
+                 for column in columns for n in column]
+        nodes[2]["server"] = nodes[1]["server"]
+        nodes[3]["type"] = "ss"
+        with patch.object(app, "MAX_ACTIVE", 5):
+            picks = app.candidates(columns, nodes, preferred={"repeat", "shared", "unknown"})
+            self.assertEqual(picks, ["repeat", "second", "third", "other", "new"])
+            self.assertEqual(app.candidates(columns, nodes, preferred={"unknown"}),
+                             app.candidates(columns, nodes))
+
+    def test_partial_sample_honors_auto_candidates_only_inside_regions(self):
+        doc = fixture()
+        doc["proxy-groups"][1]["proxies"] = ["third", "special", "DIRECT"]
+        self.assertEqual([p["name"] for p in app.sample(doc, 3)], ["third", "second", "outside"])
+        self.assertEqual(app.sample(doc, 0), doc["proxies"])
+        local = app.build_output(doc, {"first": passed(35), "third": passed(280)})
+        self.assertEqual(app.regions(local)["日本"], ["first", "third"])
+
     def test_legacy_specialists_and_challenge_evidence(self):
         doc = fixture()
         doc["proxy-groups"].pop()
