@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <strong>72 / 102</strong> 条普通线路通过　·　<strong>8</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br>
-  <sub>Google 晚间两轮复核 · 2026-12-25 17:33（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>71 / 102</strong> 条普通线路通过　·　<strong>7</strong> 个地区　·　亚洲高速 <strong>0</strong> 条<br>
+  <sub>Google 晚间两轮复核 · 2026-12-25 19:03（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速使用
@@ -22,7 +22,7 @@
 | [跨区自动](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) | [主配置](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) | 本轮暂无合格节点 |
 | :---: | :---: | :---: |
 | <a href="docs/images/auto.png"><img src="docs/images/auto.png" width="196" alt="自动选线版订阅二维码"></a> | <a href="docs/images/clash.png"><img src="docs/images/clash.png" width="196" alt="Clash 主配置订阅二维码"></a> | v2rayN |
-| 延迟择优 | 同区切换 | Base64 |
+| 36 条候选 · 7 个地区<br>其中 36 条连续入选且三轮达标 | 同区切换 | Base64 |
 
 </div>
 
@@ -53,7 +53,7 @@ https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml
 | [sub/auto.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) | 自动选线版，支持跨区择优和手选地区 |
 | [sub/nodes.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) | 普通实测节点及分流规则 |
 | [sub/asia.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) | 香港、日本、新加坡、韩国、台湾、澳门 |
-| [sub/asia-fast.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) | 亚洲线路中三轮下载中位数达到 2.0 MB/s 的节点 |
+| 本轮暂无合格节点 | 亚洲线路中三轮下载中位数达到 2.0 MB/s 的节点 |
 | 本轮暂无合格节点 | 每行一条 URI |
 | 本轮暂无合格节点 | URI 列表的 Base64 编码 |
 | 本轮暂无合格节点 | v2rayN 兼容协议 |
@@ -87,7 +87,6 @@ GitHub Pages 由本项目发布，更新可能稍有延迟。第三方转发服�
 | `clash.yaml` | [项目地址](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) |
 | `sub/auto.yaml` | [项目地址](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) |
 | `sub/asia.yaml` | [项目地址](https://lemonnova.github.io/free-clash-nodes/sub/asia.yaml) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) |
-| `sub/asia-fast.yaml` | [项目地址](https://lemonnova.github.io/free-clash-nodes/sub/asia-fast.yaml) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) |
 | `sub/nodes.yaml` | [项目地址](https://lemonnova.github.io/free-clash-nodes/sub/nodes.yaml) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) |
 
 ### 发布端如何检测
@@ -107,7 +106,9 @@ GitHub Pages 由本项目发布，更新可能稍有延迟。第三方转发服�
 
 节点名称采用「中文地区 + 速度档 + 稳定身份」，例如 `香港 1-3MB/s 20d737`。速度档为 `<1`、`1-3`、`3-6`、`6-10`、`10+ MB/s`，含下限、排除上限。同一档内重测不会改名。精确速度见实测清单的「中位 MB/s」列。
 
-跨区自动每 3 分钟用 Google 204 复查最多 36 条候选。候选先覆盖地区，再分散共用账号的线路，兼顾协议分布。无账号线路按协议和服务器区分。普通优选组还参考 HTTPS 响应、下载表现和连接成功率。
+跨区自动每 3 分钟用 Google 204 复查最多 36 条候选。先覆盖地区、分散共用账号、兼顾不同协议，再优先选连续入选且三轮达标的线路。无账号线路按协议和服务器区分。
+
+“连续入选且三轮达标”指完整测速前已在订阅中，本次仍通过 Google 检查，双目标连接 5/5 成功，三轮下载每轮至少 0.5 MB/s。计数仅统计跨区候选。手机会按当前网络的实测延迟选线。
 
 比较两条宽带时，请用同一份 YAML、相同轮数，尽量在相近时间完成全量检测。生成的配置是一次快照，换网络后可重新运行工具。Gemini 专项候选还需检查两个网页入口。
 
