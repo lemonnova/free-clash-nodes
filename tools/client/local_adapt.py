@@ -27,8 +27,8 @@ from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
-DEFAULT_SOURCE = "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml"
-PAGES_SOURCE = "https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml"
+DEFAULT_SOURCE = "https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml"
+RAW_SOURCE = "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml"
 MANUAL = "手动选择"
 AUTO = "跨区自动"
 LOCAL = "自动切换 · "
@@ -87,8 +87,8 @@ def read_subscription(source):
             raise
     except (OSError, http.client.HTTPException):
         pass
-    print("GitHub Raw 暂时无法下载，正在尝试本项目的 GitHub Pages 备用地址。", file=sys.stderr)
-    return read_source(PAGES_SOURCE, timeout=13)
+    print("GitHub Pages 暂时无法下载，正在尝试本项目的 GitHub Raw 备用地址。", file=sys.stderr)
+    return read_source(RAW_SOURCE, timeout=13)
 
 
 def load_config(data):

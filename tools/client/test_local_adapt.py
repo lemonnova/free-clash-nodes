@@ -39,20 +39,22 @@ def passed(ms, **extra):
 
 
 class LocalProfile(unittest.TestCase):
-    def test_public_subscription_uses_pages_only_after_download_failure(self):
+    def test_public_subscription_prefers_pages_and_retries_raw_on_transport_failure(self):
+        self.assertEqual(app.DEFAULT_SOURCE, 'https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml')
+        self.assertEqual(app.RAW_SOURCE, 'https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml')
         data = app.encode(fixture())
         for failure in (HTTPError(app.DEFAULT_SOURCE, 503, 'unavailable', {}, None), TimeoutError()):
             with self.subTest(reason=type(failure).__name__), \
                     patch.object(app, 'read_source', side_effect=[failure, data]) as read:
                 self.assertEqual(app.read_subscription(app.DEFAULT_SOURCE), data)
                 self.assertEqual(read.call_args_list, [call(app.DEFAULT_SOURCE, timeout=12),
-                                                      call(app.PAGES_SOURCE, timeout=13)])
+                                                      call(app.RAW_SOURCE, timeout=13)])
         with patch.object(app, 'read_source', return_value=data) as read:
             self.assertEqual(app.read_subscription(app.DEFAULT_SOURCE), data)
             read.assert_called_once_with(app.DEFAULT_SOURCE, timeout=12)
 
     def test_custom_source_and_invalid_content_never_switch_addresses(self):
-        for source in ('https://example.org/profile', 'profile.yaml', app.PAGES_SOURCE):
+        for source in ('https://example.org/profile', 'profile.yaml', app.RAW_SOURCE):
             with self.subTest(source=source), patch.object(app, 'read_source', side_effect=TimeoutError()) as read:
                 with self.assertRaises(TimeoutError):
                     app.read_subscription(source)

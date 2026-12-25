@@ -1,6 +1,6 @@
 # 用自己的网络筛选 Clash 线路
 
-[下载复测脚本](https://lemonnova.github.io/free-clash-nodes/tools/client/local_adapt.py) · [自动选线订阅](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) · [查看或对比报告](https://lemonnova.github.io/free-clash-nodes/#local)
+[下载复测脚本](https://lemonnova.github.io/free-clash-nodes/tools/client/local_adapt.py) · [自动选线订阅](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) · [查看或对比报告](https://lemonnova.github.io/free-clash-nodes/#local)
 
 发布端测得的速度，未必适用于你正在用的宽带。可以直接导入自动选线版，选「跨区自动」让 Mihomo 每 3 分钟检查最多 36 个候选。要逐条筛选整个订阅，请在实际使用网络上运行 `local_adapt.py`。
 
@@ -18,8 +18,8 @@ py -3.12 -B -X utf8 local_adapt.py --label "网络 A"
 
 如果已将 `.py` 关联到 Python，也可以双击脚本，输入网络名称或按回车跳过。用 Windows 便携版时，解压后双击 `ClashLocal.exe` 即可运行。便携版自带 Python 运行环境，Mihomo 内核由本机提供。
 
-- 默认订阅遇到网络超时或服务临时中断时，工具会尝试本项目的 [GitHub Pages 备用地址](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml)。备用地址更新可能稍有延迟。使用其他地址或本地文件时仅访问指定来源。
-- 下载仍然失败时，可在浏览器保存 [auto.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml)，再用 `--source auto.yaml` 指定文件。也可将文件拖到便携版程序图标上。
+- 默认从本项目的 GitHub Pages 下载，超时或服务临时中断时尝试 [GitHub Raw 备用地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml)。两处更新时间可能相差几分钟。使用其他地址或本地文件时仅访问指定来源。
+- 下载仍然失败时，可在浏览器保存 [auto.yaml](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml)，再用 `--source auto.yaml` 指定文件。也可将文件拖到便携版程序图标上。
 - 找不到内核时，指定内核路径，例如 `--binary ".\verge-mihomo.exe"`。双击运行时也可以把内核文件拖进提示窗口。
 - 在 Clash Verge 的「订阅」页导入生成的本地文件 `clash-local.yaml`。首次使用请选择「手动选择 → 跨区自动」。展开地区组可指定单条线路，点回「自动切换 · 地区名」恢复同地区故障转移。
 - 配置是这次测试的快照。换宽带或线路失效后，重新运行并导入新文件。本轮普通线路全失败时只写报告，已有配置会保留。
