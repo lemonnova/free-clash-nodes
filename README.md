@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <strong>111</strong> 条普通线路通过　·　<strong>13</strong> 个地区　·　亚洲高速 <strong>3</strong> 条<br>
-  <sub>Google 检测 · 2026-12-25 21:29（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>103 / 111</strong> 条普通线路通过　·　<strong>12</strong> 个地区　·　亚洲高速 <strong>2</strong> 条<br>
+  <sub>Google 晚间两轮复核 · 2026-12-25 21:44（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速使用
@@ -22,7 +22,7 @@
 | [跨区自动](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | [主配置](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | [v2rayN](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) |
 | :---: | :---: | :---: |
 | <a href="docs/images/auto.png"><img src="docs/images/auto.png" width="196" alt="自动选线版订阅二维码"></a> | <a href="docs/images/clash.png"><img src="docs/images/clash.png" width="196" alt="Clash 主配置订阅二维码"></a> | <a href="docs/images/v2rayn.png"><img src="docs/images/v2rayn.png" width="196" alt="v2rayN订阅二维码"></a> |
-| 36 条候选 · 13 个地区<br>其中 28 条连续入选且三轮达标 | 同区切换 | Base64 |
+| 36 条候选 · 12 个地区<br>其中 29 条连续入选且三轮达标 | 同区切换 | Base64 |
 
 </div>
 
@@ -32,7 +32,7 @@
 https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml
 ```
 
-更新超时时，可换用 GitHub Raw。[跨区自动](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) · [主配置](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml)
+**旧订阅更新失败时**，从[订阅面板](https://lemonnova.github.io/free-clash-nodes/#subscriptions)复制同一版本的 Pages 地址。编辑原订阅，替换 URL，保存后点「更新」。Pages 超时时可切回 GitHub Raw。[跨区自动](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) · [主配置](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml)
 
 <details>
 <summary><strong>订阅选择</strong> · 主配置、亚洲、高速、URI 和 Base64 地址</summary>
@@ -146,6 +146,6 @@ GitHub Pages 和 GitHub Raw 的更新时间可能相差几分钟。第三方转�
 
 有合格线路时，使用中约每 3 分钟检查一次健康状态，备用线路仅供手选。专项复核测试匿名网页访问和长连接，登录后的服务状态还取决于账号与网络环境。
 
-[独立订阅](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/gemini/gemini.yaml) · [专项实测](gemini/README.md) · [普通节点记录](alive.json)
+[独立订阅](https://lemonnova.github.io/free-clash-nodes/gemini/gemini.yaml) · [专项实测](gemini/README.md) · [普通节点记录](alive.json)
 
 </details>

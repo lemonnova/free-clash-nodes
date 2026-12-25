@@ -22,13 +22,21 @@
       "name": "香港 3-6MB/s 1691b3"
     },
     {
-      "cipher": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "port": 19999,
-      "server": "91.124.168.18",
-      "type": "ss",
+      "port": 443,
+      "server": "154.26.139.24",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 1-3MB/s 76317e"
+    },
+    {
+      "server": "154.26.138.216",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
       "udp": true,
-      "name": "新加坡 1-3MB/s 02661c"
+      "name": "新加坡 1-3MB/s 331a11"
     },
     {
       "port": 443,
@@ -38,57 +46,6 @@
       "tls": true,
       "type": "http",
       "name": "新加坡 <1MB/s 37d604"
-    },
-    {
-      "port": 8443,
-      "server": "66.42.49.247",
-      "skip-cert-verify": true,
-      "sni": "66.42.49.247",
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 3-6MB/s df9b4b"
-    },
-    {
-      "port": 443,
-      "server": "154.26.139.24",
-      "skip-cert-verify": true,
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 1-3MB/s 76317e"
-    },
-    {
-      "port": 443,
-      "server": "154.26.138.78",
-      "skip-cert-verify": true,
-      "sni": "154.26.138.78",
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 1-3MB/s 53164c"
-    },
-    {
-      "port": 443,
-      "server": "154.26.138.236",
-      "skip-cert-verify": true,
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 1-3MB/s e6f1f4"
-    },
-    {
-      "server": "194.233.73.140",
-      "port": 443,
-      "type": "http",
-      "tls": true,
-      "skip-cert-verify": true,
-      "udp": true,
-      "name": "新加坡 <1MB/s e25a1b"
-    },
-    {
-      "port": 443,
-      "server": "154.26.139.23",
-      "skip-cert-verify": true,
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 <1MB/s 87895b"
     },
     {
       "server": "154.26.139.29",
@@ -110,12 +67,11 @@
     },
     {
       "port": 443,
-      "server": "154.26.139.14",
+      "server": "154.26.138.236",
       "skip-cert-verify": true,
-      "sni": "154.26.139.14",
       "tls": true,
       "type": "http",
-      "name": "新加坡 1-3MB/s 24d91a"
+      "name": "新加坡 1-3MB/s e6f1f4"
     },
     {
       "server": "154.26.138.246",
@@ -127,6 +83,23 @@
       "name": "新加坡 1-3MB/s 4694af"
     },
     {
+      "server": "194.233.73.140",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 <1MB/s e25a1b"
+    },
+    {
+      "port": 443,
+      "server": "154.26.139.23",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 <1MB/s 87895b"
+    },
+    {
       "server": "154.26.138.186",
       "port": 443,
       "type": "http",
@@ -134,32 +107,6 @@
       "skip-cert-verify": true,
       "udp": true,
       "name": "新加坡 <1MB/s ee4f34"
-    },
-    {
-      "server": "154.26.138.229",
-      "port": 443,
-      "type": "http",
-      "tls": true,
-      "skip-cert-verify": true,
-      "udp": true,
-      "name": "新加坡 1-3MB/s cfbd92"
-    },
-    {
-      "server": "154.26.138.216",
-      "port": 443,
-      "type": "http",
-      "tls": true,
-      "skip-cert-verify": true,
-      "udp": true,
-      "name": "新加坡 1-3MB/s 331a11"
-    },
-    {
-      "port": 443,
-      "server": "154.26.138.249",
-      "skip-cert-verify": true,
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 1-3MB/s 23de07"
     },
     {
       "server": "154.26.138.244",
@@ -171,6 +118,41 @@
       "name": "新加坡 1-3MB/s 0e702e"
     },
     {
+      "port": 443,
+      "server": "154.26.138.249",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 1-3MB/s 23de07"
+    },
+    {
+      "server": "154.26.138.229",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 1-3MB/s cfbd92"
+    },
+    {
+      "port": 443,
+      "server": "154.26.138.78",
+      "skip-cert-verify": true,
+      "sni": "154.26.138.78",
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 1-3MB/s 53164c"
+    },
+    {
+      "port": 8443,
+      "server": "66.42.49.247",
+      "skip-cert-verify": true,
+      "sni": "66.42.49.247",
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 3-6MB/s df9b4b"
+    },
+    {
       "server": "154.26.138.241",
       "port": 443,
       "type": "http",
@@ -180,15 +162,6 @@
       "name": "新加坡 1-3MB/s 2881ac"
     },
     {
-      "server": "154.26.138.157",
-      "port": 443,
-      "type": "http",
-      "tls": true,
-      "skip-cert-verify": true,
-      "udp": true,
-      "name": "新加坡 1-3MB/s 8846f9"
-    },
-    {
       "server": "154.26.138.166",
       "port": 443,
       "type": "http",
@@ -196,6 +169,15 @@
       "skip-cert-verify": true,
       "udp": true,
       "name": "新加坡 1-3MB/s 2d12c7"
+    },
+    {
+      "server": "154.26.138.157",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 1-3MB/s 8846f9"
     },
     {
       "port": 443,
@@ -232,26 +214,24 @@
       "type": "select",
       "proxies": [
         "自动切换 · 新加坡",
-        "新加坡 1-3MB/s 02661c",
-        "新加坡 <1MB/s 37d604",
-        "新加坡 3-6MB/s df9b4b",
         "新加坡 1-3MB/s 76317e",
-        "新加坡 1-3MB/s 53164c",
-        "新加坡 1-3MB/s e6f1f4",
-        "新加坡 <1MB/s e25a1b",
-        "新加坡 <1MB/s 87895b",
+        "新加坡 1-3MB/s 331a11",
+        "新加坡 <1MB/s 37d604",
         "新加坡 1-3MB/s 0d1a93",
         "新加坡 1-3MB/s 0b994a",
-        "新加坡 1-3MB/s 24d91a",
+        "新加坡 1-3MB/s e6f1f4",
         "新加坡 1-3MB/s 4694af",
+        "新加坡 <1MB/s e25a1b",
+        "新加坡 <1MB/s 87895b",
         "新加坡 <1MB/s ee4f34",
-        "新加坡 1-3MB/s cfbd92",
-        "新加坡 1-3MB/s 331a11",
-        "新加坡 1-3MB/s 23de07",
         "新加坡 1-3MB/s 0e702e",
+        "新加坡 1-3MB/s 23de07",
+        "新加坡 1-3MB/s cfbd92",
+        "新加坡 1-3MB/s 53164c",
+        "新加坡 3-6MB/s df9b4b",
         "新加坡 1-3MB/s 2881ac",
-        "新加坡 1-3MB/s 8846f9",
         "新加坡 1-3MB/s 2d12c7",
+        "新加坡 1-3MB/s 8846f9",
         "新加坡 <1MB/s 28ff68"
       ]
     },
@@ -259,24 +239,21 @@
       "name": "网页优先",
       "type": "select",
       "proxies": [
-        "香港 3-6MB/s 1691b3",
-        "新加坡 1-3MB/s 02661c"
+        "香港 3-6MB/s 1691b3"
       ]
     },
     {
       "name": "视频优先",
       "type": "select",
       "proxies": [
-        "香港 3-6MB/s 1691b3",
-        "新加坡 1-3MB/s 02661c"
+        "香港 3-6MB/s 1691b3"
       ]
     },
     {
       "name": "亚洲优选",
       "type": "select",
       "proxies": [
-        "香港 3-6MB/s 1691b3",
-        "新加坡 1-3MB/s 02661c"
+        "香港 3-6MB/s 1691b3"
       ]
     },
     {
@@ -297,26 +274,24 @@
       "name": "自动切换 · 新加坡",
       "type": "fallback",
       "proxies": [
-        "新加坡 1-3MB/s 02661c",
-        "新加坡 <1MB/s 37d604",
-        "新加坡 3-6MB/s df9b4b",
         "新加坡 1-3MB/s 76317e",
-        "新加坡 1-3MB/s 53164c",
-        "新加坡 1-3MB/s e6f1f4",
-        "新加坡 <1MB/s e25a1b",
-        "新加坡 <1MB/s 87895b",
+        "新加坡 1-3MB/s 331a11",
+        "新加坡 <1MB/s 37d604",
         "新加坡 1-3MB/s 0d1a93",
         "新加坡 1-3MB/s 0b994a",
-        "新加坡 1-3MB/s 24d91a",
+        "新加坡 1-3MB/s e6f1f4",
         "新加坡 1-3MB/s 4694af",
+        "新加坡 <1MB/s e25a1b",
+        "新加坡 <1MB/s 87895b",
         "新加坡 <1MB/s ee4f34",
-        "新加坡 1-3MB/s cfbd92",
-        "新加坡 1-3MB/s 331a11",
-        "新加坡 1-3MB/s 23de07",
         "新加坡 1-3MB/s 0e702e",
+        "新加坡 1-3MB/s 23de07",
+        "新加坡 1-3MB/s cfbd92",
+        "新加坡 1-3MB/s 53164c",
+        "新加坡 3-6MB/s df9b4b",
         "新加坡 1-3MB/s 2881ac",
-        "新加坡 1-3MB/s 8846f9",
         "新加坡 1-3MB/s 2d12c7",
+        "新加坡 1-3MB/s 8846f9",
         "新加坡 <1MB/s 28ff68"
       ],
       "url": "https://www.google.com/generate_204",
@@ -942,6 +917,9 @@
     "DOMAIN-SUFFIX,claude.ai,REJECT",
     "DOMAIN-SUFFIX,claude.com,手动选择",
     "DOMAIN-SUFFIX,claude.com,REJECT",
+    "DOMAIN,storeedgefd.dsx.mp.microsoft.com,DIRECT",
+    "DOMAIN,download.microsoft.com,DIRECT",
+    "DOMAIN,cn.download.nvidia.com,DIRECT",
     "DOMAIN-SUFFIX,00cdn.com,DIRECT",
     "DOMAIN-SUFFIX,0123456789.com,DIRECT",
     "DOMAIN-SUFFIX,0379home.com,DIRECT",
@@ -1341,6 +1319,7 @@
     "DOMAIN-SUFFIX,alloyteam.com,DIRECT",
     "DOMAIN-SUFFIX,allyes.com,DIRECT",
     "DOMAIN-SUFFIX,alphassl.com,DIRECT",
+    "DOMAIN-SUFFIX,amap-cdn.com,DIRECT",
     "DOMAIN-SUFFIX,amap.com,DIRECT",
     "DOMAIN-SUFFIX,amapauto.com,DIRECT",
     "DOMAIN-SUFFIX,amd.com,DIRECT",
@@ -1406,6 +1385,7 @@
     "DOMAIN-SUFFIX,babytree.com,DIRECT",
     "DOMAIN-SUFFIX,babytreeimg.com,DIRECT",
     "DOMAIN-SUFFIX,baduziyuan.com,DIRECT",
+    "DOMAIN-SUFFIX,baichuan-ai.com,DIRECT",
     "DOMAIN-SUFFIX,baicizhan.com,DIRECT",
     "DOMAIN-SUFFIX,baicizhan.org,DIRECT",
     "DOMAIN-SUFFIX,baidu.com,DIRECT",
@@ -1449,6 +1429,7 @@
     "DOMAIN-SUFFIX,bdimg.com,DIRECT",
     "DOMAIN-SUFFIX,bdstatic.com,DIRECT",
     "DOMAIN-SUFFIX,bdtjrcv.com,DIRECT",
+    "DOMAIN-SUFFIX,bdurl.net,DIRECT",
     "DOMAIN-SUFFIX,bdxiguaimg.com,DIRECT",
     "DOMAIN-SUFFIX,bdxiguastatic.com,DIRECT",
     "DOMAIN-SUFFIX,bdydns.com,DIRECT",
@@ -1726,6 +1707,7 @@
     "DOMAIN-SUFFIX,chinatelecom-h.com,DIRECT",
     "DOMAIN-SUFFIX,chinatelecomglobal.com,DIRECT",
     "DOMAIN-SUFFIX,chinatranslation.net,DIRECT",
+    "DOMAIN-SUFFIX,chinaums.com,DIRECT",
     "DOMAIN-SUFFIX,chinaunicom.com,DIRECT",
     "DOMAIN-SUFFIX,chinaunicom.com.hk,DIRECT",
     "DOMAIN-SUFFIX,chinaunicomglobal.com,DIRECT",
@@ -1922,6 +1904,7 @@
     "DOMAIN-SUFFIX,cnzz.com,DIRECT",
     "DOMAIN-SUFFIX,cocodiy.com,DIRECT",
     "DOMAIN-SUFFIX,code666.com,DIRECT",
+    "DOMAIN-SUFFIX,codebuddy.ai,DIRECT",
     "DOMAIN-SUFFIX,codechina.net,DIRECT",
     "DOMAIN-SUFFIX,coding.me,DIRECT",
     "DOMAIN-SUFFIX,coding.net,DIRECT",
@@ -1944,6 +1927,8 @@
     "DOMAIN-SUFFIX,cootekservice.com,DIRECT",
     "DOMAIN-SUFFIX,cowlevel.net,DIRECT",
     "DOMAIN-SUFFIX,cowtransfer.com,DIRECT",
+    "DOMAIN-SUFFIX,cozecdn.com,DIRECT",
+    "DOMAIN-SUFFIX,cozesdk.com,DIRECT",
     "DOMAIN-SUFFIX,cppblog.com,DIRECT",
     "DOMAIN-SUFFIX,cpppf.org,DIRECT",
     "DOMAIN-SUFFIX,cqccn.com,DIRECT",
@@ -2058,18 +2043,23 @@
     "DOMAIN-SUFFIX,dianwannan.com,DIRECT",
     "DOMAIN-SUFFIX,dida365.com,DIRECT",
     "DOMAIN-SUFFIX,didi-food.com,DIRECT",
+    "DOMAIN-SUFFIX,didi-trip.com,DIRECT",
     "DOMAIN-SUFFIX,didialift.com,DIRECT",
+    "DOMAIN-SUFFIX,didiapp.com,DIRECT",
     "DOMAIN-SUFFIX,didiaustralia.blog,DIRECT",
     "DOMAIN-SUFFIX,didichuxing.com,DIRECT",
     "DOMAIN-SUFFIX,didiglobal.com,DIRECT",
     "DOMAIN-SUFFIX,didimobility.co.jp,DIRECT",
     "DOMAIN-SUFFIX,didistatic.com,DIRECT",
+    "DOMAIN-SUFFIX,diditaxi.com,DIRECT",
     "DOMAIN-SUFFIX,dig.bdurl.net,DIRECT",
     "DOMAIN-SUFFIX,dingding.com,DIRECT",
     "DOMAIN-SUFFIX,dingding.xin,DIRECT",
     "DOMAIN-SUFFIX,dingtalk.com,DIRECT",
     "DOMAIN-SUFFIX,dingtalk.net,DIRECT",
     "DOMAIN-SUFFIX,dingtalkapps.com,DIRECT",
+    "DOMAIN-SUFFIX,dingtalkcloud.com,DIRECT",
+    "DOMAIN-SUFFIX,dingtalkcs.com,DIRECT",
     "DOMAIN-SUFFIX,dingxiang-inc.com,DIRECT",
     "DOMAIN-SUFFIX,diopic.net,DIRECT",
     "DOMAIN-SUFFIX,discuz.net,DIRECT",
@@ -2252,11 +2242,14 @@
     "DOMAIN-SUFFIX,feishuapp.com,DIRECT",
     "DOMAIN-SUFFIX,feishucdn.com,DIRECT",
     "DOMAIN-SUFFIX,feishudoc.com,DIRECT",
+    "DOMAIN-SUFFIX,feishuhuiyi.com,DIRECT",
     "DOMAIN-SUFFIX,feishuimg.com,DIRECT",
+    "DOMAIN-SUFFIX,feishukacdn.com,DIRECT",
     "DOMAIN-SUFFIX,feishumeetings.com,DIRECT",
     "DOMAIN-SUFFIX,feishuoffice.com,DIRECT",
     "DOMAIN-SUFFIX,feishupkg.com,DIRECT",
     "DOMAIN-SUFFIX,feishuvc.com,DIRECT",
+    "DOMAIN-SUFFIX,feishuwx.net,DIRECT",
     "DOMAIN-SUFFIX,feizhu.com,DIRECT",
     "DOMAIN-SUFFIX,feng.com,DIRECT",
     "DOMAIN-SUFFIX,feng1.com,DIRECT",
@@ -2429,6 +2422,7 @@
     "DOMAIN-SUFFIX,gucheng.com,DIRECT",
     "DOMAIN-SUFFIX,guigu.org,DIRECT",
     "DOMAIN-SUFFIX,guodu.com,DIRECT",
+    "DOMAIN-SUFFIX,guoguo-app.com,DIRECT",
     "DOMAIN-SUFFIX,guokr.com,DIRECT",
     "DOMAIN-SUFFIX,guoping123.com,DIRECT",
     "DOMAIN-SUFFIX,guoxinmac.com,DIRECT",
@@ -2509,6 +2503,8 @@
     "DOMAIN-SUFFIX,hicloud.com,DIRECT",
     "DOMAIN-SUFFIX,hihocoder.com,DIRECT",
     "DOMAIN-SUFFIX,hihonor.com,DIRECT",
+    "DOMAIN-SUFFIX,hihonorcdn.com,DIRECT",
+    "DOMAIN-SUFFIX,hihonorcloud.com,DIRECT",
     "DOMAIN-SUFFIX,hiido.com,DIRECT",
     "DOMAIN-SUFFIX,hikunpeng.com,DIRECT",
     "DOMAIN-SUFFIX,hikunpeng.net,DIRECT",
@@ -2537,6 +2533,7 @@
     "DOMAIN-SUFFIX,hongtastock.com,DIRECT",
     "DOMAIN-SUFFIX,hongxiu.com,DIRECT",
     "DOMAIN-SUFFIX,hongyuanqh.com,DIRECT",
+    "DOMAIN-SUFFIX,honor.com,DIRECT",
     "DOMAIN-SUFFIX,honorfile.com,DIRECT",
     "DOMAIN-SUFFIX,hori-gz.com,DIRECT",
     "DOMAIN-SUFFIX,hostbuf.com,DIRECT",
@@ -3216,6 +3213,7 @@
     "DOMAIN-SUFFIX,maoyun.com,DIRECT",
     "DOMAIN-SUFFIX,maoyun.tv,DIRECT",
     "DOMAIN-SUFFIX,maoyuncloud.com,DIRECT",
+    "DOMAIN-SUFFIX,mapabc.com,DIRECT",
     "DOMAIN-SUFFIX,mapbar.com,DIRECT",
     "DOMAIN-SUFFIX,material.istreamsche.com,DIRECT",
     "DOMAIN-SUFFIX,matpool.com,DIRECT",
@@ -3258,7 +3256,11 @@
     "DOMAIN-SUFFIX,metatrader5.com,DIRECT",
     "DOMAIN-SUFFIX,mfcteda.com,DIRECT",
     "DOMAIN-SUFFIX,mgtv.com,DIRECT",
+    "DOMAIN-SUFFIX,mi-cache.com,DIRECT",
+    "DOMAIN-SUFFIX,mi-cdn.com,DIRECT",
+    "DOMAIN-SUFFIX,mi-idc.com,DIRECT",
     "DOMAIN-SUFFIX,mi-img.com,DIRECT",
+    "DOMAIN-SUFFIX,mi-static.com,DIRECT",
     "DOMAIN-SUFFIX,mi.com,DIRECT",
     "DOMAIN-SUFFIX,miaobolive.com,DIRECT",
     "DOMAIN-SUFFIX,miaomiaoz.com,DIRECT",
@@ -4209,6 +4211,7 @@
     "DOMAIN-SUFFIX,vipexam.org,DIRECT",
     "DOMAIN-SUFFIX,vipmro.com,DIRECT",
     "DOMAIN-SUFFIX,vipmro.net,DIRECT",
+    "DOMAIN-SUFFIX,vipshop.com,DIRECT",
     "DOMAIN-SUFFIX,vipstatic.com,DIRECT",
     "DOMAIN-SUFFIX,visualstudio.com,DIRECT",
     "DOMAIN-SUFFIX,vivo.com,DIRECT",
@@ -4316,6 +4319,7 @@
     "DOMAIN-SUFFIX,wonnder.com,DIRECT",
     "DOMAIN-SUFFIX,wooyun.org,DIRECT",
     "DOMAIN-SUFFIX,woozooo.com,DIRECT",
+    "DOMAIN-SUFFIX,workbuddy.ai,DIRECT",
     "DOMAIN-SUFFIX,worktile.com,DIRECT",
     "DOMAIN-SUFFIX,worldbank.org,DIRECT",
     "DOMAIN-SUFFIX,worldscientific.com,DIRECT",
@@ -4378,8 +4382,11 @@
     "DOMAIN-SUFFIX,xiaoluzhidian.com,DIRECT",
     "DOMAIN-SUFFIX,xiaomi.com,DIRECT",
     "DOMAIN-SUFFIX,xiaomi.net,DIRECT",
+    "DOMAIN-SUFFIX,xiaomicache.com,DIRECT",
     "DOMAIN-SUFFIX,xiaomicp.com,DIRECT",
     "DOMAIN-SUFFIX,xiaomiflash.com,DIRECT",
+    "DOMAIN-SUFFIX,xiaomimimo.com,DIRECT",
+    "DOMAIN-SUFFIX,xiaomimobile.com,DIRECT",
     "DOMAIN-SUFFIX,xiaomingtaiji.com,DIRECT",
     "DOMAIN-SUFFIX,xiaomiyoupin.com,DIRECT",
     "DOMAIN-SUFFIX,xiaoxiongxitong.com,DIRECT",
@@ -4389,6 +4396,8 @@
     "DOMAIN-SUFFIX,xiayx.com,DIRECT",
     "DOMAIN-SUFFIX,xiazaiba.com,DIRECT",
     "DOMAIN-SUFFIX,ximalaya.com,DIRECT",
+    "DOMAIN-SUFFIX,ximalaya.fm,DIRECT",
+    "DOMAIN-SUFFIX,ximalayadata.com,DIRECT",
     "DOMAIN-SUFFIX,xin.xin,DIRECT",
     "DOMAIN-SUFFIX,xinchong.com,DIRECT",
     "DOMAIN-SUFFIX,xingjiesj.com,DIRECT",
@@ -4533,6 +4542,7 @@
     "DOMAIN-SUFFIX,ytoexpress.com,DIRECT",
     "DOMAIN-SUFFIX,ytzq.com,DIRECT",
     "DOMAIN-SUFFIX,yuanfudao.com,DIRECT",
+    "DOMAIN-SUFFIX,yuanfudaoschool.com,DIRECT",
     "DOMAIN-SUFFIX,yuanshen.com,DIRECT",
     "DOMAIN-SUFFIX,yuansouti.com,DIRECT",
     "DOMAIN-SUFFIX,yuantiku.com,DIRECT",
@@ -4672,13 +4682,13 @@
     "DOMAIN-SUFFIX,zybang.com,DIRECT",
     "DOMAIN-SUFFIX,zyh365.com,DIRECT",
     "DOMAIN-SUFFIX,zzdtec.com,DIRECT",
+    "DOMAIN-SUFFIX,cn,DIRECT",
     "DOMAIN-KEYWORD,openai,手动选择",
     "DOMAIN-KEYWORD,openai,REJECT",
     "DOMAIN-KEYWORD,nicegram,手动选择",
     "DOMAIN-KEYWORD,nicegram,REJECT",
     "DOMAIN-KEYWORD,youtube,手动选择",
     "DOMAIN-KEYWORD,youtube,REJECT",
-    "DOMAIN-SUFFIX,cn,DIRECT",
     "GEOIP,CN,DIRECT",
     "NETWORK,udp,手动选择",
     "NETWORK,udp,REJECT",
@@ -4688,13 +4698,14 @@
     "repository": "blackmatrix7/ios_rule_script",
     "revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
     "source_rules": 3985,
-    "direct_suffixes": 3731,
+    "direct_suffixes": 3763,
+    "direct_hosts": 3,
     "geoip_resolve": true,
     "udp_fallback": "REJECT",
     "license": "GPL-2.0",
     "source": "rules/SOURCES.md",
     "license_file": "rules/LICENSE",
     "modification": "Added service policies, CN domains, local and GeoIP routing and UDP fallback guards. GPL-2.0, without warranty.",
-    "modified_at": "2026-12-25T13:29:52.914831+00:00"
+    "modified_at": "2026-12-25T13:44:29.190277+00:00"
   }
 }
