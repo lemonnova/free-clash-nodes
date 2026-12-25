@@ -738,15 +738,6 @@
       "type": "http",
       "username": "freeuser1",
       "name": "美国 1-3MB/s fcb9f6"
-    },
-    {
-      "cipher": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "port": 19999,
-      "server": "216.106.176.109",
-      "type": "ss",
-      "udp": true,
-      "name": "🇺🇸 美国 1-3MB/s 607c99"
     }
   ],
   "proxy-groups": [
@@ -772,25 +763,9 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "🔄 Gemini 故障切换",
-        "🇺🇸 美国 1-3MB/s 607c99",
-        "手动选择"
+        "手动选择",
+        "美国优选"
       ]
-    },
-    {
-      "name": "🔄 Gemini 故障切换",
-      "type": "url-test",
-      "proxies": [
-        "🇺🇸 美国 1-3MB/s 607c99"
-      ],
-      "hidden": true,
-      "url": "https://gemini.google.com/app",
-      "expected-status": "200/204",
-      "timeout": 6000,
-      "tolerance": 30000,
-      "lazy": true,
-      "interval": 180,
-      "max-failed-times": 2
     },
     {
       "name": "新加坡",
