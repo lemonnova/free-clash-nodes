@@ -1,6 +1,6 @@
 # Gemini / Antigravity 免费节点清单
 
-更新：20261225-140502（UTC+8）
+更新：20261225-220502（UTC+8）
 
 节点：**1** 条 —— 通用 **1** 条，仅 Antigravity **0** 条，备用 **0** 条（不参与分流，见「备用组」）。
 
@@ -27,7 +27,7 @@
 
 | 节点 | Google 地区 | 尾部时延 p90 | 下载 | 空闲 90s |
 | --- | --- | --- | --- | --- |
-| 🇺🇸 美国 1-3MB/s 607c99 | US | 813 ms | 1.45 MB/s | 90s |
+| 🇺🇸 美国 1-3MB/s cee1e5 | US | 781 ms | 1.48 MB/s | 90s |
 
 - 速度列是**档位**不是精确值：`<1` / `1-3` / `3-6` / `6-10` / `10+`（MB/s，左闭右开）。精确中位值在 `a-list.json`。
 - 尾部时延（p90）越低，对话页面首字延迟越稳；吞吐列是 4 MiB 实测结果。
@@ -42,7 +42,8 @@
 
 - Clash / mihomo：直接导入本文件，规则已内置，不需要额外下载 geosite.dat。
 - 默认选「🔄 Gemini 故障切换」。使用时约每 3 分钟检查一次 Gemini 网页，新连接可转到健康的合格线路。仅有一条合格线路时没有第二条专项路线可以接替。手动点选具体节点会固定使用该线路，重新点选故障切换即可恢复。备用、直连和仅 Antigravity 线路不参与自动选择。同地区最多放 2 条。
-- 共 60 条分流规则。Gemini、Antigravity、Cloud Code、AI Studio 和 DeepMind 等 50 个 AI 域名统一走 `🚀 Gemini`。港澳分组保留为手选参考，不自动接管 Antigravity。独立订阅另含 9 条 Google 登录和静态资源规则，其余流量 **MATCH,DIRECT** 直连。域名参考 MetaCubeX geosite google-gemini 清单（2026-12-11）。
+- 共 119 条分流规则。Gemini、Antigravity、Cloud Code、AI Studio 和 DeepMind 等 50 个 AI 域名统一走 `🚀 Gemini`。港澳分组保留为手选参考。独立订阅还覆盖 9 个 Google 登录和静态资源域名。域名参考 MetaCubeX geosite google-gemini 清单（2026-12-11）。
+- 当所选线路仅支持 TCP 时，内核会拒绝这些域名的 UDP 请求，支持回退的应用可改用 TCP。其余流量通过 `MATCH,DIRECT` 直连。手选 `DIRECT` 也会直连。
 - 节点名 = `国旗 地区 速度档 身份前缀`，例如 `🇬🇧 英国 1-3MB/s 4af200`。身份前缀来自节点本身，**重排不会改名**；只有节点被淘汰换成另一条，或它的速度真的跨了档位，名字才会变——速度写成档位就是为了让手选能长期记住。
 - 主订阅 clash.yaml 已集成 Gemini 选线。使用主订阅可保留 ChatGPT 和其他网站原有的分流。
 - v2rayN 等客户端：本清单是 Clash 配置，不包含分享链接。

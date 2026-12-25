@@ -3,24 +3,24 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- server: 142.202.48.118
   port: 19999
-  server: 216.106.176.109
   type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  name: 🇺🇸 美国 1-3MB/s 607c99
+  name: 🇺🇸 美国 1-3MB/s cee1e5
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇺🇸 美国 1-3MB/s 607c99
+  - 🇺🇸 美国 1-3MB/s cee1e5
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇺🇸 美国 1-3MB/s 607c99
+  - 🇺🇸 美国 1-3MB/s cee1e5
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
@@ -31,62 +31,121 @@ proxy-groups:
   max-failed-times: 2
 rules:
 - DOMAIN-SUFFIX,ai.google.dev,🚀 Gemini
+- DOMAIN-SUFFIX,ai.google.dev,REJECT
 - DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,alkalicore-pa.clients6.google.com,REJECT
 - DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com,REJECT
 - DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,webchannel-alkalimakersuite-pa.clients6.google.com,REJECT
 - DOMAIN-SUFFIX,geminiweb-pa.clients.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,geminiweb-pa.clients.google.com,REJECT
 - DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,geminiweb-pa.clients6.google.com,REJECT
 - DOMAIN-SUFFIX,appsgenaiserver-pa.clients.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,appsgenaiserver-pa.clients.google.com,REJECT
 - DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,appsgenaiserver-pa.clients6.google.com,REJECT
 - DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,appsgenaiserver-pa.googleapis.com,REJECT
 - DOMAIN-SUFFIX,antigravity.google,🚀 Gemini
+- DOMAIN-SUFFIX,antigravity.google,REJECT
 - DOMAIN-SUFFIX,antigravity-unleash.goog,🚀 Gemini
+- DOMAIN-SUFFIX,antigravity-unleash.goog,REJECT
 - DOMAIN-SUFFIX,antigravity-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,antigravity-pa.googleapis.com,REJECT
 - DOMAIN-SUFFIX,antigravity.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,antigravity.googleapis.com,REJECT
 - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,REJECT
 - DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com,REJECT
 - DOMAIN-SUFFIX,cloudaicompanion.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,cloudaicompanion.googleapis.com,REJECT
 - DOMAIN-SUFFIX,aicode.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,aicode.googleapis.com,REJECT
 - DOMAIN-SUFFIX,notebooklm-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,notebooklm-pa.googleapis.com,REJECT
 - DOMAIN-SUFFIX,notebooklm.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,notebooklm.googleapis.com,REJECT
 - DOMAIN-SUFFIX,notebook.google,🚀 Gemini
+- DOMAIN-SUFFIX,notebook.google,REJECT
 - DOMAIN-SUFFIX,deepmind.google,🚀 Gemini
+- DOMAIN-SUFFIX,deepmind.google,REJECT
 - DOMAIN-SUFFIX,gemma.ai,🚀 Gemini
+- DOMAIN-SUFFIX,gemma.ai,REJECT
 - DOMAIN-SUFFIX,opal.google,🚀 Gemini
+- DOMAIN-SUFFIX,opal.google,REJECT
 - DOMAIN-SUFFIX,generativeai.google,🚀 Gemini
+- DOMAIN-SUFFIX,generativeai.google,REJECT
 - DOMAIN-SUFFIX,flow.google,🚀 Gemini
+- DOMAIN-SUFFIX,flow.google,REJECT
 - DOMAIN-SUFFIX,ai.studio,🚀 Gemini
+- DOMAIN-SUFFIX,ai.studio,REJECT
 - DOMAIN-SUFFIX,labs.google,🚀 Gemini
+- DOMAIN-SUFFIX,labs.google,REJECT
 - DOMAIN-SUFFIX,jules.google,🚀 Gemini
+- DOMAIN-SUFFIX,jules.google,REJECT
 - DOMAIN-SUFFIX,gemini.google,🚀 Gemini
+- DOMAIN-SUFFIX,gemini.google,REJECT
 - DOMAIN-SUFFIX,notebooklm.google,🚀 Gemini
+- DOMAIN-SUFFIX,notebooklm.google,REJECT
 - DOMAIN-SUFFIX,deepmind.com,🚀 Gemini
+- DOMAIN-SUFFIX,deepmind.com,REJECT
 - DOMAIN-SUFFIX,notebook.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,notebook.google.com,REJECT
 - DOMAIN-SUFFIX,makersuite.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,makersuite.google.com,REJECT
 - DOMAIN-SUFFIX,gemini.gstatic.com,🚀 Gemini
+- DOMAIN-SUFFIX,gemini.gstatic.com,REJECT
 - DOMAIN-SUFFIX,gemini.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,gemini.google.com,REJECT
 - DOMAIN-SUFFIX,notebooklm.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,notebooklm.google.com,REJECT
 - DOMAIN-SUFFIX,bard.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,bard.google.com,REJECT
 - DOMAIN-SUFFIX,jules.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,jules.google.com,REJECT
 - DOMAIN-SUFFIX,aistudio.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,aistudio.google.com,REJECT
 - DOMAIN-SUFFIX,labs.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,labs.google.com,REJECT
 - DOMAIN-SUFFIX,geller-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,geller-pa.googleapis.com,REJECT
 - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,aisandbox-pa.googleapis.com,REJECT
 - DOMAIN-SUFFIX,aida.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,aida.googleapis.com,REJECT
 - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com,REJECT
 - DOMAIN-SUFFIX,opal.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,opal.google.com,REJECT
 - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com,REJECT
 - DOMAIN-SUFFIX,generativelanguage.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,generativelanguage.googleapis.com,REJECT
 - DOMAIN-SUFFIX,stitch.withgoogle.com,🚀 Gemini
+- DOMAIN-SUFFIX,stitch.withgoogle.com,REJECT
 - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,labstailwind.pa.googleapis.com,REJECT
 - DOMAIN-SUFFIX,flow.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,flow.google.com,REJECT
 - DOMAIN-SUFFIX,accounts.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,accounts.google.com,REJECT
 - DOMAIN-SUFFIX,myaccount.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,myaccount.google.com,REJECT
 - DOMAIN-SUFFIX,consent.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,consent.google.com,REJECT
 - DOMAIN-SUFFIX,www.google.com,🚀 Gemini
+- DOMAIN-SUFFIX,www.google.com,REJECT
 - DOMAIN-SUFFIX,gstatic.com,🚀 Gemini
+- DOMAIN-SUFFIX,gstatic.com,REJECT
 - DOMAIN-SUFFIX,googleusercontent.com,🚀 Gemini
+- DOMAIN-SUFFIX,googleusercontent.com,REJECT
 - DOMAIN-SUFFIX,oauth2.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,oauth2.googleapis.com,REJECT
 - DOMAIN-SUFFIX,www.googleapis.com,🚀 Gemini
+- DOMAIN-SUFFIX,www.googleapis.com,REJECT
 - DOMAIN,google.com,🚀 Gemini
+- DOMAIN,google.com,REJECT
 - MATCH,DIRECT
