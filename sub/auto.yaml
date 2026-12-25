@@ -788,13 +788,13 @@
       "name": "美国 1-3MB/s fcb9f6"
     },
     {
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "port": 19999,
+      "server": "216.106.176.109",
       "type": "ss",
-      "server": "13.38.12.96",
-      "port": 443,
-      "cipher": "2022-blake3-chacha20-poly1305",
-      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
       "udp": true,
-      "name": "🇩🇪 德国 1-3MB/s 646a46"
+      "name": "🇺🇸 美国 1-3MB/s 607c99"
     }
   ],
   "proxy-groups": [
@@ -824,7 +824,7 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇩🇪 德国 1-3MB/s 646a46",
+        "🇺🇸 美国 1-3MB/s 607c99",
         "手动选择"
       ]
     },
@@ -832,7 +832,7 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇩🇪 德国 1-3MB/s 646a46"
+        "🇺🇸 美国 1-3MB/s 607c99"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
