@@ -8,6 +8,8 @@
 
 准备 Python 3.12 和较新的 Mihomo 内核。已安装 Clash Verge Rev 时，工具会从 PATH 和常见安装目录寻找 `verge-mihomo.exe`。本项目的原始配置可以直接用 Python 标准库读取。
 
+使用新版订阅时请同步更新脚本。本机复测保留订阅里的国内直连与 UDP 分流规则。测试通过表示 HTTPS 可用，语音、游戏等 UDP 服务仍取决于节点和客户端支持。
+
 在脚本所在的文件夹打开终端，按当前网络填写标签。
 
 ```powershell

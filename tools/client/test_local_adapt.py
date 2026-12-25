@@ -124,6 +124,20 @@ class LocalProfile(unittest.TestCase):
             reply.getheader.return_value = "https://www.google.com/sorry/index"
             self.assertEqual(app.probe(1234, "gemini.google.com", "/app", 200)[0], "challenge")
 
+    def test_udp_guards_survive_rebuilding_and_partial_tails_are_rejected(self):
+        doc = fixture()
+        doc["x-routing-rules"] = {"udp_fallback": "REJECT"}
+        doc["rules"][1:1] = ["DOMAIN-SUFFIX,gemini.google.com,REJECT", "GEOIP,CN,DIRECT",
+                              "NETWORK,udp,手动选择", "NETWORK,udp,REJECT"]
+        checked = app.load_config(json.dumps(doc).encode())
+        result = app.build_output(checked, {"third": passed(120)})
+        self.assertEqual(result["rules"], doc["rules"])
+        for index in (-3, -2):
+            broken = list(doc["rules"])
+            del broken[index]
+            with self.assertRaises(ValueError):
+                app.load_config(json.dumps(dict(doc, rules=broken)).encode())
+
     def test_discard_dead_regions_and_repopulate_cross_region_from_all_survivors(self):
         doc = fixture()
         checks = {"first": {"reason": "timeout"}, "outside": passed(90), "third": passed(180)}

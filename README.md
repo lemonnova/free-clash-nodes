@@ -119,6 +119,8 @@ GitHub Pages 由本项目发布，更新可能稍有延迟。第三方转发服�
 
 五份 YAML 都内置国内域名清单。局域网直连，Google、GitHub、OpenAI、Telegram、YouTube 等优先走选定线路。常用国内应用、静态资源和 .cn 域名直连。其他域名解析到中国大陆 IP 时直连，其余交给「手动选择」。首次使用时内核可能下载地理数据库。
 
+选中的节点不支持 UDP 时，需要代理的 UDP 请求会被拒绝。支持 TCP 回退的应用可以重新连接。语音、游戏等依赖 UDP 的服务需要可转发 UDP 的节点。
+
 五份 YAML 使用派生规则。修改和再分发请参阅[派生配置说明](rules/DERIVED_CONFIGS.md)、[规则来源](rules/SOURCES.md)和 [GPL-2.0 许可](rules/LICENSE)。
 
 </details>

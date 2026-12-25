@@ -148,6 +148,14 @@ def load_config(data):
     rules = doc.get("rules")
     if not isinstance(rules, list) or not all(isinstance(r, str) for r in rules) or rules[-1:] != ["MATCH,手动选择"]:
         raise ValueError("请选择本项目的规则模式订阅")
+    metadata = doc.get("x-routing-rules", {})
+    network = [rule for rule in rules if rule.startswith("NETWORK,")]
+    if not isinstance(metadata, dict):
+        raise ValueError("分流规则说明无效")
+    if network or "udp_fallback" in metadata:
+        guard = ["NETWORK,udp,手动选择", "NETWORK,udp,REJECT"]
+        if metadata.get("udp_fallback") != "REJECT" or network != guard or rules[-3:-1] != guard:
+            raise ValueError("UDP 分流规则不完整，请重新下载订阅")
     grouped = regions(doc)
     if not grouped:
         raise ValueError("配置中缺少地区组，请选用原始订阅")
@@ -463,7 +471,7 @@ def build_output(doc, checks):
         target = parts[-2] if parts[-1] == "no-resolve" else parts[-1]
         if target not in allowed or parts[0] not in (
             "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "PROCESS-NAME",
-            "IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP", "MATCH",
+            "IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP", "NETWORK", "MATCH",
         ):
             raise ValueError("请选择本项目内置分流规则的配置")
     result = {key: doc[key] for key in ("mixed-port", "ipv6", "x-routing-rules") if key in doc}
