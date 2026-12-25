@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://lemonnova.github.io/free-clash-nodes/"><strong>节点池首页</strong></a>　·　<a href="https://lemonnova.github.io/free-clash-nodes/#subscriptions"><strong>复制订阅</strong></a>　·　<a href="https://lemonnova.github.io/free-clash-nodes/#local"><strong>对比网络</strong></a>
+  <a href="https://lemonnova.github.io/free-clash-nodes/"><strong>节点池首页</strong></a>　·　<a href="https://lemonnova.github.io/free-clash-nodes/#subscriptions"><strong>复制订阅</strong></a>　·　<a href="https://lemonnova.github.io/free-clash-nodes/#shadowrocket"><strong>苹果小火箭</strong></a>　·　<a href="https://lemonnova.github.io/free-clash-nodes/#local"><strong>对比网络</strong></a>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 ## 快速使用
 
-手机导入或更新 YAML 订阅后，请选 **规则模式**。微信、支付宝、淘宝、抖音、哔哩哔哩等常用国内服务默认直连。全局模式会绕过分流规则。
+手机导入或更新 Clash 订阅后，请选 **规则模式**。微信、支付宝、淘宝、抖音、哔哩哔哩等常用国内服务默认直连。全局模式会绕过分流规则。
 
 点二维码放大扫码，或在[网页订阅面板](https://lemonnova.github.io/free-clash-nodes/#subscriptions)复制地址。默认使用 GitHub Pages。
 
@@ -22,7 +22,7 @@
 | [跨区自动](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | [主配置](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | [v2rayN](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) |
 | :---: | :---: | :---: |
 | <a href="docs/images/auto.png"><img src="docs/images/auto.png" width="196" alt="自动选线版订阅二维码"></a> | <a href="docs/images/clash.png"><img src="docs/images/clash.png" width="196" alt="Clash 主配置订阅二维码"></a> | <a href="docs/images/v2rayn.png"><img src="docs/images/v2rayn.png" width="196" alt="v2rayN订阅二维码"></a> |
-| 36 条候选 · 12 个地区<br>其中 29 条连续入选且三轮达标 | 同区切换 | Base64 |
+| 36 条候选 · 12 个地区<br>其中 29 条连续入选且三轮达标<br>分布在 22 组入口 | 同区切换 | Base64 |
 
 </div>
 
@@ -33,6 +33,28 @@ https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml
 ```
 
 **旧订阅更新失败时**，从[订阅面板](https://lemonnova.github.io/free-clash-nodes/#subscriptions)复制同一版本的 Pages 地址。编辑原订阅，替换 URL，保存后点「更新」。Pages 超时时可切回 GitHub Raw。[跨区自动](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) · [主配置](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml)
+
+### iPhone / iPad · Shadowrocket 小火箭
+
+**添加节点**　19 条。首页 → ＋ → 类型选 `Subscribe` → 粘贴 URL → 保存。
+
+```text
+https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
+```
+
+<a href="docs/images/shadowrocket.png"><img src="docs/images/shadowrocket.png" width="196" alt="小火箭节点订阅二维码"></a>
+
+[节点订阅 Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [旧版兼容 Base64（7 条）](https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64)
+
+两个节点地址任选一个。YAML 支持 HTTPS 代理。小火箭订阅只收录通过 Google 检测且无需跳过证书验证的兼容线路。
+
+**设置国内直连**　「配置」→ ＋ → 粘贴下方地址 → 下载 → 点文件选「使用配置」。回首页把「全局路由」设为「配置」。
+
+```text
+https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.conf
+```
+
+[分流配置 Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) · 这份文件只包含分流规则。
 
 <details>
 <summary><strong>订阅选择</strong> · 主配置、亚洲、高速、URI 和 Base64 地址</summary>
@@ -61,7 +83,7 @@ https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64
 | [sub/v2rayn.b64](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) | v2rayN 兼容协议 |
 | [sub/v2rayn-asia.b64](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn-asia.b64) | v2rayN 亚洲线路 |
 
-URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路请使用 Clash 配置。需要跳过 TLS 证书验证的 VLESS 和 VMess 线路会从分享链接中排除。
+URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路可使用 Clash 配置。需要跳过 TLS 证书验证的 VLESS 和 VMess 线路会从分享链接中排除。
 
 </details>
 
@@ -95,6 +117,9 @@ GitHub Pages 和 GitHub Raw 的更新时间可能相差几分钟。第三方转�
 | `sub/nodes.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) |
 | `sub/v2rayn.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) |
 | `sub/v2rayn-asia.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) |
+| `sub/shadowrocket.yaml` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) |
+| `sub/shadowrocket.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.b64) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.b64) |
+| `sub/shadowrocket.conf` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) |
 
 ### 发布端如何检测
 
@@ -113,7 +138,9 @@ GitHub Pages 和 GitHub Raw 的更新时间可能相差几分钟。第三方转�
 
 节点名称采用「中文地区 + 速度档 + 稳定身份」，例如 `香港 1-3MB/s 20d737`。速度档为 `<1`、`1-3`、`3-6`、`6-10`、`10+ MB/s`，含下限、排除上限。同一档内重测不会改名。精确速度见实测清单的「中位 MB/s」列。
 
-跨区自动每 3 分钟用 Google 204 复查最多 36 条候选。先覆盖地区、分散共用账号、兼顾不同协议，再优先选连续入选且三轮达标的线路。无账号线路按协议和服务器区分。
+跨区自动每 3 分钟用 Google 204 复查最多 36 条候选。选线时先覆盖各地区，兼顾不同协议和连续入选的线路，尽量分散共用账号与同一网段的入口。
+
+入口按服务器地址分组。IPv4 取 /24，IPv6 取 /48，域名按完整主机名统计。同组线路有可能同时受影响，分组数只用来观察入口的集中程度。
 
 “连续入选且三轮达标”指完整测速前已在订阅中，本次仍通过 Google 检查，双目标连接 5/5 成功，三轮下载每轮至少 0.5 MB/s。计数仅统计跨区候选。手机会按当前网络的实测延迟选线。
 

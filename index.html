@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f8f6">
   <meta name="description" content="免费 Clash 节点池，发布端实测，支持在自己的宽带上筛选可用线路、比较地区表现和生成本机配置。">
-  <title>免费节点池 · 本机复测与选线</title>
+  <title>免费节点池 · Clash、Shadowrocket 订阅与本机复测</title>
   <style>
     :root {
       color-scheme: light;
@@ -88,6 +88,11 @@
     .address-source input:checked + span { background: #fff; color: var(--green); font-weight: 700; box-shadow: 0 1px 4px #122c2417; }
     .address-source input:focus-visible + span { outline: 2px solid var(--green); }
     .sub-list { display: grid; gap: 10px; }
+    .rocket-panel { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 28px; }
+    .rocket-qr { display: grid; justify-items: center; gap: 6px; color: var(--green); font-size: 12px; font-weight: 650; text-decoration: none; }
+    .rocket-qr img { display: block; width: 198px; height: 198px; border: 1px solid var(--line); border-radius: 14px; }
+    #shadowrocket .sub-name { font-size: 14px; }
+    #shadowrocket .sub-desc { font-size: 12px; line-height: 1.65; }
     .sub-item { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 13px 14px; background: #f7faf8; border: 1px solid #e8efeb; border-radius: 13px; transition: border-color .18s ease, transform .18s ease; }
     .sub-item:hover { transform: translateY(-1px); border-color: #b9dfcd; }
     .sub-copy { min-width: 0; }
@@ -146,6 +151,8 @@
       .panel { padding: 19px 16px; }
       .sub-item { align-items: start; padding: 11px; }
       .sub-actions { flex-direction: column; }
+      .rocket-panel { grid-template-columns: 1fr; gap: 16px; }
+      .rocket-qr img { width: 150px; height: 150px; }
       .small-action { min-height: 36px; min-width: 54px; font-size: 12px; }
       .source-grid { grid-template-columns: 1fr; }
       .source-card { min-height: 93px; }
@@ -295,7 +302,7 @@
     </section>
 
     <section id="subscriptions" class="section" aria-labelledby="subscriptions-title">
-      <div class="section-heading"><div><span class="section-kicker">SUBSCRIPTIONS</span><h2 id="subscriptions-title">选择适合你的订阅</h2></div><p>手机导入或更新 Clash 的 YAML 订阅后，请选「规则模式」。微信、支付宝、淘宝、抖音等国内应用默认直连。</p></div>
+      <div class="section-heading"><div><span class="section-kicker">SUBSCRIPTIONS</span><h2 id="subscriptions-title">选择适合你的订阅</h2></div><p>Clash 更新订阅后请选择「规则模式」，常用国内应用默认直连。<br><a class="text-link" href="#shadowrocket">iPhone 和 iPad 使用小火箭订阅 ↓</a></p></div>
       <div class="content-grid">
         <div class="panel">
           <div class="panel-title"><h3>订阅地址</h3><a class="text-link" href="https://github.com/lemonnova/free-clash-nodes#readme" target="_blank" rel="noopener">查看使用说明 ↗</a></div>
@@ -323,6 +330,48 @@
           <div class="method-note" id="eveningResult" hidden></div>
           <div class="method-note">选择一个地区后，默认在同地区故障转移。展开地区可锁定单条线路，点回「自动切换」即可恢复。</div>
         </div>
+      </div>
+    </section>
+
+    <section id="shadowrocket" class="section" aria-labelledby="rocket-title">
+      <div class="section-heading">
+        <div><span class="section-kicker">iPhone · iPad</span><h2 id="rocket-title">Shadowrocket 小火箭</h2></div>
+        <p>先添加节点。需要微信、支付宝等国内应用直连时，再下载分流配置。</p>
+      </div>
+      <div class="panel rocket-panel">
+        <div>
+          <div class="address-source" id="rocketSource" role="radiogroup" aria-label="小火箭下载地址" hidden>
+            <label><input type="radio" name="rocketSource" value="pages" checked><span>GitHub Pages</span></label>
+            <label><input type="radio" name="rocketSource" value="raw"><span>Raw 备用</span></label>
+          </div>
+          <div class="sub-list">
+            <div class="sub-item">
+              <div class="sub-copy"><div class="sub-name">小火箭节点订阅</div><div class="sub-desc">首页 → ＋ → 类型选 Subscribe → 粘贴 URL → 保存</div></div>
+              <div class="sub-actions">
+                <a class="small-action" href="https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml" target="_blank" rel="noopener">打开</a>
+                <button class="small-action copy" data-copy="https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml">复制</button>
+              </div>
+            </div>
+            <div class="sub-item">
+              <div class="sub-copy"><div class="sub-name">小火箭分流配置</div><div class="sub-desc">配置 → ＋ → 下载并使用配置 → 首页「全局路由」选「配置」</div></div>
+              <div class="sub-actions">
+                <a class="small-action" href="https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.conf" target="_blank" rel="noopener">打开</a>
+                <button class="small-action copy" data-copy="https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.conf">复制</button>
+              </div>
+            </div>
+            <div class="sub-item">
+              <div class="sub-copy"><div class="sub-name">Base64 兼容订阅</div><div class="sub-desc">旧版无法识别 YAML 时，在首页改用此地址。两个节点订阅任选一个。</div></div>
+              <div class="sub-actions">
+                <a class="small-action" href="https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64" target="_blank" rel="noopener">打开</a>
+                <button class="small-action copy" data-copy="https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64">复制</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="rocket-qr" id="rocketQR" href="./docs/images/shadowrocket.png" target="_blank" rel="noopener">
+          <img src="./docs/images/shadowrocket.png" alt="小火箭节点订阅二维码" width="198" height="198">
+          节点订阅 · GitHub Pages
+        </a>
       </div>
     </section>
 
@@ -367,7 +416,7 @@
         element.append(unit);
       };
 
-      const addressSource = byId('addressSource');
+      const addressSources = document.querySelectorAll('.address-source');
       const rawRoot = 'https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/';
       const pagesRoot = 'https://lemonnova.github.io/free-clash-nodes/';
       const subscriptions = [...document.querySelectorAll('.sub-item')].map((row) => {
@@ -379,18 +428,22 @@
         copy.setAttribute('aria-label', '复制' + name + '地址');
         return { row, open, copy, path };
       });
-      function selectAddress() {
-        const pages = addressSource.querySelector('input:checked').value === 'pages';
+      function selectAddress(value) {
+        for (const group of addressSources) {
+          group.querySelector('input[value="' + value + '"]').checked = true;
+        }
         for (const { open, copy, path } of subscriptions) {
           if (!path) continue;
-          const url = (pages ? pagesRoot : rawRoot) + path;
+          const url = (value === 'pages' ? pagesRoot : rawRoot) + path;
           open.href = url;
           copy.dataset.copy = url;
         }
       }
-      addressSource.addEventListener('change', selectAddress);
-      selectAddress();
-      addressSource.hidden = false;
+      for (const group of addressSources) {
+        group.addEventListener('change', event => selectAddress(event.target.value));
+        group.hidden = false;
+      }
+      selectAddress(byId('addressSource').querySelector('input:checked').value);
 
       fetch('./status.json', { cache: 'no-store' })
         .then((response) => {
@@ -442,8 +495,13 @@
           }
 
           const artifacts = data.artifacts || {};
+          const rocket = data.shadowrocket || {};
+          byId('rocketQR').hidden = rocket.nodes === 0;
           for (const { row, path } of subscriptions) {
             let count = artifacts[path]?.count;
+            if (path === 'sub/shadowrocket.yaml') count = rocket.nodes;
+            if (path === 'sub/shadowrocket.b64') count = rocket.base64;
+            if (path === 'sub/shadowrocket.conf') count = rocket.rules;
             if (path === 'sub/auto.yaml') {
               count = gemini.total ?? artifacts['clash.yaml']?.count;
               const auto = data.auto_selection;
