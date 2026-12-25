@@ -15,4 +15,5 @@
 
 订阅内置 China 清单中的国内域名后缀。通用云服务和部分国际站按实际 IP 判断。
 微信支付、小红书短链、抖音和飞书等应用的补充域名参考 [ChinaMaxNoIP](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/ChinaMaxNoIP/ChinaMaxNoIP.list)。
+拼多多图片与消息、QQ 音乐、酷狗、快手小店和快递服务等域名也逐项比对了 MetaCubeX 的 [国内域名表](https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/cn.list)和[地理分类表](https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/geolocation-cn.list)。
 Google、GitHub 和专项服务优先匹配。其余域名允许解析后按国内 IP 直连，最终交给「手动选择」。
