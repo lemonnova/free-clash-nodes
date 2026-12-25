@@ -9,12 +9,52 @@
   },
   "proxies": [
     {
+      "type": "vless",
+      "server": "154.64.249.76",
       "port": 443,
-      "server": "154.26.139.23",
+      "uuid": "906814df-0fa2-4c20-b061-d5c1a2131bdb",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "liangyan.top",
+      "client-fingerprint": "firefox",
+      "network": "tcp",
+      "name": "香港 3-6MB/s 1691b3"
+    },
+    {
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "port": 19999,
+      "server": "91.124.168.18",
+      "type": "ss",
+      "udp": true,
+      "name": "新加坡 1-3MB/s 02661c"
+    },
+    {
+      "port": 443,
+      "server": "185.250.38.135",
+      "skip-cert-verify": true,
+      "sni": "185.250.38.135",
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 <1MB/s 37d604"
+    },
+    {
+      "port": 8443,
+      "server": "66.42.49.247",
+      "skip-cert-verify": true,
+      "sni": "66.42.49.247",
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 3-6MB/s df9b4b"
+    },
+    {
+      "port": 443,
+      "server": "154.26.139.24",
       "skip-cert-verify": true,
       "tls": true,
       "type": "http",
-      "name": "新加坡 <1MB/s 87895b"
+      "name": "新加坡 1-3MB/s 76317e"
     },
     {
       "port": 443,
@@ -27,11 +67,37 @@
     },
     {
       "port": 443,
-      "server": "154.26.138.249",
+      "server": "154.26.138.236",
       "skip-cert-verify": true,
       "tls": true,
       "type": "http",
-      "name": "新加坡 <1MB/s 23de07"
+      "name": "新加坡 1-3MB/s e6f1f4"
+    },
+    {
+      "server": "194.233.73.140",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 <1MB/s e25a1b"
+    },
+    {
+      "port": 443,
+      "server": "154.26.139.23",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 <1MB/s 87895b"
+    },
+    {
+      "server": "154.26.139.29",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 1-3MB/s 0d1a93"
     },
     {
       "port": 443,
@@ -44,29 +110,92 @@
     },
     {
       "port": 443,
-      "server": "154.26.138.253",
+      "server": "154.26.139.14",
       "skip-cert-verify": true,
+      "sni": "154.26.139.14",
       "tls": true,
       "type": "http",
-      "udp": true,
-      "name": "新加坡 1-3MB/s d59570"
+      "name": "新加坡 1-3MB/s 24d91a"
     },
     {
-      "port": 8443,
-      "server": "66.42.49.247",
-      "skip-cert-verify": true,
-      "sni": "66.42.49.247",
-      "tls": true,
+      "server": "154.26.138.246",
+      "port": 443,
       "type": "http",
-      "name": "新加坡 <1MB/s df9b4b"
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 1-3MB/s 4694af"
+    },
+    {
+      "server": "154.26.138.186",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 <1MB/s ee4f34"
+    },
+    {
+      "server": "154.26.138.229",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 1-3MB/s cfbd92"
+    },
+    {
+      "server": "154.26.138.216",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 1-3MB/s 331a11"
     },
     {
       "port": 443,
-      "server": "154.26.138.236",
+      "server": "154.26.138.249",
       "skip-cert-verify": true,
       "tls": true,
       "type": "http",
-      "name": "新加坡 <1MB/s e6f1f4"
+      "name": "新加坡 1-3MB/s 23de07"
+    },
+    {
+      "server": "154.26.138.244",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 1-3MB/s 0e702e"
+    },
+    {
+      "server": "154.26.138.241",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 1-3MB/s 2881ac"
+    },
+    {
+      "server": "154.26.138.157",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 1-3MB/s 8846f9"
+    },
+    {
+      "server": "154.26.138.166",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 1-3MB/s 2d12c7"
     },
     {
       "port": 443,
@@ -75,15 +204,6 @@
       "tls": true,
       "type": "http",
       "name": "新加坡 <1MB/s 28ff68"
-    },
-    {
-      "port": 443,
-      "server": "185.250.38.135",
-      "skip-cert-verify": true,
-      "sni": "185.250.38.135",
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 <1MB/s 37d604"
     }
   ],
   "proxy-groups": [
@@ -91,8 +211,20 @@
       "name": "手动选择",
       "type": "select",
       "proxies": [
+        "香港",
         "新加坡",
+        "网页优先",
+        "视频优先",
+        "亚洲优选",
         "DIRECT"
+      ]
+    },
+    {
+      "name": "香港",
+      "type": "select",
+      "proxies": [
+        "自动切换 · 香港",
+        "香港 3-6MB/s 1691b3"
       ]
     },
     {
@@ -100,30 +232,92 @@
       "type": "select",
       "proxies": [
         "自动切换 · 新加坡",
-        "新加坡 <1MB/s 87895b",
+        "新加坡 1-3MB/s 02661c",
+        "新加坡 <1MB/s 37d604",
+        "新加坡 3-6MB/s df9b4b",
+        "新加坡 1-3MB/s 76317e",
         "新加坡 1-3MB/s 53164c",
-        "新加坡 <1MB/s 23de07",
+        "新加坡 1-3MB/s e6f1f4",
+        "新加坡 <1MB/s e25a1b",
+        "新加坡 <1MB/s 87895b",
+        "新加坡 1-3MB/s 0d1a93",
         "新加坡 1-3MB/s 0b994a",
-        "新加坡 1-3MB/s d59570",
-        "新加坡 <1MB/s df9b4b",
-        "新加坡 <1MB/s e6f1f4",
-        "新加坡 <1MB/s 28ff68",
-        "新加坡 <1MB/s 37d604"
+        "新加坡 1-3MB/s 24d91a",
+        "新加坡 1-3MB/s 4694af",
+        "新加坡 <1MB/s ee4f34",
+        "新加坡 1-3MB/s cfbd92",
+        "新加坡 1-3MB/s 331a11",
+        "新加坡 1-3MB/s 23de07",
+        "新加坡 1-3MB/s 0e702e",
+        "新加坡 1-3MB/s 2881ac",
+        "新加坡 1-3MB/s 8846f9",
+        "新加坡 1-3MB/s 2d12c7",
+        "新加坡 <1MB/s 28ff68"
       ]
+    },
+    {
+      "name": "网页优先",
+      "type": "select",
+      "proxies": [
+        "香港 3-6MB/s 1691b3",
+        "新加坡 1-3MB/s 02661c"
+      ]
+    },
+    {
+      "name": "视频优先",
+      "type": "select",
+      "proxies": [
+        "香港 3-6MB/s 1691b3",
+        "新加坡 1-3MB/s 02661c"
+      ]
+    },
+    {
+      "name": "亚洲优选",
+      "type": "select",
+      "proxies": [
+        "香港 3-6MB/s 1691b3",
+        "新加坡 1-3MB/s 02661c"
+      ]
+    },
+    {
+      "name": "自动切换 · 香港",
+      "type": "fallback",
+      "proxies": [
+        "香港 3-6MB/s 1691b3"
+      ],
+      "url": "https://www.google.com/generate_204",
+      "expected-status": "204",
+      "interval": 120,
+      "timeout": 5000,
+      "lazy": true,
+      "max-failed-times": 2,
+      "hidden": true
     },
     {
       "name": "自动切换 · 新加坡",
       "type": "fallback",
       "proxies": [
-        "新加坡 <1MB/s 87895b",
+        "新加坡 1-3MB/s 02661c",
+        "新加坡 <1MB/s 37d604",
+        "新加坡 3-6MB/s df9b4b",
+        "新加坡 1-3MB/s 76317e",
         "新加坡 1-3MB/s 53164c",
-        "新加坡 <1MB/s 23de07",
+        "新加坡 1-3MB/s e6f1f4",
+        "新加坡 <1MB/s e25a1b",
+        "新加坡 <1MB/s 87895b",
+        "新加坡 1-3MB/s 0d1a93",
         "新加坡 1-3MB/s 0b994a",
-        "新加坡 1-3MB/s d59570",
-        "新加坡 <1MB/s df9b4b",
-        "新加坡 <1MB/s e6f1f4",
-        "新加坡 <1MB/s 28ff68",
-        "新加坡 <1MB/s 37d604"
+        "新加坡 1-3MB/s 24d91a",
+        "新加坡 1-3MB/s 4694af",
+        "新加坡 <1MB/s ee4f34",
+        "新加坡 1-3MB/s cfbd92",
+        "新加坡 1-3MB/s 331a11",
+        "新加坡 1-3MB/s 23de07",
+        "新加坡 1-3MB/s 0e702e",
+        "新加坡 1-3MB/s 2881ac",
+        "新加坡 1-3MB/s 8846f9",
+        "新加坡 1-3MB/s 2d12c7",
+        "新加坡 <1MB/s 28ff68"
       ],
       "url": "https://www.google.com/generate_204",
       "expected-status": "204",
@@ -4501,6 +4695,6 @@
     "source": "rules/SOURCES.md",
     "license_file": "rules/LICENSE",
     "modification": "Added service policies, CN domains, local and GeoIP routing and UDP fallback guards. GPL-2.0, without warranty.",
-    "modified_at": "2026-12-25T11:12:39.401062+00:00"
+    "modified_at": "2026-12-25T13:29:52.914831+00:00"
   }
 }
