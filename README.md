@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <strong>103 / 111</strong> 条普通线路通过　·　<strong>12</strong> 个地区　·　亚洲高速 <strong>2</strong> 条<br>
-  <sub>Google 晚间两轮复核 · 2026-12-25 21:44（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>104 / 111</strong> 条普通线路通过　·　<strong>12</strong> 个地区　·　亚洲高速 <strong>2</strong> 条<br>
+  <sub>Google 晚间两轮复核 · 2026-12-25 23:34（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速使用
@@ -22,7 +22,7 @@
 | [跨区自动](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | [主配置](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | [v2rayN](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) |
 | :---: | :---: | :---: |
 | <a href="docs/images/auto.png"><img src="docs/images/auto.png" width="196" alt="自动选线版订阅二维码"></a> | <a href="docs/images/clash.png"><img src="docs/images/clash.png" width="196" alt="Clash 主配置订阅二维码"></a> | <a href="docs/images/v2rayn.png"><img src="docs/images/v2rayn.png" width="196" alt="v2rayN订阅二维码"></a> |
-| 36 条候选 · 12 个地区<br>其中 29 条连续入选且三轮达标<br>分布在 22 组入口 | 同区切换 | Base64 |
+| 36 条候选 · 12 个地区<br>其中 29 条连续入选且三轮达标<br>分布在 21 组入口 | 同区切换 | Base64 |
 
 </div>
 
