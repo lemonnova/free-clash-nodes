@@ -16,7 +16,8 @@ py -3.12 -B -X utf8 local_adapt.py --label "网络 A"
 
 如果已将 `.py` 关联到 Python，也可以双击脚本，输入网络名称或按回车跳过。用 Windows 便携版时，解压后双击 `ClashLocal.exe` 即可运行。便携版自带 Python 运行环境，Mihomo 内核由本机提供。
 
-- 下载订阅失败时，可先在浏览器保存 [auto.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml)，再用 `--source auto.yaml` 指定文件。也可将文件拖到便携版程序图标上。
+- 默认订阅遇到网络超时或服务临时中断时，工具会尝试本项目的 [GitHub Pages 备用地址](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml)。备用地址更新可能稍有延迟。使用其他地址或本地文件时仅访问指定来源。
+- 下载仍然失败时，可在浏览器保存 [auto.yaml](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml)，再用 `--source auto.yaml` 指定文件。也可将文件拖到便携版程序图标上。
 - 找不到内核时，指定内核路径，例如 `--binary ".\verge-mihomo.exe"`。双击运行时也可以把内核文件拖进提示窗口。
 - 在 Clash Verge 的「订阅」页导入生成的本地文件 `clash-local.yaml`。首次使用请选择「手动选择 → 跨区自动」。展开地区组可指定单条线路，点回「自动切换 · 地区名」恢复同地区故障转移。
 - 配置是这次测试的快照。换宽带或线路失效后，重新运行并导入新文件。本轮普通线路全失败时只写报告，已有配置会保留。

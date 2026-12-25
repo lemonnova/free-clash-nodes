@@ -22,11 +22,13 @@ import subprocess
 import sys
 import tempfile
 import time
+from urllib.error import HTTPError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
 DEFAULT_SOURCE = "https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml"
+PAGES_SOURCE = "https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml"
 MANUAL = "手动选择"
 AUTO = "跨区自动"
 LOCAL = "自动切换 · "
@@ -57,13 +59,13 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
-def read_source(source):
+def read_source(source, timeout=25):
     if "://" in source:
         url = urlsplit(source)
         if url.scheme != "https" or not url.hostname or url.username or url.password:
             raise ValueError("远程订阅需使用 HTTPS 地址")
         request = Request(source, headers={"User-Agent": "free-clash-nodes-local/1"})
-        stream = build_opener(NoRedirect()).open(request, timeout=25)
+        stream = build_opener(NoRedirect()).open(request, timeout=timeout)
     else:
         stream = Path(source).open("rb")
     with stream:
@@ -71,6 +73,22 @@ def read_source(source):
     if not data or len(data) > MAX_SOURCE:
         raise ValueError("订阅为空或超过 16 MiB")
     return data
+
+
+def read_subscription(source):
+    """Only fail over for the public default. Never forward a user's URL or local path."""
+    if source != DEFAULT_SOURCE:
+        return read_source(source)
+    try:
+        return read_source(DEFAULT_SOURCE, timeout=12)
+    except HTTPError as exc:
+        exc.close()
+        if exc.code not in (404, 408, 500, 502, 503, 504):
+            raise
+    except (OSError, http.client.HTTPException):
+        pass
+    print("GitHub Raw 暂时无法下载，正在尝试本项目的 GitHub Pages 备用地址。", file=sys.stderr)
+    return read_source(PAGES_SOURCE, timeout=13)
 
 
 def load_config(data):
@@ -538,7 +556,7 @@ def main(argv=None):
     if executable in (dest, receipt):
         parser.error("输出位置与 Mihomo 内核冲突")
     try:
-        data = read_source(args.source)
+        data = read_subscription(args.source)
     except (OSError, http.client.HTTPException):
         if not INTERACTIVE or args.source != DEFAULT_SOURCE:
             raise

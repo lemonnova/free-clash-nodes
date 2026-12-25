@@ -32,6 +32,8 @@
 https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml
 ```
 
+原地址更新超时时，可复制 GitHub Pages 备用链接。[跨区自动](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) · [主配置](https://lemonnova.github.io/free-clash-nodes/clash.yaml)
+
 <details>
 <summary><strong>订阅选择</strong> · 主配置、亚洲、高速、URI 和 Base64 地址</summary>
 
@@ -57,7 +59,7 @@ https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64
 | [sub/nodes.txt](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) | 每行一条 URI |
 | [sub/nodes.b64](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) | URI 列表的 Base64 编码 |
 | [sub/v2rayn.b64](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) | v2rayN 兼容协议 |
-| [sub/v2rayn-asia.b64](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) | v2rayN 亚洲线路 |
+| 本轮暂无合格节点 | v2rayN 亚洲线路 |
 
 URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路请使用 Clash 配置。需要跳过 TLS 证书验证的 VLESS 和 VMess 线路会从分享链接中排除。
 
@@ -80,19 +82,18 @@ URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路请使用 Clash 配置
 
 ### 国内网络备用入口
 
-优先使用原始订阅。第三方转发服务可能限速、缓存旧文件或暂时不可用。
+GitHub Pages 由本项目发布，更新可能稍有延迟。第三方转发服务可能限速或缓存旧文件。表中仅列出本轮有可用线路的订阅。
 
-| 文件 | 第三方转发 |
-| --- | --- |
-| `clash.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) |
-| `sub/auto.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) |
-| `sub/asia.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) |
-| `sub/asia-fast.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) |
-| `sub/nodes.yaml` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) |
-| `sub/nodes.txt` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) |
-| `sub/nodes.b64` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) |
-| `sub/v2rayn.b64` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) |
-| `sub/v2rayn-asia.b64` | [备用地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) |
+| 文件 | GitHub Pages | 第三方转发 |
+| --- | --- | --- |
+| `clash.yaml` | [项目地址](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) |
+| `sub/auto.yaml` | [项目地址](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) |
+| `sub/asia.yaml` | [项目地址](https://lemonnova.github.io/free-clash-nodes/sub/asia.yaml) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) |
+| `sub/asia-fast.yaml` | [项目地址](https://lemonnova.github.io/free-clash-nodes/sub/asia-fast.yaml) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) |
+| `sub/nodes.yaml` | [项目地址](https://lemonnova.github.io/free-clash-nodes/sub/nodes.yaml) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) |
+| `sub/nodes.txt` | [项目地址](https://lemonnova.github.io/free-clash-nodes/sub/nodes.txt) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) |
+| `sub/nodes.b64` | [项目地址](https://lemonnova.github.io/free-clash-nodes/sub/nodes.b64) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) |
+| `sub/v2rayn.b64` | [项目地址](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) |
 
 ### 发布端如何检测
 
@@ -105,7 +106,7 @@ URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路请使用 Clash 配置
 
 每天北京时间 **19:40** 开始抓取和完整测速，三轮下载集中在晚高峰。17:30、19:00、21:40、23:30 复核普通线路。首轮结束至少 20 秒后，用新连接复测通过者。两轮都通过 Google 204 和首页检查才入选。
 
-晚间复核从最近一次完整测速的合格线路中重新筛选。其他时段距上次检测满 4 小时后，随下一次成功的 Gemini 更新复核最近一次晚间入选的线路。晚间淘汰的线路要在下次晚间复核或完整测速中重新通过。任务中断时保留上一版。各次检测时间和留存数量见[实测清单](NODES.md)。
+晚间复核从最近一次完整测速的合格线路中重新筛选。其他时段约每 4 小时随成功的 Gemini 更新复核上一轮晚间入选的线路。晚间淘汰的线路要在下次晚间复核或完整测速中重新通过。任务中断时保留上一版。各次检测时间和留存数量见[实测清单](NODES.md)。
 
 本轮候选来自公开订阅源。 [来源审计](SOURCES.md)列出公开来源与解析结果。「上代复测」表示曾发布的线路本轮复测后继续入选。抓取可经本地代理，节点测试各自独立连接目标。
 
@@ -131,7 +132,7 @@ URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路请使用 Clash 配置
 <!-- dsh-gemini-v1 -->
 ## Gemini 独立选线
 
-本轮暂无通过专项复核的线路，Gemini 默认跟随「手动选择」。
+本轮暂无通过专项复核的线路，Gemini 默认跟随「手动选择」。独立订阅保留上次合格结果，请先查看专项实测时间。
 
 <details>
 <summary>适用服务、健康检查与独立订阅</summary>

@@ -5,7 +5,8 @@ import os
 from pathlib import Path
 import tempfile
 import unittest
-from unittest.mock import patch, MagicMock
+from unittest.mock import call, patch, MagicMock
+from urllib.error import HTTPError
 
 import local_adapt as app
 
@@ -38,6 +39,30 @@ def passed(ms, **extra):
 
 
 class LocalProfile(unittest.TestCase):
+    def test_public_subscription_uses_pages_only_after_download_failure(self):
+        data = app.encode(fixture())
+        for failure in (HTTPError(app.DEFAULT_SOURCE, 503, 'unavailable', {}, None), TimeoutError()):
+            with self.subTest(reason=type(failure).__name__), \
+                    patch.object(app, 'read_source', side_effect=[failure, data]) as read:
+                self.assertEqual(app.read_subscription(app.DEFAULT_SOURCE), data)
+                self.assertEqual(read.call_args_list, [call(app.DEFAULT_SOURCE, timeout=12),
+                                                      call(app.PAGES_SOURCE, timeout=13)])
+        with patch.object(app, 'read_source', return_value=data) as read:
+            self.assertEqual(app.read_subscription(app.DEFAULT_SOURCE), data)
+            read.assert_called_once_with(app.DEFAULT_SOURCE, timeout=12)
+
+    def test_custom_source_and_invalid_content_never_switch_addresses(self):
+        for source in ('https://example.org/profile', 'profile.yaml', app.PAGES_SOURCE):
+            with self.subTest(source=source), patch.object(app, 'read_source', side_effect=TimeoutError()) as read:
+                with self.assertRaises(TimeoutError):
+                    app.read_subscription(source)
+                read.assert_called_once_with(source)
+        for error in (ValueError('invalid'), HTTPError(app.DEFAULT_SOURCE, 403, 'denied', {}, None)):
+            with patch.object(app, 'read_source', side_effect=error) as read:
+                with self.assertRaises(type(error)):
+                    app.read_subscription(app.DEFAULT_SOURCE)
+                read.assert_called_once()
+
     def test_pool_spreads_shared_accounts_and_still_covers_all_regions(self):
         first = ["hk1", "hk2", "hk3"]
         second = ["jp1", "jp2"]
