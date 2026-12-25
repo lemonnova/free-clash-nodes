@@ -311,18 +311,31 @@ def kernel(nodes, executable, folder, ipv6):
                 proc.wait(timeout=4)
 
 
-def candidates(columns, proxies, *, preferred=()):
-    """Cover regions and spread accounts before applying any shortlist preference."""
+def entry_group(server):
+    """Group literal ingress addresses locally. Hostnames never trigger a DNS lookup."""
+    host = str(server).strip().casefold().rstrip(".")
+    try:
+        address = ipaddress.ip_address(host.strip("[]"))
+    except ValueError:
+        return host
+    address = getattr(address, "ipv4_mapped", None) or address
+    prefix = 24 if address.version == 4 else 48
+    return ipaddress.ip_network((address, prefix), strict=False)
+
+
+def candidates(columns, proxies, *, preferred=(), spread_entries=True):
+    """Cover regions, favor tested routes and limit common points of failure."""
     region = {name: index for index, members in enumerate(columns) for name in members}
     left = list(dict.fromkeys(name for row in zip_longest(*columns) for name in row if name))
     preferred = set(preferred).intersection(region)
-    families = {}
+    families, entries = {}, {}
     for proxy in proxies:
         # Compare only in memory. Never include credentials or account hashes in the report.
         credentials = tuple(str(proxy.get(k) or "") for k in ("uuid", "password", "auth", "username"))
         identity = credentials if any(credentials) else proxy.get("server", proxy["name"])
         families[proxy["name"]] = (proxy["type"], identity)
-    family_count, region_count = Counter(), Counter()
+        entries[proxy["name"]] = entry_group(proxy.get("server", proxy["name"]))
+    family_count, region_count, entry_count = Counter(), Counter(), Counter()
     transports, protocols = set(), set()
 
     def rank(name):
@@ -330,7 +343,12 @@ def candidates(columns, proxies, *, preferred=()):
         # A large returning cohort can share a protocol. Give other protocols
         # a first slot before filling the rest with previously tested routes.
         history = (family[0] in protocols, name not in preferred) if preferred else ()
-        return (region_count[area] > 0, family_count[family], *history,
+        shared = family_count[family]
+        load = entry_count[entries[name]] if spread_entries else 0
+        # A second route on an account may cover an unused network. Favor
+        # distinct accounts on ties and defer further repeats behind alternatives.
+        repeats = max(0, shared - 1) if spread_entries and preferred and not load else shared
+        return (region_count[area] > 0, repeats, *history, max(load, shared), shared, load,
                 region_count[area], (area, family[0]) in transports)
 
     selected = []
@@ -341,6 +359,7 @@ def candidates(columns, proxies, *, preferred=()):
         selected.append(name)
         area, family = region[name], families[name]
         family_count[family] += 1
+        entry_count[entries[name]] += 1
         region_count[area] += 1
         transports.add((area, family[0]))
         protocols.add(family[0])

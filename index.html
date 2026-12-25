@@ -450,9 +450,13 @@
               if (Number.isInteger(auto?.candidates) && auto.candidates > 0 && auto.candidates <= Math.min(36, count) &&
                   Number.isInteger(auto.regions) && auto.regions > 0 && auto.regions <= auto.candidates &&
                   Number.isInteger(auto.returning) && auto.returning >= 0 && auto.returning <= auto.candidates) {
-                row.querySelector('.sub-desc').textContent =
+                const description = row.querySelector('.sub-desc');
+                description.textContent =
                   num(auto.regions) + ' 个地区的 ' + num(auto.candidates) + ' 条自动候选中，' +
                   num(auto.returning) + ' 条连续入选且三轮达标';
+                if (Number.isInteger(auto.entry_groups) && auto.entry_groups > 0 && auto.entry_groups <= auto.candidates) {
+                  description.textContent += ' · ' + num(auto.entry_groups) + ' 组入口';
+                }
               }
             }
             if (path === 'sub/v2rayn.b64') count = data.v2rayn_exported;

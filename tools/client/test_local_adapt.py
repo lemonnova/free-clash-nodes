@@ -89,6 +89,41 @@ class LocalProfile(unittest.TestCase):
         self.assertNotIn("1", selected)
         self.assertEqual(selected, app.candidates([names, ["0"]], nodes))
 
+    def test_entry_groups_are_local_prefixes_and_exact_hostnames(self):
+        with patch.object(app.socket, "getaddrinfo", side_effect=AssertionError("unexpected DNS")):
+            key = app.entry_group
+            self.assertEqual(key("192.0.2.3"), key("192.0.2.199"))
+            self.assertEqual(key("[::ffff:192.0.2.199]"), key("192.0.2.3"))
+            self.assertNotEqual(key("192.0.2.3"), key("192.0.3.3"))
+            self.assertEqual(key("2001:db8:1::2"), key("[2001:DB8:1:ffff::1]"))
+            self.assertNotEqual(key("2001:db8:1::2"), key("2001:db8:2::2"))
+            self.assertEqual(key("  Foo.EXAMPLE. "), key("foo.example"))
+            self.assertNotEqual(key("foo.example"), key("other.foo.example"))
+
+    def test_spread_entries_preserves_legacy_order_when_disabled(self):
+        names = ["first", "near", "far"]
+        nodes = [dict(name=n, type="http", server=addr, username=n) for n, addr in zip(
+            names, ["192.0.2.1", "192.0.2.2", "198.51.100.6"])]
+        for preferred in [(), names]:
+            self.assertEqual(app.candidates([names], nodes, preferred=preferred),
+                             ["first", "far", "near"])
+            self.assertEqual(app.candidates([names], nodes, preferred=preferred,
+                                            spread_entries=False), names)
+        self.assertEqual(app.candidates([["first", "far"], ["near"]], nodes), names)
+
+    def test_repeat_account_bonus_requires_new_entry_and_prior_measurements(self):
+        names = ["first", "same", "second", "third", "other"]
+        servers = ["192.0.2.1", "192.0.2.2", "198.51.100.1", "203.0.113.1", "192.0.2.3"]
+        nodes = [dict(name=n, type="http", server=addr, username="y" if n == "other" else "x")
+                 for n, addr in zip(names, servers)]
+        self.assertEqual(app.candidates([names], nodes)[:2], ["first", "other"])
+        self.assertEqual(app.candidates([names], nodes, preferred=names[:-1])[:3],
+                         ["first", "second", "other"])
+        self.assertEqual(app.candidates([names], nodes, preferred=["first", "same"])[:2],
+                         ["first", "other"])
+        self.assertEqual(app.candidates([names], nodes, preferred=names[:-1],
+                                        spread_entries=False)[:2], ["first", "other"])
+
     def test_shortlist_balances_regions_accounts_and_protocols_before_history(self):
         columns = [["new", "repeat", "shared", "other"], ["second"], ["third"]]
         nodes = [dict(name=n, type="http", server=n + ".example")
