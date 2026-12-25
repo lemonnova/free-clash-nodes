@@ -102,6 +102,8 @@
     .sub-actions { display: flex; flex: 0 0 auto; gap: 7px; }
     .small-action { min-height: 32px; display: inline-flex; align-items: center; justify-content: center; padding: 0 10px; color: var(--green); background: #edf7f2; border: 1px solid #d8ece1; border-radius: 9px; font-size: 10px; font-weight: 700; text-decoration: none; cursor: pointer; }
     .small-action.copy { color: #435a55; background: white; border-color: #e1e9e5; }
+    .small-action.app-import { color: white; background: var(--green); border-color: var(--green); }
+    #shadowrocket .small-action { min-height: 40px; font-size: 12px; }
     .small-action:hover { filter: brightness(.97); }
     .method { display: grid; gap: 15px; }
     .method-row { display: grid; grid-template-columns: 33px 1fr; align-items: start; gap: 12px; }
@@ -124,6 +126,9 @@
     .toast { position: fixed; z-index: 5; left: 50%; bottom: 24px; padding: 11px 16px; color: #effaf5; background: #173e35; border: 1px solid rgb(255 255 255 / 13%); border-radius: 11px; box-shadow: 0 10px 30px rgb(0 0 0 / 20%); font-size: 12px; opacity: 0; transform: translate(-50%, 10px); transition: opacity .2s ease, transform .2s ease; pointer-events: none; }
     .toast.show { opacity: 1; transform: translate(-50%, 0); }
     @media (max-width: 820px) {
+      #shadowrocket .sub-item { flex-direction: column; align-items: stretch; gap: 10px; }
+      #shadowrocket .sub-actions { flex-direction: row; flex-wrap: wrap; }
+      #shadowrocket .small-action { flex: 1 0 auto; min-height: 44px; }
       .hero { grid-template-columns: 1fr; gap: 28px; padding: 38px; }
       .status-card { justify-self: stretch; width: 100%; }
       .content-grid { grid-template-columns: 1fr; }
@@ -336,7 +341,7 @@
     <section id="shadowrocket" class="section" aria-labelledby="rocket-title">
       <div class="section-heading">
         <div><span class="section-kicker">iPhone · iPad</span><h2 id="rocket-title">Shadowrocket 小火箭</h2></div>
-        <p>先添加节点。需要微信、支付宝等国内应用直连时，再下载分流配置。</p>
+        <p>在 Safari 中点「导入小火箭」。需要微信、支付宝等国内应用直连时，再导入分流配置。</p>
       </div>
       <div class="panel rocket-panel">
         <div>
@@ -346,15 +351,17 @@
           </div>
           <div class="sub-list">
             <div class="sub-item">
-              <div class="sub-copy"><div class="sub-name">小火箭节点订阅</div><div class="sub-desc">首页 → ＋ → 类型选 Subscribe → 粘贴 URL → 保存</div></div>
+              <div class="sub-copy"><div class="sub-name">小火箭节点订阅</div><div class="sub-desc">手动添加时，复制链接，在首页点 ＋ → Subscribe → 粘贴 URL → 保存。</div></div>
               <div class="sub-actions">
+                <a class="small-action app-import" hidden>导入小火箭</a>
                 <a class="small-action" href="https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml" target="_blank" rel="noopener">打开</a>
                 <button class="small-action copy" data-copy="https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml">复制</button>
               </div>
             </div>
             <div class="sub-item">
-              <div class="sub-copy"><div class="sub-name">小火箭分流配置</div><div class="sub-desc">配置 → ＋ → 下载并使用配置 → 首页「全局路由」选「配置」</div></div>
+              <div class="sub-copy"><div class="sub-name">小火箭分流配置</div><div class="sub-desc">在「配置」中选用下载的文件，再将首页「全局路由」设为「配置」。</div></div>
               <div class="sub-actions">
+                <a class="small-action app-import" hidden>导入配置</a>
                 <a class="small-action" href="https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.conf" target="_blank" rel="noopener">打开</a>
                 <button class="small-action copy" data-copy="https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.conf">复制</button>
               </div>
@@ -362,6 +369,7 @@
             <div class="sub-item">
               <div class="sub-copy"><div class="sub-name">Base64 兼容订阅</div><div class="sub-desc">旧版无法识别 YAML 时，在首页改用此地址。两个节点订阅任选一个。</div></div>
               <div class="sub-actions">
+                <a class="small-action app-import" hidden>导入小火箭</a>
                 <a class="small-action" href="https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64" target="_blank" rel="noopener">打开</a>
                 <button class="small-action copy" data-copy="https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64">复制</button>
               </div>
@@ -370,7 +378,7 @@
         </div>
         <a class="rocket-qr" id="rocketQR" href="./docs/images/shadowrocket.png" target="_blank" rel="noopener">
           <img src="./docs/images/shadowrocket.png" alt="小火箭节点订阅二维码" width="198" height="198">
-          节点订阅 · GitHub Pages
+          <span>节点订阅 · GitHub Pages</span>
         </a>
       </div>
     </section>
@@ -420,24 +428,38 @@
       const rawRoot = 'https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/';
       const pagesRoot = 'https://lemonnova.github.io/free-clash-nodes/';
       const subscriptions = [...document.querySelectorAll('.sub-item')].map((row) => {
-        const open = row.querySelector('a');
+        const open = row.querySelector('a[href^="https://"]');
+        const app = row.querySelector('.app-import');
         const copy = row.querySelector('[data-copy]');
         const name = row.querySelector('.sub-name').textContent;
         const path = copy.dataset.copy.startsWith(pagesRoot) ? copy.dataset.copy.slice(pagesRoot.length) : null;
         open.setAttribute('aria-label', '打开' + name + '地址');
         copy.setAttribute('aria-label', '复制' + name + '地址');
-        return { row, open, copy, path };
+        if (app) app.setAttribute('aria-label', '在 Shadowrocket 中导入' + name);
+        return { row, open, copy, path, app };
       });
       function selectAddress(value) {
         for (const group of addressSources) {
           group.querySelector('input[value="' + value + '"]').checked = true;
         }
-        for (const { open, copy, path } of subscriptions) {
+        const primary = value === 'pages';
+        for (const { open, copy, path, app } of subscriptions) {
           if (!path) continue;
-          const url = (value === 'pages' ? pagesRoot : rawRoot) + path;
+          const url = (primary ? pagesRoot : rawRoot) + path;
           open.href = url;
           copy.dataset.copy = url;
+          if (app) {
+            app.href = path.endsWith('.conf')
+              ? 'shadowrocket://config/add/' + url
+              : 'shadowrocket://add/sub://' + btoa(url);
+            app.hidden = false;
+          }
         }
+        const qr = byId('rocketQR');
+        const image = primary ? './docs/images/shadowrocket.png' : './docs/images/shadowrocket-raw.png';
+        qr.href = image;
+        qr.querySelector('img').src = image;
+        qr.querySelector('span').textContent = primary ? '节点订阅 · GitHub Pages' : '节点订阅 · Raw 备用';
       }
       for (const group of addressSources) {
         group.addEventListener('change', event => selectAddress(event.target.value));
