@@ -28,6 +28,14 @@
     },
     {
       "port": 443,
+      "server": "154.26.139.23",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 <1MB/s 87895b"
+    },
+    {
+      "port": 443,
       "server": "154.26.138.249",
       "skip-cert-verify": true,
       "tls": true,
@@ -42,23 +50,6 @@
       "tls": true,
       "type": "http",
       "name": "新加坡 1-3MB/s 53164c"
-    },
-    {
-      "port": 443,
-      "server": "154.26.139.23",
-      "skip-cert-verify": true,
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 <1MB/s 87895b"
-    },
-    {
-      "port": 8443,
-      "server": "66.42.49.247",
-      "skip-cert-verify": true,
-      "sni": "66.42.49.247",
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 <1MB/s df9b4b"
     },
     {
       "port": 443,
@@ -102,9 +93,6 @@
       "proxies": [
         "新加坡",
         "台湾",
-        "网页优先",
-        "视频优先",
-        "亚洲优选",
         "DIRECT"
       ]
     },
@@ -115,10 +103,9 @@
         "自动切换 · 新加坡",
         "新加坡 1-3MB/s 0b994a",
         "新加坡 1-3MB/s d59570",
+        "新加坡 <1MB/s 87895b",
         "新加坡 <1MB/s 23de07",
         "新加坡 1-3MB/s 53164c",
-        "新加坡 <1MB/s 87895b",
-        "新加坡 <1MB/s df9b4b",
         "新加坡 <1MB/s 37d604",
         "新加坡 <1MB/s 28ff68",
         "新加坡 <1MB/s e6f1f4"
@@ -133,36 +120,14 @@
       ]
     },
     {
-      "name": "网页优先",
-      "type": "select",
-      "proxies": [
-        "台湾 3-6MB/s 79cc83"
-      ]
-    },
-    {
-      "name": "视频优先",
-      "type": "select",
-      "proxies": [
-        "台湾 3-6MB/s 79cc83"
-      ]
-    },
-    {
-      "name": "亚洲优选",
-      "type": "select",
-      "proxies": [
-        "台湾 3-6MB/s 79cc83"
-      ]
-    },
-    {
       "name": "自动切换 · 新加坡",
       "type": "fallback",
       "proxies": [
         "新加坡 1-3MB/s 0b994a",
         "新加坡 1-3MB/s d59570",
+        "新加坡 <1MB/s 87895b",
         "新加坡 <1MB/s 23de07",
         "新加坡 1-3MB/s 53164c",
-        "新加坡 <1MB/s 87895b",
-        "新加坡 <1MB/s df9b4b",
         "新加坡 <1MB/s 37d604",
         "新加坡 <1MB/s 28ff68",
         "新加坡 <1MB/s e6f1f4"
@@ -4251,6 +4216,6 @@
     "source": "rules/SOURCES.md",
     "license_file": "rules/LICENSE",
     "modification": "Added service policies, filtered CN domain suffixes, mobile apps, local and GeoIP routing. GPL-2.0, without warranty.",
-    "modified_at": "2026-12-25T04:46:17.098907+00:00"
+    "modified_at": "2026-12-25T07:51:34.737151+00:00"
   }
 }
