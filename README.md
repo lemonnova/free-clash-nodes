@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <strong>72 / 111</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br><sub>其中 64 条为 HTTP 代理，只支持 TCP。语音和游戏需另测 UDP。</sub><br>
-  <sub>Google 晚间两轮复核 · 2026-12-26 17:33（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>67 / 111</strong> 条普通线路通过　·　<strong>9</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br><sub>其中 63 条为 HTTP 代理，只支持 TCP。语音和游戏需另测 UDP。</sub><br>
+  <sub>Google 晚间两轮复核 · 2026-12-26 23:00（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 面向中国大陆实际使用
@@ -21,7 +21,7 @@
 | 微信、支付或视频 App 走了代理 | 使用[国内直连规则](rules/SOURCES.md)。从 Telegram 打开的微信文章也按域名匹配。[小火箭需单独导入分流配置](https://lemonnova.github.io/free-clash-nodes/#shadowrocket)。 |
 | 想固定地区又怕掉线 | [主配置](https://lemonnova.github.io/free-clash-nodes/clash.yaml)默认在所选地区内切换，也可锁定单条线路。[跨区自动](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml)按本机延迟选线。 |
 
-**本轮记录（北京时间）**　三轮下载测速完成于 2026-12-25 21:29。2026-12-26 17:33 复核完成，首轮通过 72 条，两轮均通过 72 条。上一版 69 条中保留 69 条，另有 3 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
+**本轮记录（北京时间）**　三轮下载测速完成于 2026-12-25 21:29。2026-12-26 23:00 复核完成，首轮通过 68 条，两轮均通过 67 条。上一版 72 条中保留 67 条，另有 0 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
 
 ## 快速使用
 
@@ -34,7 +34,7 @@
 | [跨区自动](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | [主配置](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | [v2rayN](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) |
 | :---: | :---: | :---: |
 | <a href="docs/images/auto.png"><img src="docs/images/auto.png" width="196" alt="自动选线版订阅二维码"></a> | <a href="docs/images/clash.png"><img src="docs/images/clash.png" width="196" alt="Clash 主配置订阅二维码"></a> | <a href="docs/images/v2rayn.png"><img src="docs/images/v2rayn.png" width="196" alt="v2rayN订阅二维码"></a> |
-| 36 条候选 · 10 个地区<br>其中 25 条连续入选且三轮达标<br>分布在 26 组入口 | 同区切换 | Base64 |
+| 36 条候选 · 9 个地区<br>其中 25 条连续入选且三轮达标<br>分布在 26 组入口 | 同区切换 | Base64 |
 
 </div>
 
@@ -48,7 +48,7 @@ https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml
 
 ### iPhone / iPad · Shadowrocket 小火箭
 
-**添加节点**　15 条。在 Safari 点网页的「导入小火箭」；未跳转时，首页 → ＋ → 类型选 `Subscribe` → 粘贴 URL → 保存。
+**添加节点**　14 条。在 Safari 点网页的「导入小火箭」；未跳转时，首页 → ＋ → 类型选 `Subscribe` → 粘贴 URL → 保存。
 
 ```text
 https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
@@ -58,7 +58,7 @@ https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
 
 二维码请用小火箭 App 内扫码。系统相机打开网页时，复制网址后按上方步骤添加。
 
-[节点订阅 Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [旧版兼容 Base64（3 条）](https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64)
+[节点订阅 Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [旧版兼容 Base64（2 条）](https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64)
 
 两个节点地址任选一个。YAML 支持 HTTPS 代理。若 YAML 解析失败或显示 0 个节点，可试 Base64 兼容版，协议和线路数量可能较少。小火箭订阅只收录通过 Google 检测且无需跳过证书验证的兼容线路。
 
