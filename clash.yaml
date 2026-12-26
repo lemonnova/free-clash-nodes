@@ -1024,6 +1024,33 @@
       "username": "null",
       "udp": true,
       "name": "美国 1-3MB/s e3a32f"
+    },
+    {
+      "type": "ss",
+      "server": "3.127.135.233",
+      "port": 443,
+      "cipher": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+      "udp": true,
+      "name": "🇩🇪 德国 1-3MB/s 8f0235"
+    },
+    {
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "port": 19999,
+      "server": "152.233.20.235",
+      "type": "ss",
+      "udp": true,
+      "name": "🇩🇪 德国 <1MB/s e45b8b"
+    },
+    {
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "port": 19999,
+      "server": "23.108.41.72",
+      "type": "ss",
+      "udp": true,
+      "name": "🇺🇸 美国 <1MB/s 20e8ea"
     }
   ],
   "proxy-groups": [
@@ -1051,10 +1078,30 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选",
-        "网页优先"
+        "🔄 Gemini 故障切换",
+        "🇩🇪 德国 1-3MB/s 8f0235",
+        "🇩🇪 德国 <1MB/s e45b8b",
+        "🇺🇸 美国 <1MB/s 20e8ea",
+        "手动选择"
       ]
+    },
+    {
+      "name": "🔄 Gemini 故障切换",
+      "type": "url-test",
+      "proxies": [
+        "🇩🇪 德国 1-3MB/s 8f0235",
+        "🇩🇪 德国 <1MB/s e45b8b",
+        "🇺🇸 美国 <1MB/s 20e8ea",
+        "🇩🇪 德国 1-3MB/s 8f0235"
+      ],
+      "hidden": true,
+      "url": "https://gemini.google.com/app",
+      "expected-status": "200/204",
+      "timeout": 6000,
+      "tolerance": 30000,
+      "lazy": true,
+      "interval": 180,
+      "max-failed-times": 2
     },
     {
       "name": "新加坡",
@@ -5958,11 +6005,19 @@
     "modified_at": "2026-12-26T00:29:11.869056+00:00"
   },
   "x-dsh-gemini": {
-    "version": 1,
-    "stamp": "",
-    "api": [],
+    "version": 2,
+    "stamp": "20261226-120501",
+    "api": [
+      "🇩🇪 德国 1-3MB/s 8f0235",
+      "🇩🇪 德国 <1MB/s e45b8b",
+      "🇺🇸 美国 <1MB/s 20e8ea"
+    ],
     "backup": [],
-    "added": [],
+    "added": [
+      "🇩🇪 德国 1-3MB/s 8f0235",
+      "🇩🇪 德国 <1MB/s e45b8b",
+      "🇺🇸 美国 <1MB/s 20e8ea"
+    ],
     "main_count": 102
   }
 }

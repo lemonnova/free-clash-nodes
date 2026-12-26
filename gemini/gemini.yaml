@@ -3,24 +3,43 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- server: 142.202.48.118
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
+- cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.108.41.72
+  type: ss
   udp: true
-  name: 🇺🇸 美国 1-3MB/s cee1e5
+  name: 🇺🇸 美国 <1MB/s 20e8ea
+- type: ss
+  server: 3.127.135.233
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  udp: true
+  name: 🇩🇪 德国 1-3MB/s 8f0235
+- cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 152.233.20.235
+  type: ss
+  udp: true
+  name: 🇩🇪 德国 <1MB/s e45b8b
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇺🇸 美国 1-3MB/s cee1e5
+  - 🇺🇸 美国 <1MB/s 20e8ea
+  - 🇩🇪 德国 1-3MB/s 8f0235
+  - 🇩🇪 德国 <1MB/s e45b8b
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇺🇸 美国 1-3MB/s cee1e5
+  - 🇺🇸 美国 <1MB/s 20e8ea
+  - 🇩🇪 德国 1-3MB/s 8f0235
+  - 🇩🇪 德国 <1MB/s e45b8b
+  - 🇺🇸 美国 <1MB/s 20e8ea
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
