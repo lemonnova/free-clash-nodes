@@ -40,7 +40,7 @@ GOOGLE = "https://www.google.com/generate_204"
 GEMINI_URL = "https://gemini.google.com/app"
 CHALLENGES = (
     b"unusual traffic", b"our systems have detected", b'id="captcha-form"',
-    b"<title>just a moment", b"<title>before you continue", b"google.com/sorry/",
+    b"<title>just a moment", b"google.com/sorry/index",
 )
 MAX_SOURCE = 16 * 1024 * 1024
 MAX_BODY = 65536
@@ -228,6 +228,28 @@ def tls_context():
     return context
 
 
+def redirect_reason(location):
+    """Return a fixed category without storing or following the Location URL."""
+    if not isinstance(location, str) or not location:
+        return "redirect"
+    try:
+        target = urlsplit(location)
+        if target.scheme not in ("", "http", "https") or target.username is not None:
+            return "redirect"
+        if target.port not in (None, 80, 443):
+            return "redirect"
+    except ValueError:
+        return "redirect"
+    if target.hostname == "consent.google.com":
+        return "consent"
+    relative = not target.scheme and not target.netloc and not location.startswith("//")
+    if relative or target.hostname in ("google.com", "www.google.com", "gemini.google.com"):
+        path = target.path.lower()
+        if path == "/sorry" or path.startswith("/sorry/"):
+            return "challenge"
+    return "redirect"
+
+
 def probe(port, host, path, expected, keyword=b""):
     """Explicit CONNECT keeps the SNI, certificate check and destination on the assigned path."""
     start = time.monotonic()
@@ -238,10 +260,10 @@ def probe(port, host, path, expected, keyword=b""):
                      "Accept-Encoding": "identity", "Cache-Control": "no-cache"})
         connection = conn.sock
         with conn.getresponse() as response:
+            if 300 <= response.status < 400:
+                return redirect_reason(response.getheader("Location")), 0
             if response.status != expected:
-                if "/sorry/" in str(response.getheader("Location", "")).lower():
-                    return "challenge", 0
-                return "redirect" if 300 <= response.status < 400 else f"http_{response.status}", 0
+                return f"http_{response.status}", 0
             if keyword:
                 body = bytearray()
                 while not response.isclosed() and len(body) < MAX_BODY:
@@ -255,6 +277,8 @@ def probe(port, host, path, expected, keyword=b""):
                         break
                     body.extend(chunk)
                 page = body.lower()
+                if b"<title>before you continue" in page:
+                    return "consent", 0
                 if any(marker in page for marker in CHALLENGES):
                     return "challenge", 0
                 if b"<html" not in page or keyword not in page:

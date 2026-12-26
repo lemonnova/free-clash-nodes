@@ -255,10 +255,28 @@ class LocalProfile(unittest.TestCase):
         for value in ("first", ".example", "password", "special", "://"):
             self.assertNotIn(value, json.dumps(report))
 
+    def test_redirects_are_classified_by_target_without_following(self):
+        for location, expected in [
+            ("//consent.google.com/m?continue=/sorry/", "consent"),
+            ("https://www.google.com/SORRY/index?sample", "challenge"),
+            ("/sorry", "challenge"),
+            ("https://www.google.com/?next=/sorry/", "redirect"),
+            ("https://google.com.example.org/sorry/", "redirect"),
+            ("https://[bad/sorry/", "redirect"),
+            (None, "redirect"),
+        ]:
+            with self.subTest(location=location), patch.object(app.http.client, "HTTPSConnection") as conn:
+                reply = conn.return_value.getresponse.return_value.__enter__.return_value
+                reply.status = 302
+                reply.getheader.return_value = location
+                self.assertEqual(app.check_node(1234), {"reason": "204_" + expected})
+                conn.return_value.request.assert_called_once()
+
     def test_one_network_probe_must_fail_closed(self):
         for response, status, expected in [
             (b"<html>Google</html>", 200, ""),
             (b"<html>Google unusual traffic</html>", 200, "challenge"),
+            (b"<html><title>Before you continue to Google</title>", 200, "consent"),
             (b"<html>Gemini</html>", 200, "unexpected_page"),
             (b"", 302, "redirect"), (b"", 429, "http_429")
         ]:

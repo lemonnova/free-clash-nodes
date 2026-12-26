@@ -41,8 +41,27 @@ class WebTests(unittest.TestCase):
             self.assertFalse(result["ok"])
             self.assertFalse(should_retry_web_probe(result, 1))
 
+    def test_redirect_target_only_and_no_retained_location(self):
+        for location, expected in [
+            ('https://www.google.com/sorry/index?sample', 'challenge'),
+            ('//consent.google.com/m?sample', 'challenge'),
+            ('https://www.google.com/?next=/sorry/', 'redirect'),
+            ('https://google.com.example.org/sorry/', 'redirect'),
+            ('https://[bad/sorry/', 'redirect'),
+            (None, 'redirect'),
+        ]:
+            with self.subTest(location=location):
+                result = classify_web_response(302, location=location)
+                self.assertEqual(result, {'ok': False, 'status': 302, 'reason': expected})
+                self.assertFalse(should_retry_web_probe(result, 1))
+
+    def test_non_app_and_challenge_with_gateway_status_do_not_retry(self):
+        for code, body in [(200, b'<html>other'), (503, b'<title>Just a moment')]:
+            result = classify_web_response(code, body)
+            self.assertFalse(should_retry_web_probe(result, 1))
+
     def test_transient_failures_have_one_retry(self):
-        for code, reason in ((0, "unreachable"), (302, "redirect"), (502, "http_502")):
+        for code, reason in ((0, "unreachable"), (502, "http_502"), (503, "http_503"), (504, "http_504")):
             result = classify_web_response(code)
             self.assertEqual(result["reason"], reason)
             self.assertTrue(should_retry_web_probe(result, 1))

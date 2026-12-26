@@ -12,7 +12,7 @@
   });
   const reasons = {
     tls: "TLS 握手失败", timeout: "超时", connection: "连接失败", redirect: "重定向",
-    challenge: "验证页", unexpected_page: "网页内容异常", policy_excluded: "未满足选线条件"
+    challenge: "验证页", consent: "同意页", unexpected_page: "网页内容异常", policy_excluded: "未满足选线条件"
   };
 
   function valid(report) {
@@ -34,7 +34,7 @@
 
     let total = passed_count;
     for (const [key, value] of Object.entries(failures)) {
-      if (!count(value) || !/^(?:policy_excluded|(?:204|home|gemini)_(?:tls|timeout|connection|redirect|challenge|unexpected_page|http_\d{3}))$/.test(key)) return false;
+      if (!count(value) || !/^(?:policy_excluded|(?:204|home|gemini)_(?:tls|timeout|connection|redirect|challenge|consent|unexpected_page|http_\d{3}))$/.test(key)) return false;
       total += value;
     }
     if (total !== input_count) return false;

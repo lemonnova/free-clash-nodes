@@ -60,6 +60,8 @@
     .status-track { display: flex; width: 100%; height: 8px; margin: 11px 0; overflow: hidden; gap: 2px; border-radius: 6px; }
     .status-track span { background: #158063; }
     .status-track .miss { background: #d7e4df; }
+    .status-track .challenge { background: #c6553b; }
+    .status-track .consent { background: #4968ae; }
     .status-track .redirect { background: #e2a54b; }
     .status-track .tls { background: #82a5c6; }
     .status-track .timeout { background: #bc8095; }
@@ -577,7 +579,10 @@
         if (!check.checked) return;
         const missed = check.checked - check.passed;
         const counts = check.failure_counts || {};
-        const labels = { redirect: 'HTTP 跳转', tls: 'TLS 失败', timeout: '超时', homepage: '首页异常', other: '其他' };
+        const labels = {
+          challenge: '验证页', consent: '同意页', redirect: 'HTTP 跳转',
+          tls: 'TLS 失败', timeout: '超时', homepage: '首页异常', other: '其他'
+        };
         const entries = Object.entries(counts);
         const complete = entries.every(([k, n]) => Object.prototype.hasOwnProperty.call(labels, k) && Number.isSafeInteger(n) && n > 0) &&
           entries.reduce((sum, [, n]) => sum + n, 0) === missed;

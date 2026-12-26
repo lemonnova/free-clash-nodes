@@ -2,20 +2,40 @@
 
 from collections.abc import Mapping
 from datetime import datetime, timedelta
+from urllib.parse import urlsplit
 
 
 STAGES = ("rtt", "tunnel", "identity", "google", "business", "web", "gstatic",
           "speed", "keepalive", "final_web")
 CHALLENGES = (b"unusual traffic", b"<title>just a moment", b'id="captcha-form"',
-              b"our systems have detected", b"<title>before you continue")
+              b"our systems have detected", b"<title>before you continue", b"google.com/sorry/index")
+
+
+def _verification_redirect(location):
+    if not isinstance(location, str) or not location:
+        return False
+    try:
+        target = urlsplit(location)
+        if target.scheme not in ('', 'http', 'https') or target.username is not None:
+            return False
+        if target.port not in (None, 80, 443):
+            return False
+    except ValueError:
+        return False
+    if target.hostname == 'consent.google.com':
+        return True
+    relative = not target.scheme and not target.netloc and not location.startswith('//')
+    if not relative and target.hostname not in ('google.com', 'www.google.com', 'gemini.google.com'):
+        return False
+    path = target.path.lower()
+    return path == '/sorry' or path.startswith('/sorry/')
 
 
 def classify_web_response(status, body=b"", location=""):
     """Classify a GET response without retaining its content or redirect URL."""
     page = body[:65536].lower()
     redirect = 300 <= status < 400
-    if (redirect and "/sorry/" in location.lower()) or (
-            status == 200 and any(marker in page for marker in CHALLENGES)):
+    if _verification_redirect(location) or any(marker in page for marker in CHALLENGES):
         reason = "challenge"
     elif redirect:
         reason = "redirect"
@@ -34,7 +54,7 @@ def should_retry_web_probe(result, attempt, max_attempts=2):
         return False
     status = result.get("status")
     return (result.get("ok") is False and type(status) is int
-            and status not in (401, 403, 429) and result.get("reason") != "challenge")
+            and status in (0, 502, 503, 504) and result.get("reason") != "challenge")
 
 
 def _matches(node, identity):

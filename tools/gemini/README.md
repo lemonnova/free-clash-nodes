@@ -6,7 +6,7 @@
 
 将未跟随跳转的 GET 响应交给 `classify_web_response(status, body, location)`，其中 `body` 为字节串。返回值只保留 `ok`、`status` 和 `reason`。网页检查要求 HTTP 200，并在前 64 KiB 内找到 HTML 和 Gemini 标记。验证页优先判为失败。网页通过只说明匿名页面可加载，登录和实际对话需要另行验证。
 
-`should_retry_web_probe(result, attempt)` 从第 1 次请求开始计数。验证页、401、403 和 429 直接停止。其余失败最多再试一次，调用方还需检查剩余时间。
+`should_retry_web_probe(result, attempt)` 从第 1 次请求开始计数。只有连接失败（状态码 0）或 HTTP 502、503、504 才允许再试一次，调用方还需检查剩余时间。遇到验证页、同意页或其他跳转就停止。判断跳转时只检查目标域名和路径，查询参数中的 `/sorry/` 不计作验证页。
 
 ## 如何使用历史结果
 
