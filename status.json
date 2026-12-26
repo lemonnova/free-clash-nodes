@@ -819,7 +819,7 @@
     "tested_distinct_exits": 183,
     "tested_repeat_exits": 7,
     "google_ok": 72,
-    "google_fail": 67,
+    "google_fail": 28,
     "google_untested": 0,
     "connection_qualified": 388,
     "speed_tested": 153,
@@ -838,7 +838,8 @@
       "US": 13
     },
     "rejected_reasons": {
-      "google_unreachable": 67,
+      "evening_not_qualified": 39,
+      "google_unreachable": 28,
       "slow_or_download_unstable": 45,
       "duplicate_exit": 3,
       "final_recheck_failed": 2,
@@ -853,10 +854,10 @@
     "original_accepted": 114
   },
   "budget_bytes_used": 3491683280,
-  "measurement_note": "晚间两轮 Google 204 与首页均通过才入选，延迟取两轮较慢值。出口地区、三轮下载速度和双目标连接沿用最近一次完整实测。",
+  "measurement_note": "Google 连通性与首页已复核。出口地区、三轮下载速度和双目标连接沿用最近一次完整实测。",
   "reexport": {
     "from": "20261225-194001-20e65f",
-    "at": "2026-12-26T23:33:48+08:00",
+    "at": "2026-12-27T04:35:34+08:00",
     "reason": "Refresh Google reachability, retain the original download measurements"
   },
   "run_id": "20261225-194001-20e65f",
@@ -884,23 +885,19 @@
   "last_success": "2026-12-25T19:40:01+08:00",
   "excluded_by_region": 0,
   "google_recheck": {
-    "started_at": "2026-12-26T23:30:01+08:00",
-    "finished_at": "2026-12-26T23:33:48+08:00",
-    "checked": 111,
+    "started_at": "2026-12-27T04:34:16+08:00",
+    "finished_at": "2026-12-27T04:35:34+08:00",
+    "checked": 72,
     "passed": 72,
-    "failed": 39,
+    "failed": 0,
     "baseline_sha256": "05cd20a2b8ba8cafbb4f85a470781ba630a7cd0bd03ab6aeab92fdf4f6b4fbac",
-    "rounds": 2,
-    "first_passed": 72,
-    "confirmation_failed": 0,
-    "previous_passed": 67,
-    "retained": 67,
-    "recovered": 5,
-    "failure_counts": {
-      "tls": 4,
-      "redirect": 34,
-      "timeout": 1
-    }
+    "evening_pool": {
+      "finished_at": "2026-12-26T23:33:48+08:00",
+      "passed": 72
+    },
+    "previous_passed": 72,
+    "retained": 72,
+    "recovered": 0
   },
   "quality": {
     "version": 1,
@@ -1376,7 +1373,7 @@
     "compared_with_history": 0
   },
   "ordinary_http_count": 64,
-  "config_generated_at": "2026-12-26T15:33:48.236399+00:00",
+  "config_generated_at": "2026-12-26T20:35:34.363007+00:00",
   "rules_revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
   "rules_fetched_at": "2026-12-22T15:50:30.074606+00:00",
   "measurement_reused": true,

@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <strong>72 / 111</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br><sub>其中 64 条为 HTTP 代理，只支持 TCP。语音和游戏需另测 UDP。</sub><br>
-  <sub>Google 晚间两轮复核 · 2026-12-26 23:33（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>72 / 72</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br><sub>其中 64 条为 HTTP 代理，只支持 TCP。语音和游戏需另测 UDP。</sub><br>
+  <sub>Google 检测 · 2026-12-27 04:35（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 面向中国大陆实际使用
@@ -21,7 +21,7 @@
 | 微信、支付或视频 App 走了代理 | 使用[国内直连规则](rules/SOURCES.md)。从 Telegram 打开的微信文章也按域名匹配。[小火箭需单独导入分流配置](https://lemonnova.github.io/free-clash-nodes/#shadowrocket)。 |
 | 想固定地区又怕掉线 | [主配置](https://lemonnova.github.io/free-clash-nodes/clash.yaml)默认在所选地区内切换，也可锁定单条线路。[跨区自动](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml)按本机延迟选线。 |
 
-**本轮记录（北京时间）**　三轮下载测速完成于 2026-12-25 21:29。2026-12-26 23:33 复核完成，首轮通过 72 条，两轮均通过 72 条。上一版 67 条中保留 67 条，另有 5 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
+**本轮记录（北京时间）**　三轮下载测速完成于 2026-12-25 21:29。2026-12-26 23:33 晚间两轮通过 72 条，最近复测通过 72 条。上一版 72 条中保留 72 条，另有 0 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
 
 ## 快速使用
 
