@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <strong>104 / 111</strong> 条普通线路通过　·　<strong>12</strong> 个地区　·　亚洲高速 <strong>2</strong> 条<br>
-  <sub>Google 晚间两轮复核 · 2026-12-25 23:34（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>102 / 104</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br>
+  <sub>Google 检测 · 2026-12-26 08:29（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速使用
@@ -22,7 +22,7 @@
 | [跨区自动](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | [主配置](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | [v2rayN](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) |
 | :---: | :---: | :---: |
 | <a href="docs/images/auto.png"><img src="docs/images/auto.png" width="196" alt="自动选线版订阅二维码"></a> | <a href="docs/images/clash.png"><img src="docs/images/clash.png" width="196" alt="Clash 主配置订阅二维码"></a> | <a href="docs/images/v2rayn.png"><img src="docs/images/v2rayn.png" width="196" alt="v2rayN订阅二维码"></a> |
-| 36 条候选 · 12 个地区<br>其中 29 条连续入选且三轮达标<br>分布在 21 组入口 | 同区切换 | Base64 |
+| 36 条候选 · 10 个地区<br>其中 31 条连续入选且三轮达标<br>分布在 19 组入口 | 同区切换 | Base64 |
 
 </div>
 
@@ -36,7 +36,7 @@ https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml
 
 ### iPhone / iPad · Shadowrocket 小火箭
 
-**添加节点**　19 条。首页 → ＋ → 类型选 `Subscribe` → 粘贴 URL → 保存。
+**添加节点**　18 条。首页 → ＋ → 类型选 `Subscribe` → 粘贴 URL → 保存。
 
 ```text
 https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
@@ -44,7 +44,7 @@ https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
 
 <a href="docs/images/shadowrocket.png"><img src="docs/images/shadowrocket.png" width="196" alt="小火箭节点订阅二维码"></a>
 
-[节点订阅 Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [旧版兼容 Base64（7 条）](https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64)
+[节点订阅 Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [旧版兼容 Base64（6 条）](https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64)
 
 两个节点地址任选一个。YAML 支持 HTTPS 代理。小火箭订阅只收录通过 Google 检测且无需跳过证书验证的兼容线路。
 
@@ -81,7 +81,7 @@ https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64
 | [sub/nodes.txt](https://lemonnova.github.io/free-clash-nodes/sub/nodes.txt) | 每行一条 URI |
 | [sub/nodes.b64](https://lemonnova.github.io/free-clash-nodes/sub/nodes.b64) | URI 列表的 Base64 编码 |
 | [sub/v2rayn.b64](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) | v2rayN 兼容协议 |
-| [sub/v2rayn-asia.b64](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn-asia.b64) | v2rayN 亚洲线路 |
+| 本轮暂无合格节点 | v2rayN 亚洲线路 |
 
 URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路可使用 Clash 配置。需要跳过 TLS 证书验证的 VLESS 和 VMess 线路会从分享链接中排除。
 
@@ -116,7 +116,6 @@ GitHub Pages 和 GitHub Raw 的更新时间可能相差几分钟。第三方转�
 | `sub/nodes.txt` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) |
 | `sub/nodes.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) |
 | `sub/v2rayn.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) |
-| `sub/v2rayn-asia.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) |
 | `sub/shadowrocket.yaml` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) |
 | `sub/shadowrocket.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.b64) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.b64) |
 | `sub/shadowrocket.conf` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) |

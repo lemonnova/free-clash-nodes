@@ -9,19 +9,6 @@
   },
   "proxies": [
     {
-      "type": "vless",
-      "server": "154.64.249.76",
-      "port": 443,
-      "uuid": "906814df-0fa2-4c20-b061-d5c1a2131bdb",
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "tls": true,
-      "servername": "liangyan.top",
-      "client-fingerprint": "firefox",
-      "network": "tcp",
-      "name": "香港 3-6MB/s 1691b3"
-    },
-    {
       "port": 8443,
       "server": "66.42.49.247",
       "skip-cert-verify": true,
@@ -36,20 +23,8 @@
       "name": "手动选择",
       "type": "select",
       "proxies": [
-        "香港",
         "新加坡",
-        "网页优先",
-        "视频优先",
-        "亚洲优选",
         "DIRECT"
-      ]
-    },
-    {
-      "name": "香港",
-      "type": "select",
-      "proxies": [
-        "自动切换 · 香港",
-        "香港 3-6MB/s 1691b3"
       ]
     },
     {
@@ -59,41 +34,6 @@
         "自动切换 · 新加坡",
         "新加坡 3-6MB/s df9b4b"
       ]
-    },
-    {
-      "name": "网页优先",
-      "type": "select",
-      "proxies": [
-        "香港 3-6MB/s 1691b3"
-      ]
-    },
-    {
-      "name": "视频优先",
-      "type": "select",
-      "proxies": [
-        "香港 3-6MB/s 1691b3"
-      ]
-    },
-    {
-      "name": "亚洲优选",
-      "type": "select",
-      "proxies": [
-        "香港 3-6MB/s 1691b3"
-      ]
-    },
-    {
-      "name": "自动切换 · 香港",
-      "type": "fallback",
-      "proxies": [
-        "香港 3-6MB/s 1691b3"
-      ],
-      "url": "https://www.google.com/generate_204",
-      "expected-status": "204",
-      "interval": 120,
-      "timeout": 5000,
-      "lazy": true,
-      "max-failed-times": 2,
-      "hidden": true
     },
     {
       "name": "自动切换 · 新加坡",
@@ -4513,6 +4453,6 @@
     "source": "rules/SOURCES.md",
     "license_file": "rules/LICENSE",
     "modification": "Added service policies, CN domains, local and GeoIP routing and UDP fallback guards. GPL-2.0, without warranty.",
-    "modified_at": "2026-12-25T15:34:29.954149+00:00"
+    "modified_at": "2026-12-26T00:29:11.869056+00:00"
   }
 }
