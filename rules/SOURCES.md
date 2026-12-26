@@ -14,11 +14,22 @@
 ## 手机与桌面端的国内直连
 
 订阅内置 China 清单中的国内域名后缀。通用云服务和部分国际站按实际 IP 判断。
-微信支付、小红书短链、抖音和飞书等应用的补充域名参考 [ChinaMaxNoIP](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/ChinaMaxNoIP/ChinaMaxNoIP.list)。
-拼多多图片与消息、QQ 音乐、酷狗、快手小店和快递服务等域名也逐项比对了 MetaCubeX 的 [国内域名表](https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/cn.list)和[地理分类表](https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/geolocation-cn.list)。
-高德、滴滴、飞书、钉钉、荣耀、小米、菜鸟和银联商务等服务的补充域名同时收录于 ChinaMaxNoIP 和 MetaCubeX 国内域名表。
-微软商店、微软下载和 NVIDIA 中国下载按完整主机名直连，依据 ChinaMaxNoIP 和 [MetaCubeX 中国区服务表](https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/classical/category-companies@cn.list)。
-Google、GitHub 和专项服务的明确域名优先匹配。国内域名和 .cn 后缀优先于关键词。其余域名解析后按国内 IP 直连，最终交给「手动选择」。
+微信支付、小红书短链、哔哩哔哩图片、淘宝资源、抖音、拼多多和钉钉等补充域名选自 ChinaMaxNoIP。
+微软商店、微软下载和 NVIDIA 中国下载只匹配完整主机名。
+
+先匹配 Google、GitHub、Telegram 等服务的明确域名，再匹配国内域名和 .cn，之后匹配服务 IP 与 ASN。
+忽略进程名和关键词，避免从 Telegram 打开微信文章等国内链接时误走代理。
+阿里云、腾讯云的共享后缀和华为云海外区域不强制直连。未命中前述规则时，大陆 IP 直连，其余交给「手动选择」。
+
+## 补充依据
+
+下表固定核对时的文件和 SHA-256。ChinaMaxNoIP 与上述规则使用相同许可，MetaCubeX 仅用于逐项交叉核对。
+
+| 文件 | SHA-256 |
+| --- | --- |
+| [ChinaMaxNoIP](https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Clash/ChinaMaxNoIP/ChinaMaxNoIP.list) | `f7aa6107cccc145f47d02e0958472245ffd6b1fdf12cf1955ce0c8db54c24e09` |
+| [MetaCubeX 国内域名](https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/e3cc6f2a78092bb9cd4edbdd86555443951fd714/geo/geosite/classical/cn.list) | `8a8cae983529a97e7d25421b2406edd4686d6581a0f78d4942ea7cc0c50612b9` |
+| [MetaCubeX 中国区服务](https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/e3cc6f2a78092bb9cd4edbdd86555443951fd714/geo/geosite/classical/category-companies@cn.list) | `b2e0ce8054c981da854a3b6f1f7af8264ef8f24ba083dda81d58667c6281e9c0` |
 
 ## UDP 分流
 

@@ -7,9 +7,20 @@
 </p>
 
 <p align="center">
-  <strong>69 / 104</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br>
-  <sub>Google 检测 · 2026-12-26 16:32（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>72 / 111</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br><sub>其中 64 条为 HTTP 代理，只支持 TCP。语音和游戏需另测 UDP。</sub><br>
+  <sub>Google 晚间两轮复核 · 2026-12-26 17:33（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
+
+## 面向中国大陆实际使用
+
+| 使用场景 | 怎么选 |
+| --- | --- |
+| 晚上打开就超时 | 晚间用新连接复核两轮，白天再测同一批线路。看[本轮通过数和失败原因](NODES.md)。 |
+| 换了宽带，原来能用的节点失效 | [用自己的宽带复测](https://lemonnova.github.io/free-clash-nodes/#local)，把本机通过的线路导出为配置，或对比两份报告。 |
+| 微信、支付或视频 App 走了代理 | 使用[国内直连规则](rules/SOURCES.md)。从 Telegram 打开的微信文章也按域名匹配。[小火箭需单独导入分流配置](https://lemonnova.github.io/free-clash-nodes/#shadowrocket)。 |
+| 想固定地区又怕掉线 | [主配置](https://lemonnova.github.io/free-clash-nodes/clash.yaml)默认在所选地区内切换，也可锁定单条线路。[跨区自动](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml)按本机延迟选线。 |
+
+**本轮记录（北京时间）**　三轮下载测速完成于 2026-12-25 21:29。本轮首次通过 72 条，两轮均通过 72 条。上一版 69 条中保留 69 条，另有 3 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
 
 ## 快速使用
 
@@ -22,7 +33,7 @@
 | [跨区自动](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | [主配置](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | [v2rayN](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) |
 | :---: | :---: | :---: |
 | <a href="docs/images/auto.png"><img src="docs/images/auto.png" width="196" alt="自动选线版订阅二维码"></a> | <a href="docs/images/clash.png"><img src="docs/images/clash.png" width="196" alt="Clash 主配置订阅二维码"></a> | <a href="docs/images/v2rayn.png"><img src="docs/images/v2rayn.png" width="196" alt="v2rayN订阅二维码"></a> |
-| 36 条候选 · 10 个地区<br>其中 24 条连续入选且三轮达标<br>分布在 26 组入口 | 同区切换 | Base64 |
+| 36 条候选 · 10 个地区<br>其中 25 条连续入选且三轮达标<br>分布在 26 组入口 | 同区切换 | Base64 |
 
 </div>
 
@@ -36,7 +47,7 @@ https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml
 
 ### iPhone / iPad · Shadowrocket 小火箭
 
-**添加节点**　15 条。首页 → ＋ → 类型选 `Subscribe` → 粘贴 URL → 保存。
+**添加节点**　15 条。在 Safari 点网页的「导入小火箭」；未跳转时，首页 → ＋ → 类型选 `Subscribe` → 粘贴 URL → 保存。
 
 ```text
 https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
@@ -44,9 +55,11 @@ https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
 
 <a href="docs/images/shadowrocket.png"><img src="docs/images/shadowrocket.png" width="196" alt="小火箭节点订阅二维码"></a>
 
+二维码请用小火箭 App 内扫码。系统相机打开网页时，复制网址后按上方步骤添加。
+
 [节点订阅 Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [旧版兼容 Base64（3 条）](https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64)
 
-两个节点地址任选一个。YAML 支持 HTTPS 代理。小火箭订阅只收录通过 Google 检测且无需跳过证书验证的兼容线路。
+两个节点地址任选一个。YAML 支持 HTTPS 代理。若 YAML 解析失败或显示 0 个节点，可试 Base64 兼容版，协议和线路数量可能较少。小火箭订阅只收录通过 Google 检测且无需跳过证书验证的兼容线路。
 
 **设置国内直连**　「配置」→ ＋ → 粘贴下方地址 → 下载 → 点文件选「使用配置」。回首页把「全局路由」设为「配置」。
 
@@ -98,6 +111,8 @@ URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路可使用 Clash 配置
 1. 在实际使用的宽带上运行 [本机复测工具](https://github.com/lemonnova/free-clash-nodes/tree/main/tools/client)，默认检查两轮 Google 204 和首页。
 2. 将生成的 `clash-local.yaml` 导入 Clash Verge。工具会按本机延迟排序，移除没有可用线路的地区。
 3. 在[报告对比页](https://lemonnova.github.io/free-clash-nodes/#local)打开 `.local-report.json`，查看各地区通过数、最低延迟和失败原因。报告只在浏览器本地读取。
+
+网络标签可用 A、B 代替。交流时只摘录时段、条数等匿名汇总。请勿公开完整 JSON 报告、YAML 配置或检测截图。原始个人日志不会发布。
 
 <details>
 <summary>查看备用地址和测速筛选细则</summary>
