@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <strong>102 / 104</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br>
-  <sub>Google 检测 · 2026-12-26 08:29（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>97 / 104</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br>
+  <sub>Google 检测 · 2026-12-26 12:37（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速使用
@@ -36,7 +36,7 @@ https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml
 
 ### iPhone / iPad · Shadowrocket 小火箭
 
-**添加节点**　18 条。首页 → ＋ → 类型选 `Subscribe` → 粘贴 URL → 保存。
+**添加节点**　17 条。首页 → ＋ → 类型选 `Subscribe` → 粘贴 URL → 保存。
 
 ```text
 https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
@@ -44,7 +44,7 @@ https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
 
 <a href="docs/images/shadowrocket.png"><img src="docs/images/shadowrocket.png" width="196" alt="小火箭节点订阅二维码"></a>
 
-[节点订阅 Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [旧版兼容 Base64（6 条）](https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64)
+[节点订阅 Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [旧版兼容 Base64（5 条）](https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64)
 
 两个节点地址任选一个。YAML 支持 HTTPS 代理。小火箭订阅只收录通过 Google 检测且无需跳过证书验证的兼容线路。
 

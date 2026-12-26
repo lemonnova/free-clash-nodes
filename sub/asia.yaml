@@ -27,31 +27,6 @@
       "name": "新加坡 3-6MB/s df9b4b"
     },
     {
-      "port": 443,
-      "server": "154.26.139.24",
-      "skip-cert-verify": true,
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 1-3MB/s 76317e"
-    },
-    {
-      "port": 443,
-      "server": "154.26.138.78",
-      "skip-cert-verify": true,
-      "sni": "154.26.138.78",
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 1-3MB/s 53164c"
-    },
-    {
-      "port": 443,
-      "server": "154.26.138.236",
-      "skip-cert-verify": true,
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 1-3MB/s e6f1f4"
-    },
-    {
       "server": "154.26.138.216",
       "port": 443,
       "type": "http",
@@ -96,15 +71,6 @@
       "name": "新加坡 1-3MB/s 0b994a"
     },
     {
-      "server": "154.26.138.244",
-      "port": 443,
-      "type": "http",
-      "tls": true,
-      "skip-cert-verify": true,
-      "udp": true,
-      "name": "新加坡 1-3MB/s 0e702e"
-    },
-    {
       "port": 443,
       "server": "154.26.139.14",
       "skip-cert-verify": true,
@@ -112,6 +78,31 @@
       "tls": true,
       "type": "http",
       "name": "新加坡 1-3MB/s 24d91a"
+    },
+    {
+      "port": 443,
+      "server": "154.26.139.24",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 1-3MB/s 76317e"
+    },
+    {
+      "port": 443,
+      "server": "154.26.138.78",
+      "skip-cert-verify": true,
+      "sni": "154.26.138.78",
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 1-3MB/s 53164c"
+    },
+    {
+      "port": 443,
+      "server": "154.26.138.236",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 1-3MB/s e6f1f4"
     },
     {
       "server": "154.26.138.246",
@@ -130,6 +121,15 @@
       "skip-cert-verify": true,
       "udp": true,
       "name": "新加坡 1-3MB/s cfbd92"
+    },
+    {
+      "server": "154.26.138.244",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "udp": true,
+      "name": "新加坡 1-3MB/s 0e702e"
     },
     {
       "port": 443,
@@ -191,18 +191,18 @@
         "自动切换 · 新加坡",
         "新加坡 <1MB/s 37d604",
         "新加坡 3-6MB/s df9b4b",
-        "新加坡 1-3MB/s 76317e",
-        "新加坡 1-3MB/s 53164c",
-        "新加坡 1-3MB/s e6f1f4",
         "新加坡 1-3MB/s 331a11",
         "新加坡 <1MB/s e25a1b",
         "新加坡 <1MB/s 87895b",
         "新加坡 1-3MB/s 0d1a93",
         "新加坡 1-3MB/s 0b994a",
-        "新加坡 1-3MB/s 0e702e",
         "新加坡 1-3MB/s 24d91a",
+        "新加坡 1-3MB/s 76317e",
+        "新加坡 1-3MB/s 53164c",
+        "新加坡 1-3MB/s e6f1f4",
         "新加坡 1-3MB/s 4694af",
         "新加坡 1-3MB/s cfbd92",
+        "新加坡 1-3MB/s 0e702e",
         "新加坡 1-3MB/s 23de07",
         "新加坡 1-3MB/s 2881ac",
         "新加坡 1-3MB/s 2d12c7",
@@ -216,18 +216,18 @@
       "proxies": [
         "新加坡 <1MB/s 37d604",
         "新加坡 3-6MB/s df9b4b",
-        "新加坡 1-3MB/s 76317e",
-        "新加坡 1-3MB/s 53164c",
-        "新加坡 1-3MB/s e6f1f4",
         "新加坡 1-3MB/s 331a11",
         "新加坡 <1MB/s e25a1b",
         "新加坡 <1MB/s 87895b",
         "新加坡 1-3MB/s 0d1a93",
         "新加坡 1-3MB/s 0b994a",
-        "新加坡 1-3MB/s 0e702e",
         "新加坡 1-3MB/s 24d91a",
+        "新加坡 1-3MB/s 76317e",
+        "新加坡 1-3MB/s 53164c",
+        "新加坡 1-3MB/s e6f1f4",
         "新加坡 1-3MB/s 4694af",
         "新加坡 1-3MB/s cfbd92",
+        "新加坡 1-3MB/s 0e702e",
         "新加坡 1-3MB/s 23de07",
         "新加坡 1-3MB/s 2881ac",
         "新加坡 1-3MB/s 2d12c7",
@@ -4646,6 +4646,6 @@
     "source": "rules/SOURCES.md",
     "license_file": "rules/LICENSE",
     "modification": "Added service policies, CN domains, local and GeoIP routing and UDP fallback guards. GPL-2.0, without warranty.",
-    "modified_at": "2026-12-26T00:29:11.869056+00:00"
+    "modified_at": "2026-12-26T04:37:49.179803+00:00"
   }
 }
