@@ -1,5 +1,6 @@
 """Offline checks for the local profile generator and its privacy boundary."""
-from contextlib import contextmanager
+from contextlib import contextmanager, redirect_stdout
+import io
 import json
 import os
 from pathlib import Path
@@ -169,11 +170,52 @@ class LocalProfile(unittest.TestCase):
         checked = app.load_config(json.dumps(doc).encode())
         result = app.build_output(checked, {"third": passed(120)})
         self.assertEqual(result["rules"], doc["rules"])
-        for index in (-3, -2):
+        for index in (0, 1, -3, -2):
             broken = list(doc["rules"])
             del broken[index]
             with self.assertRaises(ValueError):
                 app.load_config(json.dumps(dict(doc, rules=broken)).encode())
+
+    def test_service_guards_must_be_adjacent_and_preserve_no_resolve(self):
+        doc = fixture()
+        doc["x-routing-rules"] = {"udp_fallback": "REJECT"}
+        rules = ["DOMAIN-SUFFIX,ggpht.cn,手动选择", "DOMAIN-SUFFIX,ggpht.cn,REJECT",
+                 "DOMAIN-SUFFIX,cn,DIRECT", "IP-ASN,62041,手动选择,no-resolve",
+                 "IP-ASN,62041,REJECT,no-resolve", "GEOIP,CN,DIRECT",
+                 "NETWORK,udp,手动选择", "NETWORK,udp,REJECT", "MATCH,手动选择"]
+        doc["rules"] = rules
+        self.assertEqual(app.load_config(app.encode(doc))["rules"], rules)
+        for bad in (rules[:1] + rules[2:], rules[:1] + rules[2:3] + rules[1:2] + rules[3:],
+                    rules[:4] + ["IP-ASN,62041,REJECT"] + rules[5:],
+                    rules[:4] + rules[-3:]):
+            with self.assertRaises(ValueError):
+                app.load_config(app.encode(dict(doc, rules=bad)))
+
+    def test_shared_asn_cannot_override_domestic_ip_in_updated_profiles(self):
+        doc = fixture()
+        doc["x-routing-rules"] = {"service_asns_after_geoip": True, "udp_fallback": "REJECT"}
+        asn = ["IP-ASN,20473,手动选择,no-resolve", "IP-ASN,20473,REJECT,no-resolve"]
+        country = ["GEOIP,CN,DIRECT"]
+        tail = ["NETWORK,udp,手动选择", "NETWORK,udp,REJECT", "MATCH,手动选择"]
+        doc["rules"] = country + asn + tail
+        self.assertEqual(app.load_config(app.encode(doc))["rules"], doc["rules"])
+        for invalid in (asn, asn + country, country + asn + country):
+            with self.assertRaisesRegex(ValueError, "大陆 IP 分流顺序有误"):
+                app.load_config(app.encode(dict(doc, rules=invalid + tail)))
+
+    def test_stale_process_rules_cannot_override_mobile_domains(self):
+        doc = fixture()
+        doc["x-routing-rules"] = {
+            "udp_fallback": "REJECT",
+            "domains_before_service_ips": True,
+        }
+        doc["rules"] = [
+            "PROCESS-NAME,org.telegram.messenger,手动选择",
+            "PROCESS-NAME,org.telegram.messenger,REJECT",
+            "MATCH,手动选择",
+        ]
+        with self.assertRaisesRegex(ValueError, "服务规则会抢先匹配国内应用"):
+            app.load_config(app.encode(doc))
 
     def test_discard_dead_regions_and_repopulate_cross_region_from_all_survivors(self):
         doc = fixture()
@@ -269,6 +311,26 @@ class LocalProfile(unittest.TestCase):
             self.assertEqual(config["rules"], ["MATCH,REJECT"])
             mock.return_value.terminate.assert_called_once()
             mock.return_value.wait.assert_called_once()
+
+    def test_old_http_flags_and_local_paths_stay_out_of_results(self):
+        doc = fixture()
+        doc['proxies'][0].update(udp=True, _sample='private')
+        doc['proxies'][1].update(type='ss', udp=True)
+        checks = {'first': passed(60), 'second': passed(95)}
+        output = app.build_output(doc, checks)
+        self.assertNotIn('udp', output['proxies'][0])
+        self.assertNotIn('_sample', output['proxies'][0])
+        self.assertTrue(output['proxies'][1]['udp'])
+        self.assertTrue(doc['proxies'][0]['udp'])
+        with tempfile.TemporaryDirectory() as folder, redirect_stdout(io.StringIO()) as log, \
+                patch.object(app, 'binary_path', return_value=Path('mihomo')), \
+                patch.object(app, 'read_source', return_value=app.encode(doc)), \
+                patch.object(app, 'measure', return_value=checks):
+            out = Path(folder) / 'network-a.yaml'
+            self.assertEqual(app.main(['--output', str(out)]), 0)
+            self.assertIn('network-a.yaml', log.getvalue())
+            self.assertIn('network-a.local-report.json', log.getvalue())
+            self.assertNotIn(folder, log.getvalue())
 
     def test_all_fail_keeps_existing_config_and_writes_failure_report(self):
         with tempfile.TemporaryDirectory() as folder:

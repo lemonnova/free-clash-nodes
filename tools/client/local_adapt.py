@@ -5,6 +5,7 @@ import argparse
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import contextmanager, ExitStack
+import copy
 import datetime as dt
 from functools import lru_cache
 import hashlib
@@ -152,10 +153,39 @@ def load_config(data):
     network = [rule for rule in rules if rule.startswith("NETWORK,")]
     if not isinstance(metadata, dict):
         raise ValueError("分流规则说明无效")
+    if metadata.get("domains_before_service_ips") is True and any(
+        rule.startswith(("DOMAIN-KEYWORD,", "PROCESS-NAME,")) for rule in rules
+    ):
+        raise ValueError("订阅的服务规则会抢先匹配国内应用，请重新下载")
+    if metadata.get("service_asns_after_geoip") is True:
+        country = "GEOIP,CN,DIRECT"
+        if rules.count(country) != 1 or any(
+            rule.startswith("IP-ASN,") for rule in rules[:rules.index(country)]
+        ):
+            raise ValueError("订阅的大陆 IP 分流顺序有误，请重新下载")
     if network or "udp_fallback" in metadata:
         guard = ["NETWORK,udp,手动选择", "NETWORK,udp,REJECT"]
         if metadata.get("udp_fallback") != "REJECT" or network != guard or rules[-3:-1] != guard:
             raise ValueError("UDP 分流规则不完整，请重新下载订阅")
+        # Mihomo skips a proxy rule when its selected node lacks UDP support.
+        # Every service must have an adjacent guard with identical match options.
+        expected = None
+        for rule in rules[:-3]:
+            if expected is not None:
+                if rule != expected:
+                    raise ValueError("UDP 保护规则与服务不匹配，请重新下载订阅")
+                expected = None
+                continue
+            fields = rule.split(",")
+            if len(fields) != 3 and not (len(fields) == 4 and fields[-1] == "no-resolve"):
+                raise ValueError("服务分流规则无效，请重新下载订阅")
+            if fields[2] not in ("DIRECT", MANUAL, GEMINI):
+                raise ValueError("服务分流目标无效，请重新下载订阅")
+            if fields[2] != "DIRECT":
+                fields[2] = "REJECT"
+                expected = ",".join(fields)
+        if expected is not None:
+            raise ValueError("缺少 UDP 保护规则，请重新下载订阅")
     grouped = regions(doc)
     if not grouped:
         raise ValueError("配置中缺少地区组，请选用原始订阅")
@@ -430,6 +460,14 @@ def regions(doc):
     return result
 
 
+def public_proxy(proxy):
+    """Copy one outbound without probe metadata or an unsupported HTTP UDP flag."""
+    result = {k: copy.deepcopy(v) for k, v in proxy.items() if not str(k).startswith("_")}
+    if result.get("type") == "http":
+        result.pop("udp", None)
+    return result
+
+
 def build_output(doc, checks):
     """Rebuild selectors bottom-up. Refill cross-region slots from local survivors."""
     groups = {g["name"]: g for g in doc["proxy-groups"]}
@@ -496,7 +534,7 @@ def build_output(doc, checks):
     result = {key: doc[key] for key in ("mixed-port", "ipv6", "x-routing-rules") if key in doc}
     result.update({"allow-lan": False, "mode": "rule", "log-level": "warning",
                    "profile": {"store-selected": True}, "unified-delay": True, "tcp-concurrent": True,
-                   "proxies": [p for p in doc["proxies"] if p["name"] in kept],
+                   "proxies": [public_proxy(p) for p in doc["proxies"] if p["name"] in kept],
                    "proxy-groups": selectors + visible + hidden, "rules": doc["rules"]})
     return result
 
@@ -570,7 +608,7 @@ def main(argv=None):
     default_dir = Path(sys.executable).parent if PORTABLE and INTERACTIVE else Path.cwd()
     parser.add_argument("--output", type=Path, default=default_dir / "clash-local.yaml")
     parser.add_argument("--report", type=Path, help="本地报告，默认与配置保存在一起")
-    parser.add_argument("--label", default="当前网络", help="自填网络标签，如「家中宽带」")
+    parser.add_argument("--label", default="当前网络", help="报告中的网络代号，如「网络 A」")
     parser.add_argument("--max-nodes", type=int, default=0, help="限制本轮检查数量，默认检查全部")
     parser.add_argument("--workers", type=int, default=6, help="并行检查数，默认 6")
     parser.add_argument("--rounds", type=int, choices=(1, 2), default=2, help="默认复核首轮通过的线路")
@@ -609,11 +647,11 @@ def main(argv=None):
     if output:
         files[dest] = encode(output)
     write_results(files)
-    print(f"本轮保留 {summary['passed_count']}/{summary['input_count']} 条。报告保存在 {receipt}")
+    print(f"本轮保留 {summary['passed_count']}/{summary['input_count']} 条。报告文件 {receipt.name}")
     if not output:
         print("本轮没有可用的普通线路。已保留原配置。", file=sys.stderr)
         return 2
-    print(f"在 Clash Verge 中导入本地配置 {dest}")
+    print(f"在 Clash Verge 中导入本地配置 {dest.name}")
     return 0
 
 

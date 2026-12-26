@@ -2,7 +2,9 @@
 
 [下载复测脚本](https://lemonnova.github.io/free-clash-nodes/tools/client/local_adapt.py) · [自动选线订阅](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) · [查看或对比报告](https://lemonnova.github.io/free-clash-nodes/#local)
 
-发布端测得的速度，未必适用于你正在用的宽带。可以直接导入自动选线版，选「跨区自动」让 Mihomo 每 3 分钟检查最多 36 个候选。要逐条筛选整个订阅，请在实际使用网络上运行 `local_adapt.py`。
+线路名里的 MB/s 是发布端测得的下载速度。你当前使用的宽带和网络出口可能与发布端或其他用户不同，同一条线路的表现也会随时间变化。**本机工具在当前网络上检查 Google HTTPS 是否可用并测量请求延迟，不测本机网速或 UDP 可用性。**
+
+可以直接导入自动选线版，选「跨区自动」让 Mihomo 每 3 分钟检查最多 36 个候选。要逐条筛选整个订阅，请在实际使用的网络上运行 `local_adapt.py`。
 
 ## Windows 快速开始
 
@@ -10,32 +12,40 @@
 
 使用新版订阅时请同步更新脚本。本机复测保留订阅里的国内直连与 UDP 分流规则。测试通过表示 HTTPS 可用，语音、游戏等 UDP 服务仍取决于节点和客户端支持。
 
-在脚本所在的文件夹打开终端，按当前网络填写标签。
+首次运行和后续复测默认都从本项目的 GitHub Pages 在线下载 [auto.yaml](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml)。如需离线读取订阅，请提前保存这份文件，按下方说明指定文件路径。实际复测仍需联网访问 Google。
+
+在脚本所在的文件夹打开 PowerShell。网络标签由你自填，会写入报告。用「网络A」这样的代号，别填真实姓名、地址、工作单位或 Wi-Fi 名称。
 
 ```powershell
-py -3.12 -B -X utf8 local_adapt.py --label "网络 A"
+py -3.12 -B -X utf8 local_adapt.py --label "网络A"
 ```
 
-如果已将 `.py` 关联到 Python，也可以双击脚本，输入网络名称或按回车跳过。用 Windows 便携版时，解压后双击 `ClashLocal.exe` 即可运行。便携版自带 Python 运行环境，Mihomo 内核由本机提供。
+如果已将 `.py` 关联到 Python，也可以双击脚本，输入代号或按回车跳过。用 Windows 便携版时，解压后双击 `ClashLocal.exe` 即可运行。便携版自带 Python 运行环境，Mihomo 内核由本机提供。
 
-- 默认从本项目的 GitHub Pages 下载，超时或服务临时中断时尝试 [GitHub Raw 备用地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml)。两处更新时间可能相差几分钟。使用其他地址或本地文件时仅访问指定来源。
-- 下载仍然失败时，可在浏览器保存 [auto.yaml](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml)，再用 `--source auto.yaml` 指定文件。也可将文件拖到便携版程序图标上。
+- 默认地址超时或服务临时中断时，脚本会尝试 [GitHub Raw 备用地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml)。两处更新时间可能相差几分钟。指定其他订阅地址时只从该地址下载。
+- 要跳过订阅下载，将 `auto.yaml` 放在脚本所在文件夹，运行时加上 `--source auto.yaml`，也可将文件拖到便携版程序图标上。
 - 找不到内核时，指定内核路径，例如 `--binary ".\verge-mihomo.exe"`。双击运行时也可以把内核文件拖进提示窗口。
 - 在 Clash Verge 的「订阅」页导入生成的本地文件 `clash-local.yaml`。首次使用请选择「手动选择 → 跨区自动」。展开地区组可指定单条线路，点回「自动切换 · 地区名」恢复同地区故障转移。
 - 配置是这次测试的快照。换宽带或线路失效后，重新运行并导入新文件。本轮普通线路全失败时只写报告，已有配置会保留。
 
 ## 比较两条宽带
 
-1. 保存一份 `auto.yaml`，复制到两台电脑。尽量在相近时间、相同轮数下全量运行，避免把订阅变化误判成线路差异。
-2. 在各自的网络上执行下面的命令，修改标签和文件名。
+1. 两次复测使用同一份 `auto.yaml`。若使用两台电脑，将文件复制到各自的脚本目录。尽量在相近时段用相同轮数全量检测，避免把订阅更新或时段差异误判成宽带差异。
+2. 在第一条宽带上运行下面的命令。换到另一条宽带后，改用另一个代号和输出文件名再运行一次，保留两份报告。
 
 ```powershell
-py -3.12 -B -X utf8 local_adapt.py --source auto.yaml --label "网络 A" --output network-a.yaml
+py -3.12 -B -X utf8 local_adapt.py --source auto.yaml --label "网络A" --rounds 2 --output network-a.yaml
 ```
 
 3. 在[报告对比页](https://lemonnova.github.io/free-clash-nodes/#local)选择 `network-a.local-report.json`，再点「添加对比」选择另一份报告。页面按地区展示通过条数、受测条数和最低延迟。仅当订阅文件摘要和检测轮数一致、两边都是全量检测时，才显示通过率差值。
 
-报告保留自填标签、完成时间、来源文件 SHA-256、检查数量、失败原因统计和地区汇总。请用网络简称作标签。报告省略节点名、服务器地址、账号、密码和订阅链接。浏览器在本页读取所选文件，清空或关闭页面即可结束对比。生成的 YAML 含完整连接参数，请把 **JSON 报告** 用于比较。
+### 报告与分享
+
+对比页在浏览器本地读取所选 JSON 报告，清空或关闭页面即可结束对比。报告在本地读取，不代表复测程序全程离线。即使用本地订阅，程序也会通过受测线路发出 HTTPS 请求。
+
+报告省略节点名、服务器地址、账号、密码和订阅链接，但会保留自填标签、完成时间、来源文件 SHA-256、检查数量、失败原因统计和地区汇总。**请勿公开完整本机报告、终端截图或报告页面截图。** 订阅和本机生成的 YAML 都含线路连接参数，请勿公开这些文件。
+
+与他人交换结果时，只需摘录大致测试时段、轮数、受测条数、通过条数和地区最低延迟。结果只反映当时的网络状况，换宽带或隔一段时间后，请在当前网络重新检测。
 
 ## 检测和排序
 
@@ -53,7 +63,7 @@ py -3.12 -B -X utf8 local_adapt.py --source auto.yaml --label "网络 A" --outpu
 |---|---|
 | `--source` | 默认抓取本项目 `sub/auto.yaml`。也支持本项目的主配置、普通节点和亚洲子订阅的本地文件或 HTTPS 地址 |
 | `--binary` | 指定 Mihomo 可执行文件路径 |
-| `--label` | 自填网络名称，最多 40 个字符 |
+| `--label` | 自填网络代号，最多 40 个字符，会写入报告 |
 | `--output` | 生成的本地配置，默认 `clash-local.yaml` |
 | `--report` | 指定汇总文件，默认与输出配置同名，后缀为 `.local-report.json` |
 | `--workers` | 并发数 1 到 16，默认 6 |
