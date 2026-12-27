@@ -1,100 +1,90 @@
 # 当日节点测试结果
 
-完整测速开始于 2026-12-25T19:40:01+08:00（北京时间）。
-完整测速完成于 2026-12-25T21:29:52+08:00。
-Google 复核完成时间为 2026-12-27T19:03:52+08:00。下载速度和出口地区沿用原测量结果。
-晚间共复核 111 条，首轮通过 71 条，两轮均通过 71 条。谷歌耗时取两轮中较慢的一次。
-上一版 69 条普通线路中，本轮保留 69 条，另有 2 条恢复。
-本轮未通过 40 条，按每条线路最后一次检查统计，验证页 35 条、TLS 连接失败 5 条。
+完整测速开始于 2026-12-27T19:40:01+08:00（北京时间）。
+完整测速完成于 2026-12-27T21:29:44+08:00。
 速度为三轮含失败零值的中位下行；HTTPS 耗时包含连接和读取，不是 Ping。
 来源一栏列出抓到该节点的公开订阅仓库；完整链接见 [SOURCES.md](SOURCES.md)。
 
 谷歌一栏记录经对应节点访问 Google 的结果。仅发布连通检查通过的节点。
 
-同一实测出口保留一条。去重前 71 条，合并 0 条，最终 71 条。缺少出口证据时不合并。
+同一实测出口保留一条。去重前 65 条，合并 0 条，最终 65 条。缺少出口证据时不合并。
 公开报告用 `exit_group` 标记同一轮实测中的相同出口。不同轮次的编号各自独立。
 
 四个手动优选组都要求双目标连接 5/5、谷歌检查通过，且三轮下载均达标。网页优先要求 HTTPS 中位耗时、谷歌响应都不超过 1 秒，每轮至少 0.5 MB/s。视频优先要求两项耗时都不超过 1.5 秒，每轮至少 2 MB/s。亚洲优选取港、日、新、韩、台、澳，两项耗时都不超过 1.5 秒，每轮至少 0.5 MB/s。美国优选只看实测美国出口，两项耗时都不超过 1.5 秒，每轮至少 1 MB/s，优先稳定的高速线路。各优选组内同一已知出口只取一条。没有符合条件的节点时隐藏该组。这些结果只反映检测时的网络表现，视频平台和 AI 服务可用性需另行确认。
 
 | 节点 | 实测地区 | 谷歌 | 中位 MB/s | 三轮 MB/s | 连接成功 | HTTPS ms | 谷歌 ms | 优选组 | 来源 |
 |---|---|---|---:|---|---:|---:|---:|---|---|
-| 新加坡 3-6MB/s df9b4b | SG | 可用 | 3.325 | 3.325 / 3.658 / 3.303 | 5/5 | 2375 | 515 | — | 上代复测 |
-| 新加坡 1-3MB/s 331a11 | SG | 可用 | 1.274 | 1.274 / 1.287 / 0.977 | 5/5 | 2375 | 2202 | — | zhangkai/passcro |
-| 新加坡 <1MB/s e25a1b | SG | 可用 | 0.987 | 0.893 / 0.987 / 1.255 | 5/5 | 2375 | 2500 | — | zhangkai/passcro |
-| 新加坡 1-3MB/s 24d91a | SG | 可用 | 1.145 | 1.145 / 1.296 / 0.594 | 5/5 | 2359 | 2500 | — | Ruk1ng001/clash、zhangkai/passcro |
-| 新加坡 1-3MB/s 0d1a93 | SG | 可用 | 1.166 | 1.166 / 0.819 / 1.313 | 5/5 | 2437 | 2516 | — | zhangkai/passcro |
-| 新加坡 <1MB/s ee4f34 | SG | 可用 | 0.988 | 1.365 / 0.762 / 0.988 | 5/5 | 2703 | 2577 | — | zhangkai/passcro |
-| 新加坡 1-3MB/s cfbd92 | SG | 可用 | 1.243 | 1.243 / 0.722 / 1.258 | 5/5 | 2641 | 2390 | — | zhangkai/passcro |
-| 新加坡 1-3MB/s 76317e | SG | 可用 | 1.237 | 1.216 / 1.237 / 1.261 | 5/5 | 2469 | 2765 | — | Ruk1ng001/clash、zhangkai/passcro |
-| 新加坡 1-3MB/s 4694af | SG | 可用 | 1.106 | 1.106 / 1.094 / 1.196 | 5/5 | 2594 | 2843 | — | zhangkai/passcro |
-| 新加坡 1-3MB/s 23de07 | SG | 可用 | 1.188 | 1.188 / 1.208 / 0.875 | 5/5 | 2797 | 2594 | — | 上代复测、zhangkai/passcro |
-| 新加坡 1-3MB/s 0b994a | SG | 可用 | 1.111 | 0.811 / 1.111 / 1.199 | 5/5 | 2422 | 2780 | — | 上代复测、zhangkai/passcro |
-| 新加坡 1-3MB/s 0e702e | SG | 可用 | 1.240 | 1.240 / 1.258 / 0.675 | 5/5 | 2406 | 3000 | — | zhangkai/passcro |
-| 新加坡 <1MB/s 37d604 | SG | 可用 | 0.914 | 1.138 / 0.914 / 0.906 | 5/5 | 2031 | 3188 | — | 上代复测、zhangkai/passcro |
-| 新加坡 1-3MB/s 53164c | SG | 可用 | 1.172 | 1.177 / 1.172 / 1.161 | 5/5 | 2500 | 3296 | — | 上代复测、zhangkai/passcro |
-| 新加坡 1-3MB/s e6f1f4 | SG | 可用 | 1.228 | 1.153 / 1.231 / 1.228 | 5/5 | 2406 | 3608 | — | 上代复测、zhangkai/passcro |
-| 新加坡 <1MB/s 87895b | SG | 可用 | 0.859 | 0.844 / 0.859 / 0.989 | 5/5 | 2375 | 3875 | — | 上代复测、zhangkai/passcro |
-| 新加坡 1-3MB/s 2881ac | SG | 可用 | 1.191 | 1.358 / 1.191 / 0.401 | 5/5 | 2313 | 2343 | — | zhangkai/passcro |
-| 新加坡 1-3MB/s 8846f9 | SG | 可用 | 1.258 | 1.258 / 1.316 / 0.172 | 5/5 | 2375 | 2469 | — | zhangkai/passcro |
-| 新加坡 1-3MB/s 2d12c7 | SG | 可用 | 1.153 | 0.395 / 1.153 / 1.293 | 5/5 | 2390 | 2718 | — | zhangkai/passcro |
-| 新加坡 <1MB/s 28ff68 | SG | 可用 | 0.564 | 1.267 / 0.290 / 0.564 | 5/5 | 2562 | 3187 | — | 上代复测、Ruk1ng001/clash、zhangkai/passcro |
-| 巴西 1-3MB/s df230b | BR | 可用 | 1.547 | 0.919 / 1.754 / 1.547 | 5/5 | 1125 | 1141 | — | peasoft/NoMoreWalls、ermaozi/get_subscribe、Ruk1ng001/clash、Ruk1ng001/v2ray、cgp/list.yml、cgp/list.txt、ermaozi/v2ray、peasoft/raw.txt、zhangkai/passcro、node-sub-zixf、Pawdroid/sub、farshid78/all、snakem982/source、mahdibland/merged |
-| 巴西 1-3MB/s 287093 | BR | 可用 | 1.646 | 0.392 / 1.662 / 1.646 | 5/5 | 1484 | 2266 | — | cgp/list.yml、cgp/list.txt、zhangkai/passcro、snakem982/source、Telegram/vpnine1 |
-| 巴西 1-3MB/s f28340 | BR | 可用 | 1.290 | 1.290 / 1.323 / 0.086 | 5/5 | 1843 | 3702 | — | recent_pool_retest |
-| 德国 1-3MB/s de2fa1 | DE | 可用 | 2.107 | 2.107 / 2.509 / 2.107 | 5/5 | 1140 | 1219 | 视频优先 | peasoft/NoMoreWalls、cgp/list.yml、cgp/list.txt、peasoft/raw.txt、zhangkai/passcro、snakem982/source、MohammadBahemmat/all、Telegram/vpnine1 |
-| 德国 1-3MB/s ac79fd | DE | 可用 | 1.551 | 1.551 / 1.766 / 1.510 | 5/5 | 1469 | 1422 | — | 上代复测、zhangkai/passcro |
-| 德国 1-3MB/s 61aee7 | DE | 可用 | 1.293 | 1.293 / 1.610 / 0.564 | 5/5 | 1219 | 1344 | — | 上代复测 |
-| 德国 <1MB/s c962fb | DE | 可用 | 0.540 | 0.540 / 0.601 / 0.058 | 5/5 | 1485 | 1469 | — | zhangkai/passcro |
-| 法国 1-3MB/s adc915 | FR | 可用 | 1.862 | 1.862 / 1.377 / 1.969 | 5/5 | 1547 | 2280 | — | 上代复测 |
-| 法国 1-3MB/s cba865 | FR | 可用 | 1.869 | 1.869 / 0.095 / 2.142 | 5/5 | 1438 | 1625 | — | 上代复测 |
-| 英国 1-3MB/s eea57d | GB | 可用 | 1.199 | 1.199 / 1.954 / 1.076 | 5/5 | 1500 | 1500 | — | zhangkai/passcro |
-| 英国 1-3MB/s 38a6c4 | GB | 可用 | 1.277 | 0.872 / 1.418 / 1.277 | 5/5 | 1516 | 1547 | — | 上代复测 |
-| 英国 1-3MB/s 641d95 | GB | 可用 | 1.459 | 0.273 / 1.459 / 1.748 | 5/5 | 1469 | 1530 | — | 上代复测 |
-| 以色列 1-3MB/s b92f39 | IL | 可用 | 1.556 | 1.736 / 1.556 / 1.502 | 5/5 | 1719 | 1733 | — | recent_pool_retest |
-| 墨西哥 1-3MB/s 7c151e | MX | 可用 | 1.903 | 1.848 / 1.903 / 2.426 | 5/5 | 1000 | 1031 | — | zhangkai/passcro |
-| 荷兰 1-3MB/s a1920f | NL | 可用 | 1.747 | 1.662 / 1.822 / 1.747 | 5/5 | 1454 | 1281 | — | zhangkai/passcro |
-| 荷兰 1-3MB/s 588d51 | NL | 可用 | 1.556 | 1.575 / 1.556 / 1.502 | 5/5 | 1468 | 1485 | — | 上代复测、zhangkai/passcro |
-| 荷兰 1-3MB/s 927e73 | NL | 可用 | 1.438 | 1.451 / 1.438 / 1.036 | 5/5 | 1438 | 1453 | — | 上代复测 |
-| 荷兰 1-3MB/s 71cff6 | NL | 可用 | 1.754 | 1.803 / 1.754 / 1.741 | 5/5 | 1578 | 1609 | — | 上代复测、zhangkai/passcro |
-| 荷兰 1-3MB/s a54afb | NL | 可用 | 1.939 | 1.962 / 1.630 / 1.939 | 5/5 | 1578 | 1625 | — | 上代复测、Ruk1ng001/clash、zhangkai/passcro |
-| 荷兰 1-3MB/s baf84e | NL | 可用 | 1.542 | 1.575 / 1.510 / 1.542 | 5/5 | 1593 | 1733 | — | 上代复测、Ruk1ng001/clash |
-| 荷兰 1-3MB/s 24fc3c | NL | 可用 | 1.422 | 1.566 / 1.067 / 1.422 | 5/5 | 1500 | 1625 | — | 上代复测、Ruk1ng001/clash |
-| 荷兰 <1MB/s 30ba5a | NL | 可用 | 0.674 | 0.750 / 0.609 / 0.674 | 5/5 | 1641 | 1452 | — | 上代复测、Ruk1ng001/clash |
-| 荷兰 1-3MB/s e23b21 | NL | 可用 | 1.426 | 1.426 / 1.376 / 1.651 | 5/5 | 1672 | 1968 | — | Ruk1ng001/clash |
-| 荷兰 1-3MB/s 771b97 | NL | 可用 | 1.426 | 1.835 / 1.286 / 1.426 | 5/5 | 1688 | 1858 | — | 上代复测、Ruk1ng001/clash |
-| 荷兰 1-3MB/s ead290 | NL | 可用 | 1.947 | 0.973 / 1.947 / 2.107 | 5/5 | 1172 | 1797 | — | zhangkai/passcro |
-| 荷兰 1-3MB/s f1c97a | NL | 可用 | 1.222 | 1.222 / 0.536 / 1.369 | 5/5 | 1687 | 1858 | — | 上代复测、Ruk1ng001/clash |
-| 荷兰 1-3MB/s 3930a7 | NL | 可用 | 1.547 | 1.067 / 1.547 / 1.652 | 5/5 | 2421 | 1484 | — | 上代复测、Ruk1ng001/clash |
-| 荷兰 1-3MB/s f3dd62 | NL | 可用 | 1.502 | 1.502 / 0.400 / 1.652 | 5/5 | 1453 | 1734 | — | Ruk1ng001/clash |
-| 荷兰 1-3MB/s 0b85c0 | NL | 可用 | 1.306 | 1.585 / 0.066 / 1.306 | 5/5 | 1610 | 1686 | — | recent_pool_retest |
-| 荷兰 <1MB/s 9521c2 | NL | 可用 | 0.681 | 0.681 / 0.368 / 1.446 | 5/5 | 1375 | 2281 | — | Ruk1ng001/clash |
-| 罗马尼亚 1-3MB/s 046224 | RO | 可用 | 2.116 | 2.116 / 2.116 / 2.265 | 5/5 | 1468 | 1280 | 视频优先 | zhangkai/passcro |
-| 罗马尼亚 1-3MB/s 204edc | RO | 可用 | 1.962 | 1.822 / 1.962 / 2.510 | 5/5 | 1500 | 1436 | — | zhangkai/passcro |
-| 罗马尼亚 1-3MB/s 7139ea | RO | 可用 | 2.098 | 1.992 / 2.098 / 2.143 | 5/5 | 1360 | 1547 | — | Ruk1ng001/clash、zhangkai/passcro |
-| 罗马尼亚 1-3MB/s 5e9331 | RO | 可用 | 2.032 | 2.032 / 2.048 / 1.977 | 5/5 | 1469 | 1734 | — | 上代复测 |
-| 罗马尼亚 1-3MB/s 1174d8 | RO | 可用 | 1.862 | 1.862 / 1.772 / 2.024 | 5/5 | 1532 | 1484 | — | 上代复测、zhangkai/passcro |
-| 罗马尼亚 1-3MB/s 693ea8 | RO | 可用 | 1.925 | 2.082 / 1.925 / 1.742 | 5/5 | 1484 | 1672 | — | 上代复测 |
-| 罗马尼亚 1-3MB/s 2dabf2 | RO | 可用 | 2.064 | 1.646 / 2.349 / 2.064 | 5/5 | 1453 | 1703 | — | 上代复测、Ruk1ng001/clash |
-| 罗马尼亚 1-3MB/s 35f7c2 | RO | 可用 | 2.107 | 2.107 / 2.124 / 1.538 | 5/5 | 1437 | 1672 | — | 上代复测 |
-| 罗马尼亚 1-3MB/s 26d5d5 | RO | 可用 | 1.772 | 1.869 / 0.814 / 1.772 | 5/5 | 1343 | 1563 | — | 上代复测、Ruk1ng001/clash、zhangkai/passcro |
-| 美国 1-3MB/s 8c441a | US | 可用 | 1.992 | 1.992 / 2.000 / 1.985 | 5/5 | 1062 | 1047 | 美国优选 | 上代复测 |
-| 美国 1-3MB/s 43d723 | US | 可用 | 1.939 | 1.939 / 1.889 / 2.217 | 5/5 | 1204 | 1234 | 美国优选 | zhangkai/passcro |
-| 美国 1-3MB/s 6d6f02 | US | 可用 | 2.151 | 1.882 / 2.217 / 2.151 | 5/5 | 1000 | 1078 | 美国优选 | 上代复测、Barabama/merged、Ruk1ng001/clash |
-| 美国 1-3MB/s 12a108 | US | 可用 | 1.889 | 1.590 / 2.016 / 1.889 | 5/5 | 1078 | 1061 | 美国优选 | 上代复测、Barabama/merged、Ruk1ng001/clash、zhangkai/passcro |
-| 美国 1-3MB/s fcb9f6 | US | 可用 | 1.571 | 1.556 / 1.571 / 1.706 | 5/5 | 1188 | 1186 | 美国优选 | 上代复测、Ruk1ng001/clash |
-| 美国 1-3MB/s 0d2d7a | US | 可用 | 1.707 | 1.538 / 1.875 / 1.707 | 5/5 | 1078 | 1030 | 美国优选 | 上代复测、Barabama/merged、Ruk1ng001/clash |
-| 美国 1-3MB/s e3bc1e | US | 可用 | 2.099 | 2.317 / 2.099 / 1.492 | 5/5 | 1062 | 1016 | 美国优选 | zhangkai/passcro |
-| 美国 1-3MB/s 518e03 | US | 可用 | 1.679 | 1.679 / 2.040 / 1.446 | 5/5 | 1047 | 1063 | 美国优选 | 上代复测、zhangkai/passcro |
-| 美国 1-3MB/s 4bc1d6 | US | 可用 | 1.741 | 1.760 / 1.741 / 1.673 | 5/5 | 1297 | 1297 | 美国优选 | zhangkai/passcro |
-| 美国 <1MB/s fdb177 | US | 可用 | 0.811 | 0.916 / 0.707 / 0.811 | 5/5 | 1265 | 1733 | — | Barabama/merged、ermaozi/get_subscribe、Ruk1ng001/clash |
-| 美国 <1MB/s 522448 | US | 可用 | 0.699 | 0.699 / 0.953 / 0.627 | 5/5 | 1531 | 1750 | — | Barabama/merged、Ruk1ng001/clash |
-| 美国 <1MB/s 5315ec | US | 可用 | 0.895 | 0.895 / 1.030 / 0.762 | 5/5 | 1531 | 1859 | — | Barabama/merged、Ruk1ng001/clash |
+| 新加坡 1-3MB/s 28675e | SG | 可用 | 1.058 | 1.058 / 0.903 / 1.151 | 5/5 | 2000 | 2172 | — | ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 1-3MB/s 0b994a | SG | 可用 | 1.158 | 1.135 / 1.174 / 1.158 | 5/5 | 2375 | 2344 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 1-3MB/s 2881ac | SG | 可用 | 1.151 | 1.156 / 1.096 / 1.151 | 5/5 | 2407 | 2344 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 1-3MB/s 0d1a93 | SG | 可用 | 1.096 | 1.191 / 1.085 / 1.096 | 5/5 | 2407 | 2452 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 1-3MB/s 28ff68 | SG | 可用 | 1.062 | 1.062 / 1.062 / 1.125 | 5/5 | 2375 | 2358 | — | 上代复测、ermaozi/get_subscribe、Ruk1ng001/clash、zhangkai/passcro、mahdibland/merged |
+| 新加坡 1-3MB/s 331a11 | SG | 可用 | 1.103 | 1.103 / 1.261 / 0.938 | 5/5 | 2344 | 2358 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 1-3MB/s 8846f9 | SG | 可用 | 1.032 | 1.032 / 1.202 / 0.924 | 5/5 | 2360 | 2311 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 <1MB/s 53164c | SG | 可用 | 0.821 | 0.821 / 1.228 / 0.689 | 5/5 | 2437 | 2406 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 <1MB/s 4694af | SG | 可用 | 0.881 | 1.156 / 0.520 / 0.881 | 5/5 | 2313 | 2375 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 1-3MB/s e25a1b | SG | 可用 | 1.047 | 1.056 / 1.047 / 0.817 | 5/5 | 2547 | 2405 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 1-3MB/s e6f1f4 | SG | 可用 | 1.130 | 1.130 / 1.194 / 0.701 | 5/5 | 2859 | 2327 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 <1MB/s d59570 | SG | 可用 | 0.998 | 1.113 / 0.919 / 0.998 | 4/5 | 2484.0 | 2452 | — | ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 <1MB/s 2d12c7 | SG | 可用 | 0.866 | 0.866 / 0.754 / 1.130 | 4/5 | 2398.0 | 2375 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 <1MB/s 0e702e | SG | 可用 | 0.789 | 0.124 / 1.000 / 0.789 | 5/5 | 2406 | 2469 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 1-3MB/s 0dd74f | SG | 可用 | 1.188 | 1.188 / 0.000 / 1.213 | 5/5 | 2359 | 2344 | — | ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 新加坡 1-3MB/s 23de07 | SG | 可用 | 1.140 | 1.222 / 0.000 / 1.140 | 5/5 | 2390 | 2266 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 比利时 1-3MB/s f8a2e7 | BE | 可用 | 2.048 | 2.328 / 2.048 / 2.024 | 5/5 | 1219 | 1233 | 视频优先 | MohammadBahemmat/all |
+| 巴西 1-3MB/s 6c32b9 | BR | 可用 | 1.571 | 1.143 / 1.571 / 1.595 | 5/5 | 1109 | 1141 | — | Barabama/merged、ermaozi/get_subscribe、ermaozi/v2ray、node-sub-zixf、farshid78/all、snakem982/source、MohammadBahemmat/all、mahdibland/merged、Telegram/vpnine1 |
+| 巴西 1-3MB/s 0f2adb | BR | 可用 | 1.341 | 1.571 / 1.043 / 1.341 | 5/5 | 1156 | 1172 | — | farshid78/all、MohammadBahemmat/all |
+| 巴西 1-3MB/s f28340 | BR | 可用 | 1.099 | 1.261 / 1.099 / 0.240 | 5/5 | 1829 | 1890 | — | 上代复测 |
+| 加拿大 1-3MB/s a6a825 | CA | 可用 | 2.509 | 2.359 / 2.599 / 2.509 | 5/5 | 1516 | 1390 | — | MohammadBahemmat/all、Telegram/ShareCentrePro |
+| 德国 1-3MB/s 1afcbb | DE | 可用 | 2.255 | 2.255 / 2.680 / 2.217 | 5/5 | 797 | 890 | 网页优先、视频优先 | snakem982/source、MohammadBahemmat/all、Telegram/vpnine1 |
+| 德国 1-3MB/s b10443 | DE | 可用 | 1.310 | 1.310 / 1.910 / 0.994 | 5/5 | 922 | 827 | 网页优先 | MohammadBahemmat/all |
+| 德国 1-3MB/s de2fa1 | DE | 可用 | 2.404 | 2.107 / 2.510 / 2.404 | 5/5 | 1156 | 1156 | 视频优先 | 上代复测、peasoft/NoMoreWalls、Barabama/merged、ermaozi/get_subscribe、mfuu/sub.yaml、mfuu/sub、cgp/list.yml、cgp/list.txt、ALIILAPRO/v2ray、ermaozi/v2ray、peasoft/raw.txt、roosterkid/vless、zhangkai/passcro、node-sub-zixf、Barabama/merged.txt、farshid78/all、snakem982/source、MohammadBahemmat/all、go4sharing/sub |
+| 德国 1-3MB/s 61aee7 | DE | 可用 | 1.153 | 0.986 / 1.153 / 1.422 | 5/5 | 1188 | 1016 | — | 上代复测 |
+| 德国 1-3MB/s ac79fd | DE | 可用 | 1.542 | 1.784 / 1.542 / 1.510 | 5/5 | 1484 | 1327 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 德国 1-3MB/s 19de6e | DE | 可用 | 2.099 | 0.393 / 2.099 / 2.348 | 5/5 | 1016 | 921 | — | MohammadBahemmat/all、Telegram/vpnine1、Telegram/soskeynet |
+| 德国 1-3MB/s 28846a | DE | 可用 | 2.560 | 0.318 / 3.281 / 2.560 | 5/5 | 1594 | 4218 | — | farshid78/all |
+| 德国 1-3MB/s fe4b52 | DE | 可用 | 1.283 | 1.283 / 0.000 / 1.373 | 5/5 | 1062 | 4516 | — | peasoft/NoMoreWalls、cgp/list.yml、cgp/list.txt、peasoft/raw.txt、node-sub-zixf、farshid78/all、snakem982/source、Alirewa/config、MohammadBahemmat/all、mahdibland/merged |
+| 爱沙尼亚 1-3MB/s 37fd93 | EE | 可用 | 1.538 | 1.590 / 1.538 / 1.270 | 5/5 | 1125 | 1125 | — | Barabama/merged、ermaozi/get_subscribe、ermaozi/v2ray、node-sub-zixf、snakem982/source |
+| 法国 1-3MB/s 67b649 | FR | 可用 | 1.580 | 1.580 / 0.042 / 1.600 | 5/5 | 1250 | 3203 | — | Ruk1ng001/clash |
+| 英国 1-3MB/s 641d95 | GB | 可用 | 1.542 | 1.542 / 1.662 / 1.459 | 5/5 | 1500 | 1452 | — | 上代复测 |
+| 英国 1-3MB/s eea57d | GB | 可用 | 1.862 | 1.842 / 1.889 / 1.862 | 5/5 | 1563 | 2125 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 以色列 1-3MB/s b92f39 | IL | 可用 | 1.446 | 1.446 / 1.012 / 1.510 | 5/5 | 1609 | 1625 | — | 上代复测 |
+| 哈萨克斯坦 1-3MB/s 10c40d | KZ | 可用 | 1.706 | 1.706 / 0.112 / 1.724 | 5/5 | 1609 | 1609 | — | MohammadBahemmat/all |
+| 墨西哥 1-3MB/s 7c151e | MX | 可用 | 2.143 | 1.925 / 2.143 / 2.179 | 5/5 | 1015 | 1077 | — | 上代复测、Barabama/merged、ermaozi/get_subscribe、mfuu/sub.yaml、mfuu/sub、Surfboardv2ray/tg、ALIILAPRO/v2ray、ermaozi/v2ray、roosterkid/vless、zhangkai/passcro、node-sub-zixf、Barabama/merged.txt、farshid78/all、snakem982/source、MohammadBahemmat/all |
+| 尼日利亚 1-3MB/s 365e68 | NG | 可用 | 1.662 | 1.662 / 1.712 / 1.542 | 5/5 | 1390 | 1233 | — | peasoft/NoMoreWalls、peasoft/raw.txt、node-sub-zixf、farshid78/all、MohammadBahemmat/all、mahdibland/merged、Telegram/vpnine1、Telegram/soskeynet |
+| 荷兰 1-3MB/s ac5f34 | NL | 可用 | 2.416 | 2.416 / 1.772 / 2.438 | 5/5 | 1000 | 1000 | 网页优先 | Barabama/merged、cgp/list.txt、Surfboardv2ray/tg、peasoft/raw.txt、node-sub-zixf、farshid78/all、MohammadBahemmat/all |
+| 荷兰 1-3MB/s 588d51 | NL | 可用 | 1.790 | 1.520 / 1.803 / 1.790 | 5/5 | 1422 | 1500 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 荷兰 1-3MB/s 927e73 | NL | 可用 | 1.542 | 1.759 / 1.028 / 1.542 | 5/5 | 1438 | 1452 | — | 上代复测 |
+| 荷兰 1-3MB/s 9521c2 | NL | 可用 | 1.326 | 1.326 / 1.493 / 0.825 | 5/5 | 1422 | 1438 | — | 上代复测、Ruk1ng001/clash |
+| 荷兰 1-3MB/s 71cff6 | NL | 可用 | 1.910 | 1.910 / 1.580 / 2.151 | 5/5 | 1563 | 1702 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 荷兰 1-3MB/s 117e7e | NL | 可用 | 1.862 | 2.133 / 1.277 / 1.862 | 5/5 | 1687 | 1656 | — | ermaozi/get_subscribe、mahdibland/merged |
+| 荷兰 1-3MB/s 0b85c0 | NL | 可用 | 1.277 | 1.399 / 1.277 / 1.069 | 5/5 | 1578 | 1608 | — | 上代复测 |
+| 荷兰 1-3MB/s 771b97 | NL | 可用 | 1.651 | 1.690 / 1.636 / 1.651 | 5/5 | 1422 | 1827 | — | 上代复测、Ruk1ng001/clash |
+| 荷兰 1-3MB/s 3930a7 | NL | 可用 | 1.166 | 1.488 / 1.166 / 0.449 | 5/5 | 1656 | 1422 | — | 上代复测、Ruk1ng001/clash |
+| 荷兰 1-3MB/s 24fc3c | NL | 可用 | 1.286 | 1.286 / 1.497 / 0.123 | 5/5 | 1703 | 1422 | — | 上代复测、Ruk1ng001/clash |
+| 荷兰 1-3MB/s baf84e | NL | 可用 | 1.566 | 0.122 / 1.651 / 1.566 | 5/5 | 1421 | 1609 | — | 上代复测、Ruk1ng001/clash |
+| 荷兰 1-3MB/s e23b21 | NL | 可用 | 1.076 | 1.076 / 1.362 / 0.000 | 5/5 | 1671 | 1453 | — | 上代复测、Ruk1ng001/clash |
+| 波兰 1-3MB/s d12654 | PL | 可用 | 1.571 | 1.571 / 1.932 / 1.538 | 5/5 | 1297 | 1406 | — | ermaozi/get_subscribe、cgp/list.txt、ermaozi/v2ray、peasoft/raw.txt、node-sub-zixf、snakem982/source |
+| 罗马尼亚 1-3MB/s 693ea8 | RO | 可用 | 2.064 | 2.064 / 2.064 / 2.024 | 5/5 | 1468 | 1437 | 视频优先 | 上代复测 |
+| 罗马尼亚 1-3MB/s 046224 | RO | 可用 | 1.869 | 1.724 / 1.869 / 2.348 | 5/5 | 1453 | 1358 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 罗马尼亚 1-3MB/s fd0c53 | RO | 可用 | 1.657 | 1.657 / 1.939 / 0.729 | 5/5 | 1500 | 1250 | — | Ruk1ng001/clash |
+| 罗马尼亚 1-3MB/s 2dabf2 | RO | 可用 | 1.903 | 2.179 / 1.296 / 1.903 | 5/5 | 1469 | 2155 | — | 上代复测、Ruk1ng001/clash |
+| 罗马尼亚 1-3MB/s 7139ea | RO | 可用 | 2.024 | 2.024 / 2.056 / 1.605 | 5/5 | 1422 | 2968 | — | 上代复测、ermaozi/get_subscribe、Ruk1ng001/clash、zhangkai/passcro、mahdibland/merged |
+| 罗马尼亚 1-3MB/s 204edc | RO | 可用 | 1.106 | 0.000 / 2.486 / 1.106 | 5/5 | 1531 | 1609 | — | 上代复测、ermaozi/get_subscribe、zhangkai/passcro、mahdibland/merged |
+| 美国 1-3MB/s daa6ad | US | 可用 | 1.910 | 1.910 / 1.842 / 2.064 | 5/5 | 1156 | 1172 | 美国优选 | Barabama/merged、ermaozi/get_subscribe、Ruk1ng001/clash、zhangkai/passcro、mahdibland/merged |
+| 美国 1-3MB/s e3bc1e | US | 可用 | 1.822 | 1.822 / 1.748 / 2.016 | 5/5 | 1063 | 1078 | 美国优选 | 上代复测、Barabama/merged、ermaozi/get_subscribe、zhangkai/passcro |
+| 美国 1-3MB/s 6d6f02 | US | 可用 | 1.701 | 1.237 / 1.701 / 1.970 | 5/5 | 1078 | 1046 | 美国优选 | 上代复测、Barabama/merged、Ruk1ng001/clash |
+| 美国 1-3MB/s 0d2d7a | US | 可用 | 1.816 | 1.816 / 1.848 / 1.036 | 5/5 | 1047 | 1030 | 美国优选 | 上代复测、Barabama/merged、Ruk1ng001/clash |
+| 美国 1-3MB/s b9d832 | US | 可用 | 2.753 | 2.798 / 1.809 / 2.753 | 5/5 | 1047 | 1438 | 美国优选 | Barabama/merged、cgp/list.txt、Barabama/merged.txt、MohammadBahemmat/all、Telegram/proxy_online_net |
+| 美国 <1MB/s 12da87 | US | 可用 | 0.618 | 0.203 / 0.618 / 0.795 | 5/5 | 984 | 813 | — | farshid78/all |
+| 美国 1-3MB/s c9b0bd | US | 可用 | 2.116 | 0.000 / 2.498 / 2.116 | 5/5 | 859 | 875 | — | peasoft/NoMoreWalls、cgp/list.yml、cgp/list.txt、Surfboardv2ray/tg、ALIILAPRO/v2ray、peasoft/raw.txt、roosterkid/vless、node-sub-zixf、farshid78/all、MohammadBahemmat/all、Telegram/vpnine1、Telegram/soskeynet |
+| 美国 1-3MB/s 30a49f | US | 可用 | 1.595 | 1.595 / 1.753 / 0.436 | 5/5 | 1078 | 1125 | — | Barabama/merged、ermaozi/get_subscribe、zhangkai/passcro |
+| 美国 1-3MB/s 3c61ff | US | 可用 | 2.073 | 2.073 / 0.164 / 2.266 | 5/5 | 1234 | 1375 | — | MohammadBahemmat/all |
 
 ## 淘汰统计
 
-{"google_unreachable": 68, "slow_or_download_unstable": 45, "duplicate_exit": 3, "final_recheck_failed": 2, "runtime_untested": 199, "prescreen_unavailable": 4, "invalid_config": 35, "prescreen_skipped_dead_endpoint": 6044, "prescreen_failed": 12631, "connection_or_region_failed": 40, "exit_in_excluded_region": 5}
+{"google_unreachable": 72, "download_connection_failed": 12, "slow_or_download_unstable": 33, "download_source_unavailable": 2, "final_recheck_failed": 3, "runtime_untested": 199, "invalid_config": 68, "prescreen_unavailable": 2, "prescreen_skipped_dead_endpoint": 6835, "prescreen_failed": 11911, "exit_in_excluded_region": 4, "connection_or_region_failed": 39}
 
-下载测试累计读取 3491683280 字节。
-URI 保守导出 3 个，无法无损表达 68 个；完整节点以 YAML 为准。
-其中 v2rayN 可导入 3 个（亚洲 0 个）；http 类节点 v2rayN 不支持该协议，只保留在 YAML 中。
+下载测试累计读取 3347313601 字节。
+URI 保守导出 10 个，无法无损表达 55 个；完整节点以 YAML 为准。
+其中 v2rayN 可导入 10 个（亚洲 0 个）；http 类节点 v2rayN 不支持该协议，只保留在 YAML 中。
 本轮按出口地区排除 0 个（排除地区：CN）。
