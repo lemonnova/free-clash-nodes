@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <strong>58 / 65</strong> 条普通线路通过　·　<strong>16</strong> 个地区　·　亚洲高速 <strong>0</strong> 条<br><sub>其中 41 条为 HTTP 代理，仅支持 TCP；语音和游戏需另测支持 UDP 的节点。</sub><br>
-  <sub>Google 晚间两轮复核 · 2026-12-27 21:43（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>55 / 65</strong> 条普通线路通过　·　<strong>16</strong> 个地区　·　亚洲高速 <strong>0</strong> 条<br><sub>其中 40 条为 HTTP 代理，仅支持 TCP；语音和游戏需另测支持 UDP 的节点。</sub><br>
+  <sub>Google 晚间两轮复核 · 2026-12-27 23:33（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速上手：选一个订阅直接用
@@ -57,7 +57,7 @@ https://lemonnova.github.io/free-clash-nodes/clash.yaml
 
 小火箭需要**分两步**导入（节点与分流规则分开管理）：
 
-**第 1 步：导入节点订阅**（当前 16 条兼容线路）
+**第 1 步：导入节点订阅**（当前 15 条兼容线路）
 
 在 Safari 打开网页点「导入小火箭」；若未跳转，在小火箭首页 → ＋ → 类型选 `Subscribe` → 粘贴下方地址 → 保存。
 
@@ -69,7 +69,7 @@ https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
 
 二维码请用小火箭 App 内扫码。系统相机打开网页时，复制网址后按上方步骤添加。
 
-[节点订阅 · 第三方转发（大陆备用）](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [旧版兼容 Base64（8 条）](https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64)
+[节点订阅 · 第三方转发（大陆备用）](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [旧版兼容 Base64（7 条）](https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64)
 
 两个节点地址任选一个。YAML 支持 HTTPS 代理。若 YAML 解析失败或显示 0 个节点，可试 Base64 兼容版，协议和线路数量可能较少。小火箭订阅只收录通过 Google 检测且无需跳过证书验证的兼容线路。
 
@@ -112,7 +112,9 @@ URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路可使用 Clash 配置
 
 中国大陆网络直接访问 GitHub Pages（`lemonnova.github.io`）或 GitHub Raw（`raw.githubusercontent.com`）经常超时。导入或更新订阅失败时，请优先复制下方 **第三方转发（gh-proxy）** 地址；代理连通后也可换回 GitHub Pages / Raw。
 
-> **提示**：下方代码块使用 `gh-proxy.com`，超时可在表格里选同一行的 `ghproxy.net`。转发服务能看到下载请求，内容可能延迟更新。仅用于本项目的公开地址。下方仅列出本轮有可用线路的订阅。
+> 下方代码块使用 `gh-proxy.com`，超时可在表格里选同一行的 `ghproxy.net`。如果浏览器能下载，客户端却超时，更新请求可能经过了失效节点。若客户端支持，可只为这条公开订阅选择直连更新。
+>
+> 转发服务能看到下载请求和来源 IP，内容可能延迟更新。仅用于本项目的公开地址。下方仅列出本轮有内容的文件。
 
 **跨区自动（第三方转发，推荐）**
 
@@ -181,7 +183,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 
 ## 本轮记录与技术细则
 
-**本轮记录（北京时间）**　三轮下载测速完成于 2026-12-27 21:29。2026-12-27 21:43 复核完成，首轮通过 59 条，两轮均通过 58 条。上一版 65 条中保留 58 条，另有 0 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
+**本轮记录（北京时间）**　三轮下载测速完成于 2026-12-27 21:29。2026-12-27 23:33 复核完成，首轮通过 56 条，两轮均通过 55 条。上一版 58 条中保留 54 条，另有 1 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
 
 <details>
 <summary><strong>发布端测速与筛选细则</strong> · 门槛、复核节奏、命名规则与跨区候选口径</summary>
@@ -201,7 +203,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 
 本轮候选来自公开订阅源。 [来源审计](SOURCES.md)列出公开来源与解析结果。「上代复测」表示曾发布的线路本轮复测后继续入选。抓取可经本地代理，节点测试各自独立连接目标。
 
-当前跨区自动包含 36 条候选、覆盖 16 个地区，其中 22 条连续入选且三轮达标，分布在 28 组入口。
+当前跨区自动包含 36 条候选、覆盖 16 个地区，其中 23 条连续入选且三轮达标，分布在 27 组入口。
 
 跨区自动每 3 分钟用 Google 204 复查最多 36 条候选。选线时先覆盖各地区，兼顾不同协议和连续入选的线路，尽量分散共用账号与同一网段的入口。
 
