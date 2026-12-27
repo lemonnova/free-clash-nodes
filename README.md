@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>72 / 72</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br><sub>其中 64 条为 HTTP 代理，只支持 TCP。语音和游戏需另测 UDP。</sub><br>
-  <sub>Google 检测 · 2026-12-27 04:35（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <sub>Google 检测 · 2026-12-27 08:36（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 面向中国大陆实际使用
