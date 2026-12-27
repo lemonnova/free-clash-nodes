@@ -7,48 +7,59 @@
 </p>
 
 <p align="center">
-  <strong>69 / 72</strong> 条普通线路通过　·　<strong>9</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br><sub>其中 63 条为 HTTP 代理，只支持 TCP。语音和游戏需另测 UDP。</sub><br>
-  <sub>Google 检测 · 2026-12-27 12:36（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  每天自动抓取公开代理并实测筛选，提供可直接导入 <strong>Clash / Shadowrocket / v2rayN</strong> 的免费订阅，内置国内直连分流。
 </p>
 
-## 面向中国大陆实际使用
+<p align="center">
+  <strong>69 / 72</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br><sub>其中 63 条为 HTTP 代理，仅支持 TCP；语音和游戏需另测支持 UDP 的节点。</sub><br>
+  <sub>Google 检测 · 2026-12-27 16:33（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+</p>
 
-| 使用场景 | 怎么选 |
-| --- | --- |
-| 晚上打开就超时 | 晚间用新连接复核两轮，白天再测同一批线路。看[本轮通过数和失败原因](NODES.md)。 |
-| 测延迟有数字，Google 却打不开 | 除了测 204，还检查首页内容。遇到跳转、验证页或证书错误就淘汰。可用[本机复测](tools/client/)在当前网络重查。 |
-| 换了宽带，原来能用的节点失效 | [用自己的宽带复测](https://lemonnova.github.io/free-clash-nodes/#local)，把本机通过的线路导出为配置，或对比两份报告。 |
-| 微信、支付或视频 App 走了代理 | 使用[国内直连规则](rules/SOURCES.md)。从 Telegram 打开的微信文章也按域名匹配。[小火箭需单独导入分流配置](https://lemonnova.github.io/free-clash-nodes/#shadowrocket)。 |
-| 想固定地区又怕掉线 | [主配置](https://lemonnova.github.io/free-clash-nodes/clash.yaml)默认在所选地区内切换，也可锁定单条线路。[跨区自动](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml)按本机延迟选线。 |
+## 快速上手：选一个订阅直接用
 
-**本轮记录（北京时间）**　三轮下载测速完成于 2026-12-25 21:29。2026-12-26 23:33 晚间两轮通过 72 条，最近复测通过 69 条。上一版 72 条中保留 69 条，另有 0 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
+| 你的设备 / 客户端 | 推荐订阅 | 说明 |
+| --- | --- | --- |
+| **Clash / Mihomo**（新手推荐）<br>Clash Verge / Clash Meta / Mihomo Party 等 | [跨区自动版（sub/auto.yaml）](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | 默认跨地区按本机延迟自动择优，省心 |
+| **Clash / Mihomo**（固定地区）<br>同上 | [主配置（clash.yaml）](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | 手选香港/日本/美国等，断线仅在同区切换，含 Gemini 分流 |
+| **iPhone / iPad**<br>Shadowrocket（小火箭） | 见下方「小火箭」两步教程 | 需分两步导入：节点订阅 + 国内直连分流配置 |
+| **v2rayN / v2rayNG** | [v2rayN 订阅（Base64）](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) | 仅含兼容协议节点列表，不含分流规则 |
 
-## 快速使用
+> **必看（Clash / Mihomo 系列）**：导入或更新订阅后，请切换为 **规则模式（Rule）**。微信、支付宝、淘宝、抖音、哔哩哔哩等常用国内服务默认直连；如果开启「全局模式」，国内流量也会绕代理。
 
-手机导入或更新 Clash 订阅后，请选 **规则模式**。微信、支付宝、淘宝、抖音、哔哩哔哩等常用国内服务默认直连。全局模式会绕过分流规则。
+### 1. Clash / Mihomo 与 v2rayN（Windows / macOS / Android）
 
-点二维码放大扫码，或在[网页订阅面板](https://lemonnova.github.io/free-clash-nodes/#subscriptions)复制地址。默认使用 GitHub Pages。
+点二维码可放大扫码，或在[网页订阅面板](https://lemonnova.github.io/free-clash-nodes/#subscriptions)一键复制（默认使用 GitHub Pages）。
 
 <div align="center">
 
-| [跨区自动](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | [主配置](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | [v2rayN](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) |
+| [跨区自动（新手推荐）](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | [主配置（固定地区）](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | [v2rayN（Base64）](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) |
 | :---: | :---: | :---: |
 | <a href="docs/images/auto.png"><img src="docs/images/auto.png" width="196" alt="自动选线版订阅二维码"></a> | <a href="docs/images/clash.png"><img src="docs/images/clash.png" width="196" alt="Clash 主配置订阅二维码"></a> | <a href="docs/images/v2rayn.png"><img src="docs/images/v2rayn.png" width="196" alt="v2rayN订阅二维码"></a> |
-| 36 条候选 · 9 个地区<br>其中 26 条连续入选且三轮达标<br>分布在 25 组入口 | 同区切换 | Base64 |
+| 36 条候选 · 10 个地区<br>自动按本机延迟择优 | 固定地区<br>同区断线自动切 | 仅节点列表<br>不含分流规则 |
 
 </div>
 
-**首次使用 Mihomo**，添加远程配置并粘贴自动选线版地址，然后在「手动选择」中点「跨区自动」。
+**方式 A：跨区自动（首次使用推荐）** — 在客户端添加远程配置并粘贴下方地址，导入后在「手动选择」中点「跨区自动」。
 
 ```text
 https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml
 ```
 
-**旧订阅更新失败时**，从[订阅面板](https://lemonnova.github.io/free-clash-nodes/#subscriptions)复制同一版本的 Pages 地址。编辑原订阅，替换 URL，保存后点「更新」。Pages 超时时可切回 GitHub Raw。[跨区自动](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) · [主配置](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml)
+**方式 B：主配置（固定地区）** — 想固定香港、日本、美国等地区时粘贴下方地址，导入后在「手动选择」里选地区即可；内置 Gemini 专项分流。
 
-### iPhone / iPad · Shadowrocket 小火箭
+```text
+https://lemonnova.github.io/free-clash-nodes/clash.yaml
+```
 
-**添加节点**　14 条。在 Safari 点网页的「导入小火箭」；未跳转时，首页 → ＋ → 类型选 `Subscribe` → 粘贴 URL → 保存。
+**大陆网络连不上 GitHub Pages 或旧订阅更新失败？** 直接看下方单独列出的 **「备用订阅地址」**（第三方转发更易直连），或从[订阅面板](https://lemonnova.github.io/free-clash-nodes/#subscriptions)复制地址、编辑原订阅替换 URL 并保存后点「更新」：[跨区自动 · 第三方转发](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) · [主配置 · 第三方转发](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) · [跨区自动 Raw](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) · [主配置 Raw](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml)。
+
+### 2. iPhone / iPad · Shadowrocket 小火箭
+
+小火箭需要**分两步**导入（节点与分流规则分开管理）：
+
+**第 1 步：导入节点订阅**（当前 14 条兼容线路）
+
+在 Safari 打开网页点「导入小火箭」；若未跳转，在小火箭首页 → ＋ → 类型选 `Subscribe` → 粘贴下方地址 → 保存。
 
 ```text
 https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
@@ -58,26 +69,22 @@ https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
 
 二维码请用小火箭 App 内扫码。系统相机打开网页时，复制网址后按上方步骤添加。
 
-[节点订阅 Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [旧版兼容 Base64（2 条）](https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64)
+[节点订阅 · 第三方转发（大陆备用）](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [旧版兼容 Base64（2 条）](https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64)
 
 两个节点地址任选一个。YAML 支持 HTTPS 代理。若 YAML 解析失败或显示 0 个节点，可试 Base64 兼容版，协议和线路数量可能较少。小火箭订阅只收录通过 Google 检测且无需跳过证书验证的兼容线路。
 
-**设置国内直连**　「配置」→ ＋ → 粘贴下方地址 → 下载 → 点文件选「使用配置」。回首页把「全局路由」设为「配置」。
+**第 2 步：导入国内直连分流配置**（避免微信、支付等走代理）
+
+小火箭底部点「配置」→ ＋ → 粘贴下方地址 → 下载 → 点击文件选「使用配置」→ 回到首页将「全局路由」设为 **「配置」**。
 
 ```text
 https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.conf
 ```
 
-[分流配置 Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) · 这份文件只包含分流规则。
+[分流配置 · 第三方转发（大陆备用）](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) · [Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) · 这份文件只包含分流规则，不含节点。
 
 <details>
-<summary><strong>订阅选择</strong> · 主配置、亚洲、高速、URI 和 Base64 地址</summary>
-
-**Clash / Mihomo 主配置**
-
-```text
-https://lemonnova.github.io/free-clash-nodes/clash.yaml
-```
+<summary><strong>更多订阅地址</strong> · v2rayN、亚洲专选、亚洲高速、URI 与 Base64</summary>
 
 **v2rayN / v2rayNG**
 
@@ -87,8 +94,8 @@ https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64
 
 | 文件 | 用途 |
 | --- | --- |
-| [clash.yaml](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | 主配置，按地区选线，含 Gemini 专项分流 |
 | [sub/auto.yaml](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | 自动选线版，支持跨区择优和手选地区 |
+| [clash.yaml](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | 主配置，按地区选线，含 Gemini 专项分流 |
 | [sub/nodes.yaml](https://lemonnova.github.io/free-clash-nodes/sub/nodes.yaml) | 普通实测节点及分流规则 |
 | [sub/asia.yaml](https://lemonnova.github.io/free-clash-nodes/sub/asia.yaml) | 香港、日本、新加坡、韩国、台湾、澳门 |
 | [sub/asia-fast.yaml](https://lemonnova.github.io/free-clash-nodes/sub/asia-fast.yaml) | 亚洲线路中三轮下载中位数达到 2.0 MB/s 的节点 |
@@ -101,26 +108,35 @@ URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路可使用 Clash 配置
 
 </details>
 
-## 怎么选线路
+## 备用订阅地址（中国大陆直连：第三方转发与 GitHub Raw）
 
-[![三种选线方式。跨区自动按本机延迟择优，手选地区只在同区切换，指定节点后可点回自动切换。](docs/images/routing.png)](https://lemonnova.github.io/free-clash-nodes/#subscriptions)
+中国大陆网络直接访问 GitHub Pages（`lemonnova.github.io`）或 GitHub Raw（`raw.githubusercontent.com`）经常超时。导入或更新订阅失败时，请优先复制下方 **第三方转发（gh-proxy）** 地址；代理连通后也可换回 GitHub Pages / Raw。
 
-想固定地区时，在「手动选择」里点地区名。展开该地区可指定单条线路，点回 **自动切换 · 地区名** 恢复同区故障转移。全区失效时，可手动选其他地区。
+> **提示**：第三方转发为公共加速服务，偶尔可能限速、波动或比源站晚几分钟更新。下方仅列出本轮有可用线路的订阅。
 
-### 换了网络，很多节点超时？
+**跨区自动（第三方转发，推荐）**
 
-1. 在实际使用的宽带上运行 [本机复测工具](https://github.com/lemonnova/free-clash-nodes/tree/main/tools/client)，默认检查两轮 Google 204 和首页。
-2. 将生成的 `clash-local.yaml` 导入 Clash Verge。工具会按本机延迟排序，移除没有可用线路的地区。
-3. 在[报告对比页](https://lemonnova.github.io/free-clash-nodes/#local)打开 `.local-report.json`，查看各地区通过数、最低延迟和失败原因。报告只在浏览器本地读取。
+```text
+https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml
+```
 
-网络标签可用 A、B 代替。交流时只摘录时段、条数等匿名汇总。请勿公开完整 JSON 报告、YAML 配置或检测截图。原始个人日志不会发布。
+**主配置（第三方转发，固定地区）**
 
-<details>
-<summary>查看备用地址和测速筛选细则</summary>
+```text
+https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml
+```
 
-### 备用订阅地址
+**小火箭节点订阅（第三方转发）**
 
-GitHub Pages 和 GitHub Raw 的更新时间可能相差几分钟。第三方转发服务可能限速或缓存旧文件。表中仅列出本轮有可用线路的订阅。
+```text
+https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml
+```
+
+**小火箭国内直连分流配置（第三方转发）**
+
+```text
+https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf
+```
 
 | 文件 | GitHub Raw | 第三方转发 |
 | --- | --- | --- |
@@ -136,7 +152,40 @@ GitHub Pages 和 GitHub Raw 的更新时间可能相差几分钟。第三方转�
 | `sub/shadowrocket.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.b64) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.b64) |
 | `sub/shadowrocket.conf` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) | [第三方地址](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) |
 
-### 发布端如何检测
+## 导入后怎么选线路？
+
+[![三种选线方式。跨区自动按本机延迟择优，手选地区只在同区切换，指定节点后可点回自动切换。](docs/images/routing.png)](https://lemonnova.github.io/free-clash-nodes/#subscriptions)
+
+- **跨区自动**（仅 `sub/auto.yaml`）：在「手动选择」里点「跨区自动」，客户端会定期测速并自动切换到当前最快的节点。
+- **固定地区**（默认推荐）：在「手动选择」里点地区名（如香港、日本、美国），默认开启 **自动切换 · 地区名**，线路失效时只在同地区内自动切换；全区失效时可手动换其他地区。
+- **锁定单条线路**：展开对应地区并点选具体节点即可固定；想恢复自动切换，点回 **自动切换 · 地区名** 即可。
+
+节点名采用「中文地区 + 速度档 + 稳定身份」（例如 `香港 1-3MB/s 20d737`）。速度档分为 `<1`、`1-3`、`3-6`、`6-10`、`10+ MB/s`（含下限、不含上限），同一档内重测不会改名，以免客户端里已选的节点失效；精确速度见[实测清单](NODES.md)的「中位 MB/s」列。
+
+## 常见问题与本机复测
+
+| 遇到什么问题 | 说明与解决方法 |
+| --- | --- |
+| 测延迟有数字，但 Google 打不开 | 很多免费节点只通轻量探测但访问不了首页。本池除了测 204，还检查首页内容，遇到跳转、验证页或证书错误就淘汰；也可使用[本机复测](tools/client/)在当前网络重查。 |
+| 晚上高峰期打开就超时 | 每天 **19:40**（北京时间）在晚高峰做三轮下载测速，并在 **17:30、19:00、21:40、23:30** 用新连接复核两轮。查看[本轮通过数和失败原因](NODES.md)。 |
+| 换了宽带或手机网络，大量节点连不上 | 不同运营商到同一批出口的连通性差异很大。[用自己的宽带复测](https://lemonnova.github.io/free-clash-nodes/#local)，筛出当前网络能用的线路并导出配置。 |
+| 微信、支付或视频 App 走了代理 | Clash 请确认处于「规则模式」，常用国内域名与从 Telegram 打开的微信文章均按域名直连，详见[国内直连规则](rules/SOURCES.md)。[小火箭需单独导入分流配置](https://lemonnova.github.io/free-clash-nodes/#shadowrocket)。 |
+| 语音通话或联机游戏连不上 | 公开免费节点（尤其是 HTTP 代理）通常不支持 UDP 转发，语音、游戏等依赖 UDP 的应用需另测支持 UDP 的节点。 |
+
+### 本机复测：筛出你当前网络真正能用的线路
+
+1. 在实际使用的宽带上运行[本机复测工具](https://github.com/lemonnova/free-clash-nodes/tree/main/tools/client)，默认检查两轮 Google 204 和首页。
+2. 将生成的 `clash-local.yaml` 导入 Clash Verge（或其他 Mihomo 内核客户端）。工具会按本机延迟排序，并移除没有可用线路的地区。
+3. 在[报告对比页](https://lemonnova.github.io/free-clash-nodes/#local)打开 `.local-report.json`，查看各地区通过数、最低延迟和失败原因。报告仅在浏览器本地读取。
+
+> **隐私提示**：对比网络时标签可用 A、B 代替；交流时只摘录时段、条数等匿名汇总，请勿公开完整 JSON 报告、YAML 配置或检测截图。原始个人日志不会发布。
+
+## 本轮记录与技术细则
+
+**本轮记录（北京时间）**　三轮下载测速完成于 2026-12-25 21:29。2026-12-26 23:33 晚间两轮通过 72 条，最近复测通过 69 条。上一版 69 条中保留 68 条，另有 1 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
+
+<details>
+<summary><strong>发布端测速与筛选细则</strong> · 门槛、复核节奏、命名规则与跨区候选口径</summary>
 
 | 检查 | 入选条件 |
 | --- | --- |
@@ -147,11 +196,13 @@ GitHub Pages 和 GitHub Raw 的更新时间可能相差几分钟。第三方转�
 
 每天北京时间 **19:40** 开始抓取和完整测速，三轮下载集中在晚高峰。17:30、19:00、21:40、23:30 复核普通线路。首轮结束至少 20 秒后，用新连接复测通过者。两轮都通过 Google 204 和首页检查才入选。
 
+下载测速源返回异常时，使用独立备用源重测受影响的线路。三轮速度样本来自同一测速源。多个测速源同时不可用时保留上一版的测速数据。
+
 晚间复核从最近一次完整测速的合格线路中重新筛选。其他时段约每 4 小时复核上一轮晚间入选的线路。即使 Gemini 新候选预筛超时，已入选线路仍可独立复核。晚间淘汰的线路要在下次晚间复核或完整测速中重新通过。复核中断时保留上一版。各次检测时间和留存数量见[实测清单](NODES.md)。
 
 本轮候选来自公开订阅源。 [来源审计](SOURCES.md)列出公开来源与解析结果。「上代复测」表示曾发布的线路本轮复测后继续入选。抓取可经本地代理，节点测试各自独立连接目标。
 
-节点名称采用「中文地区 + 速度档 + 稳定身份」，例如 `香港 1-3MB/s 20d737`。速度档为 `<1`、`1-3`、`3-6`、`6-10`、`10+ MB/s`，含下限、排除上限。同一档内重测不会改名。精确速度见实测清单的「中位 MB/s」列。
+当前跨区自动包含 36 条候选、覆盖 10 个地区，其中 24 条连续入选且三轮达标，分布在 27 组入口。
 
 跨区自动每 3 分钟用 Google 204 复查最多 36 条候选。选线时先覆盖各地区，兼顾不同协议和连续入选的线路，尽量分散共用账号与同一网段的入口。
 
@@ -159,12 +210,12 @@ GitHub Pages 和 GitHub Raw 的更新时间可能相差几分钟。第三方转�
 
 “连续入选且三轮达标”指完整测速前已在订阅中，本次仍通过 Google 检查，双目标连接 5/5 成功，三轮下载每轮至少 0.5 MB/s。计数仅统计跨区候选。手机会按当前网络的实测延迟选线。
 
-比较两条宽带时，请用同一份 YAML、相同轮数，尽量在相近时间完成全量检测。生成的配置是一次快照，换网络后可重新运行工具。Gemini 专项候选还需检查两个网页入口。
+比较两条宽带时，请用同一份 YAML、相同轮数，尽量在相近时间完成全量检测。生成的配置是一次快照，换网络后可重新运行工具。
 
 </details>
 
 <details>
-<summary>分流规则、使用边界与许可</summary>
+<summary><strong>分流规则、UDP 行为与开源许可</strong></summary>
 
 五份 Clash 配置内置国内域名清单。局域网直连，Google、GitHub、OpenAI、Telegram、YouTube 等服务的明确域名走选定线路。微信、支付、视频等常用国内域名和 .cn 域名直连。从 Telegram 打开链接时也按目标域名分流。
 
@@ -176,7 +227,7 @@ GitHub Pages 和 GitHub Raw 的更新时间可能相差几分钟。第三方转�
 
 </details>
 
-> 节点由公开来源提供，可能随时失效。运营方可以看到连接目标、时间和流量大小，请避免通过免费节点处理敏感账号或重要数据。
+> **安全提示**：节点由公开来源提供，可能随时失效。运营方可以看到连接目标、时间和流量大小，请避免通过免费节点处理敏感账号或重要数据。
 
 <!-- dsh-gemini-v1 -->
 ## Gemini 独立选线

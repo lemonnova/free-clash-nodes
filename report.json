@@ -815,7 +815,7 @@
     "connection_distinct_exits": 229,
     "connection_repeat_exits": 159,
     "us_connected": 138,
-    "history_passed": 2,
+    "history_passed": 3,
     "tested_distinct_exits": 183,
     "tested_repeat_exits": 7,
     "google_ok": 69,
@@ -831,10 +831,11 @@
       "DE": 4,
       "FR": 2,
       "GB": 3,
+      "IL": 1,
       "MX": 1,
       "NL": 15,
       "RO": 9,
-      "US": 13
+      "US": 12
     },
     "rejected_reasons": {
       "evening_not_qualified": 39,
@@ -856,7 +857,7 @@
   "measurement_note": "Google 连通性与首页已复核。出口地区、三轮下载速度和双目标连接沿用最近一次完整实测。",
   "reexport": {
     "from": "20261225-194001-20e65f",
-    "at": "2026-12-27T12:36:46+08:00",
+    "at": "2026-12-27T16:33:05+08:00",
     "reason": "Refresh Google reachability, retain the original download measurements"
   },
   "run_id": "20261225-194001-20e65f",
@@ -884,8 +885,8 @@
   "last_success": "2026-12-25T19:40:01+08:00",
   "excluded_by_region": 0,
   "google_recheck": {
-    "started_at": "2026-12-27T12:35:28+08:00",
-    "finished_at": "2026-12-27T12:36:46+08:00",
+    "started_at": "2026-12-27T16:31:47+08:00",
+    "finished_at": "2026-12-27T16:33:05+08:00",
     "checked": 72,
     "passed": 69,
     "failed": 3,
@@ -894,12 +895,11 @@
       "finished_at": "2026-12-26T23:33:48+08:00",
       "passed": 72
     },
-    "previous_passed": 72,
-    "retained": 69,
-    "recovered": 0,
+    "previous_passed": 69,
+    "retained": 68,
+    "recovered": 1,
     "failure_counts": {
-      "tls": 1,
-      "challenge": 2
+      "challenge": 3
     }
   },
   "quality": {
@@ -911,15 +911,15 @@
     "known_exits": 69,
     "unknown_exits": 0,
     "groups": {
-      "网页优先": 2,
-      "视频优先": 2,
+      "网页优先": 1,
+      "视频优先": 1,
       "亚洲优选": 0,
-      "美国优选": 10
+      "美国优选": 9
     },
-    "selected_distinct": 13,
+    "selected_distinct": 11,
     "active_sources": 62,
     "contributing_sources": 11,
-    "no_current_label": 13,
+    "no_current_label": 14,
     "by_source": {
       "ALIILAPRO/v2ray": {
         "kept": 0,
@@ -943,11 +943,11 @@
         "selected": 0
       },
       "Barabama/merged": {
-        "kept": 7,
+        "kept": 6,
         "sole": 0,
         "asia": 0,
-        "google": 7,
-        "selected": 4
+        "google": 6,
+        "selected": 3
       },
       "Barabama/merged.txt": {
         "kept": 0,
@@ -999,11 +999,11 @@
         "selected": 0
       },
       "Ruk1ng001/clash": {
-        "kept": 23,
+        "kept": 22,
         "sole": 11,
         "asia": 3,
-        "google": 23,
-        "selected": 5
+        "google": 22,
+        "selected": 4
       },
       "Ruk1ng001/v2ray": {
         "kept": 0,
@@ -1353,15 +1353,15 @@
         "sole": 31,
         "asia": 19,
         "google": 39,
-        "selected": 8
+        "selected": 7
       }
     }
   },
   "auto_selection": {
     "candidates": 36,
-    "returning": 26,
-    "regions": 9,
-    "entry_groups": 25
+    "returning": 24,
+    "regions": 10,
+    "entry_groups": 27
   },
   "shadowrocket": {
     "nodes": 14,
@@ -1376,7 +1376,7 @@
     "compared_with_history": 0
   },
   "ordinary_http_count": 63,
-  "config_generated_at": "2026-12-27T04:36:46.997351+00:00",
+  "config_generated_at": "2026-12-27T08:33:05.663338+00:00",
   "rules_revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
   "rules_fetched_at": "2026-12-22T15:50:30.074606+00:00",
   "measurement_reused": true,
@@ -1423,7 +1423,6 @@
       ],
       "mbps": 3.658,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:24:10+08:00",
       "exit_group": 1
@@ -1446,7 +1445,6 @@
       ],
       "mbps": 8.83,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T20:24:13+08:00",
       "google_ok": false,
@@ -1473,10 +1471,6 @@
       ],
       "mbps": 0.18495,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:24:38+08:00",
       "exit_group": 3
@@ -1496,9 +1490,6 @@
       ],
       "mbps": 0.19624999999999998,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:25:02+08:00",
       "exit_group": 3
@@ -1519,9 +1510,6 @@
       ],
       "mbps": 1.0893,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T20:25:28+08:00",
       "google_ok": false,
@@ -1549,10 +1537,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "TimeoutError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:25:46+08:00",
       "exit_group": 5
@@ -1575,9 +1559,6 @@
       ],
       "mbps": 0.38325,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:26:10+08:00",
       "exit_group": 6
@@ -1597,9 +1578,6 @@
       ],
       "mbps": 0.14305,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:26:34+08:00",
       "exit_group": 7
@@ -1619,10 +1597,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "URLError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:26:42+08:00",
       "exit_group": 8
@@ -1646,10 +1620,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:27:06+08:00",
       "exit_group": 8
@@ -1677,7 +1647,6 @@
       ],
       "mbps": 2.8139,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:27:15+08:00",
       "exit_group": 9
@@ -1697,10 +1666,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "URLError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:27:30+08:00",
       "exit_group": 10
@@ -1729,7 +1694,6 @@
       ],
       "mbps": 2.6394,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T20:27:39+08:00",
       "google_ok": false,
@@ -1761,7 +1725,6 @@
       ],
       "mbps": 2.8129,
       "download_successes": 3,
-      "errors": [],
       "reason": "duplicate_exit",
       "tested_at": "2026-12-25T20:27:48+08:00",
       "google_ok": true,
@@ -1796,7 +1759,6 @@
       ],
       "mbps": 2.6525,
       "download_successes": 3,
-      "errors": [],
       "reason": "duplicate_exit",
       "tested_at": "2026-12-25T20:27:58+08:00",
       "google_ok": true,
@@ -1825,7 +1787,6 @@
       ],
       "mbps": 2.5856,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T20:28:09+08:00",
       "google_ok": false,
@@ -1870,7 +1831,6 @@
       ],
       "mbps": 2.7379,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T20:28:19+08:00",
       "google_ok": false,
@@ -1901,10 +1861,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:28:44+08:00",
       "exit_group": 10
@@ -1927,7 +1883,6 @@
       ],
       "mbps": 2.3488,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T20:28:54+08:00",
       "google_ok": false,
@@ -1956,7 +1911,6 @@
       ],
       "mbps": 2.4977,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T20:29:04+08:00",
       "google_ok": false,
@@ -1983,7 +1937,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:29:13+08:00",
       "exit_group": 15
@@ -2005,14 +1958,13 @@
       ],
       "mbps": 0.9143,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:29:37+08:00",
       "google_ok": true,
-      "google_ms": 2108,
+      "google_ms": 2030,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:34+08:00",
+      "google_checked_at": "2026-12-27T16:31:52+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 16
@@ -2033,10 +1985,6 @@
       ],
       "mbps": 0.4953,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:30:09+08:00",
       "exit_group": 17
@@ -2057,14 +2005,13 @@
       ],
       "mbps": 1.1907,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:30:34+08:00",
       "google_ok": true,
-      "google_ms": 2171,
+      "google_ms": 2421,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:53+08:00",
+      "google_checked_at": "2026-12-27T16:32:11+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 18
@@ -2084,10 +2031,6 @@
       ],
       "mbps": 0.13435,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:31:00+08:00",
       "exit_group": 19
@@ -2109,16 +2052,13 @@
       ],
       "mbps": 1.1455,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "",
       "tested_at": "2026-12-25T20:31:25+08:00",
       "google_ok": true,
-      "google_ms": 2719,
+      "google_ms": 2187,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:46+08:00",
+      "google_checked_at": "2026-12-27T16:32:04+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 20
@@ -2139,14 +2079,13 @@
       ],
       "mbps": 1.2735,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:31:49+08:00",
       "google_ok": true,
-      "google_ms": 2859,
+      "google_ms": 2359,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:52+08:00",
+      "google_checked_at": "2026-12-27T16:32:09+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 21
@@ -2168,14 +2107,13 @@
       ],
       "mbps": 0.859,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:32:18+08:00",
       "google_ok": true,
-      "google_ms": 2358,
+      "google_ms": 2452,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:41+08:00",
+      "google_checked_at": "2026-12-27T16:31:59+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 22
@@ -2196,16 +2134,13 @@
       ],
       "mbps": 1.2579,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "",
       "tested_at": "2026-12-25T20:32:45+08:00",
       "google_ok": true,
-      "google_ms": 2436,
+      "google_ms": 2156,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:57+08:00",
+      "google_checked_at": "2026-12-27T16:32:15+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 23
@@ -2227,9 +2162,6 @@
       ],
       "mbps": 0.7877,
       "download_successes": 2,
-      "errors": [
-        "URLError"
-      ],
       "reason": "final_recheck_failed",
       "tested_at": "2026-12-25T20:33:11+08:00",
       "exit_group": 24
@@ -2250,14 +2182,13 @@
       ],
       "mbps": 3.325,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:33:23+08:00",
       "google_ok": true,
       "google_ms": 514,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:30+08:00",
+      "google_checked_at": "2026-12-27T16:31:48+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 25
@@ -2278,14 +2209,13 @@
       ],
       "mbps": 0.9866,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:33:47+08:00",
       "google_ok": true,
-      "google_ms": 2563,
+      "google_ms": 2391,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:40+08:00",
+      "google_checked_at": "2026-12-27T16:31:58+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 26
@@ -2306,10 +2236,6 @@
       ],
       "mbps": 0.3016,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:34:20+08:00",
       "exit_group": 27
@@ -2330,16 +2256,13 @@
       ],
       "mbps": 1.1532,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "",
       "tested_at": "2026-12-25T20:34:45+08:00",
       "google_ok": true,
-      "google_ms": 2421,
+      "google_ms": 2359,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:59+08:00",
+      "google_checked_at": "2026-12-27T16:32:16+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 28
@@ -2360,14 +2283,13 @@
       ],
       "mbps": 1.2397,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:35:12+08:00",
       "google_ok": true,
-      "google_ms": 2405,
+      "google_ms": 2375,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:53+08:00",
+      "google_checked_at": "2026-12-27T16:32:11+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 29
@@ -2389,14 +2311,13 @@
       ],
       "mbps": 1.2279,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:35:35+08:00",
       "google_ok": true,
-      "google_ms": 2780,
+      "google_ms": 2359,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:37+08:00",
+      "google_checked_at": "2026-12-27T16:31:54+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 30
@@ -2417,10 +2338,6 @@
       ],
       "mbps": 0.1221,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:36:09+08:00",
       "exit_group": 31
@@ -2442,14 +2359,13 @@
       ],
       "mbps": 1.1106,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:36:33+08:00",
       "google_ok": true,
-      "google_ms": 2561,
+      "google_ms": 2515,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:43+08:00",
+      "google_checked_at": "2026-12-27T16:31:59+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 32
@@ -2470,14 +2386,13 @@
       ],
       "mbps": 1.1662,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:36:58+08:00",
       "google_ok": true,
       "google_ms": 2469,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:41+08:00",
+      "google_checked_at": "2026-12-27T16:31:59+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 33
@@ -2499,14 +2414,13 @@
       ],
       "mbps": 1.2369,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:37:19+08:00",
       "google_ok": true,
-      "google_ms": 2610,
+      "google_ms": 2483,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:35+08:00",
+      "google_checked_at": "2026-12-27T16:31:53+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 34
@@ -2528,14 +2442,13 @@
       ],
       "mbps": 1.1716,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:38:19+08:00",
       "google_ok": true,
-      "google_ms": 2702,
+      "google_ms": 2469,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:35+08:00",
+      "google_checked_at": "2026-12-27T16:31:53+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 35
@@ -2556,7 +2469,6 @@
       ],
       "mbps": 1.2864,
       "download_successes": 3,
-      "errors": [],
       "reason": "duplicate_exit",
       "tested_at": "2026-12-25T20:38:40+08:00",
       "google_ok": true,
@@ -2585,16 +2497,13 @@
       ],
       "mbps": 0.5642,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "",
       "tested_at": "2026-12-25T20:39:13+08:00",
       "google_ok": true,
-      "google_ms": 2562,
+      "google_ms": 2125,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:59+08:00",
+      "google_checked_at": "2026-12-27T16:32:16+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 36
@@ -2616,7 +2525,6 @@
       ],
       "mbps": 2.3704,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T20:39:26+08:00",
       "google_ok": false,
@@ -2644,14 +2552,13 @@
       ],
       "mbps": 1.1057,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:39:48+08:00",
       "google_ok": true,
-      "google_ms": 3125,
+      "google_ms": 2359,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:47+08:00",
+      "google_checked_at": "2026-12-27T16:32:04+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 38
@@ -2672,14 +2579,13 @@
       ],
       "mbps": 1.2426,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:40:14+08:00",
       "google_ok": true,
-      "google_ms": 2359,
+      "google_ms": 2391,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:48+08:00",
+      "google_checked_at": "2026-12-27T16:32:05+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 39
@@ -2700,14 +2606,13 @@
       ],
       "mbps": 0.9884,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:40:41+08:00",
       "google_ok": true,
-      "google_ms": 2656,
+      "google_ms": 2233,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:47+08:00",
+      "google_checked_at": "2026-12-27T16:32:05+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 40
@@ -2729,14 +2634,13 @@
       ],
       "mbps": 1.1878,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:41:07+08:00",
       "google_ok": true,
-      "google_ms": 2547,
+      "google_ms": 2218,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:53+08:00",
+      "google_checked_at": "2026-12-27T16:32:10+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 41
@@ -2757,9 +2661,6 @@
       ],
       "mbps": 1.5516,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T20:41:28+08:00",
       "google_ok": false,
@@ -2786,10 +2687,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "TimeoutError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:41:48+08:00",
       "exit_group": 43
@@ -2813,7 +2710,6 @@
       ],
       "mbps": 1.889,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:42:01+08:00",
       "exit_group": 44
@@ -2837,7 +2733,6 @@
       ],
       "mbps": 2.0398,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:42:14+08:00",
       "exit_group": 45
@@ -2860,14 +2755,13 @@
       ],
       "mbps": 1.7068,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:42:29+08:00",
       "google_ok": true,
       "google_ms": 1062,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:39+08:00",
+      "google_checked_at": "2026-12-27T16:32:56+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 46
@@ -2891,7 +2785,6 @@
       ],
       "mbps": 1.8895,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:42:43+08:00",
       "exit_group": 47
@@ -2915,7 +2808,6 @@
       ],
       "mbps": 1.6201,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:42:59+08:00",
       "exit_group": 48
@@ -2937,14 +2829,13 @@
       ],
       "mbps": 1.6789,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:43:14+08:00",
       "google_ok": true,
-      "google_ms": 1030,
+      "google_ms": 1047,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:43+08:00",
+      "google_checked_at": "2026-12-27T16:32:59+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 49
@@ -2968,7 +2859,6 @@
       ],
       "mbps": 1.3836,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:43:38+08:00",
       "exit_group": 50
@@ -2992,14 +2882,13 @@
       ],
       "mbps": 1.8895,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:43:52+08:00",
       "google_ok": true,
-      "google_ms": 1062,
+      "google_ms": 1031,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:38+08:00",
+      "google_checked_at": "2026-12-27T16:32:55+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 51
@@ -3023,7 +2912,6 @@
       ],
       "mbps": 2.0725,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:44:05+08:00",
       "exit_group": 52
@@ -3044,14 +2932,13 @@
       ],
       "mbps": 1.9925,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:44:18+08:00",
       "google_ok": true,
-      "google_ms": 1047,
+      "google_ms": 1061,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:37+08:00",
+      "google_checked_at": "2026-12-27T16:32:53+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 53
@@ -3073,7 +2960,6 @@
       ],
       "mbps": 2.1069,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:44:30+08:00",
       "exit_group": 54
@@ -3095,14 +2981,13 @@
       ],
       "mbps": 1.5708,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:44:46+08:00",
       "google_ok": true,
-      "google_ms": 1203,
+      "google_ms": 1141,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:46+08:00",
+      "google_checked_at": "2026-12-27T16:33:02+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 55
@@ -3123,16 +3008,13 @@
       ],
       "mbps": 1.3061,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "",
       "tested_at": "2026-12-25T20:45:10+08:00",
       "google_ok": true,
-      "google_ms": 1406,
+      "google_ms": 1641,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:28+08:00",
+      "google_checked_at": "2026-12-27T16:32:46+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 56
@@ -3145,7 +3027,7 @@
       ],
       "https_ms": 1719,
       "successes": 5,
-      "ok": false,
+      "ok": true,
       "samples": [
         1.7357,
         1.5561,
@@ -3153,17 +3035,14 @@
       ],
       "mbps": 1.5561,
       "download_successes": 3,
-      "errors": [],
-      "reason": "google_unreachable",
+      "reason": "",
       "tested_at": "2026-12-25T20:45:27+08:00",
-      "google_ok": false,
-      "google_ms": 5016,
-      "google_status": 0,
-      "google_errors": [
-        "tls_eof",
-        "tls_eof"
-      ],
-      "google_checked_at": "2026-12-27T12:36:20+08:00",
+      "google_ok": true,
+      "google_ms": 1719,
+      "google_status": 204,
+      "google_home_status": 200,
+      "google_checked_at": "2026-12-27T16:32:32+08:00",
+      "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 57
     },
@@ -3183,16 +3062,13 @@
       ],
       "mbps": 1.2897,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "",
       "tested_at": "2026-12-25T20:45:53+08:00",
       "google_ok": true,
       "google_ms": 1858,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:02+08:00",
+      "google_checked_at": "2026-12-27T16:32:20+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 58
@@ -3212,10 +3088,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "URLError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:46:05+08:00",
       "exit_group": 59
@@ -3238,14 +3110,13 @@
       ],
       "mbps": 2.1511,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:46:16+08:00",
       "google_ok": true,
-      "google_ms": 1000,
+      "google_ms": 1046,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:37+08:00",
+      "google_checked_at": "2026-12-27T16:32:56+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 60
@@ -3269,7 +3140,6 @@
       ],
       "mbps": 2.1698,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:46:29+08:00",
       "exit_group": 61
@@ -3293,7 +3163,6 @@
       ],
       "mbps": 1.9768,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:46:43+08:00",
       "exit_group": 62
@@ -3317,7 +3186,6 @@
       ],
       "mbps": 1.9768,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:46:56+08:00",
       "exit_group": 63
@@ -3341,9 +3209,6 @@
       ],
       "mbps": 1.3333,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:47:19+08:00",
       "exit_group": 64
@@ -3358,7 +3223,7 @@
       ],
       "https_ms": 1062,
       "successes": 5,
-      "ok": true,
+      "ok": false,
       "samples": [
         1.38,
         2.0161,
@@ -3366,15 +3231,15 @@
       ],
       "mbps": 1.641,
       "download_successes": 3,
-      "errors": [],
-      "reason": "",
+      "reason": "google_unreachable",
       "tested_at": "2026-12-25T20:47:35+08:00",
-      "google_ok": true,
-      "google_ms": 1062,
-      "google_status": 204,
-      "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:43+08:00",
-      "google_reason": "",
+      "google_ok": false,
+      "google_ms": 2391,
+      "google_status": 302,
+      "google_errors": [
+        "google_challenge"
+      ],
+      "google_checked_at": "2026-12-27T16:32:59+08:00",
       "google_evening_ok": true,
       "exit_group": 65
     },
@@ -3397,9 +3262,6 @@
       ],
       "mbps": 0.7563,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:48:03+08:00",
       "exit_group": 66
@@ -3423,7 +3285,6 @@
       ],
       "mbps": 1.7841,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:48:18+08:00",
       "exit_group": 67
@@ -3447,7 +3308,6 @@
       ],
       "mbps": 2.0156,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:48:31+08:00",
       "exit_group": 68
@@ -3471,9 +3331,6 @@
       ],
       "mbps": 1.3509,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:48:55+08:00",
       "exit_group": 69
@@ -3497,7 +3354,6 @@
       ],
       "mbps": 1.28,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:49:14+08:00",
       "exit_group": 70
@@ -3518,16 +3374,13 @@
       ],
       "mbps": 1.2928,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "",
       "tested_at": "2026-12-25T20:49:38+08:00",
       "google_ok": true,
-      "google_ms": 1281,
+      "google_ms": 1094,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:04+08:00",
+      "google_checked_at": "2026-12-27T16:32:21+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 71
@@ -3550,7 +3403,6 @@
       ],
       "mbps": 2.0817,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:49:51+08:00",
       "exit_group": 72
@@ -3573,14 +3425,13 @@
       ],
       "mbps": 1.7715,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:50:11+08:00",
       "google_ok": true,
-      "google_ms": 1578,
+      "google_ms": 1250,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:31+08:00",
+      "google_checked_at": "2026-12-27T16:32:49+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 73
@@ -3602,7 +3453,6 @@
       ],
       "mbps": 1.9034,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T20:51:03+08:00",
       "google_ok": false,
@@ -3631,10 +3481,6 @@
       ],
       "mbps": 0.5465,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "URLError"
-      ],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T20:51:29+08:00",
       "google_ok": false,
@@ -3664,7 +3510,6 @@
       ],
       "mbps": 2.0,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:51:42+08:00",
       "exit_group": 76
@@ -3686,7 +3531,6 @@
       ],
       "mbps": 1.9617,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:51:55+08:00",
       "exit_group": 77
@@ -3708,7 +3552,6 @@
       ],
       "mbps": 1.7841,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T20:52:15+08:00",
       "google_ok": false,
@@ -3738,7 +3581,6 @@
       ],
       "mbps": 1.3689,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:52:38+08:00",
       "exit_group": 79
@@ -3761,9 +3603,6 @@
       ],
       "mbps": 1.2279,
       "download_successes": 2,
-      "errors": [
-        "URLError"
-      ],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:52:54+08:00",
       "exit_group": 80
@@ -3784,14 +3623,13 @@
       ],
       "mbps": 2.1069,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:53:09+08:00",
       "google_ok": true,
-      "google_ms": 1077,
+      "google_ms": 1734,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:36+08:00",
+      "google_checked_at": "2026-12-27T16:32:54+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 81
@@ -3812,10 +3650,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "URLError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:53:20+08:00",
       "exit_group": 82
@@ -3836,14 +3670,13 @@
       ],
       "mbps": 1.4381,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:53:39+08:00",
       "google_ok": true,
-      "google_ms": 1469,
+      "google_ms": 1483,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:17+08:00",
+      "google_checked_at": "2026-12-27T16:32:35+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 83
@@ -3866,7 +3699,6 @@
       ],
       "mbps": 2.0725,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:53:51+08:00",
       "exit_group": 84
@@ -3887,14 +3719,13 @@
       ],
       "mbps": 1.8687,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:54:13+08:00",
       "google_ok": true,
-      "google_ms": 1438,
+      "google_ms": 1625,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:07+08:00",
+      "google_checked_at": "2026-12-27T16:32:24+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 85
@@ -3916,14 +3747,13 @@
       ],
       "mbps": 2.0645,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:54:26+08:00",
       "google_ok": true,
-      "google_ms": 1780,
+      "google_ms": 1500,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:36+08:00",
+      "google_checked_at": "2026-12-27T16:32:53+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 86
@@ -3946,7 +3776,6 @@
       ],
       "mbps": 2.0,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:54:39+08:00",
       "exit_group": 87
@@ -3968,14 +3797,13 @@
       ],
       "mbps": 1.5561,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:54:56+08:00",
       "google_ok": true,
       "google_ms": 1452,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:16+08:00",
+      "google_checked_at": "2026-12-27T16:32:33+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 88
@@ -3996,14 +3824,13 @@
       ],
       "mbps": 2.032,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:55:10+08:00",
       "google_ok": true,
-      "google_ms": 1468,
+      "google_ms": 1437,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:34+08:00",
+      "google_checked_at": "2026-12-27T16:32:49+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 89
@@ -4024,16 +3851,13 @@
       ],
       "mbps": 1.4588,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "",
       "tested_at": "2026-12-25T20:55:33+08:00",
       "google_ok": true,
-      "google_ms": 1500,
+      "google_ms": 1687,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:13+08:00",
+      "google_checked_at": "2026-12-27T16:32:31+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 90
@@ -4055,7 +3879,6 @@
       ],
       "mbps": 0.862,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:56:03+08:00",
       "exit_group": 91
@@ -4077,14 +3900,13 @@
       ],
       "mbps": 1.5513,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:56:20+08:00",
       "google_ok": true,
-      "google_ms": 1266,
+      "google_ms": 1453,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:04+08:00",
+      "google_checked_at": "2026-12-27T16:32:22+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 92
@@ -4105,14 +3927,13 @@
       ],
       "mbps": 1.9245,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:56:34+08:00",
       "google_ok": true,
-      "google_ms": 1547,
+      "google_ms": 1452,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:31+08:00",
+      "google_checked_at": "2026-12-27T16:32:48+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 93
@@ -4137,7 +3958,6 @@
       ],
       "mbps": 1.5285,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:56:50+08:00",
       "exit_group": 94
@@ -4159,10 +3979,6 @@
       ],
       "mbps": 0.1471,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T20:57:16+08:00",
       "exit_group": 95
@@ -4184,14 +4000,13 @@
       ],
       "mbps": 1.4222,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:57:34+08:00",
       "google_ok": true,
-      "google_ms": 1546,
+      "google_ms": 1406,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:23+08:00",
+      "google_checked_at": "2026-12-27T16:32:38+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 96
@@ -4212,14 +4027,13 @@
       ],
       "mbps": 1.2767,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:57:57+08:00",
       "google_ok": true,
-      "google_ms": 1640,
+      "google_ms": 1483,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:10+08:00",
+      "google_checked_at": "2026-12-27T16:32:27+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 97
@@ -4241,14 +4055,13 @@
       ],
       "mbps": 1.8618,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:58:11+08:00",
       "google_ok": true,
-      "google_ms": 1234,
+      "google_ms": 1375,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:35+08:00",
+      "google_checked_at": "2026-12-27T16:32:52+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 98
@@ -4269,14 +4082,13 @@
       ],
       "mbps": 1.8618,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:58:27+08:00",
       "google_ok": true,
-      "google_ms": 1531,
+      "google_ms": 1344,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:05+08:00",
+      "google_checked_at": "2026-12-27T16:32:23+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 99
@@ -4298,14 +4110,13 @@
       ],
       "mbps": 1.7536,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:58:42+08:00",
       "google_ok": true,
-      "google_ms": 1375,
+      "google_ms": 1594,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:24+08:00",
+      "google_checked_at": "2026-12-27T16:32:42+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 100
@@ -4328,7 +4139,6 @@
       ],
       "mbps": 1.9394,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T20:58:57+08:00",
       "exit_group": 101
@@ -4350,16 +4160,13 @@
       ],
       "mbps": 0.6745,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "",
       "tested_at": "2026-12-25T20:59:33+08:00",
       "google_ok": true,
-      "google_ms": 1811,
+      "google_ms": 1547,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:24+08:00",
+      "google_checked_at": "2026-12-27T16:32:40+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 102
@@ -4381,14 +4188,13 @@
       ],
       "mbps": 1.426,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T20:59:51+08:00",
       "google_ok": true,
-      "google_ms": 1468,
+      "google_ms": 1702,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:20+08:00",
+      "google_checked_at": "2026-12-27T16:32:37+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 103
@@ -4410,14 +4216,13 @@
       ],
       "mbps": 1.5468,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:00:09+08:00",
       "google_ok": true,
-      "google_ms": 3015,
+      "google_ms": 1672,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:29+08:00",
+      "google_checked_at": "2026-12-27T16:32:42+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 104
@@ -4440,10 +4245,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "URLError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:00:21+08:00",
       "exit_group": 105
@@ -4467,16 +4268,15 @@
       ],
       "mbps": 2.4615,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:00:31+08:00",
       "google_ok": false,
-      "google_ms": 1937,
+      "google_ms": 2062,
       "google_status": 302,
       "google_errors": [
         "google_challenge"
       ],
-      "google_checked_at": "2026-12-27T12:36:01+08:00",
+      "google_checked_at": "2026-12-27T16:32:18+08:00",
       "google_evening_ok": true,
       "exit_group": 106
     },
@@ -4503,10 +4303,6 @@
       ],
       "mbps": 0.597,
       "download_successes": 2,
-      "errors": [
-        "URLError",
-        "TimeoutError"
-      ],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T21:00:58+08:00",
       "exit_group": 107
@@ -4529,7 +4325,6 @@
       ],
       "mbps": 3.2206,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:01:07+08:00",
       "google_ok": false,
@@ -4556,14 +4351,13 @@
       ],
       "mbps": 1.9034,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:01:20+08:00",
       "google_ok": true,
-      "google_ms": 906,
+      "google_ms": 937,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:12+08:00",
+      "google_checked_at": "2026-12-27T16:32:30+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 109
@@ -4583,10 +4377,6 @@
       ],
       "mbps": 0.18055,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:01:45+08:00",
       "exit_group": 110
@@ -4607,14 +4397,13 @@
       ],
       "mbps": 2.0986,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:01:58+08:00",
       "google_ok": true,
-      "google_ms": 1000,
+      "google_ms": 1062,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:40+08:00",
+      "google_checked_at": "2026-12-27T16:32:56+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 111
@@ -4634,10 +4423,6 @@
       ],
       "mbps": 0.24480000000000002,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:02:23+08:00",
       "exit_group": 112
@@ -4660,10 +4445,6 @@
       ],
       "mbps": 0.2756,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:02:47+08:00",
       "exit_group": 113
@@ -4697,7 +4478,6 @@
       ],
       "mbps": 1.7297,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:03:39+08:00",
       "google_ok": false,
@@ -4736,9 +4516,6 @@
       ],
       "mbps": 1.7414,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T21:04:01+08:00",
       "exit_group": 115
@@ -4765,10 +4542,6 @@
       ],
       "mbps": 0.3412,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:04:28+08:00",
       "exit_group": 116
@@ -4802,7 +4575,6 @@
       ],
       "mbps": 1.5468,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T21:04:47+08:00",
       "exit_group": 117
@@ -4829,7 +4601,6 @@
       ],
       "mbps": 1.1012,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T21:05:07+08:00",
       "exit_group": 118
@@ -4850,10 +4621,6 @@
       ],
       "mbps": 0.1268,
       "download_successes": 1,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:05:32+08:00",
       "exit_group": 119
@@ -4881,14 +4648,13 @@
       ],
       "mbps": 2.1069,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:05:43+08:00",
       "google_ok": true,
-      "google_ms": 1187,
+      "google_ms": 1202,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:02+08:00",
+      "google_checked_at": "2026-12-27T16:32:19+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 120
@@ -4909,10 +4675,6 @@
       ],
       "mbps": 0.242,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:06:18+08:00",
       "exit_group": 121
@@ -4933,14 +4695,13 @@
       ],
       "mbps": 1.9469,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:06:34+08:00",
       "google_ok": true,
-      "google_ms": 1015,
+      "google_ms": 1016,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:13+08:00",
+      "google_checked_at": "2026-12-27T16:32:30+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 122
@@ -4960,10 +4721,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "URLError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:06:45+08:00",
       "exit_group": 123
@@ -4984,14 +4741,13 @@
       ],
       "mbps": 1.9394,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:06:57+08:00",
       "google_ok": true,
-      "google_ms": 1266,
+      "google_ms": 1328,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:43+08:00",
+      "google_checked_at": "2026-12-27T16:33:00+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 124
@@ -5011,10 +4767,6 @@
       ],
       "mbps": 0.02285,
       "download_successes": 1,
-      "errors": [
-        "TimeoutError",
-        "SSLWantReadError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:07:23+08:00",
       "exit_group": 125
@@ -5037,14 +4789,13 @@
       ],
       "mbps": 0.8114,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:07:52+08:00",
       "google_ok": true,
-      "google_ms": 1703,
+      "google_ms": 2625,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:46+08:00",
+      "google_checked_at": "2026-12-27T16:33:05+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 126
@@ -5064,10 +4815,6 @@
       ],
       "mbps": 0.0133,
       "download_successes": 1,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:08:21+08:00",
       "exit_group": 127
@@ -5088,10 +4835,6 @@
       ],
       "mbps": 0.0112,
       "download_successes": 1,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:08:45+08:00",
       "exit_group": 128
@@ -5112,14 +4855,13 @@
       ],
       "mbps": 1.7414,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:08:59+08:00",
       "google_ok": true,
       "google_ms": 1266,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:43+08:00",
+      "google_checked_at": "2026-12-27T16:33:00+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 129
@@ -5140,7 +4882,6 @@
       ],
       "mbps": 1.7656,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:09:14+08:00",
       "google_ok": false,
@@ -5170,9 +4911,6 @@
       ],
       "mbps": 1.0734,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T21:09:40+08:00",
       "exit_group": 131
@@ -5194,10 +4932,6 @@
       ],
       "mbps": 0.46145,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:10:06+08:00",
       "exit_group": 132
@@ -5218,10 +4952,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "URLError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:10:16+08:00",
       "exit_group": 133
@@ -5243,14 +4973,13 @@
       ],
       "mbps": 2.0981,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:10:27+08:00",
       "google_ok": true,
-      "google_ms": 1265,
+      "google_ms": 1547,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:32+08:00",
+      "google_checked_at": "2026-12-27T16:32:50+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 134
@@ -5270,10 +4999,6 @@
       ],
       "mbps": 0.46035,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:10:54+08:00",
       "exit_group": 135
@@ -5294,16 +5019,13 @@
       ],
       "mbps": 0.6809,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "",
       "tested_at": "2026-12-25T21:11:23+08:00",
       "google_ok": true,
-      "google_ms": 1344,
+      "google_ms": 1437,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:27+08:00",
+      "google_checked_at": "2026-12-27T16:32:45+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 136
@@ -5324,7 +5046,6 @@
       ],
       "mbps": 1.6515,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:11:39+08:00",
       "google_ok": false,
@@ -5353,7 +5074,6 @@
       ],
       "mbps": 2.0899,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T21:11:52+08:00",
       "exit_group": 138
@@ -5375,9 +5095,6 @@
       ],
       "mbps": 1.7778,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:12:15+08:00",
       "google_ok": false,
@@ -5406,7 +5123,6 @@
       ],
       "mbps": 1.6461,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T21:12:31+08:00",
       "exit_group": 140
@@ -5427,7 +5143,6 @@
       ],
       "mbps": 1.5238,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:12:48+08:00",
       "google_ok": false,
@@ -5456,9 +5171,6 @@
       ],
       "mbps": 1.2769,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:13:12+08:00",
       "google_ok": false,
@@ -5485,7 +5197,6 @@
       ],
       "mbps": 1.969,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T21:13:26+08:00",
       "exit_group": 143
@@ -5506,16 +5217,13 @@
       ],
       "mbps": 1.5015,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "",
       "tested_at": "2026-12-25T21:13:49+08:00",
       "google_ok": true,
-      "google_ms": 1406,
+      "google_ms": 1875,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:27+08:00",
+      "google_checked_at": "2026-12-27T16:32:44+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 144
@@ -5536,9 +5244,6 @@
       ],
       "mbps": 1.1034,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:14:14+08:00",
       "google_ok": false,
@@ -5565,14 +5270,13 @@
       ],
       "mbps": 1.7471,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:14:30+08:00",
       "google_ok": true,
-      "google_ms": 1468,
+      "google_ms": 1250,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:16+08:00",
+      "google_checked_at": "2026-12-27T16:32:33+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 146
@@ -5593,14 +5297,13 @@
       ],
       "mbps": 2.1158,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:14:42+08:00",
       "google_ok": true,
-      "google_ms": 1266,
+      "google_ms": 1672,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:30+08:00",
+      "google_checked_at": "2026-12-27T16:32:46+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 147
@@ -5626,18 +5329,15 @@
       ],
       "mbps": 1.641,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:15:05+08:00",
       "google_ok": false,
-      "google_ms": 3500,
+      "google_ms": 3421,
       "google_status": 302,
       "google_errors": [
         "google_challenge"
       ],
-      "google_checked_at": "2026-12-27T12:36:01+08:00",
+      "google_checked_at": "2026-12-27T16:32:18+08:00",
       "google_evening_ok": true,
       "exit_group": 148
     },
@@ -5657,7 +5357,6 @@
       ],
       "mbps": 1.5285,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:15:22+08:00",
       "google_ok": false,
@@ -5688,14 +5387,13 @@
       ],
       "mbps": 1.6464,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:15:45+08:00",
       "google_ok": true,
-      "google_ms": 1485,
+      "google_ms": 1515,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:35:57+08:00",
+      "google_checked_at": "2026-12-27T16:32:15+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 150
@@ -5717,7 +5415,6 @@
       ],
       "mbps": 2.6255,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T21:15:56+08:00",
       "exit_group": 151
@@ -5738,17 +5435,13 @@
       ],
       "mbps": 0.5399,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "",
       "tested_at": "2026-12-25T21:16:33+08:00",
       "google_ok": true,
-      "google_ms": 1389,
+      "google_ms": 1452,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:05+08:00",
+      "google_checked_at": "2026-12-27T16:32:23+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 152
@@ -5769,14 +5462,13 @@
       ],
       "mbps": 1.9617,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:16:46+08:00",
       "google_ok": true,
-      "google_ms": 1406,
+      "google_ms": 1156,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:35+08:00",
+      "google_checked_at": "2026-12-27T16:32:51+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 153
@@ -5797,14 +5489,13 @@
       ],
       "mbps": 1.199,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:17:37+08:00",
       "google_ok": true,
-      "google_ms": 1577,
+      "google_ms": 1531,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:08+08:00",
+      "google_checked_at": "2026-12-27T16:32:26+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 154
@@ -5824,10 +5515,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "URLError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:17:54+08:00",
       "exit_group": 155
@@ -5849,16 +5536,13 @@
       ],
       "mbps": 0.6985,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "",
       "tested_at": "2026-12-25T21:18:26+08:00",
       "google_ok": true,
-      "google_ms": 1672,
+      "google_ms": 2422,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:46+08:00",
+      "google_checked_at": "2026-12-27T16:33:04+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 156
@@ -5880,14 +5564,13 @@
       ],
       "mbps": 0.8951,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:18:55+08:00",
       "google_ok": true,
-      "google_ms": 1671,
+      "google_ms": 3219,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:46+08:00",
+      "google_checked_at": "2026-12-27T16:33:04+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 157
@@ -5913,10 +5596,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "URLError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:19:01+08:00",
       "exit_group": 158
@@ -5938,9 +5617,6 @@
       ],
       "mbps": 1.7297,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:19:20+08:00",
       "google_ok": false,
@@ -5969,14 +5645,13 @@
       ],
       "mbps": 1.5423,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:19:36+08:00",
       "google_ok": true,
-      "google_ms": 1686,
+      "google_ms": 2281,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:20+08:00",
+      "google_checked_at": "2026-12-27T16:32:36+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 160
@@ -5997,10 +5672,6 @@
       ],
       "mbps": 0.0859,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:20:02+08:00",
       "exit_group": 161
@@ -6022,10 +5693,6 @@
       ],
       "mbps": 0,
       "download_successes": 1,
-      "errors": [
-        "URLError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:20:25+08:00",
       "exit_group": 162
@@ -6046,10 +5713,6 @@
       ],
       "mbps": 0.0361,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:20:50+08:00",
       "exit_group": 163
@@ -6070,14 +5733,13 @@
       ],
       "mbps": 1.4263,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:21:07+08:00",
       "google_ok": true,
-      "google_ms": 1452,
+      "google_ms": 1422,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:20+08:00",
+      "google_checked_at": "2026-12-27T16:32:37+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 164
@@ -6100,11 +5762,6 @@
       ],
       "mbps": 0.2283,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:21:40+08:00",
       "exit_group": 165
@@ -6125,7 +5782,6 @@
       ],
       "mbps": 1.7068,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:21:55+08:00",
       "google_ok": false,
@@ -6154,14 +5810,13 @@
       ],
       "mbps": 1.2219,
       "download_successes": 3,
-      "errors": [],
       "reason": "",
       "tested_at": "2026-12-25T21:22:21+08:00",
       "google_ok": true,
-      "google_ms": 1813,
+      "google_ms": 1405,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2026-12-27T12:36:24+08:00",
+      "google_checked_at": "2026-12-27T16:32:42+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 167
@@ -6182,10 +5837,6 @@
       ],
       "mbps": 0.060649999999999996,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:22:46+08:00",
       "exit_group": 168
@@ -6206,9 +5857,6 @@
       ],
       "mbps": 0.5301,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T21:23:15+08:00",
       "exit_group": 169
@@ -6230,9 +5878,6 @@
       ],
       "mbps": 1.561,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:23:39+08:00",
       "google_ok": false,
@@ -6261,7 +5906,6 @@
       ],
       "mbps": 1.3197,
       "download_successes": 3,
-      "errors": [],
       "reason": "evening_not_qualified",
       "tested_at": "2026-12-25T21:23:59+08:00",
       "exit_group": 171
@@ -6290,10 +5934,6 @@
       ],
       "mbps": 0.0269,
       "download_successes": 1,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:24:22+08:00",
       "exit_group": 172
@@ -6316,9 +5956,6 @@
       ],
       "mbps": 0.6791,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:24:54+08:00",
       "google_ok": false,
@@ -6347,10 +5984,6 @@
       ],
       "mbps": 0.13105,
       "download_successes": 1,
-      "errors": [
-        "SSLWantReadError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:25:21+08:00",
       "exit_group": 174
@@ -6370,10 +6003,6 @@
       ],
       "mbps": 0.11835000000000001,
       "download_successes": 2,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:25:45+08:00",
       "exit_group": 175
@@ -6394,10 +6023,6 @@
       ],
       "mbps": 0.6407,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:26:14+08:00",
       "google_ok": false,
@@ -6427,7 +6052,6 @@
       ],
       "mbps": 1.0644,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:26:39+08:00",
       "google_ok": false,
@@ -6458,10 +6082,6 @@
       ],
       "mbps": 0.0753,
       "download_successes": 2,
-      "errors": [
-        "URLError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:27:05+08:00",
       "exit_group": 178
@@ -6483,9 +6103,6 @@
       ],
       "mbps": 0.7496,
       "download_successes": 3,
-      "errors": [
-        "TimeoutError"
-      ],
       "reason": "final_recheck_failed",
       "tested_at": "2026-12-25T21:27:38+08:00",
       "exit_group": 179
@@ -6508,10 +6125,6 @@
       ],
       "mbps": 0.0,
       "download_successes": 0,
-      "errors": [
-        "URLError",
-        "URLError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:27:56+08:00",
       "exit_group": 180
@@ -6532,10 +6145,6 @@
       ],
       "mbps": 0.0126,
       "download_successes": 1,
-      "errors": [
-        "TimeoutError",
-        "TimeoutError"
-      ],
       "reason": "slow_or_download_unstable",
       "tested_at": "2026-12-25T21:28:20+08:00",
       "exit_group": 181
@@ -6558,7 +6167,6 @@
       ],
       "mbps": 0.8843,
       "download_successes": 3,
-      "errors": [],
       "reason": "google_unreachable",
       "tested_at": "2026-12-25T21:28:46+08:00",
       "google_ok": false,
