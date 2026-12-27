@@ -819,7 +819,7 @@
     "tested_distinct_exits": 183,
     "tested_repeat_exits": 7,
     "google_ok": 69,
-    "google_fail": 31,
+    "google_fail": 70,
     "google_untested": 0,
     "connection_qualified": 388,
     "speed_tested": 153,
@@ -838,8 +838,7 @@
       "US": 12
     },
     "rejected_reasons": {
-      "evening_not_qualified": 39,
-      "google_unreachable": 31,
+      "google_unreachable": 70,
       "slow_or_download_unstable": 45,
       "duplicate_exit": 3,
       "final_recheck_failed": 2,
@@ -854,10 +853,10 @@
     "original_accepted": 114
   },
   "budget_bytes_used": 3491683280,
-  "measurement_note": "Google 连通性与首页已复核。出口地区、三轮下载速度和双目标连接沿用最近一次完整实测。",
+  "measurement_note": "晚间两轮 Google 204 与首页均通过才入选，延迟取两轮较慢值。出口地区、三轮下载速度和双目标连接沿用最近一次完整实测。",
   "reexport": {
     "from": "20261225-194001-20e65f",
-    "at": "2026-12-27T16:33:05+08:00",
+    "at": "2026-12-27T17:33:47+08:00",
     "reason": "Refresh Google reachability, retain the original download measurements"
   },
   "run_id": "20261225-194001-20e65f",
@@ -885,21 +884,22 @@
   "last_success": "2026-12-25T19:40:01+08:00",
   "excluded_by_region": 0,
   "google_recheck": {
-    "started_at": "2026-12-27T16:31:47+08:00",
-    "finished_at": "2026-12-27T16:33:05+08:00",
-    "checked": 72,
+    "started_at": "2026-12-27T17:30:02+08:00",
+    "finished_at": "2026-12-27T17:33:47+08:00",
+    "checked": 111,
     "passed": 69,
-    "failed": 3,
+    "failed": 42,
     "baseline_sha256": "05cd20a2b8ba8cafbb4f85a470781ba630a7cd0bd03ab6aeab92fdf4f6b4fbac",
-    "evening_pool": {
-      "finished_at": "2026-12-26T23:33:48+08:00",
-      "passed": 72
-    },
+    "rounds": 2,
+    "first_passed": 69,
+    "confirmation_failed": 0,
     "previous_passed": 69,
     "retained": 68,
     "recovered": 1,
     "failure_counts": {
-      "challenge": 3
+      "tls": 4,
+      "challenge": 36,
+      "timeout": 2
     }
   },
   "quality": {
@@ -911,12 +911,12 @@
     "known_exits": 69,
     "unknown_exits": 0,
     "groups": {
-      "网页优先": 1,
+      "网页优先": 0,
       "视频优先": 1,
       "亚洲优选": 0,
       "美国优选": 9
     },
-    "selected_distinct": 11,
+    "selected_distinct": 10,
     "active_sources": 62,
     "contributing_sources": 11,
     "no_current_label": 14,
@@ -999,10 +999,10 @@
         "selected": 0
       },
       "Ruk1ng001/clash": {
-        "kept": 22,
+        "kept": 23,
         "sole": 11,
         "asia": 3,
-        "google": 22,
+        "google": 23,
         "selected": 4
       },
       "Ruk1ng001/v2ray": {
@@ -1350,18 +1350,18 @@
       },
       "zhangkai/passcro": {
         "kept": 39,
-        "sole": 31,
+        "sole": 30,
         "asia": 19,
         "google": 39,
-        "selected": 7
+        "selected": 6
       }
     }
   },
   "auto_selection": {
     "candidates": 36,
-    "returning": 24,
+    "returning": 25,
     "regions": 10,
-    "entry_groups": 27
+    "entry_groups": 26
   },
   "shadowrocket": {
     "nodes": 14,
@@ -1376,14 +1376,14 @@
     "compared_with_history": 0
   },
   "ordinary_http_count": 63,
-  "config_generated_at": "2026-12-27T08:33:05.663338+00:00",
+  "config_generated_at": "2026-12-27T09:33:47.500001+00:00",
   "rules_revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
   "rules_fetched_at": "2026-12-22T15:50:30.074606+00:00",
   "measurement_reused": true,
   "artifacts": {
     "clash.yaml": {
       "stale": false,
-      "count": 72,
+      "count": 70,
       "last_success": "2026-12-25T19:40:01+08:00"
     },
     "sub/nodes.yaml": {
@@ -1408,11 +1408,11 @@
   "v2rayn_asia_exported": 0,
   "gemini": {
     "stamp": "20261227-160501",
-    "api": 3,
+    "api": 1,
     "backup": 0,
-    "extra": 3,
+    "extra": 1,
     "ordinary": 69,
-    "total": 72,
+    "total": 70,
     "policy": "verified"
   }
 }
