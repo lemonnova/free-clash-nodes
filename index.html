@@ -114,6 +114,10 @@
     .sub-name { font-size: 12px; font-weight: 730; }
     .sub-desc { margin-top: 3px; color: var(--muted); font-size: 11px; }
     .sub-guide { margin-top: 4px; font-size: 12px; }
+    #regionChoices { margin-top: 4px; color: var(--ink); font-size: 12px; }
+    #regionChoices summary { padding: 6px 0; color: var(--green); font-weight: 600; cursor: pointer; }
+    #regionChoices p { line-height: 1.8; margin: 0 0 6px; }
+    #regionChoices summary:hover { text-decoration: underline; }
     .sub-url { display: block; margin-top: 6px; color: var(--green); font: 12px/1.45 ui-monospace, monospace; overflow-wrap: anywhere; -webkit-user-select: text; user-select: all; }
     .sub-empty { color: var(--muted); font-size: 11px; }
     .sub-actions { display: flex; flex: 0 0 auto; gap: 7px; }
@@ -144,6 +148,7 @@
     .toast.show { opacity: 1; transform: translate(-50%, 0); }
     @media (max-width: 820px) {
       .sub-item { flex-direction: column; align-items: stretch; gap: 10px; }
+      #regionChoices summary { min-height: 44px; padding: 12px 0; line-height: 20px; }
       .sub-actions { flex-wrap: wrap; }
       .sub-actions .small-action { flex: 1 0 auto; min-height: 44px; font-size: 12px; }
       #shadowrocket .small-action { min-height: 44px; }
@@ -361,7 +366,12 @@
             <div class="sub-item">
               <div class="sub-copy">
                 <div class="sub-name">Clash 普通配置 · 按地区选线</div>
-                <div class="sub-desc">手选地区，线路失效时只在同一地区切换</div>
+                <div class="sub-desc">手选地区后，默认只在同一地区内自动切换。</div>
+                <details id="regionChoices" hidden>
+                  <summary></summary>
+                  <p id="multipleRoutes" hidden></p>
+                  <p id="singleRoutes" hidden></p>
+                </details>
                 <code class="sub-url">https://lemonnova.github.io/free-clash-nodes/clash.yaml</code>
               </div>
               <div class="sub-actions">
@@ -597,6 +607,30 @@
       }
       selectAddress(byId('addressSource').querySelector('input:checked').value);
 
+      function showRegionChoices(counts, ordinary) {
+        const entries = Object.entries(counts || {});
+        const valid = entries.every(([name, n]) => /^(?:[\u3400-\u9fff]{2,12}|[A-Z]{2})$/.test(name) &&
+          Number.isSafeInteger(n) && n > 0);
+        if (!entries.length || !valid || entries.reduce((total, [, n]) => total + n, 0) !== ordinary) return;
+
+        const multiple = entries.filter(([, n]) => n > 1).sort((a, b) => b[1] - a[1]);
+        const single = entries.filter(([, n]) => n === 1);
+        const choices = byId('regionChoices');
+        const summary = choices.querySelector('summary');
+        summary.textContent = num(entries.length) + ' 个地区中，' + num(multiple.length) + ' 个有同区备选';
+        if (!multiple.length) summary.textContent = '本轮每个地区仅有 1 条线路';
+        if (!single.length) summary.textContent = num(entries.length) + ' 个地区均有同区备选';
+        if (multiple.length) {
+          byId('multipleRoutes').textContent = multiple.map(([name, n]) => name + ' ' + num(n) + ' 条').join('、');
+          byId('multipleRoutes').hidden = false;
+        }
+        if (single.length) {
+          byId('singleRoutes').textContent = '仅 1 条的地区有' + single.map(([name]) => name).join('、') + '。线路失效时，请手动换区。';
+          byId('singleRoutes').hidden = false;
+        }
+        choices.hidden = false;
+      }
+
       function showOutcomes(check) {
         if (!check.checked) return;
         const missed = check.checked - check.passed;
@@ -743,6 +777,7 @@
           const stats = data.stats || {};
           const quality = data.quality || {};
           const ordinary = quality.final_count ?? artifacts['sub/nodes.yaml']?.count;
+          if (artifacts['clash.yaml']?.count > 0) showRegionChoices(data.ordinary_region_counts, ordinary);
           setMetric('metricNodes', gemini.total ?? artifacts['clash.yaml']?.count ?? ordinary, '个');
           byId('metricDetail').textContent = '普通 ' + num(ordinary) + (manual ? ' · Gemini 跟随手选' : ' · Gemini 新增 ' + num(gemini.extra ?? 0));
           const http = data.ordinary_http_count;
