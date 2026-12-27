@@ -678,13 +678,22 @@
       "name": "美国 <1MB/s 522448"
     },
     {
-      "type": "ss",
-      "server": "13.250.62.54",
-      "port": 8443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "type": "vless",
+      "server": "3.38.178.15",
+      "port": 443,
+      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "network": "tcp",
+      "tls": true,
       "udp": true,
-      "name": "🇸🇬 新加坡 <1MB/s 34c4c6"
+      "flow": "xtls-rprx-vision",
+      "servername": "canary-9.c2.reg.ap-northeast-2.prod.amr.shield.aws.dev",
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE",
+        "short-id": "e04a526b0b09c765",
+        "support-x25519mlkem768": true
+      },
+      "name": "🇰🇷 韩国 <1MB/s 98961a"
     }
   ],
   "proxy-groups": [
@@ -714,7 +723,7 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇸🇬 新加坡 <1MB/s 34c4c6",
+        "🇰🇷 韩国 <1MB/s 98961a",
         "手动选择"
       ]
     },
@@ -722,7 +731,7 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇸🇬 新加坡 <1MB/s 34c4c6"
+        "🇰🇷 韩国 <1MB/s 98961a"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",

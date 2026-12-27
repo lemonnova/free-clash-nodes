@@ -1,6 +1,6 @@
 {
-  "stamp": "20261227-040501",
-  "source_report": "scan-20261227-040502.json",
+  "stamp": "20261227-080501",
+  "source_report": "scan-20261227-080503.json",
   "counts": {
     "total": 1,
     "api": 1,
@@ -9,19 +9,19 @@
   },
   "records": [
     {
-      "name": "🇸🇬 新加坡 <1MB/s 34c4c6",
-      "type": "ss",
-      "server": "13.250.62.54",
-      "port": 8443,
-      "country": "SG",
-      "country_gl": "SG",
+      "name": "🇰🇷 韩国 <1MB/s 98961a",
+      "type": "vless",
+      "server": "3.38.178.15",
+      "port": 443,
+      "country": "KR",
+      "country_gl": "KR",
       "asn": "AS16509",
       "scope": "api",
       "verdict": "A",
-      "rtt_ms": 94,
-      "ttfb_p50_ms": 297,
-      "ttfb_p90_ms": 328,
-      "mbps": 0.478,
+      "rtt_ms": 39,
+      "ttfb_p50_ms": 235,
+      "ttfb_p90_ms": 250,
+      "mbps": 0.829,
       "mbps_band": "<1",
       "keepalive_s": 90,
       "keepalive_cycles": 2,
@@ -29,8 +29,8 @@
       "business": "401_pass",
       "web_ok": true,
       "final_web_ok": true,
-      "web_ms": 687,
-      "measured_at": "2026-12-27T04:30:17+08:00",
+      "web_ms": 469,
+      "measured_at": "2026-12-27T08:31:36+08:00",
       "verified_from": "publisher"
     }
   ]
