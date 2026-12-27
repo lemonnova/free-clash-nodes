@@ -433,7 +433,7 @@
     <section id="shadowrocket" class="section" aria-labelledby="rocket-title">
       <div class="section-heading">
         <div><span class="section-kicker">iPhone · iPad</span><h2 id="rocket-title">Shadowrocket 小火箭</h2></div>
-        <p>在 Safari 中先添加节点，再单独导入 .conf 分流配置，让常用国内应用直连。也可长按下方地址复制。</p>
+        <p id="rocketGuide">在 Safari 中先添加节点，再单独导入 .conf 分流配置，让常用国内应用直连。也可长按下方地址复制。</p>
       </div>
       <div class="panel rocket-panel">
         <div>
@@ -699,6 +699,9 @@
           const artifacts = data.artifacts || {};
           const rocket = data.shadowrocket || {};
           hasRocketNodes = Number.isSafeInteger(rocket.nodes) && rocket.nodes > 0;
+          if (rocket.nodes === 0 && rocket.rules > 0) {
+            byId('rocketGuide').textContent = '本轮暂无小火箭兼容线路。已有节点可单独导入下方 .conf 分流配置。';
+          }
           updateQRVisibility();
           for (const { row, path, address } of subscriptions) {
             let count = artifacts[path]?.count;
@@ -722,6 +725,11 @@
             }
             if (path === 'sub/v2rayn.b64') count = data.v2rayn_exported;
             if (count === 0) {
+              if (path === 'sub/shadowrocket.b64') {
+                row.hidden = true;
+                continue;
+              }
+              row.querySelector('.sub-desc').hidden = true;
               row.querySelector('.sub-actions').hidden = true;
               address.hidden = true;
               const unavailable = document.createElement('span');
