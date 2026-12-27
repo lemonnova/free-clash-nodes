@@ -676,24 +676,6 @@
         "h3"
       ],
       "name": "美国 <1MB/s 522448"
-    },
-    {
-      "type": "vless",
-      "server": "3.38.178.15",
-      "port": 443,
-      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
-      "network": "tcp",
-      "tls": true,
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "canary-9.c2.reg.ap-northeast-2.prod.amr.shield.aws.dev",
-      "client-fingerprint": "chrome",
-      "reality-opts": {
-        "public-key": "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE",
-        "short-id": "e04a526b0b09c765",
-        "support-x25519mlkem768": true
-      },
-      "name": "🇰🇷 韩国 <1MB/s 98961a"
     }
   ],
   "proxy-groups": [
@@ -721,25 +703,10 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "🔄 Gemini 故障切换",
-        "🇰🇷 韩国 <1MB/s 98961a",
-        "手动选择"
+        "手动选择",
+        "美国优选",
+        "网页优先"
       ]
-    },
-    {
-      "name": "🔄 Gemini 故障切换",
-      "type": "url-test",
-      "proxies": [
-        "🇰🇷 韩国 <1MB/s 98961a"
-      ],
-      "hidden": true,
-      "url": "https://gemini.google.com/app",
-      "expected-status": "200/204",
-      "timeout": 6000,
-      "tolerance": 30000,
-      "lazy": true,
-      "interval": 180,
-      "max-failed-times": 2
     },
     {
       "name": "新加坡",
@@ -5530,15 +5497,11 @@
     "modified_at": "2026-12-27T00:36:38.780222+00:00"
   },
   "x-dsh-gemini": {
-    "version": 2,
-    "stamp": "20261227-080501",
-    "api": [
-      "🇰🇷 韩国 <1MB/s 98961a"
-    ],
+    "version": 1,
+    "stamp": "",
+    "api": [],
     "backup": [],
-    "added": [
-      "🇰🇷 韩国 <1MB/s 98961a"
-    ],
+    "added": [],
     "main_count": 72
   }
 }
