@@ -579,7 +579,7 @@
           group.querySelector('input[value="' + value + '"]').checked = true;
           const help = byId(group.getAttribute('aria-describedby'));
           help.textContent = source.thirdParty
-            ? source.name + ' 是第三方转发服务，能看到下载请求和来源 IP，内容可能延迟更新。浏览器能下载但客户端超时？若客户端支持，可只为这条公开订阅选择直连更新。'
+            ? source.name + ' 是第三方转发服务，能看到下载请求和来源 IP。遇到 429（限流）或仍下载到旧版，请切回 GitHub Pages 或换一个来源，复制新地址替换原订阅地址。浏览器能下载但客户端超时？若客户端支持，可只为这条公开订阅选择直连更新。'
             : '更新超时可选 gh-proxy.com 或 ghproxy.net 第三方转发，复制新链接替换原订阅地址后再更新。';
           help.hidden = false;
         }
