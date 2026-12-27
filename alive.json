@@ -5,7 +5,7 @@
     "region": "SG",
     "type": "http",
     "google_ok": true,
-    "google_ms": 531,
+    "google_ms": 515,
     "mbps": 3.325,
     "mbps_each_round": [
       3.325,
@@ -19,82 +19,55 @@
     "source": [
       "previous_generation_retest"
     ],
-    "google_checked_at": "2026-12-27T17:32:27+08:00",
+    "google_checked_at": "2026-12-27T19:02:29+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "新加坡 1-3MB/s 76317e",
-    "id": "76317e10a90fb68c5d03ba721b61f3755680062ba743d2f10bd8a28a4db0762d",
+    "name": "新加坡 1-3MB/s 331a11",
+    "id": "331a11730b7c7b92810523b491aa17def12901d0f7eb5a5f5b89bb51e013c005",
+    "region": "SG",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 2202,
+    "mbps": 1.2735,
+    "mbps_each_round": [
+      1.2735,
+      1.2866,
+      0.977
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 2375,
+    "tested_at": "2026-12-25T20:31:49+08:00",
+    "source": [
+      "zhangkai/passcro"
+    ],
+    "google_checked_at": "2026-12-27T19:02:50+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "新加坡 <1MB/s e25a1b",
+    "id": "e25a1b4cfde89b4344795c653f3bcb0f6a9c0b5a276dbb9e7312e663d796e8c2",
     "region": "SG",
     "type": "http",
     "google_ok": true,
     "google_ms": 2500,
-    "mbps": 1.2369,
+    "mbps": 0.9866,
     "mbps_each_round": [
-      1.2162,
-      1.2369,
-      1.261
+      0.8935,
+      0.9866,
+      1.2549
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 2469,
-    "tested_at": "2026-12-25T20:37:19+08:00",
+    "https_ms": 2375,
+    "tested_at": "2026-12-25T20:33:47+08:00",
     "source": [
-      "Ruk1ng001/clash",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:32:32+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "新加坡 1-3MB/s 53164c",
-    "id": "53164c97f220f347059107033cbe391f461700e15460764a1ed096bebbd73b8f",
-    "region": "SG",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 2422,
-    "mbps": 1.1716,
-    "mbps_each_round": [
-      1.177,
-      1.1716,
-      1.1609
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2500,
-    "tested_at": "2026-12-25T20:38:19+08:00",
-    "source": [
-      "previous_generation_retest",
-      "zhangkai/passcro"
-    ],
-    "google_checked_at": "2026-12-27T17:32:32+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "新加坡 1-3MB/s 0b994a",
-    "id": "0b994a16fb2c727ee146df38003d350d9ee79cb3a3985d3aec94de87c8af2344",
-    "region": "SG",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 2483,
-    "mbps": 1.1106,
-    "mbps_each_round": [
-      0.8114,
-      1.1106,
-      1.199
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2422,
-    "tested_at": "2026-12-25T20:36:33+08:00",
-    "source": [
-      "previous_generation_retest",
-      "zhangkai/passcro"
-    ],
-    "google_checked_at": "2026-12-27T17:32:39+08:00",
+    "google_checked_at": "2026-12-27T19:02:38+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -104,7 +77,7 @@
     "region": "SG",
     "type": "http",
     "google_ok": true,
-    "google_ms": 2343,
+    "google_ms": 2500,
     "mbps": 1.1455,
     "mbps_each_round": [
       1.1455,
@@ -119,104 +92,7 @@
       "Ruk1ng001/clash",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:32:42+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "新加坡 1-3MB/s e6f1f4",
-    "id": "e6f1f4721dae7cafb2fdbfbba9940a85e169a564693f0be1ddb5cb174a91934d",
-    "region": "SG",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 2531,
-    "mbps": 1.2279,
-    "mbps_each_round": [
-      1.1531,
-      1.2308,
-      1.2279
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2406,
-    "tested_at": "2026-12-25T20:35:35+08:00",
-    "source": [
-      "previous_generation_retest",
-      "zhangkai/passcro"
-    ],
-    "google_checked_at": "2026-12-27T17:32:33+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "新加坡 1-3MB/s 4694af",
-    "id": "4694afa43e4f3af4efc7549963aee80e506bf69562fa14868681d85b8549819d",
-    "region": "SG",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 2375,
-    "mbps": 1.1057,
-    "mbps_each_round": [
-      1.1057,
-      1.0941,
-      1.1962
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2594,
-    "tested_at": "2026-12-25T20:39:48+08:00",
-    "source": [
-      "zhangkai/passcro"
-    ],
-    "google_checked_at": "2026-12-27T17:32:44+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "新加坡 1-3MB/s 331a11",
-    "id": "331a11730b7c7b92810523b491aa17def12901d0f7eb5a5f5b89bb51e013c005",
-    "region": "SG",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 2563,
-    "mbps": 1.2735,
-    "mbps_each_round": [
-      1.2735,
-      1.2866,
-      0.977
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2375,
-    "tested_at": "2026-12-25T20:31:49+08:00",
-    "source": [
-      "zhangkai/passcro"
-    ],
-    "google_checked_at": "2026-12-27T17:32:48+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "新加坡 <1MB/s e25a1b",
-    "id": "e25a1b4cfde89b4344795c653f3bcb0f6a9c0b5a276dbb9e7312e663d796e8c2",
-    "region": "SG",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 2640,
-    "mbps": 0.9866,
-    "mbps_each_round": [
-      0.8935,
-      0.9866,
-      1.2549
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2375,
-    "tested_at": "2026-12-25T20:33:47+08:00",
-    "source": [
-      "zhangkai/passcro"
-    ],
-    "google_checked_at": "2026-12-27T17:32:37+08:00",
+    "google_checked_at": "2026-12-27T19:02:44+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -226,7 +102,7 @@
     "region": "SG",
     "type": "http",
     "google_ok": true,
-    "google_ms": 2578,
+    "google_ms": 2516,
     "mbps": 1.1662,
     "mbps_each_round": [
       1.1662,
@@ -240,7 +116,7 @@
     "source": [
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:32:38+08:00",
+    "google_checked_at": "2026-12-27T19:02:41+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -250,7 +126,7 @@
     "region": "SG",
     "type": "http",
     "google_ok": true,
-    "google_ms": 2405,
+    "google_ms": 2577,
     "mbps": 0.9884,
     "mbps_each_round": [
       1.3654,
@@ -264,32 +140,80 @@
     "source": [
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:32:44+08:00",
+    "google_checked_at": "2026-12-27T19:02:47+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "新加坡 <1MB/s 37d604",
-    "id": "37d6043062a2fb13baccff0a3a7e02b75ecab42eb94f569d6de53b7c46cfc96b",
+    "name": "新加坡 1-3MB/s cfbd92",
+    "id": "cfbd9281bf40711ee53e54054c06350d98c1bb08bd32fef99626da2972b62a5e",
+    "region": "SG",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 2390,
+    "mbps": 1.2426,
+    "mbps_each_round": [
+      1.2426,
+      0.7222,
+      1.2581
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 2641,
+    "tested_at": "2026-12-25T20:40:14+08:00",
+    "source": [
+      "zhangkai/passcro"
+    ],
+    "google_checked_at": "2026-12-27T19:02:47+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "新加坡 1-3MB/s 76317e",
+    "id": "76317e10a90fb68c5d03ba721b61f3755680062ba743d2f10bd8a28a4db0762d",
+    "region": "SG",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 2765,
+    "mbps": 1.2369,
+    "mbps_each_round": [
+      1.2162,
+      1.2369,
+      1.261
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 2469,
+    "tested_at": "2026-12-25T20:37:19+08:00",
+    "source": [
+      "Ruk1ng001/clash",
+      "zhangkai/passcro"
+    ],
+    "google_checked_at": "2026-12-27T19:02:34+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "新加坡 1-3MB/s 4694af",
+    "id": "4694afa43e4f3af4efc7549963aee80e506bf69562fa14868681d85b8549819d",
     "region": "SG",
     "type": "http",
     "google_ok": true,
     "google_ms": 2843,
-    "mbps": 0.9143,
+    "mbps": 1.1057,
     "mbps_each_round": [
-      1.1378,
-      0.9143,
-      0.9062
+      1.1057,
+      1.0941,
+      1.1962
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 2031,
-    "tested_at": "2026-12-25T20:29:37+08:00",
+    "https_ms": 2594,
+    "tested_at": "2026-12-25T20:39:48+08:00",
     "source": [
-      "previous_generation_retest",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:32:31+08:00",
+    "google_checked_at": "2026-12-27T19:02:47+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -299,7 +223,7 @@
     "region": "SG",
     "type": "http",
     "google_ok": true,
-    "google_ms": 2593,
+    "google_ms": 2594,
     "mbps": 1.1878,
     "mbps_each_round": [
       1.1878,
@@ -314,31 +238,131 @@
       "previous_generation_retest",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:32:50+08:00",
+    "google_checked_at": "2026-12-27T19:02:52+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
   {
-    "name": "新加坡 1-3MB/s cfbd92",
-    "id": "cfbd9281bf40711ee53e54054c06350d98c1bb08bd32fef99626da2972b62a5e",
+    "name": "新加坡 1-3MB/s 0b994a",
+    "id": "0b994a16fb2c727ee146df38003d350d9ee79cb3a3985d3aec94de87c8af2344",
     "region": "SG",
     "type": "http",
     "google_ok": true,
-    "google_ms": 2875,
-    "mbps": 1.2426,
+    "google_ms": 2780,
+    "mbps": 1.1106,
     "mbps_each_round": [
-      1.2426,
-      0.7222,
-      1.2581
+      0.8114,
+      1.1106,
+      1.199
     ],
     "connection_successes": 5,
     "connection_attempts": 5,
-    "https_ms": 2641,
-    "tested_at": "2026-12-25T20:40:14+08:00",
+    "https_ms": 2422,
+    "tested_at": "2026-12-25T20:36:33+08:00",
+    "source": [
+      "previous_generation_retest",
+      "zhangkai/passcro"
+    ],
+    "google_checked_at": "2026-12-27T19:02:41+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "新加坡 1-3MB/s 0e702e",
+    "id": "0e702e4d2e0635097f601ec55ed3e27960e7b4b471061d655047ed5e39564a01",
+    "region": "SG",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 3000,
+    "mbps": 1.2397,
+    "mbps_each_round": [
+      1.2397,
+      1.2579,
+      0.6755
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 2406,
+    "tested_at": "2026-12-25T20:35:12+08:00",
     "source": [
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:32:44+08:00",
+    "google_checked_at": "2026-12-27T19:02:53+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "新加坡 <1MB/s 37d604",
+    "id": "37d6043062a2fb13baccff0a3a7e02b75ecab42eb94f569d6de53b7c46cfc96b",
+    "region": "SG",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 3188,
+    "mbps": 0.9143,
+    "mbps_each_round": [
+      1.1378,
+      0.9143,
+      0.9062
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 2031,
+    "tested_at": "2026-12-25T20:29:37+08:00",
+    "source": [
+      "previous_generation_retest",
+      "zhangkai/passcro"
+    ],
+    "google_checked_at": "2026-12-27T19:02:33+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "新加坡 1-3MB/s 53164c",
+    "id": "53164c97f220f347059107033cbe391f461700e15460764a1ed096bebbd73b8f",
+    "region": "SG",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 3296,
+    "mbps": 1.1716,
+    "mbps_each_round": [
+      1.177,
+      1.1716,
+      1.1609
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 2500,
+    "tested_at": "2026-12-25T20:38:19+08:00",
+    "source": [
+      "previous_generation_retest",
+      "zhangkai/passcro"
+    ],
+    "google_checked_at": "2026-12-27T19:02:35+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "新加坡 1-3MB/s e6f1f4",
+    "id": "e6f1f4721dae7cafb2fdbfbba9940a85e169a564693f0be1ddb5cb174a91934d",
+    "region": "SG",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 3608,
+    "mbps": 1.2279,
+    "mbps_each_round": [
+      1.1531,
+      1.2308,
+      1.2279
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 2406,
+    "tested_at": "2026-12-25T20:35:35+08:00",
+    "source": [
+      "previous_generation_retest",
+      "zhangkai/passcro"
+    ],
+    "google_checked_at": "2026-12-27T19:02:35+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -348,7 +372,7 @@
     "region": "SG",
     "type": "http",
     "google_ok": true,
-    "google_ms": 3405,
+    "google_ms": 3875,
     "mbps": 0.859,
     "mbps_each_round": [
       0.8435,
@@ -363,31 +387,7 @@
       "previous_generation_retest",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:32:39+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "新加坡 1-3MB/s 0e702e",
-    "id": "0e702e4d2e0635097f601ec55ed3e27960e7b4b471061d655047ed5e39564a01",
-    "region": "SG",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 3344,
-    "mbps": 1.2397,
-    "mbps_each_round": [
-      1.2397,
-      1.2579,
-      0.6755
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2406,
-    "tested_at": "2026-12-25T20:35:12+08:00",
-    "source": [
-      "zhangkai/passcro"
-    ],
-    "google_checked_at": "2026-12-27T17:32:50+08:00",
+    "google_checked_at": "2026-12-27T19:02:42+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -397,7 +397,7 @@
     "region": "SG",
     "type": "http",
     "google_ok": true,
-    "google_ms": 2500,
+    "google_ms": 2343,
     "mbps": 1.1907,
     "mbps_each_round": [
       1.358,
@@ -411,31 +411,7 @@
     "source": [
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:32:50+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "新加坡 1-3MB/s 2d12c7",
-    "id": "2d12c7001b751ca47382fa1f2b2243390b40723e83214e5eb913041a702e51d1",
-    "region": "SG",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 2344,
-    "mbps": 1.1532,
-    "mbps_each_round": [
-      0.3949,
-      1.1532,
-      1.2928
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 2390,
-    "tested_at": "2026-12-25T20:34:45+08:00",
-    "source": [
-      "zhangkai/passcro"
-    ],
-    "google_checked_at": "2026-12-27T17:32:55+08:00",
+    "google_checked_at": "2026-12-27T19:02:53+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -445,7 +421,7 @@
     "region": "SG",
     "type": "http",
     "google_ok": true,
-    "google_ms": 2358,
+    "google_ms": 2469,
     "mbps": 1.2579,
     "mbps_each_round": [
       1.2579,
@@ -459,7 +435,31 @@
     "source": [
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:32:53+08:00",
+    "google_checked_at": "2026-12-27T19:02:55+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "新加坡 1-3MB/s 2d12c7",
+    "id": "2d12c7001b751ca47382fa1f2b2243390b40723e83214e5eb913041a702e51d1",
+    "region": "SG",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 2718,
+    "mbps": 1.1532,
+    "mbps_each_round": [
+      0.3949,
+      1.1532,
+      1.2928
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 2390,
+    "tested_at": "2026-12-25T20:34:45+08:00",
+    "source": [
+      "zhangkai/passcro"
+    ],
+    "google_checked_at": "2026-12-27T19:02:58+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -469,7 +469,7 @@
     "region": "SG",
     "type": "http",
     "google_ok": true,
-    "google_ms": 2500,
+    "google_ms": 3187,
     "mbps": 0.5642,
     "mbps_each_round": [
       1.2674,
@@ -485,7 +485,44 @@
       "Ruk1ng001/clash",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:32:55+08:00",
+    "google_checked_at": "2026-12-27T19:02:59+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "巴西 1-3MB/s df230b",
+    "id": "df230b092cb522767aa0a082518db1acf5bab48046357f7edb238d071b809ad9",
+    "region": "BR",
+    "type": "ss",
+    "google_ok": true,
+    "google_ms": 1141,
+    "mbps": 1.5468,
+    "mbps_each_round": [
+      0.9191,
+      1.7536,
+      1.5468
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1125,
+    "tested_at": "2026-12-25T21:04:47+08:00",
+    "source": [
+      "peasoft/NoMoreWalls",
+      "ermaozi/get_subscribe",
+      "Ruk1ng001/clash",
+      "Ruk1ng001/v2ray",
+      "cgp/list.yml",
+      "cgp/list.txt",
+      "ermaozi/v2ray",
+      "peasoft/raw.txt",
+      "zhangkai/passcro",
+      "node-sub-zixf",
+      "Pawdroid/sub",
+      "farshid78/all",
+      "snakem982/source",
+      "mahdibland/merged"
+    ],
+    "google_checked_at": "2026-12-27T19:02:57+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -495,7 +532,7 @@
     "region": "BR",
     "type": "vmess",
     "google_ok": true,
-    "google_ms": 1531,
+    "google_ms": 2266,
     "mbps": 1.6464,
     "mbps_each_round": [
       0.392,
@@ -513,7 +550,7 @@
       "snakem982/source",
       "Telegram/vpnine1"
     ],
-    "google_checked_at": "2026-12-27T17:32:54+08:00",
+    "google_checked_at": "2026-12-27T19:03:00+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -523,7 +560,7 @@
     "region": "BR",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1905,
+    "google_ms": 3702,
     "mbps": 1.2897,
     "mbps_each_round": [
       1.2897,
@@ -537,7 +574,7 @@
     "source": [
       "recent_pool_retest"
     ],
-    "google_checked_at": "2026-12-27T17:32:58+08:00",
+    "google_checked_at": "2026-12-27T19:03:04+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -547,7 +584,7 @@
     "region": "DE",
     "type": "vmess",
     "google_ok": true,
-    "google_ms": 1155,
+    "google_ms": 1219,
     "mbps": 2.1069,
     "mbps_each_round": [
       2.1069,
@@ -568,7 +605,7 @@
       "MohammadBahemmat/all",
       "Telegram/vpnine1"
     ],
-    "google_checked_at": "2026-12-27T17:32:57+08:00",
+    "google_checked_at": "2026-12-27T19:03:01+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -578,7 +615,7 @@
     "region": "DE",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1500,
+    "google_ms": 1422,
     "mbps": 1.5513,
     "mbps_each_round": [
       1.5513,
@@ -593,7 +630,7 @@
       "previous_generation_retest",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:32:59+08:00",
+    "google_checked_at": "2026-12-27T19:03:04+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -603,7 +640,7 @@
     "region": "DE",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1312,
+    "google_ms": 1344,
     "mbps": 1.2928,
     "mbps_each_round": [
       1.2928,
@@ -617,7 +654,7 @@
     "source": [
       "previous_generation_retest"
     ],
-    "google_checked_at": "2026-12-27T17:32:58+08:00",
+    "google_checked_at": "2026-12-27T19:03:02+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -627,7 +664,7 @@
     "region": "DE",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1515,
+    "google_ms": 1469,
     "mbps": 0.5399,
     "mbps_each_round": [
       0.5399,
@@ -641,7 +678,7 @@
     "source": [
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:00+08:00",
+    "google_checked_at": "2026-12-27T19:03:05+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -651,7 +688,7 @@
     "region": "FR",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1655,
+    "google_ms": 2280,
     "mbps": 1.8618,
     "mbps_each_round": [
       1.8618,
@@ -665,7 +702,7 @@
     "source": [
       "previous_generation_retest"
     ],
-    "google_checked_at": "2026-12-27T17:33:02+08:00",
+    "google_checked_at": "2026-12-27T19:03:07+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -675,7 +712,7 @@
     "region": "FR",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1640,
+    "google_ms": 1625,
     "mbps": 1.8687,
     "mbps_each_round": [
       1.8687,
@@ -689,7 +726,7 @@
     "source": [
       "previous_generation_retest"
     ],
-    "google_checked_at": "2026-12-27T17:33:02+08:00",
+    "google_checked_at": "2026-12-27T19:03:07+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -699,7 +736,7 @@
     "region": "GB",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1577,
+    "google_ms": 1500,
     "mbps": 1.199,
     "mbps_each_round": [
       1.199,
@@ -713,7 +750,7 @@
     "source": [
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:03+08:00",
+    "google_checked_at": "2026-12-27T19:03:08+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -723,7 +760,7 @@
     "region": "GB",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1500,
+    "google_ms": 1547,
     "mbps": 1.2767,
     "mbps_each_round": [
       0.8722,
@@ -737,7 +774,7 @@
     "source": [
       "previous_generation_retest"
     ],
-    "google_checked_at": "2026-12-27T17:33:04+08:00",
+    "google_checked_at": "2026-12-27T19:03:13+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -747,7 +784,7 @@
     "region": "GB",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1516,
+    "google_ms": 1530,
     "mbps": 1.4588,
     "mbps_each_round": [
       0.2727,
@@ -761,7 +798,7 @@
     "source": [
       "previous_generation_retest"
     ],
-    "google_checked_at": "2026-12-27T17:33:05+08:00",
+    "google_checked_at": "2026-12-27T19:03:11+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -771,7 +808,7 @@
     "region": "IL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1766,
+    "google_ms": 1733,
     "mbps": 1.5561,
     "mbps_each_round": [
       1.7357,
@@ -785,7 +822,7 @@
     "source": [
       "recent_pool_retest"
     ],
-    "google_checked_at": "2026-12-27T17:33:06+08:00",
+    "google_checked_at": "2026-12-27T19:03:19+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -795,7 +832,7 @@
     "region": "MX",
     "type": "vmess",
     "google_ok": true,
-    "google_ms": 1030,
+    "google_ms": 1031,
     "mbps": 1.9034,
     "mbps_each_round": [
       1.8484,
@@ -809,7 +846,7 @@
     "source": [
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:09+08:00",
+    "google_checked_at": "2026-12-27T19:03:16+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -819,7 +856,7 @@
     "region": "NL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1437,
+    "google_ms": 1281,
     "mbps": 1.7471,
     "mbps_each_round": [
       1.6622,
@@ -833,7 +870,7 @@
     "source": [
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:09+08:00",
+    "google_checked_at": "2026-12-27T19:03:17+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -843,7 +880,7 @@
     "region": "NL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1500,
+    "google_ms": 1485,
     "mbps": 1.5561,
     "mbps_each_round": [
       1.5754,
@@ -858,7 +895,7 @@
       "previous_generation_retest",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:10+08:00",
+    "google_checked_at": "2026-12-27T19:03:20+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -868,7 +905,7 @@
     "region": "NL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1485,
+    "google_ms": 1453,
     "mbps": 1.4381,
     "mbps_each_round": [
       1.4506,
@@ -882,7 +919,7 @@
     "source": [
       "previous_generation_retest"
     ],
-    "google_checked_at": "2026-12-27T17:33:10+08:00",
+    "google_checked_at": "2026-12-27T19:03:20+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -892,7 +929,7 @@
     "region": "NL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1608,
+    "google_ms": 1609,
     "mbps": 1.7536,
     "mbps_each_round": [
       1.8026,
@@ -907,7 +944,7 @@
       "previous_generation_retest",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:17+08:00",
+    "google_checked_at": "2026-12-27T19:03:30+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -917,7 +954,7 @@
     "region": "NL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1610,
+    "google_ms": 1625,
     "mbps": 1.9394,
     "mbps_each_round": [
       1.9617,
@@ -933,107 +970,7 @@
       "Ruk1ng001/clash",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:12+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "荷兰 1-3MB/s 771b97",
-    "id": "771b971062acb4fb45116c29a0c80b214db009672288e2df7725a89051e143cb",
-    "region": "NL",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1437,
-    "mbps": 1.426,
-    "mbps_each_round": [
-      1.8353,
-      1.2864,
-      1.426
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1688,
-    "tested_at": "2026-12-25T20:59:51+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-27T17:33:13+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "荷兰 1-3MB/s 24fc3c",
-    "id": "24fc3c778538338d0fe4a0db56ce3b069159c0f0edf7c29b20a81756e85796cf",
-    "region": "NL",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1641,
-    "mbps": 1.4222,
-    "mbps_each_round": [
-      1.5659,
-      1.0667,
-      1.4222
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1500,
-    "tested_at": "2026-12-25T20:57:34+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-27T17:33:16+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "荷兰 <1MB/s 30ba5a",
-    "id": "30ba5acb066cf80060668de2f67936926e776ac4831c24e9c15a87ad101c0bd8",
-    "region": "NL",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1686,
-    "mbps": 0.6745,
-    "mbps_each_round": [
-      0.7496,
-      0.6085,
-      0.6745
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1641,
-    "tested_at": "2026-12-25T20:59:33+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-27T17:33:16+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "荷兰 1-3MB/s f1c97a",
-    "id": "f1c97a9eecb07185ab3fcfe519d6dd02838f55fe1666d4baf2a403c10c923f64",
-    "region": "NL",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1734,
-    "mbps": 1.2219,
-    "mbps_each_round": [
-      1.2219,
-      0.5358,
-      1.3692
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1687,
-    "tested_at": "2026-12-25T21:22:21+08:00",
-    "source": [
-      "previous_generation_retest",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-27T17:33:18+08:00",
+    "google_checked_at": "2026-12-27T19:03:22+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1043,7 +980,7 @@
     "region": "NL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1859,
+    "google_ms": 1733,
     "mbps": 1.5423,
     "mbps_each_round": [
       1.5754,
@@ -1058,7 +995,57 @@
       "previous_generation_retest",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-27T17:33:13+08:00",
+    "google_checked_at": "2026-12-27T19:03:22+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s 24fc3c",
+    "id": "24fc3c778538338d0fe4a0db56ce3b069159c0f0edf7c29b20a81756e85796cf",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1625,
+    "mbps": 1.4222,
+    "mbps_each_round": [
+      1.5659,
+      1.0667,
+      1.4222
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1500,
+    "tested_at": "2026-12-25T20:57:34+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-27T19:03:26+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 <1MB/s 30ba5a",
+    "id": "30ba5acb066cf80060668de2f67936926e776ac4831c24e9c15a87ad101c0bd8",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1452,
+    "mbps": 0.6745,
+    "mbps_each_round": [
+      0.7496,
+      0.6085,
+      0.6745
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1641,
+    "tested_at": "2026-12-25T20:59:33+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-27T19:03:26+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1068,7 +1055,7 @@
     "region": "NL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1858,
+    "google_ms": 1968,
     "mbps": 1.4263,
     "mbps_each_round": [
       1.4263,
@@ -1082,7 +1069,81 @@
     "source": [
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-27T17:33:13+08:00",
+    "google_checked_at": "2026-12-27T19:03:25+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s 771b97",
+    "id": "771b971062acb4fb45116c29a0c80b214db009672288e2df7725a89051e143cb",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1858,
+    "mbps": 1.426,
+    "mbps_each_round": [
+      1.8353,
+      1.2864,
+      1.426
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1688,
+    "tested_at": "2026-12-25T20:59:51+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-27T19:03:31+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s ead290",
+    "id": "ead290d249edee037a23ad7f5ff8a55c9a49bea3cea4f95dab8e3019a08de7e4",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1797,
+    "mbps": 1.9469,
+    "mbps_each_round": [
+      0.9734,
+      1.9469,
+      2.1069
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1172,
+    "tested_at": "2026-12-25T21:06:34+08:00",
+    "source": [
+      "zhangkai/passcro"
+    ],
+    "google_checked_at": "2026-12-27T19:03:18+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "荷兰 1-3MB/s f1c97a",
+    "id": "f1c97a9eecb07185ab3fcfe519d6dd02838f55fe1666d4baf2a403c10c923f64",
+    "region": "NL",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1858,
+    "mbps": 1.2219,
+    "mbps_each_round": [
+      1.2219,
+      0.5358,
+      1.3692
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1687,
+    "tested_at": "2026-12-25T21:22:21+08:00",
+    "source": [
+      "previous_generation_retest",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-27T19:03:30+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1092,7 +1153,7 @@
     "region": "NL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1422,
+    "google_ms": 1484,
     "mbps": 1.5468,
     "mbps_each_round": [
       1.0667,
@@ -1107,7 +1168,7 @@
       "previous_generation_retest",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-27T17:33:20+08:00",
+    "google_checked_at": "2026-12-27T19:03:30+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1117,7 +1178,7 @@
     "region": "NL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1500,
+    "google_ms": 1734,
     "mbps": 1.5015,
     "mbps_each_round": [
       1.5015,
@@ -1131,7 +1192,7 @@
     "source": [
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-27T17:33:20+08:00",
+    "google_checked_at": "2026-12-27T19:03:34+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1141,7 +1202,7 @@
     "region": "NL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1562,
+    "google_ms": 1686,
     "mbps": 1.3061,
     "mbps_each_round": [
       1.5851,
@@ -1155,7 +1216,7 @@
     "source": [
       "recent_pool_retest"
     ],
-    "google_checked_at": "2026-12-27T17:33:22+08:00",
+    "google_checked_at": "2026-12-27T19:03:33+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1165,7 +1226,7 @@
     "region": "NL",
     "type": "http",
     "google_ok": true,
-    "google_ms": 2422,
+    "google_ms": 2281,
     "mbps": 0.6809,
     "mbps_each_round": [
       0.6809,
@@ -1179,55 +1240,7 @@
     "source": [
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-27T17:33:22+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "罗马尼亚 1-3MB/s 204edc",
-    "id": "204edca12edc773edf5cc9bdd0b70150708771842cfc23c8edfdd8d954bd5f37",
-    "region": "RO",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1500,
-    "mbps": 1.9617,
-    "mbps_each_round": [
-      1.8219,
-      1.9617,
-      2.5102
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1500,
-    "tested_at": "2026-12-25T21:16:46+08:00",
-    "source": [
-      "zhangkai/passcro"
-    ],
-    "google_checked_at": "2026-12-27T17:33:26+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "罗马尼亚 1-3MB/s 35f7c2",
-    "id": "35f7c2fa6776657371750afd41d9c9dca6690454917ba203a100c499bf3e08d1",
-    "region": "RO",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1344,
-    "mbps": 2.1069,
-    "mbps_each_round": [
-      2.1069,
-      2.1243,
-      1.5376
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1437,
-    "tested_at": "2026-12-25T20:53:09+08:00",
-    "source": [
-      "previous_generation_retest"
-    ],
-    "google_checked_at": "2026-12-27T17:33:30+08:00",
+    "google_checked_at": "2026-12-27T19:03:34+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1237,7 +1250,7 @@
     "region": "RO",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1530,
+    "google_ms": 1280,
     "mbps": 2.1158,
     "mbps_each_round": [
       2.1158,
@@ -1251,7 +1264,31 @@
     "source": [
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:23+08:00",
+    "google_checked_at": "2026-12-27T19:03:34+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s 204edc",
+    "id": "204edca12edc773edf5cc9bdd0b70150708771842cfc23c8edfdd8d954bd5f37",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1436,
+    "mbps": 1.9617,
+    "mbps_each_round": [
+      1.8219,
+      1.9617,
+      2.5102
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1500,
+    "tested_at": "2026-12-25T21:16:46+08:00",
+    "source": [
+      "zhangkai/passcro"
+    ],
+    "google_checked_at": "2026-12-27T19:03:40+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1276,7 +1313,7 @@
       "Ruk1ng001/clash",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:25+08:00",
+    "google_checked_at": "2026-12-27T19:03:38+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1286,7 +1323,7 @@
     "region": "RO",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1563,
+    "google_ms": 1734,
     "mbps": 2.032,
     "mbps_each_round": [
       2.032,
@@ -1300,7 +1337,7 @@
     "source": [
       "previous_generation_retest"
     ],
-    "google_checked_at": "2026-12-27T17:33:26+08:00",
+    "google_checked_at": "2026-12-27T19:03:38+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1310,7 +1347,7 @@
     "region": "RO",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1547,
+    "google_ms": 1484,
     "mbps": 1.8618,
     "mbps_each_round": [
       1.8618,
@@ -1325,7 +1362,7 @@
       "previous_generation_retest",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:29+08:00",
+    "google_checked_at": "2026-12-27T19:03:40+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1335,7 +1372,7 @@
     "region": "RO",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1594,
+    "google_ms": 1672,
     "mbps": 1.9245,
     "mbps_each_round": [
       2.0817,
@@ -1349,7 +1386,7 @@
     "source": [
       "previous_generation_retest"
     ],
-    "google_checked_at": "2026-12-27T17:33:23+08:00",
+    "google_checked_at": "2026-12-27T19:03:37+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1359,7 +1396,7 @@
     "region": "RO",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1547,
+    "google_ms": 1703,
     "mbps": 2.0645,
     "mbps_each_round": [
       1.6461,
@@ -1374,7 +1411,31 @@
       "previous_generation_retest",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-27T17:33:29+08:00",
+    "google_checked_at": "2026-12-27T19:03:41+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "罗马尼亚 1-3MB/s 35f7c2",
+    "id": "35f7c2fa6776657371750afd41d9c9dca6690454917ba203a100c499bf3e08d1",
+    "region": "RO",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1672,
+    "mbps": 2.1069,
+    "mbps_each_round": [
+      2.1069,
+      2.1243,
+      1.5376
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1437,
+    "tested_at": "2026-12-25T20:53:09+08:00",
+    "source": [
+      "previous_generation_retest"
+    ],
+    "google_checked_at": "2026-12-27T19:03:41+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1384,7 +1445,7 @@
     "region": "RO",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1547,
+    "google_ms": 1563,
     "mbps": 1.7715,
     "mbps_each_round": [
       1.8687,
@@ -1400,7 +1461,7 @@
       "Ruk1ng001/clash",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:26+08:00",
+    "google_checked_at": "2026-12-27T19:03:37+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1410,7 +1471,7 @@
     "region": "US",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1062,
+    "google_ms": 1047,
     "mbps": 1.9925,
     "mbps_each_round": [
       1.9925,
@@ -1424,7 +1485,31 @@
     "source": [
       "previous_generation_retest"
     ],
-    "google_checked_at": "2026-12-27T17:33:29+08:00",
+    "google_checked_at": "2026-12-27T19:03:43+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 1-3MB/s 43d723",
+    "id": "43d7233671d18f4ae0f2980b32c4dbe5604beb90dcc8e1a5a82127f6b96ce6b5",
+    "region": "US",
+    "type": "http",
+    "google_ok": true,
+    "google_ms": 1234,
+    "mbps": 1.9394,
+    "mbps_each_round": [
+      1.9394,
+      1.889,
+      2.2167
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1204,
+    "tested_at": "2026-12-25T21:06:57+08:00",
+    "source": [
+      "zhangkai/passcro"
+    ],
+    "google_checked_at": "2026-12-27T19:03:49+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1434,7 +1519,7 @@
     "region": "US",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1031,
+    "google_ms": 1078,
     "mbps": 2.1511,
     "mbps_each_round": [
       1.8824,
@@ -1450,7 +1535,7 @@
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-27T17:33:31+08:00",
+    "google_checked_at": "2026-12-27T19:03:43+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1477,7 +1562,7 @@
       "Ruk1ng001/clash",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:32+08:00",
+    "google_checked_at": "2026-12-27T19:03:44+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1487,7 +1572,7 @@
     "region": "US",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1218,
+    "google_ms": 1186,
     "mbps": 1.5708,
     "mbps_each_round": [
       1.5561,
@@ -1502,7 +1587,7 @@
       "previous_generation_retest",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-27T17:33:38+08:00",
+    "google_checked_at": "2026-12-27T19:03:52+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1512,7 +1597,7 @@
     "region": "US",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1031,
+    "google_ms": 1030,
     "mbps": 1.7068,
     "mbps_each_round": [
       1.5376,
@@ -1528,7 +1613,7 @@
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-27T17:33:32+08:00",
+    "google_checked_at": "2026-12-27T19:03:44+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1538,7 +1623,7 @@
     "region": "US",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1063,
+    "google_ms": 1016,
     "mbps": 2.0986,
     "mbps_each_round": [
       2.3168,
@@ -1552,7 +1637,7 @@
     "source": [
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:32+08:00",
+    "google_checked_at": "2026-12-27T19:03:45+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1562,7 +1647,7 @@
     "region": "US",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1062,
+    "google_ms": 1063,
     "mbps": 1.6789,
     "mbps_each_round": [
       1.6789,
@@ -1577,31 +1662,7 @@
       "previous_generation_retest",
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:34+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 1-3MB/s 43d723",
-    "id": "43d7233671d18f4ae0f2980b32c4dbe5604beb90dcc8e1a5a82127f6b96ce6b5",
-    "region": "US",
-    "type": "http",
-    "google_ok": true,
-    "google_ms": 1297,
-    "mbps": 1.9394,
-    "mbps_each_round": [
-      1.9394,
-      1.889,
-      2.2167
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1204,
-    "tested_at": "2026-12-25T21:06:57+08:00",
-    "source": [
-      "zhangkai/passcro"
-    ],
-    "google_checked_at": "2026-12-27T17:33:35+08:00",
+    "google_checked_at": "2026-12-27T19:03:48+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1611,7 +1672,7 @@
     "region": "US",
     "type": "http",
     "google_ok": true,
-    "google_ms": 1296,
+    "google_ms": 1297,
     "mbps": 1.7414,
     "mbps_each_round": [
       1.7598,
@@ -1625,32 +1686,7 @@
     "source": [
       "zhangkai/passcro"
     ],
-    "google_checked_at": "2026-12-27T17:33:38+08:00",
-    "google_status": 204,
-    "google_home_status": 200
-  },
-  {
-    "name": "美国 <1MB/s 5315ec",
-    "id": "5315eca72b28f7c5537590fcc647f769c626948c8bf604baa86a7c03c18f8eaf",
-    "region": "US",
-    "type": "hysteria",
-    "google_ok": true,
-    "google_ms": 2406,
-    "mbps": 0.8951,
-    "mbps_each_round": [
-      0.8951,
-      1.0303,
-      0.7619
-    ],
-    "connection_successes": 5,
-    "connection_attempts": 5,
-    "https_ms": 1531,
-    "tested_at": "2026-12-25T21:18:55+08:00",
-    "source": [
-      "Barabama/merged",
-      "Ruk1ng001/clash"
-    ],
-    "google_checked_at": "2026-12-27T17:33:47+08:00",
+    "google_checked_at": "2026-12-27T19:03:49+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1660,7 +1696,7 @@
     "region": "US",
     "type": "hysteria",
     "google_ok": true,
-    "google_ms": 2437,
+    "google_ms": 1733,
     "mbps": 0.8114,
     "mbps_each_round": [
       0.9159,
@@ -1676,7 +1712,7 @@
       "ermaozi/get_subscribe",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-27T17:33:43+08:00",
+    "google_checked_at": "2026-12-27T19:03:52+08:00",
     "google_status": 204,
     "google_home_status": 200
   },
@@ -1686,7 +1722,7 @@
     "region": "US",
     "type": "hysteria",
     "google_ok": true,
-    "google_ms": 3046,
+    "google_ms": 1750,
     "mbps": 0.6985,
     "mbps_each_round": [
       0.6985,
@@ -1701,7 +1737,32 @@
       "Barabama/merged",
       "Ruk1ng001/clash"
     ],
-    "google_checked_at": "2026-12-27T17:33:42+08:00",
+    "google_checked_at": "2026-12-27T19:03:52+08:00",
+    "google_status": 204,
+    "google_home_status": 200
+  },
+  {
+    "name": "美国 <1MB/s 5315ec",
+    "id": "5315eca72b28f7c5537590fcc647f769c626948c8bf604baa86a7c03c18f8eaf",
+    "region": "US",
+    "type": "hysteria",
+    "google_ok": true,
+    "google_ms": 1859,
+    "mbps": 0.8951,
+    "mbps_each_round": [
+      0.8951,
+      1.0303,
+      0.7619
+    ],
+    "connection_successes": 5,
+    "connection_attempts": 5,
+    "https_ms": 1531,
+    "tested_at": "2026-12-25T21:18:55+08:00",
+    "source": [
+      "Barabama/merged",
+      "Ruk1ng001/clash"
+    ],
+    "google_checked_at": "2026-12-27T19:03:50+08:00",
     "google_status": 204,
     "google_home_status": 200
   }
