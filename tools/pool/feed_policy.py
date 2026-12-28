@@ -13,6 +13,10 @@ _TRANSIENT_STATUSES = frozenset((408, 425, 500, 502, 503, 504))
 _NO_RETRY_STATUSES = frozenset((401, 403, 404, 429))
 SHARE_TYPES = frozenset({'ss', 'ssr', 'vmess', 'vless', 'trojan', 'hysteria',
                          'hysteria2', 'tuic', 'anytls'})
+REMOTE_TYPES = SHARE_TYPES | {'http', 'socks5', 'wireguard', 'snell', 'mieru', 'ssh'}
+_LOCAL_FIELDS = frozenset({'interface-name', 'routing-mark', 'dialer-proxy', 'certificate',
+                           'private-key', 'client-cert', 'client-key', 'ca', 'ca-str',
+                           'plugin-path', 'users', 'listeners', 'tunnels'})
 
 
 def normalize_feed_host(host):
@@ -55,7 +59,9 @@ def normalize_feed_host(host):
             address = ipaddress.IPv4Address(name)
             return str(address) if address.is_global and not address.is_multicast else None
 
-        if (not name or len(name) > 253 or name == "localhost"
+        if re.fullmatch(r"(?:0x[a-f0-9]+|[0-9]+)(?:[.](?:0x[a-f0-9]+|[0-9]+))*", name):
+            return None
+        if (not name or len(name) > 253 or name in ("localhost", "localhost.localdomain")
                 or name.endswith(_LOCAL_SUFFIXES)):
             return None
         labels = name.split(".")
@@ -79,8 +85,19 @@ def normalize_feed_row(proxy):
     return normalized
 
 
+def public_share_row(row, host, kinds):
+    """Apply the daily public GitHub policy before crediting catalog endpoints."""
+    if row["type"] not in kinds or ("." not in host and ":" not in host):
+        return False
+    if not _LOCAL_FIELDS.isdisjoint(row):
+        return False
+    if row.get("plugin") not in (None, "", "v2ray-plugin", "obfs", "obfs-local", "shadow-tls"):
+        return False
+    return not re.search(r"(?i)file://|[A-Z]:/|[.][.]/|/(?:etc|proc|users)/", str(row.get("plugin-opts", "")))
+
+
 def _is_public_raw_url(url):
-    if not isinstance(url, str) or len(url) > 2048:
+    if not isinstance(url, str) or len(url) > 2048 or re.search(r"[^!-~]", url):
         return False
     try:
         parts = urlsplit(url)

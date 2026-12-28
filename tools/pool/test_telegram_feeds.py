@@ -32,6 +32,11 @@ class ChannelPreview(unittest.TestCase):
         self.assertEqual(public_uris(b'<a href="ss://other">link</a>','my_feed',self.now),b'')
         self.assertEqual(public_uris(self.post('ss://'+'a'*9000),'my_feed',self.now),b'')
 
+    def test_scripts_and_styles_inside_message_are_not_share_lines(self):
+        raw = self.post('<script>ss://script.invalid</script><br>'
+                        '<style>ss://style.invalid</style><br>ss://visible.invalid')
+        self.assertEqual(public_uris(raw, 'my_feed', self.now), b'ss://visible.invalid')
+
     def test_recent_public_subscription_links_are_allowlisted_and_deduplicated(self):
         token = 'a' * 64
         links = ''.join((

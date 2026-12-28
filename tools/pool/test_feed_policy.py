@@ -1,7 +1,9 @@
 import unittest
 import time
 import datetime as dt
+from http.client import BadStatusLine
 from threading import Lock
+from unittest.mock import patch
 from urllib.error import HTTPError
 
 from fetch_sources import FetchResult, fetch_many, fetch_one
@@ -35,7 +37,7 @@ class FeedHostTests(unittest.TestCase):
             "::1", "[::1]", "[fd00::1]", "[fe80::1%4]", "[::ffff:127.0.0.1]",
             "[2606:4700:4700::1111]:443", "[2606:4700:4700::1111",
             "2606:4700:4700::1111]", "[node.invalid]", "bad name.invalid",
-            "node.invalid\ntext",
+            "node.invalid\ntext", "localhost.localdomain", "0x7f000001", "0x7f.0.0.1",
         )
         for host in hosts:
             with self.subTest(host=host):
@@ -88,6 +90,8 @@ class FeedCatalogTests(unittest.TestCase):
             "https://raw.githubusercontent.com/example/project/main/../secret",
             "https://example.invalid/feed.yaml",
             "https://raw.githubusercontent.com/example/project/main/feed.yaml?token=x",
+            "https://raw.githubusercontent.com/example/project/main/bad path",
+            "https://raw.githubusercontent.com/example/project/main/file\nname",
         )
         for url in urls:
             with self.subTest(url=url):
@@ -130,6 +134,22 @@ class FetchTests(unittest.TestCase):
                            max_bytes=4, backoff=0, sleep_fn=lambda delay: None)
         self.assertEqual(result, FetchResult("fixture", self.source["url"], 200, 1, b"feed"))
 
+    def test_truncated_feed_is_retried_and_partial_body_is_not_returned(self):
+        partial = _Response(200, b"partial")
+        partial.length = 5
+        replies = iter([partial, _Response(200, b"complete")])
+        result = fetch_one(self.source, opener=lambda request, timeout: next(replies), backoff=0)
+        self.assertEqual((result.attempts, result.body), (2, b"complete"))
+
+    def test_slow_incremental_response_cannot_extend_the_fetch_budget(self):
+        stream = _Response(200)
+        stream.isclosed = lambda: False
+        stream.read1 = lambda size: b"x"
+        with patch("fetch_sources.monotonic", side_effect=[0, 1, 4]):
+            result = fetch_one(self.source, opener=lambda request, timeout: stream,
+                               timeout=3, max_attempts=1)
+        self.assertEqual((result.error, result.body), ("network_error", b""))
+
     def test_channel_reposts_share_a_single_fetch_and_keep_catalog_order(self):
         calls = []
         channels = ["FeedA", "feeda", "FeedB"]
@@ -170,6 +190,26 @@ class FetchTests(unittest.TestCase):
         self.assertTrue(item.ok)
         self.assertEqual(item.body, b"ss://fixture.invalid")
         self.assertEqual(item.documents, ())
+        self.assertFalse(item.documents_failed)
+
+    def test_invalid_http_response_is_isolated_and_does_not_expose_its_contents(self):
+        stamp = dt.datetime.now(dt.timezone.utc).isoformat()
+        html = ('<div data-post="FeedA/3"><div class="tgme_widget_message_text">'
+                'vless://demo@node.example:443<br><a href="https://pastee.dev/r/abcdefgh/1">doc</a>'
+                f'</div><time datetime="{stamp}"></time></div>')
+
+        def opener(request, timeout):
+            if request.full_url.startswith("https://t.me/"):
+                return _Response(200, html.encode())
+            raise BadStatusLine("private-response-marker")
+
+        channel = {"label": "FeedA", "url": "https://t.me/s/FeedA"}
+        raw, item = fetch_many([self.source, channel], opener=opener, backoff=0)
+        self.assertEqual(raw.error, "network_error")
+        self.assertTrue(item.ok)
+        self.assertTrue(item.documents_failed)
+        self.assertEqual(item.body, b"vless://demo@node.example:443")
+        self.assertNotIn("private-response-marker", repr((raw, item)))
 
     def test_retry_transient_http_once_and_never_retry_not_found(self):
         calls = []

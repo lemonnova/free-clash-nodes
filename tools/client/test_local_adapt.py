@@ -39,6 +39,15 @@ def passed(ms, **extra):
     return dict(reason="", ms=ms, **extra)
 
 
+def http_response(body, missing=0):
+    sock = MagicMock()
+    headers = f"HTTP/1.1 200 OK\r\nContent-Length: {len(body) + missing}\r\n\r\n"
+    sock.makefile.return_value = io.BytesIO(headers.encode() + body)
+    response = app.http.client.HTTPResponse(sock)
+    response.begin()
+    return response
+
+
 class LocalProfile(unittest.TestCase):
     def test_public_subscription_prefers_pages_and_retries_raw_on_transport_failure(self):
         self.assertEqual(app.DEFAULT_SOURCE, 'https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml')
@@ -65,6 +74,28 @@ class LocalProfile(unittest.TestCase):
                 with self.assertRaises(type(error)):
                     app.read_subscription(app.DEFAULT_SOURCE)
                 read.assert_called_once()
+
+    def test_remote_source_rejects_incomplete_or_late_download(self):
+        data = app.encode(fixture())
+        with patch.object(app, "build_opener") as opener:
+            download = opener.return_value.open
+            download.return_value = http_response(data, missing=5)
+            with self.assertRaises(app.http.client.IncompleteRead):
+                app.read_source("https://example.invalid/profile")
+            download.return_value = http_response(data)
+            with patch.object(app.time, "monotonic", side_effect=[0, 13]), self.assertRaises(TimeoutError):
+                app.read_source("https://example.invalid/profile", timeout=12)
+            download.return_value = http_response(data)
+            self.assertEqual(app.read_source("https://example.invalid/profile"), data)
+
+    def test_invalid_url_does_not_expose_authority_in_errors(self):
+        with patch.object(app, "build_opener") as opener:
+            for url in ("https://private-marker@bad／host.invalid/x", "https://@example.invalid/x",
+                        "https://example.invalid:private-marker/x"):
+                with self.subTest(url=url), self.assertRaises(ValueError) as error:
+                    app.read_source(url)
+                self.assertNotIn("private-marker", str(error.exception))
+            opener.assert_not_called()
 
     def test_pool_spreads_shared_accounts_and_still_covers_all_regions(self):
         first = ["hk1", "hk2", "hk3"]
@@ -217,6 +248,20 @@ class LocalProfile(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "服务规则会抢先匹配国内应用"):
             app.load_config(app.encode(doc))
 
+    def test_service_ips_cannot_preempt_domestic_domains_when_order_is_declared(self):
+        doc = fixture()
+        doc["x-routing-rules"] = {"domains_before_service_ips": True}
+        direct = "DOMAIN-SUFFIX,cn,DIRECT"
+        tail = "MATCH," + app.MANUAL
+        for prefix in ("IP-CIDR,192.0.2.0/24", "IP-CIDR6,2001:db8::/32", "IP-ASN,64500"):
+            service = prefix + "," + app.MANUAL + ",no-resolve"
+            with self.subTest(prefix=prefix), self.assertRaises(ValueError):
+                app.load_config(app.encode(dict(doc, rules=[service, direct, tail])))
+            valid = ["IP-CIDR,10.0.0.0/8,DIRECT,no-resolve", direct, service, tail]
+            self.assertEqual(app.load_config(app.encode(dict(doc, rules=valid)))["rules"], valid)
+            self.assertEqual(app.load_config(app.encode(dict(fixture(), rules=[service, direct, tail])))["rules"],
+                             [service, direct, tail])
+
     def test_discard_dead_regions_and_repopulate_cross_region_from_all_survivors(self):
         doc = fixture()
         checks = {"first": {"reason": "timeout"}, "outside": passed(90), "third": passed(180)}
@@ -291,6 +336,24 @@ class LocalProfile(unittest.TestCase):
                 connection.return_value.set_tunnel.assert_called_once_with("www.google.com", 443)
                 connection.return_value.close.assert_called_once()
 
+    def test_truncated_html_is_not_a_pass_and_body_limit_is_preserved(self):
+        page = b"<html>Google</html>"
+        with patch.object(app.http.client, "HTTPSConnection") as conn:
+            for body, missing, reason in ((page, 20, "connection"), (page, 0, ""),
+                                          (page + b" " * app.MAX_BODY, 0, "")):
+                with self.subTest(length=len(body), missing=missing):
+                    conn.return_value.getresponse.return_value = http_response(body, missing)
+                    self.assertEqual(app.probe(1234, "www.google.com", "/", 200, b"google")[0], reason)
+
+    def test_probe_spends_one_timeout_on_request_and_headers(self):
+        with patch.object(app.http.client, "HTTPSConnection") as conn, \
+                patch.object(app.time, "monotonic", side_effect=[0, 4, 7]):
+            reply = conn.return_value.getresponse.return_value.__enter__.return_value
+            reply.status = 503
+            self.assertEqual(app.probe(1234, "www.google.com", "/", 200), ("timeout", 0))
+            conn.return_value.sock.settimeout.assert_called_once_with(app.TIMEOUT - 4)
+            conn.return_value.close.assert_called_once()
+
     def test_gemini_entry_redirect_is_a_failure(self):
         with patch.object(app, "probe", side_effect=[("", 10), ("", 20), ("", 30), ("redirect", 0)]) as read:
             check = app.check_node(4567, True)
@@ -330,6 +393,54 @@ class LocalProfile(unittest.TestCase):
             mock.return_value.terminate.assert_called_once()
             mock.return_value.wait.assert_called_once()
 
+    def test_late_listener_does_not_start_a_batch_and_slow_exit_is_reaped(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(app.socket, "socket") as sock, \
+                patch.object(app.socket, "create_connection") as connect, \
+                patch.object(app.subprocess, "Popen") as start, \
+                patch.object(app.time, "monotonic", side_effect=[0, 11.95, 12.01]):
+            sock.return_value.__enter__.return_value.getsockname.return_value = ("127.0.0.1", 1234)
+            process = start.return_value
+            process.poll.return_value = None
+            process.wait.side_effect = [app.subprocess.TimeoutExpired("mock", 4), 0]
+            with self.assertRaisesRegex(RuntimeError, "启动失败"):
+                with app.kernel(fixture()["proxies"][:1], "mock", Path(folder), True):
+                    self.fail("a late listener was accepted")
+            self.assertAlmostEqual(connect.call_args.kwargs["timeout"], 0.05)
+            process.terminate.assert_called_once()
+            process.kill.assert_called_once()
+            self.assertEqual(process.wait.call_args_list, [call(timeout=4), call(timeout=4)])
+
+    def test_kernel_cleanup_timeout_does_not_expose_the_command(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(app.socket, "socket") as sock, \
+                patch.object(app.socket, "create_connection"), patch.object(app.subprocess, "Popen") as start:
+            sock.return_value.__enter__.return_value.getsockname.return_value = ("127.0.0.1", 1234)
+            process = start.return_value
+            process.poll.return_value = None
+            process.wait.side_effect = app.subprocess.TimeoutExpired("private-marker", 4)
+            with self.assertRaises(RuntimeError) as error:
+                with app.kernel(fixture()["proxies"][:1], "mock", Path(folder), True):
+                    pass
+            self.assertNotIn("private-marker", str(error.exception))
+            process.kill.assert_called_once()
+
+    def test_interrupt_cancels_pending_checks_before_releasing_ports(self):
+        events = []
+
+        @contextmanager
+        def batch(nodes, *args):
+            try:
+                yield {n["name"]: n["port"] for n in nodes}
+            finally:
+                events.append("release")
+
+        with patch.object(app, "kernel", batch), patch.object(app, "ThreadPoolExecutor") as executor:
+            pool = executor.return_value.__enter__.return_value
+            pool.submit.return_value.result.side_effect = KeyboardInterrupt()
+            pool.shutdown.side_effect = lambda **kwargs: events.append(kwargs.get("cancel_futures"))
+            with self.assertRaises(KeyboardInterrupt):
+                app.measure(fixture(), None, 1, 2, MagicMock())
+        self.assertEqual(events, [True, "release"])
+
     def test_old_http_flags_and_local_paths_stay_out_of_results(self):
         doc = fixture()
         doc['proxies'][0].update(udp=True, _sample='private')
@@ -365,11 +476,111 @@ class LocalProfile(unittest.TestCase):
         good = fixture()
         self.assertEqual(app.load_config(app.encode(good)), good)
         for field, value in (("dialer-proxy", "other"), ("type", "direct"), ("server", "127.0.0.1"),
-                             ("port", 0), ("name", "second"), ("server", "localhost")):
+                             ("port", 0), ("name", "second"), ("server", "localhost"),
+                             ("server", "localhost.localdomain."), ("server", "a..example"),
+                             ("server", "１２７.０.０.１"), ("port", "65536"), ("port", True),
+                             ("plugin-path", "example.bin"), ("client-key", "example.pem")):
             doc = fixture()
             doc["proxies"][0][field] = value
             with self.assertRaises(ValueError):
                 app.load_config(app.encode(doc))
+
+    def test_quoted_numeric_port_is_normalized_before_creating_the_kernel(self):
+        doc = fixture()
+        doc["proxies"][0]["port"] = "443"
+        self.assertEqual(app.load_config(app.encode(doc)), fixture())
+
+    def test_reject_ambiguous_groups_and_early_catch_all_before_measurement(self):
+        duplicate = fixture()
+        duplicate["proxy-groups"][0]["proxies"].append("日本")
+        missing = fixture()
+        missing["proxy-groups"].pop(6)
+        missing["proxies"].append(dict(name="亚洲优选", type="http", server="new.example", port=443))
+        collision = fixture()
+        helper = app.LOCAL + "美国"
+        collision["proxies"].append(dict(name=helper, type="http", server="new.example", port=443))
+        collision["proxy-groups"][4]["proxies"].append(helper)
+        catch_all = fixture()
+        catch_all["rules"].insert(0, "MATCH," + app.MANUAL)
+        for case, doc in (("duplicate", duplicate), ("missing", missing), ("collision", collision),
+                          ("catch-all", catch_all)):
+            with self.subTest(case=case), self.assertRaises(ValueError):
+                app.load_config(app.encode(doc))
+
+    def test_invalid_routing_input_cannot_replace_a_previous_report(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(app, "binary_path", return_value=Path("mock")), \
+                patch.object(app, "read_source") as read, patch.object(app, "measure", return_value={}) as measure:
+            report = Path(folder) / "report.json"
+            report.write_bytes(b"prior")
+            for rule in ("DOMAIN-SUFFIX,cn,unknown", "DOMAIN-SUFFIX,,DIRECT", "DOMAIN,cn,extra,DIRECT"):
+                doc = fixture()
+                doc["rules"].insert(0, rule)
+                read.return_value = app.encode(doc)
+                with self.subTest(rule=rule), self.assertRaises(ValueError):
+                    app.main(["--output", str(Path(folder) / "config.yaml"), "--report", str(report)])
+            measure.assert_not_called()
+            self.assertEqual(report.read_bytes(), b"prior")
+
+    def test_interrupted_second_write_rolls_back_report(self):
+        with tempfile.TemporaryDirectory() as folder:
+            report, profile = Path(folder) / "report", Path(folder) / "profile"
+            profile.write_bytes(b"original")
+            replace = os.replace
+
+            def interrupt(src, dest):
+                if dest == profile:
+                    raise KeyboardInterrupt()
+                replace(src, dest)
+
+            for prior in (None, b"before"):
+                if prior is not None:
+                    report.write_bytes(prior)
+                with patch.object(app.os, "replace", side_effect=interrupt), self.assertRaises(KeyboardInterrupt):
+                    app.write_results({report: b"after", profile: b"changed"})
+                self.assertEqual(report.read_bytes() if report.exists() else None, prior)
+                self.assertEqual(profile.read_bytes(), b"original")
+
+    def test_interrupt_just_after_replace_restores_both_files(self):
+        with tempfile.TemporaryDirectory() as folder:
+            report, profile = Path(folder) / "report", Path(folder) / "profile"
+            report.write_bytes(b"before")
+            profile.write_bytes(b"original")
+            replace = os.replace
+
+            def interrupt_after_replace(src, dest):
+                replace(src, dest)
+                if dest == profile and dest.read_bytes() == b"changed":
+                    raise KeyboardInterrupt()
+
+            with patch.object(app.os, "replace", side_effect=interrupt_after_replace), \
+                    self.assertRaises(KeyboardInterrupt):
+                app.write_results({report: b"after", profile: b"changed"})
+            self.assertEqual(report.read_bytes(), b"before")
+            self.assertEqual(profile.read_bytes(), b"original")
+            self.assertEqual(set(Path(folder).iterdir()), {report, profile})
+
+    def test_locked_rollback_retains_a_recoverable_old_report(self):
+        with tempfile.TemporaryDirectory() as folder:
+            report, profile = Path(folder) / "report", Path(folder) / "profile"
+            report.write_bytes(b"before")
+            profile.write_bytes(b"original")
+            replace = os.replace
+
+            def lock_after_first_write(src, dest):
+                if dest == profile or report.read_bytes() == b"after":
+                    raise PermissionError()
+                replace(src, dest)
+
+            with patch.object(app.os, "replace", side_effect=lock_after_first_write), \
+                    self.assertRaises((OSError, RuntimeError)) as error:
+                app.write_results({report: b"after", profile: b"changed"})
+            self.assertEqual(profile.read_bytes(), b"original")
+            backups = set(Path(folder).iterdir()) - {report, profile}
+            self.assertEqual(len(backups), 1)
+            backup = backups.pop()
+            self.assertEqual(backup.read_bytes(), b"before")
+            self.assertIn(backup.name, str(error.exception))
+            self.assertNotIn(folder, str(error.exception))
 
     def test_second_file_failure_restores_previous_report(self):
         with tempfile.TemporaryDirectory() as folder:

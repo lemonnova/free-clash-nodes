@@ -3,12 +3,11 @@
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from functools import partial
-from http.client import IncompleteRead
+from http.client import HTTPException, IncompleteRead
 from threading import Lock
-from time import sleep
-from urllib.error import HTTPError, URLError
+from time import monotonic, sleep
+from urllib.error import HTTPError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
-import socket
 
 from feed_policy import public_channel, should_retry_status, unique_sources
 from telegram_feeds import parse_preview
@@ -38,26 +37,58 @@ class FetchResult:
     body: bytes = field(default=b"", repr=False)
     error: str | None = None
     documents: tuple[bytes, ...] = field(default=(), repr=False)
+    documents_failed: bool = False
 
     @property
     def ok(self):
         return self.status == 200 and self.error is None
 
 
+def _read_body(response, limit, deadline):
+    """Read at most one extra byte, rejecting premature EOF and slow trickles."""
+    if hasattr(response, "read1"):
+        body = bytearray()
+        while len(body) <= limit and not response.isclosed():
+            remaining = deadline - monotonic()
+            if remaining <= 0:
+                raise TimeoutError
+            sock = getattr(getattr(getattr(response, "fp", None), "raw", None), "_sock", None)
+            if sock is not None:
+                sock.settimeout(remaining)
+            chunk = response.read1(min(65536, limit + 1 - len(body)))
+            if not chunk:
+                break
+            body.extend(chunk)
+    else:
+        body = response.read(limit + 1)
+    if monotonic() > deadline:
+        raise TimeoutError
+    missing = getattr(response, "length", None)
+    if len(body) <= limit and type(missing) is int and missing > 0:
+        raise IncompleteRead(b"", missing)
+    return bytes(body)
+
+
 def _read_document(url, opener, timeout, max_bytes):
-    """Read a public subscription selected by the preview parser, once per batch."""
+    """Return bytes for a completed read (including expired links), None on failure."""
     limit = min(max_bytes, PREVIEW_LIMIT)
     try:
-        with opener(Request(url, headers=HEADERS), timeout=min(timeout, 10)) as response:
+        timeout = min(timeout, 10)
+        deadline = monotonic() + timeout
+        with opener(Request(url, headers=HEADERS), timeout=timeout) as response:
+            if response.status == 410:
+                return b""
             if response.status == 200:
-                data = response.read(limit + 1)
+                data = _read_body(response, limit, deadline)
                 if len(data) <= limit and not data.lstrip().startswith(b"<"):
                     return data
     except HTTPError as error:
         error.close()
-    except (IncompleteRead, OSError):
+        if error.code == 410:
+            return b""
+    except (HTTPException, OSError):
         pass
-    return b""
+    return None
 
 
 def _fetch_entry(source, *, opener, timeout, max_bytes, max_attempts, backoff, sleep_fn, documents):
@@ -87,32 +118,35 @@ def _fetch_entry(source, *, opener, timeout, max_bytes, max_attempts, backoff, s
     for attempt in range(1, max_attempts + 1):
         request = Request(entry["url"], headers=HEADERS)
         try:
+            deadline = monotonic() + timeout
             with opener(request, timeout=timeout) as response:
                 status = getattr(response, "status", None)
                 if type(status) is not int:
                     status = response.getcode()
                 last_status = status
                 if status == 200:
-                    body = response.read(max_bytes + 1)
+                    body = _read_body(response, max_bytes, deadline)
                     if len(body) > max_bytes:
                         return FetchResult(entry["label"], entry["url"], status,
                                            attempt, error="body_too_large")
                     linked = ()
+                    documents_failed = False
                     if channel:
                         preview = parse_preview(body, channel)
                         body = preview.direct
-                        linked = documents(preview.subscriptions)
+                        linked, documents_failed = documents(preview.subscriptions)
                         if not body and not linked:
-                            return FetchResult(entry["label"], entry["url"], status,
-                                               attempt, error="no_recent_nodes")
+                            reason = "document_error" if documents_failed else "no_recent_nodes"
+                            return FetchResult(entry["label"], entry["url"], status, attempt,
+                                               error=reason, documents_failed=documents_failed)
                     return FetchResult(entry["label"], entry["url"], status,
-                                       attempt, body=body, documents=linked)
+                                       attempt, body=body, documents=linked, documents_failed=documents_failed)
                 last_error = f"http_{status}" if type(status) is int else "http_error"
         except HTTPError as error:
             last_status = error.code
             last_error = f"http_{error.code}"
             error.close()
-        except (URLError, socket.timeout, TimeoutError, OSError, IncompleteRead):
+        except (HTTPException, OSError):
             last_status = None
             last_error = "network_error"
 
@@ -150,7 +184,8 @@ def fetch_many(sources=None, *, opener=_OPEN, workers=MAX_WORKERS,
                     if url not in pending:
                         pending[url] = linked.submit(_read_document, url, opener, timeout, max_bytes)
                 jobs = [pending[url] for url in urls]
-            return tuple(data for job in jobs if (data := job.result()))
+            results = [job.result() for job in jobs]
+            return tuple(data for data in results if data), None in results
 
         run = partial(_fetch_entry, opener=opener, timeout=timeout, max_bytes=max_bytes,
                       max_attempts=max_attempts, backoff=backoff, sleep_fn=sleep_fn, documents=documents)

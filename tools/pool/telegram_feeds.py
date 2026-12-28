@@ -108,7 +108,7 @@ class PublicPosts(HTMLParser):
                 self.depth = 0
 
     def handle_data(self, data):
-        if self.depth:
+        if self.depth and not self.cdata_elem:
             self.post['text'].append(data)
 
 

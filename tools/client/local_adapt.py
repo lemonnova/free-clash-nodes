@@ -60,17 +60,41 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
+def read_http_body(response, limit, deadline, connection=None):
+    body = bytearray()
+    while not response.isclosed() and len(body) < limit:
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            raise TimeoutError
+        if connection is not None:
+            connection.settimeout(remaining)
+        chunk = response.read1(min(MAX_BODY, limit - len(body)))
+        if not chunk:
+            break
+        body.extend(chunk)
+    if time.monotonic() > deadline:
+        raise TimeoutError
+    # read1() can return EOF without raising when Content-Length is unmet.
+    if len(body) < limit and isinstance(response.length, int) and response.length > 0:
+        raise http.client.IncompleteRead(bytes(body), response.length)
+    return bytes(body)
+
+
 def read_source(source, timeout=25):
     if "://" in source:
-        url = urlsplit(source)
-        if url.scheme != "https" or not url.hostname or url.username or url.password:
-            raise ValueError("远程订阅需使用 HTTPS 地址")
-        request = Request(source, headers={"User-Agent": "free-clash-nodes-local/1"})
-        stream = build_opener(NoRedirect()).open(request, timeout=timeout)
+        try:
+            url = urlsplit(source)
+            if url.scheme != "https" or not url.hostname or url.username is not None or url.port == 0:
+                raise ValueError
+            request = Request(source, headers={"User-Agent": "free-clash-nodes-local/1"})
+        except ValueError:
+            raise ValueError("远程订阅需使用有效的无凭据 HTTPS 地址") from None
+        deadline = time.monotonic() + timeout
+        with build_opener(NoRedirect()).open(request, timeout=timeout) as stream:
+            data = read_http_body(stream, MAX_SOURCE + 1, deadline)
     else:
-        stream = Path(source).open("rb")
-    with stream:
-        data = stream.read(MAX_SOURCE + 1)
+        with Path(source).open("rb") as stream:
+            data = stream.read(MAX_SOURCE + 1)
     if not data or len(data) > MAX_SOURCE:
         raise ValueError("订阅为空或超过 16 MiB")
     return data
@@ -90,6 +114,23 @@ def read_subscription(source):
         pass
     print("GitHub Pages 暂时无法下载，正在尝试本项目的 GitHub Raw 备用地址。", file=sys.stderr)
     return read_source(RAW_SOURCE, timeout=13)
+
+
+def validate_rules(rules, groups):
+    if not isinstance(rules, list) or rules[-1:] != ["MATCH,手动选择"]:
+        raise ValueError("请选择本项目的规则模式订阅")
+    allowed = {"DIRECT", "REJECT", MANUAL}
+    if GEMINI in groups:
+        allowed.add(GEMINI)
+    for rule in rules[:-1]:
+        fields = rule.split(",") if isinstance(rule, str) else []
+        if len(fields) != 3 and not (len(fields) == 4 and fields[-1] == "no-resolve"):
+            raise ValueError("服务分流规则无效，请重新下载订阅")
+        if not fields[1].strip() or fields[2] not in allowed or fields[0] not in (
+            "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "PROCESS-NAME",
+            "IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP", "NETWORK",
+        ):
+            raise ValueError("请选择本项目内置分流规则的配置")
 
 
 def load_config(data):
@@ -122,15 +163,25 @@ def load_config(data):
             "hysteria2", "tuic", "anytls", "snell", "wireguard", "mieru",
         ):
             raise ValueError("订阅包含不支持的节点类型或地址")
-        if any(key in proxy for key in ("dialer-proxy", "interface-name", "routing-mark", "plugin")):
-            raise ValueError("请选择不含上游链路、网卡绑定和插件的公开配置")
+        if any(key in proxy for key in ("dialer-proxy", "interface-name", "routing-mark", "plugin",
+                                        "plugin-path", "client-cert", "client-key", "certificate",
+                                        "ca", "ca-str", "private-key", "users", "listeners", "tunnels")):
+            raise ValueError("请选择不含上游链路、网卡绑定、外部文件和插件的公开配置")
+        if isinstance(proxy.get("port"), str) and re.fullmatch(r"[0-9]{1,5}", proxy["port"]):
+            proxy["port"] = int(proxy["port"])
         if type(proxy.get("port")) is not int or not 1 <= proxy["port"] <= 65535:
             raise ValueError("节点端口无效")
         try:
             address = ipaddress.ip_address(host.strip("[]"))
         except ValueError:
-            host = host.lower().rstrip(".")
-            if "." not in host or not re.fullmatch(r"[\w.-]+", host) or host.endswith(
+            try:
+                host = host.encode("idna").decode("ascii").lower().removesuffix(".")
+            except UnicodeError:
+                raise ValueError("节点地址无效") from None
+            if "." not in host or host == "localhost.localdomain" or len(host) > 253 or any(
+                not re.fullmatch(r"[a-z0-9_][a-z0-9_-]{0,62}", part) or part.endswith("-")
+                for part in host.split(".")
+            ) or host.endswith(
                 (".localhost", ".local", ".internal", ".lan")
             ) or re.fullmatch(r"(?:0x[0-9a-f]+|\d+)(?:\.(?:0x[0-9a-f]+|\d+))*", host):
                 raise ValueError("节点地址无效") from None
@@ -146,17 +197,24 @@ def load_config(data):
             raise ValueError("组内存在无效引用")
     if not doc["proxy-groups"] or doc["proxy-groups"][0]["name"] != MANUAL:
         raise ValueError("请选择含「手动选择」的主订阅或自动选线版")
+    groups = {g["name"] for g in doc["proxy-groups"]}
     rules = doc.get("rules")
-    if not isinstance(rules, list) or not all(isinstance(r, str) for r in rules) or rules[-1:] != ["MATCH,手动选择"]:
-        raise ValueError("请选择本项目的规则模式订阅")
+    validate_rules(rules, groups)
     metadata = doc.get("x-routing-rules", {})
     network = [rule for rule in rules if rule.startswith("NETWORK,")]
     if not isinstance(metadata, dict):
         raise ValueError("分流规则说明无效")
-    if metadata.get("domains_before_service_ips") is True and any(
-        rule.startswith(("DOMAIN-KEYWORD,", "PROCESS-NAME,")) for rule in rules
-    ):
-        raise ValueError("订阅的服务规则会抢先匹配国内应用，请重新下载")
+    if metadata.get("domains_before_service_ips") is True:
+        seen_service_ip = False
+        for rule in rules:
+            if rule.startswith(("DOMAIN-KEYWORD,", "PROCESS-NAME,")) or (
+                seen_service_ip and rule.startswith(("DOMAIN,", "DOMAIN-SUFFIX,"))
+            ):
+                raise ValueError("订阅的服务规则会抢先匹配国内应用，请重新下载")
+            if rule.startswith(("IP-CIDR,", "IP-CIDR6,", "IP-ASN,")):
+                fields = rule.split(",")
+                if fields[2] in (MANUAL, GEMINI):
+                    seen_service_ip = True
     if metadata.get("service_asns_after_geoip") is True:
         country = "GEOIP,CN,DIRECT"
         if rules.count(country) != 1 or any(
@@ -177,8 +235,6 @@ def load_config(data):
                 expected = None
                 continue
             fields = rule.split(",")
-            if len(fields) != 3 and not (len(fields) == 4 and fields[-1] == "no-resolve"):
-                raise ValueError("服务分流规则无效，请重新下载订阅")
             if fields[2] not in ("DIRECT", MANUAL, GEMINI):
                 raise ValueError("服务分流目标无效，请重新下载订阅")
             if fields[2] != "DIRECT":
@@ -189,6 +245,14 @@ def load_config(data):
     grouped = regions(doc)
     if not grouped:
         raise ValueError("配置中缺少地区组，请选用原始订阅")
+    menu = [name for name in doc["proxy-groups"][0]["proxies"] if name in grouped or name in SHORTLISTS]
+    if len(menu) != len(set(menu)) or not set(menu).issubset(groups):
+        raise ValueError("手动选择中的地区或优选组重复或缺失")
+    generated = {AUTO, *(LOCAL + name for name in menu)}
+    if GEMINI in groups:
+        generated.add(SPECIAL)
+    if any(p["name"] in generated for p in doc["proxies"]):
+        raise ValueError("节点名与本地自动切换组冲突")
     members = [name for group in grouped.values() for name in group]
     if len(members) != len(set(members)) or not set(members).issubset(p["name"] for p in doc["proxies"]):
         raise ValueError("地区组含有重复或无效节点")
@@ -259,24 +323,21 @@ def probe(port, host, path, expected, keyword=b""):
         conn.request("GET", path, headers={"Host": host, "User-Agent": "Mozilla/5.0",
                      "Accept-Encoding": "identity", "Cache-Control": "no-cache"})
         connection = conn.sock
+        deadline = start + TIMEOUT
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            return "timeout", 0
+        if connection is not None:
+            connection.settimeout(remaining)
         with conn.getresponse() as response:
+            if time.monotonic() > deadline:
+                return "timeout", 0
             if 300 <= response.status < 400:
                 return redirect_reason(response.getheader("Location")), 0
             if response.status != expected:
                 return f"http_{response.status}", 0
             if keyword:
-                body = bytearray()
-                while not response.isclosed() and len(body) < MAX_BODY:
-                    remaining = TIMEOUT - (time.monotonic() - start)
-                    if remaining <= 0:
-                        return "timeout", 0
-                    if connection:
-                        connection.settimeout(remaining)
-                    chunk = response.read1(MAX_BODY - len(body))
-                    if not chunk:
-                        break
-                    body.extend(chunk)
-                page = body.lower()
+                page = read_http_body(response, MAX_BODY, deadline, connection).lower()
                 if b"<title>before you continue" in page:
                     return "consent", 0
                 if any(marker in page for marker in CHALLENGES):
@@ -339,30 +400,33 @@ def kernel(nodes, executable, folder, ipv6):
                             stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
                             creationflags=WINDOW_FLAGS)
     try:
-        waiting = set(ports.values())
+        waiting = list(ports.values())
         deadline = time.monotonic() + 12
-        while waiting:
-            if proc.poll() is not None or time.monotonic() >= deadline:
+        while True:
+            remaining = deadline - time.monotonic()
+            if proc.poll() is not None or remaining <= 0:
                 raise RuntimeError("Mihomo 测试内核启动失败，请检查版本及节点格式")
-            for port in tuple(waiting):
-                try:
-                    with socket.create_connection(("127.0.0.1", port), timeout=0.15):
-                        waiting.remove(port)
-                except OSError:
-                    break
-            if waiting:
-                time.sleep(0.1)
+            if not waiting:
+                break
+            try:
+                with socket.create_connection(("127.0.0.1", waiting[-1]), timeout=min(0.15, remaining)):
+                    waiting.pop()
+            except OSError:
+                time.sleep(min(0.1, remaining))
         yield ports
         if proc.poll() is not None:
             raise RuntimeError("测试内核提前退出，本次结果已丢弃")
     finally:
         if proc.poll() is None:
-            proc.terminate()
             try:
+                proc.terminate()
                 proc.wait(timeout=4)
-            except subprocess.TimeoutExpired:
+            except (OSError, subprocess.TimeoutExpired):
                 proc.kill()
-                proc.wait(timeout=4)
+                try:
+                    proc.wait(timeout=4)
+                except subprocess.TimeoutExpired:
+                    raise RuntimeError("测试内核退出超时，本次结果已丢弃") from None
 
 
 def entry_group(server):
@@ -454,18 +518,23 @@ def measure(doc, executable, workers, rounds, progress, limit=0):
             for pos in range(0, len(pending), BATCH_SIZE):
                 batch = pending[pos:pos + BATCH_SIZE]
                 with kernel(batch, executable, Path(tmp), doc.get("ipv6", True)) as ports:
-                    jobs = {name: pool.submit(check_node, port, name in specialists)
-                            for name, port in ports.items()}
-                    for name, job in jobs.items():
-                        row = job.result()
-                        prior = checks.get(name, {})
-                        if not row["reason"]:
-                            row["ms"] = max(prior.get("ms", 0), row["ms"])
-                            if name in specialists:
-                                row["gemini"] = row["gemini"] and prior.get("gemini", True)
-                                if prior.get("gemini_reason"):
-                                    row["gemini_reason"] = prior["gemini_reason"]
-                        checks[name] = row
+                    try:
+                        jobs = {name: pool.submit(check_node, port, name in specialists)
+                                for name, port in ports.items()}
+                        results = {name: job.result() for name, job in jobs.items()}
+                    except BaseException:
+                        # Stop queued checks and drain active ones before their ports are released.
+                        pool.shutdown(cancel_futures=True)
+                        raise
+                for name, row in results.items():
+                    prior = checks.get(name, {})
+                    if not row["reason"]:
+                        row["ms"] = max(prior.get("ms", 0), row["ms"])
+                        if name in specialists:
+                            row["gemini"] = row["gemini"] and prior.get("gemini", True)
+                            if prior.get("gemini_reason"):
+                                row["gemini_reason"] = prior["gemini_reason"]
+                    checks[name] = row
                 progress(turn + 1, min(pos + len(batch), len(pending)), len(pending))
             pending = [p for p in pending if not checks[p["name"]]["reason"]]
     return checks
@@ -544,17 +613,7 @@ def build_output(doc, checks):
             choices.extend(g["name"] for g in visible if g["name"] in ("美国优选", "网页优先")
                            and g["name"] in groups[GEMINI]["proxies"])
         selectors.append({"name": GEMINI, "type": "select", "proxies": choices})
-    allowed = {"DIRECT", "REJECT", *(group["name"] for group in selectors)}
-    for rule in doc["rules"]:
-        parts = rule.split(",")
-        if len(parts) < 2:
-            raise ValueError("分流规则缺少目标")
-        target = parts[-2] if parts[-1] == "no-resolve" else parts[-1]
-        if target not in allowed or parts[0] not in (
-            "DOMAIN", "DOMAIN-SUFFIX", "DOMAIN-KEYWORD", "PROCESS-NAME",
-            "IP-CIDR", "IP-CIDR6", "IP-ASN", "GEOIP", "NETWORK", "MATCH",
-        ):
-            raise ValueError("请选择本项目内置分流规则的配置")
+    validate_rules(doc["rules"], groups)
     result = {key: doc[key] for key in ("mixed-port", "ipv6", "x-routing-rules") if key in doc}
     result.update({"allow-lan": False, "mode": "rule", "log-level": "warning",
                    "profile": {"store-selected": True}, "unified-delay": True, "tcp-concurrent": True,
@@ -589,7 +648,11 @@ def write_results(files):
     """Stage beside the destinations, and restore prior files on a replacement failure."""
     pending = {}
     saved = {}
-    done = []
+
+    def discard_backup(path):
+        if path in saved:
+            saved[path].unlink(missing_ok=True)
+
     with ExitStack() as cleanup:
         for path, data in files.items():
             path.parent.mkdir(parents=True, exist_ok=True)
@@ -600,20 +663,32 @@ def write_results(files):
                 cleanup.callback(pending[path].unlink, missing_ok=True)
                 stream.write(data)
             if path.exists():
-                with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as stream:
+                with tempfile.NamedTemporaryFile(dir=path.parent, suffix=".bak", delete=False) as stream:
                     saved[path] = Path(stream.name)
-                    cleanup.callback(saved[path].unlink, missing_ok=True)
+                    cleanup.callback(discard_backup, path)
                 shutil.copyfile(path, saved[path])
         try:
             for path, temporary in pending.items():
                 os.replace(temporary, path)
-                done.append(path)
-        except OSError:
-            for path in reversed(done):
-                if path in saved:
-                    os.replace(saved[path], path)
-                else:
-                    path.unlink(missing_ok=True)
+        except BaseException:
+            # A signal can arrive after replace succeeded but before Python resumes.
+            failures = []
+            for path, temporary in reversed(pending.items()):
+                if temporary.exists():
+                    continue
+                try:
+                    if path in saved:
+                        os.replace(saved[path], path)
+                    else:
+                        path.unlink(missing_ok=True)
+                except OSError:
+                    if path in saved:
+                        backup = saved.pop(path)
+                        failures.append(f"{path.name} 的旧版保存在同目录的 {backup.name}")
+                    else:
+                        failures.append(f"未能删除新文件 {path.name}")
+            if failures:
+                raise RuntimeError("输出回滚未完成。" + "。".join(failures)) from None
             raise
 
 
