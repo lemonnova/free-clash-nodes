@@ -39,6 +39,30 @@ class QuickScan(unittest.TestCase):
         self.assertIn("@config_test", decoded.values())
         self.assertFalse(scan.endpoints(b"vmess://bad\nss://broken\nvless://bad@localhost:0"))
 
+    def test_only_standalone_public_share_lines_and_explicit_root_proxies(self):
+        plain = (b"trojan://demo@one.example:443#First label\r\n"
+                 b"trojan://demo@two.example:443#Name vless://demo@another.example:443\n"
+                 b"trojan://demo@three.example:443?path=/with space#Name\n"
+                 b"trojan://demo@four.example:443#Bad\tlabel\n")
+        for data in (plain, encode(plain)):
+            self.assertEqual(list(scan.endpoints(data).values()), ["First label"])
+        yaml = b'"proxies":\n- {type: ss, server: one.example, port: 443}\n'
+        self.assertEqual(len(scan.endpoints(yaml)), 1)
+        self.assertFalse(scan.endpoints(encode(yaml)))
+        self.assertFalse(scan.endpoints(b'{"profile":{"proxies":[]}}'))
+
+    def test_catalog_protocol_limit_is_applied_before_discovery(self):
+        url = "https://raw.githubusercontent.com/test/feed/main/sub"
+        raw = FetchResult("raw", url, 200, 1,
+                          b"vless://demo@one.example:443\nhy2://demo@two.example:443")
+        fixed = preview("fixed", b"vless://demo@one.example:443\nhy2://demo@two.example:443")
+        entries = [dict(label="raw", url=url, types=["hysteria2"])]
+        with patch.object(scan, "fetch_many", return_value=[raw, fixed]):
+            report = scan.scan(entries, set())
+        self.assertEqual(report["catalog_feeds_read"], 1)
+        self.assertEqual(report["all_unique_endpoints"], 2)
+        self.assertEqual(report["new_vs_baseline"], 1)
+
     def test_discovery_counts_only_unseen_endpoints_once(self):
         base = b'{"proxies":[{"type":"vless","server":"edge.example","port":443,"uuid":"id"}]}'
         linked = b"proxies:\n- {type: trojan, server: node.example, port: 443, password: sample}\n"

@@ -56,16 +56,26 @@ class FeedHostTests(unittest.TestCase):
 class FeedCatalogTests(unittest.TestCase):
     def test_catalog_has_unique_public_urls(self):
         sources = load_feed_catalog()
-        self.assertEqual(len(sources), 22)
+        self.assertEqual(len(sources), 31)
         self.assertEqual(len({source["url"] for source in sources}), len(sources))
-        self.assertEqual(sum(s["url"].startswith("https://raw.githubusercontent.com/") for s in sources), 9)
-        self.assertEqual(sum(s["url"].startswith("https://t.me/s/") for s in sources), 13)
+        self.assertEqual(sum(s["url"].startswith("https://raw.githubusercontent.com/") for s in sources), 17)
+        self.assertEqual(sum(s["url"].startswith("https://t.me/s/") for s in sources), 14)
 
     def test_duplicate_sources_keep_the_first_label(self):
         url = "https://raw.githubusercontent.com/example/project/main/feed.yaml"
         sources = unique_sources(({"label": "first", "url": url},
                                   {"label": "second", "url": url}))
         self.assertEqual(sources, [{"label": "first", "url": url}])
+
+    def test_catalog_protocol_limits(self):
+        url = "https://raw.githubusercontent.com/example/project/main/feed.yaml"
+        entry = dict(label="public", url=url, types=["anytls", "anytls", "hysteria2"])
+        self.assertEqual(unique_sources([entry]), [dict(entry, types=["anytls", "hysteria2"])])
+        for types in ([], "vless", ["socks5"], ["http"], [[]]):
+            with self.subTest(types=types), self.assertRaises(ValueError):
+                unique_sources([dict(entry, types=types)])
+        with self.assertRaises(ValueError):
+            unique_sources([dict(entry, url="https://t.me/s/example")])
 
     def test_private_or_unexpected_source_urls_are_rejected(self):
         urls = (

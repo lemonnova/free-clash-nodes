@@ -4,7 +4,7 @@ This directory keeps a small, portable reference implementation for public-feed 
 
 The code validates feed URLs, canonicalizes public IP literals, rejects local or malformed hosts, and fetches catalog entries concurrently with one bounded retry for transient failures. Each batch keeps its payloads in memory.
 
-The catalog includes nine raw GitHub files and thirteen public Telegram channels. The parser reads each preview once and accepts posts from the past 72 hours. `FetchResult.body` holds the raw GitHub file or the standalone share lines from a channel. `FetchResult.documents` holds the linked subscription files as separate byte strings. Parse each file independently because their formats can differ.
+The catalog includes 17 raw GitHub files and 14 public Telegram channels. Two catalog entries read only Hysteria2 or AnyTLS to complement the rest of the pool. The parser reads each preview once and accepts posts from the past 72 hours. `FetchResult.body` holds the raw GitHub file or the standalone share lines from a channel. `FetchResult.documents` holds the linked subscription files as separate byte strings. Parse each file independently because their formats can differ.
 
 Channel names match case-insensitively. The parser accepts up to 16 public subscription paths per preview on nodebuf.com, zhuhai.uk and pastee.dev. It rejects query strings and redirects. Two workers fetch linked files of up to 4 MiB each. Reposts and client variants of one Nodebuf share use a single download per batch.
 

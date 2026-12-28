@@ -11,6 +11,8 @@ from urllib.parse import unquote, urlsplit
 _LOCAL_SUFFIXES = (".localhost", ".local", ".lan", ".internal")
 _TRANSIENT_STATUSES = frozenset((408, 425, 500, 502, 503, 504))
 _NO_RETRY_STATUSES = frozenset((401, 403, 404, 429))
+SHARE_TYPES = frozenset({'ss', 'ssr', 'vmess', 'vless', 'trojan', 'hysteria',
+                         'hysteria2', 'tuic', 'anytls'})
 
 
 def normalize_feed_host(host):
@@ -112,9 +114,16 @@ def unique_sources(sources):
         channel = public_channel(url)
         if not _is_public_raw_url(url) and not channel:
             raise ValueError("source URL must be a public GitHub raw file or Telegram preview")
+        entry = {"label": label, "url": url}
+        if "types" in source:
+            kinds = source["types"]
+            if channel or not isinstance(kinds, list) or not kinds or not all(
+                    isinstance(kind, str) and kind in SHARE_TYPES for kind in kinds):
+                raise ValueError("source types must be supported public share protocols")
+            entry["types"] = list(dict.fromkeys(kinds))
         key = url.casefold() if channel else url
         if key not in seen:
-            result.append({"label": label, "url": url})
+            result.append(entry)
             seen.add(key)
     return result
 

@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import tempfile
 import time
 from urllib.parse import unquote, urlsplit
@@ -71,7 +72,7 @@ def share_row(uri):
 
 def rows(data):
     text = data.decode("utf-8-sig", "replace").strip()
-    if text.startswith("{") or any(line.startswith("proxies:") for line in text.splitlines()):
+    if text.startswith("{") or re.search(r'''(?m)^(?:proxies|"proxies"|'proxies')\s*:''', text):
         try:
             doc = yaml.load(text, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
         except (yaml.YAMLError, ValueError, RecursionError):
@@ -84,20 +85,26 @@ def rows(data):
             text = decode_text("".join(text.split()))
         except ValueError:
             return
-    for line in text.splitlines():
-        uri = line.strip()
-        if len(uri) <= 8192 and uri.startswith(SCHEMES):
-            try:
-                yield share_row(uri)
-            except (ValueError, RecursionError):
-                continue
+    for line in text.split("\n"):
+        uri = line.removesuffix("\r")
+        if len(uri) > 16384 or not uri.startswith(SCHEMES):
+            continue
+        target, _, label = uri.partition("#")
+        if re.search(r"\s", target) or "://" in label or re.search(r"[\x00-\x1f\x7f-\x9f]", uri):
+            continue
+        try:
+            yield share_row(uri)
+        except (ValueError, RecursionError):
+            continue
 
 
-def endpoints(data):
+def endpoints(data, kinds=None):
     """Map canonical endpoint identities to display labels in memory."""
     found = {}
     for row in rows(data):
         if not isinstance(row, dict) or not isinstance(row.get("type"), str) or not row["type"]:
+            continue
+        if kinds is not None and row["type"] not in kinds:
             continue
         if type(row.get("port")) not in (str, int):
             continue
@@ -118,6 +125,8 @@ def endpoints(data):
 
 
 def scan(entries, baseline, discover=False, page=1):
+    entries = unique_sources(entries)
+    kinds_by_url = {entry["url"]: frozenset(entry["types"]) for entry in entries if "types" in entry}
     known = set(baseline)
     credited = set()
     labels = {}
@@ -127,7 +136,7 @@ def scan(entries, baseline, discover=False, page=1):
     def collect(results, discovered=False):
         for result in results:
             channel = public_channel(result.url)
-            direct = endpoints(result.body)
+            direct = endpoints(result.body, kinds_by_url.get(result.url))
             found = dict(direct)
             for body in result.documents:
                 found.update(endpoints(body))
