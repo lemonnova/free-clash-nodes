@@ -511,13 +511,39 @@
       "name": "美国 1-3MB/s 30a49f"
     },
     {
-      "type": "ss",
-      "server": "34.248.99.31",
+      "server": "121.127.34.133",
       "port": 443,
-      "cipher": "2022-blake3-chacha20-poly1305",
-      "password": "4NylaYpFTREdOuhqhyAc6MIY08DKl5f86vioCfRaBpU=",
+      "type": "vless",
+      "uuid": "4b0f681b-16c7-449e-a9f3-e2fda6690633",
       "udp": true,
-      "name": "🇩🇪 德国 1-3MB/s 42f594"
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "addons.mozilla.org",
+      "reality-opts": {
+        "public-key": "QLR3FNBXTQ2Qx3jI29Vukzt1oyVWaEMZ6FI-Ch9711s",
+        "short-id": "1008dc7c"
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇺🇸 美国 <1MB/s b94b8e"
+    },
+    {
+      "type": "vless",
+      "server": "47.129.162.49",
+      "port": 443,
+      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "network": "tcp",
+      "tls": true,
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "www.equicominc.com",
+      "client-fingerprint": "chrome",
+      "reality-opts": {
+        "public-key": "x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g",
+        "short-id": "819a87bf1651bf44",
+        "support-x25519mlkem768": true
+      },
+      "name": "🇸🇬 新加坡 <1MB/s 42c454"
     }
   ],
   "proxy-groups": [
@@ -550,7 +576,9 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇩🇪 德国 1-3MB/s 42f594",
+        "德国 1-3MB/s 28846a",
+        "🇺🇸 美国 <1MB/s b94b8e",
+        "🇸🇬 新加坡 <1MB/s 42c454",
         "手动选择"
       ]
     },
@@ -558,7 +586,10 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇩🇪 德国 1-3MB/s 42f594"
+        "德国 1-3MB/s 28846a",
+        "🇺🇸 美国 <1MB/s b94b8e",
+        "🇸🇬 新加坡 <1MB/s 42c454",
+        "德国 1-3MB/s 28846a"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
@@ -5386,13 +5417,16 @@
   },
   "x-dsh-gemini": {
     "version": 2,
-    "stamp": "20261228-040501",
+    "stamp": "20261228-080501",
     "api": [
-      "🇩🇪 德国 1-3MB/s 42f594"
+      "德国 1-3MB/s 28846a",
+      "🇺🇸 美国 <1MB/s b94b8e",
+      "🇸🇬 新加坡 <1MB/s 42c454"
     ],
     "backup": [],
     "added": [
-      "🇩🇪 德国 1-3MB/s 42f594"
+      "🇺🇸 美国 <1MB/s b94b8e",
+      "🇸🇬 新加坡 <1MB/s 42c454"
     ],
     "main_count": 51
   }
