@@ -1,19 +1,12 @@
 proxies:
   - {"type": "vless", "server": "202.85.53.7", "port": 48826, "uuid": "c190fa36-269d-4de8-9a34-79125242f061", "udp": true, "network": "ws", "tls": false, "ws-opts": {"path": "/?ed=2560fp=chrome", "headers": {"Host": "202.85.53.7"}}, "name": "香港 <1MB/s 8ab688"}
   - {"type": "vless", "server": "82.41.188.246", "port": 443, "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64", "udp": true, "tls": true, "servername": "b555a3t.de17.hopnode.icu", "client-fingerprint": "firefox", "reality-opts": {"public-key": "IVZ-JmJkXnYqO7wRyaQC-fia2pP0Y9gwVbcuuEc7tnA", "short-id": "d27691e9594ce748"}, "name": "德国 1-3MB/s 82fa9d"}
-  - {"type": "ss", "server": "43.114.181.222", "port": 443, "cipher": "2022-blake3-chacha20-poly1305", "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=", "udp": true, "name": "德国 <1MB/s ec0b33"}
-  - {"type": "ss", "server": "3.250.50.250", "port": 443, "cipher": "2022-blake3-chacha20-poly1305", "password": "2hELmT/PXrr88mdGmQfocozeGhNeHCmM2X0Jpx5o83Q=", "udp": true, "name": "德国 1-3MB/s ddd589"}
-  - {"type": "ss", "server": "3.64.251.67", "port": 443, "cipher": "2022-blake3-chacha20-poly1305", "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=", "udp": true, "name": "德国 1-3MB/s a038f6"}
-  - {"type": "ss", "server": "8.211.123.22", "port": 443, "cipher": "2022-blake3-chacha20-poly1305", "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=", "udp": true, "name": "德国 <1MB/s 97a65d"}
-  - {"type": "ss", "server": "54.247.211.99", "port": 443, "cipher": "2022-blake3-chacha20-poly1305", "password": "CZ4rbxea7H5TllpDdke6l8//s8inMJaP9rhMt2Hf2XU=", "udp": true, "name": "德国 <1MB/s f0ecf4"}
   - {"type": "hysteria2", "server": "54.37.0.23", "port": 443, "password": "iXD-R_FlBQwyaEt5UbLcQJuprYgaF0-S", "sni": "find.exclusivevip.fun", "obfs": "salamander", "obfs-password": "_I0mrdBH9VQb0hTr70Hcr16A", "name": "德国 <1MB/s 1e985e"}
-  - {"server": "claude.prem-ai.shop", "port": 443, "type": "vless", "uuid": "3825dcb0-bc7e-4c8a-832e-b6d74c98e219", "udp": true, "tls": true, "servername": "claude.prem-ai.shop", "client-fingerprint": "chrome", "network": "ws", "ws-opts": {"path": "/gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588", "headers": {"Host": "claude.prem-ai.shop"}}, "name": "芬兰 1-3MB/s 1cf8c4"}
-  - {"server": "95.129.236.121", "port": 443, "type": "vless", "uuid": "9825355a-0ede-4a70-a85d-fbede272ff38", "udp": true, "tls": true, "servername": "hub.victoriamet.net", "client-fingerprint": "chrome", "network": "ws", "ws-opts": {"path": "/gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588", "headers": {"Host": "hub.victoriamet.net"}}, "name": "芬兰 1-3MB/s cea58d"}
   - {"password": "freeuser1", "port": 9251, "server": "fr007.freeconnect.link", "tls": true, "type": "http", "username": "freeuser1", "name": "法国 1-3MB/s ea1d6f"}
   - {"password": "freeuser1", "port": 9251, "server": "fr017.freeconnect.link", "tls": true, "type": "http", "username": "freeuser1", "name": "法国 1-3MB/s 67b649"}
   - {"password": "freeuser1", "port": 9251, "server": "ma1-gb.freeconnect.link", "tls": true, "type": "http", "username": "freeuser1", "name": "英国 1-3MB/s 641d95"}
-  - {"password": "freeuser1", "port": 9251, "server": "nl199.freeconnect.link", "tls": true, "type": "http", "username": "freeuser1", "name": "荷兰 1-3MB/s 30ba5a"}
   - {"password": "freeuser1", "port": 9251, "server": "nl229.freeconnect.link", "tls": true, "type": "http", "username": "freeuser1", "name": "荷兰 1-3MB/s baf84e"}
+  - {"password": "freeuser1", "port": 9251, "server": "nl199.freeconnect.link", "tls": true, "type": "http", "username": "freeuser1", "name": "荷兰 1-3MB/s 30ba5a"}
   - {"password": "freeuser1", "port": 9251, "server": "nl202.freeconnect.link", "tls": true, "type": "http", "username": "freeuser1", "name": "荷兰 1-3MB/s f1c97a"}
   - {"server": "83.141.92.243", "port": 17443, "type": "vless", "uuid": "44a20acd-da91-45ae-9074-9a3886a61a17", "udp": true, "tls": true, "servername": "83-141-92-243.sslip.io", "network": "ws", "ws-opts": {"path": "/smf-blank-nl-7827cb86c47846?smf_observe=gN9qRr7CwXqKQWso9m7P2MO48rl-OxbbQYBVfybYCuY", "headers": {"Host": "83-141-92-243.sslip.io"}}, "name": "荷兰 1-3MB/s b786f7"}
   - {"password": "freeuser1", "port": 9251, "server": "nl201.freeconnect.link", "tls": true, "type": "http", "username": "freeuser1", "name": "荷兰 1-3MB/s f3dd62"}
@@ -21,5 +14,4 @@ proxies:
   - {"password": "freeuser1", "port": 9251, "server": "nl205.freeconnect.link", "sni": "nl205.freeconnect.link", "tls": true, "type": "http", "username": "freeuser1", "name": "荷兰 1-3MB/s 3930a7"}
   - {"password": "freeuser1", "port": 9251, "server": "nl206.freeconnect.link", "tls": true, "type": "http", "username": "freeuser1", "name": "荷兰 <1MB/s e23b21"}
   - {"password": "freeuser1", "port": 9251, "server": "nl209.freeconnect.link", "tls": true, "type": "http", "username": "freeuser1", "name": "荷兰 <1MB/s 24fc3c"}
-  - {"type": "hysteria2", "server": "38.49.36.200", "port": 443, "password": "d5wo6l4OL1XFFKvuPsdgQ1RzA2y5Q3ogsgPtDGzshrU", "sni": "cn2-1.biuioi.eu.org", "obfs": "salamander", "obfs-password": "leFUknfESapoVBKprUHdvzumlf_E7KprhAFwOAsgnGI", "name": "美国 3-6MB/s 638593"}
   - {"password": "freeuser1", "port": 9251, "server": "dl1-us.freeconnect.link", "tls": true, "type": "http", "username": "freeuser1", "name": "美国 1-3MB/s fcb9f6"}
