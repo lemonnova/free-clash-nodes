@@ -124,14 +124,13 @@ def endpoints(data, kinds=None, *, baseline=False):
     for row in items or ():
         if not isinstance(row, dict) or not isinstance(row.get("type"), str) or row["type"] not in REMOTE_TYPES:
             continue
-        if type(row.get("port")) not in (str, int):
+        port = row.get("port")
+        if isinstance(port, str) and re.fullmatch(r"[0-9]{1,5}", port):
+            port = int(port)
+        if type(port) is not int or not 1 <= port <= 65535:
             continue
         host = normalize_feed_host(row.get("server"))
-        try:
-            port = int(row.get("port"))
-        except (TypeError, ValueError, OverflowError):
-            continue
-        if not host or not 1 <= port <= 65535:
+        if not host:
             continue
         if kinds is not None and not public_share_row(row, host, kinds):
             continue

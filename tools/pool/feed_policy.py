@@ -93,7 +93,7 @@ def public_share_row(row, host, kinds):
         return False
     if row.get("plugin") not in (None, "", "v2ray-plugin", "obfs", "obfs-local", "shadow-tls"):
         return False
-    return not re.search(r"(?i)file://|[A-Z]:/|[.][.]/|/(?:etc|proc|users)/", str(row.get("plugin-opts", "")))
+    return not re.search(r"(?i)file://|[A-Z]:[\\/]|[.][.][\\/]|/(?:etc|proc|users)/", str(row.get("plugin-opts", "")))
 
 
 def _is_public_raw_url(url):

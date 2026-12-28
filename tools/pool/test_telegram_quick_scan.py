@@ -67,6 +67,23 @@ class QuickScan(unittest.TestCase):
         self.assertFalse(scan.endpoints(b"  trojan://demo@one.example:443"))
         self.assertFalse(scan.endpoints(b"trojan://demo@one.example:443#name\t"))
 
+    def test_quick_scan_and_daily_accept_only_decimal_ports(self):
+        def doc(port):
+            return json.dumps({'proxies': [dict(type='ss', server='edge.example', port=port)]}).encode()
+
+        self.assertEqual(scan.endpoints(doc('443')), scan.endpoints(doc(443)))
+        self.assertEqual(len(scan.endpoints(doc(65535))), 1)
+        for value in ('8_0', '+443', ' 443', '443 ', '000443', '４４３', True, 443.0, 0, 65536):
+            with self.subTest(value=value):
+                self.assertFalse(scan.endpoints(doc(value)))
+
+    def test_catalog_skips_local_plugin_dependencies_with_both_path_separators(self):
+        for name in (r'..\fixture', '../fixture', r'X:\fixture', 'X:/fixture'):
+            row = dict(type='ss', server='edge.example', port=443, plugin='obfs')
+            row['plugin-opts'] = {'config': name}
+            body = json.dumps({'proxies': [row]}).encode()
+            self.assertFalse(scan.endpoints(body, scan.SHARE_TYPES))
+
     def test_default_catalog_filter_is_narrower_than_telegram_documents(self):
         url = "https://raw.githubusercontent.com/test/feed/main/sub"
         body = (b"proxies:\n- {type: http, server: one.example, port: 443}\n"
