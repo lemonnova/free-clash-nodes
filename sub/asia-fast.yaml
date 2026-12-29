@@ -9,6 +9,19 @@
   },
   "proxies": [
     {
+      "type": "vless",
+      "server": "216.23.81.212",
+      "port": 34038,
+      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0082",
+      "udp": true,
+      "network": "tcp",
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "prem.pythoncdn.com",
+      "skip-cert-verify": true,
+      "name": "新加坡 1-3MB/s fcb59f"
+    },
+    {
       "server": "129.150.32.12",
       "port": 20499,
       "type": "vless",
@@ -26,19 +39,6 @@
       },
       "udp": true,
       "name": "新加坡 6-10MB/s 4b5822"
-    },
-    {
-      "type": "vless",
-      "server": "216.23.81.212",
-      "port": 34038,
-      "uuid": "E236E279-7C1B-4A20-9AD6-DA0E067D0082",
-      "udp": true,
-      "network": "tcp",
-      "tls": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "prem.pythoncdn.com",
-      "skip-cert-verify": true,
-      "name": "新加坡 1-3MB/s fcb59f"
     },
     {
       "server": "prem-n1.go-cdn.dev",
@@ -74,8 +74,8 @@
       "type": "select",
       "proxies": [
         "自动切换 · 新加坡",
-        "新加坡 6-10MB/s 4b5822",
-        "新加坡 1-3MB/s fcb59f"
+        "新加坡 1-3MB/s fcb59f",
+        "新加坡 6-10MB/s 4b5822"
       ]
     },
     {
@@ -98,7 +98,6 @@
       "name": "视频优先",
       "type": "select",
       "proxies": [
-        "台湾 3-6MB/s dfdf6f",
         "新加坡 6-10MB/s 4b5822",
         "新加坡 1-3MB/s fcb59f"
       ]
@@ -108,16 +107,15 @@
       "type": "select",
       "proxies": [
         "新加坡 1-3MB/s fcb59f",
-        "新加坡 6-10MB/s 4b5822",
-        "台湾 3-6MB/s dfdf6f"
+        "新加坡 6-10MB/s 4b5822"
       ]
     },
     {
       "name": "自动切换 · 新加坡",
       "type": "fallback",
       "proxies": [
-        "新加坡 6-10MB/s 4b5822",
-        "新加坡 1-3MB/s fcb59f"
+        "新加坡 1-3MB/s fcb59f",
+        "新加坡 6-10MB/s 4b5822"
       ],
       "url": "https://www.google.com/generate_204",
       "expected-status": "204",
@@ -4506,6 +4504,6 @@
     "source": "https://github.com/lemonnova/free-clash-nodes/blob/main/rules/SOURCES.md",
     "license_file": "https://github.com/lemonnova/free-clash-nodes/blob/main/rules/LICENSE",
     "modification": "Added service policies, CN domains, local and GeoIP routing and UDP fallback guards. GPL-2.0, without warranty.",
-    "modified_at": "2026-12-29T13:24:18.603469+00:00"
+    "modified_at": "2026-12-29T13:44:00.263267+00:00"
   }
 }
