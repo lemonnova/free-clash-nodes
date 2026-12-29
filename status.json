@@ -937,13 +937,13 @@
     "tested_distinct_exits": 124,
     "tested_repeat_exits": 21,
     "speed_passed": 107,
-    "google_ok": 67,
-    "google_fail": 24,
+    "google_ok": 66,
+    "google_fail": 25,
     "google_untested": 0,
     "history_passed": 6,
     "connection_qualified": 432,
     "speed_tested": 113,
-    "accepted": 67,
+    "accepted": 66,
     "asia_accepted": 21,
     "regions": {
       "SG": 21,
@@ -951,7 +951,6 @@
       "BY": 1,
       "CA": 1,
       "DE": 3,
-      "EE": 1,
       "FR": 4,
       "GB": 2,
       "IL": 1,
@@ -960,7 +959,7 @@
       "US": 8
     },
     "rejected_reasons": {
-      "google_unreachable": 24,
+      "google_unreachable": 25,
       "google_precheck_failed": 287,
       "slow_or_download_unstable": 32,
       "duplicate_exit": 16,
@@ -980,7 +979,7 @@
   "measurement_note": "晚间两轮 Google 204 与首页均通过才入选，延迟取两轮较慢值。出口地区、三轮下载速度和双目标连接沿用最近一次完整实测。",
   "reexport": {
     "from": "20261228-194001-11a003",
-    "at": "2026-12-29T17:33:43+08:00",
+    "at": "2026-12-29T19:04:09+08:00",
     "reason": "Refresh Google reachability, retain the original download measurements"
   },
   "run_id": "20261228-194001-11a003",
@@ -1008,33 +1007,34 @@
   "last_success": "2026-12-28T19:40:01+08:00",
   "excluded_by_region": 0,
   "google_recheck": {
-    "started_at": "2026-12-29T17:30:02+08:00",
-    "finished_at": "2026-12-29T17:33:43+08:00",
+    "started_at": "2026-12-29T19:00:01+08:00",
+    "finished_at": "2026-12-29T19:04:09+08:00",
     "checked": 86,
-    "passed": 67,
-    "failed": 19,
+    "passed": 66,
+    "failed": 20,
     "baseline_sha256": "a7bb8114dba3a64095bfe7f15eb616e0b8e765895569f20037be229a284f370f",
     "rounds": 2,
-    "first_passed": 67,
+    "first_passed": 66,
     "confirmation_failed": 0,
-    "previous_passed": 66,
-    "retained": 64,
-    "recovered": 3,
+    "previous_passed": 67,
+    "retained": 66,
+    "recovered": 0,
     "failure_counts": {
-      "timeout": 5,
-      "tls": 14
+      "timeout": 1,
+      "tls": 18,
+      "challenge": 1
     }
   },
   "quality": {
     "version": 1,
-    "final_count": 67,
-    "google_pass": 67,
+    "final_count": 66,
+    "google_pass": 66,
     "google_fail": 0,
     "google_untested": 0,
-    "known_exits": 67,
+    "known_exits": 66,
     "unknown_exits": 0,
     "groups": {
-      "网页优先": 0,
+      "网页优先": 1,
       "视频优先": 0,
       "亚洲优选": 1,
       "美国优选": 4
@@ -1087,10 +1087,10 @@
         "selected": 0
       },
       "Barabama/merged": {
-        "kept": 8,
+        "kept": 7,
         "sole": 0,
         "asia": 0,
-        "google": 8,
+        "google": 7,
         "selected": 3
       },
       "Barabama/merged.txt": {
@@ -1332,10 +1332,10 @@
         "selected": 0
       },
       "cgp/list.txt": {
-        "kept": 2,
+        "kept": 1,
         "sole": 0,
         "asia": 0,
-        "google": 2,
+        "google": 1,
         "selected": 0
       },
       "cgp/list.yml": {
@@ -1437,10 +1437,10 @@
         "selected": 0
       },
       "looomix/Node-Configs/main/configs/clash/config.yaml": {
-        "kept": 2,
+        "kept": 1,
         "sole": 0,
         "asia": 0,
-        "google": 2,
+        "google": 1,
         "selected": 0
       },
       "looomix/Node-Configs/main/configs/protocols/AllProtocols.txt": {
@@ -1493,17 +1493,17 @@
         "selected": 0
       },
       "peasoft/raw.txt": {
-        "kept": 3,
-        "sole": 0,
-        "asia": 0,
-        "google": 3,
-        "selected": 0
-      },
-      "rekt0ro/ProxyRift/main/subscriptions/all.txt": {
         "kept": 2,
         "sole": 0,
         "asia": 0,
         "google": 2,
+        "selected": 0
+      },
+      "rekt0ro/ProxyRift/main/subscriptions/all.txt": {
+        "kept": 1,
+        "sole": 0,
+        "asia": 0,
+        "google": 1,
         "selected": 0
       },
       "rekt0ro/ProxyRift/main/subscriptions/light.txt": {
@@ -1535,17 +1535,17 @@
         "selected": 0
       },
       "sakha1370/OpenRay": {
-        "kept": 4,
+        "kept": 3,
         "sole": 0,
         "asia": 0,
-        "google": 4,
+        "google": 3,
         "selected": 0
       },
       "snakem982/source": {
-        "kept": 2,
+        "kept": 1,
         "sole": 0,
         "asia": 0,
-        "google": 2,
+        "google": 1,
         "selected": 0
       },
       "ts-sf/fly": {
@@ -1587,8 +1587,8 @@
   },
   "auto_selection": {
     "candidates": 36,
-    "returning": 22,
-    "regions": 12,
+    "returning": 21,
+    "regions": 11,
     "entry_groups": 26
   },
   "shadowrocket": {
@@ -1597,8 +1597,8 @@
     "rules": 4052
   },
   "exit_dedup": {
-    "before": 67,
-    "after": 67,
+    "before": 66,
+    "after": 66,
     "duplicates": 0,
     "shared_exits": 0,
     "compared_with_history": 0
@@ -1614,23 +1614,22 @@
     "罗马尼亚": 7,
     "以色列": 1,
     "巴西": 1,
-    "爱沙尼亚": 1,
     "BY": 1
   },
   "ordinary_http_count": 59,
-  "config_generated_at": "2026-12-29T09:33:43.727392+00:00",
+  "config_generated_at": "2026-12-29T11:04:09.113198+00:00",
   "rules_revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
   "rules_fetched_at": "2026-12-22T15:50:30.074606+00:00",
   "measurement_reused": true,
   "artifacts": {
     "clash.yaml": {
       "stale": false,
-      "count": 67,
+      "count": 66,
       "last_success": "2026-12-28T19:40:01+08:00"
     },
     "sub/nodes.yaml": {
       "stale": false,
-      "count": 67,
+      "count": 66,
       "last_success": "2026-12-28T19:40:01+08:00"
     },
     "sub/asia.yaml": {
@@ -1646,7 +1645,7 @@
     }
   },
   "uri_exported": 2,
-  "uri_omitted": 65,
+  "uri_omitted": 64,
   "v2rayn_exported": 2,
   "v2rayn_asia_exported": 0,
   "gemini": {
@@ -1654,8 +1653,8 @@
     "api": 0,
     "backup": 0,
     "extra": 0,
-    "ordinary": 67,
-    "total": 67,
+    "ordinary": 66,
+    "total": 66,
     "policy": "manual"
   }
 }
