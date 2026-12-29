@@ -651,33 +651,6 @@
       "tls": true,
       "type": "http",
       "name": "美国 <1MB/s daa6ad"
-    },
-    {
-      "type": "ss",
-      "server": "43.114.187.182",
-      "port": 443,
-      "cipher": "2022-blake3-chacha20-poly1305",
-      "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=",
-      "udp": true,
-      "name": "🇩🇪 德国 1-3MB/s e4d483"
-    },
-    {
-      "server": "169.128.68.66",
-      "port": 443,
-      "type": "vless",
-      "uuid": "1cdcaf44-f98e-4f60-9937-f76417b3f35e",
-      "udp": true,
-      "tls": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "wcloudneth.bumba.icu",
-      "reality-opts": {
-        "public-key": "pDUu9LNOijDyJqy0NV_N0n4FSpi84Dtw0sI5OqykkRo",
-        "short-id": "da43ab784f7101cd",
-        "support-x25519mlkem768": true
-      },
-      "client-fingerprint": "chrome",
-      "network": "tcp",
-      "name": "🇳🇱 荷兰 1-3MB/s 903440"
     }
   ],
   "proxy-groups": [
@@ -709,28 +682,10 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "🔄 Gemini 故障切换",
-        "🇩🇪 德国 1-3MB/s e4d483",
-        "🇳🇱 荷兰 1-3MB/s 903440",
-        "手动选择"
+        "手动选择",
+        "美国优选",
+        "网页优先"
       ]
-    },
-    {
-      "name": "🔄 Gemini 故障切换",
-      "type": "url-test",
-      "proxies": [
-        "🇩🇪 德国 1-3MB/s e4d483",
-        "🇳🇱 荷兰 1-3MB/s 903440",
-        "🇩🇪 德国 1-3MB/s e4d483"
-      ],
-      "hidden": true,
-      "url": "https://gemini.google.com/app",
-      "expected-status": "200/204",
-      "timeout": 6000,
-      "tolerance": 30000,
-      "lazy": true,
-      "interval": 180,
-      "max-failed-times": 2
     },
     {
       "name": "新加坡",
@@ -5569,17 +5524,11 @@
     "modified_at": "2026-12-29T00:48:07.099475+00:00"
   },
   "x-dsh-gemini": {
-    "version": 2,
-    "stamp": "20261229-080501",
-    "api": [
-      "🇩🇪 德国 1-3MB/s e4d483",
-      "🇳🇱 荷兰 1-3MB/s 903440"
-    ],
+    "version": 1,
+    "stamp": "",
+    "api": [],
     "backup": [],
-    "added": [
-      "🇩🇪 德国 1-3MB/s e4d483",
-      "🇳🇱 荷兰 1-3MB/s 903440"
-    ],
+    "added": [],
     "main_count": 66
   }
 }
