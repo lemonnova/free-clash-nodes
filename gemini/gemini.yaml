@@ -10,47 +10,6 @@ proxies:
   password: TyWIy6paiFUX
   udp: true
   name: 🇺🇸 美国 1-3MB/s dae17f
-- server: 31.59.178.140
-  port: 8443
-  type: vless
-  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: de4.seliora.ru
-  reality-opts:
-    public-key: M-kIw4aEl_zjF7V3NhkPceshBP6gdU8S5MRsx7O7Hhs
-    short-id: 692d332656c3a86f
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🇩🇪 德国 1-3MB/s 6666f5
-- server: 154.47.19.26
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  network: tcp
-  name: 🇦🇹 AT 1-3MB/s f128e5
-- server: 48.102.237.97
-  port: 8443
-  type: vless
-  uuid: 5b422ca3-79c1-489e-bf54-f9cfa937749d
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: de2.seliora.ru
-  reality-opts:
-    public-key: PgZr-3jQ1St27DpDxmz8H0zG4sfjwQ2qijuEzon5D1s
-    short-id: c4e18a7d3f9052b6
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🇩🇪 德国 <1MB/s 2966a9
 - server: pnldir.connectads.ir
   port: 2054
   type: vless
@@ -64,26 +23,53 @@ proxies:
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: tcp
-  name: 🇮🇹 意大利 <1MB/s 5ec9c4
+  name: 🇳🇱 荷兰 <1MB/s 5ec9c4
+- server: 91.92.49.181
+  port: 443
+  type: vless
+  uuid: a4256f93-bffe-43e0-81ee-58139264e67f
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: pola.amanservice.online
+  reality-opts:
+    public-key: wV34mOD0QbO8o6bDTAcql6PFUWFM9TE4n3GXf9lBHD0
+    short-id: ''
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🇵🇱 波兰 <1MB/s 920038
+- server: 151.115.89.11
+  port: 6658
+  type: vless
+  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
+    short-id: 8c01e365
+  servername: utpn.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+  name: 🇵🇱 波兰 1-3MB/s 1b68d2
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
   - 🇺🇸 美国 1-3MB/s dae17f
-  - 🇩🇪 德国 1-3MB/s 6666f5
-  - 🇦🇹 AT 1-3MB/s f128e5
-  - 🇩🇪 德国 <1MB/s 2966a9
-  - 🇮🇹 意大利 <1MB/s 5ec9c4
+  - 🇳🇱 荷兰 <1MB/s 5ec9c4
+  - 🇵🇱 波兰 <1MB/s 920038
+  - 🇵🇱 波兰 1-3MB/s 1b68d2
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
   - 🇺🇸 美国 1-3MB/s dae17f
-  - 🇩🇪 德国 1-3MB/s 6666f5
-  - 🇦🇹 AT 1-3MB/s f128e5
-  - 🇩🇪 德国 <1MB/s 2966a9
-  - 🇮🇹 意大利 <1MB/s 5ec9c4
+  - 🇳🇱 荷兰 <1MB/s 5ec9c4
+  - 🇵🇱 波兰 <1MB/s 920038
+  - 🇵🇱 波兰 1-3MB/s 1b68d2
   - 🇺🇸 美国 1-3MB/s dae17f
   hidden: true
   url: https://gemini.google.com/app
