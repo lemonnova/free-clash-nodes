@@ -577,40 +577,66 @@
       "name": "美国 <1MB/s 1a9ffd"
     },
     {
-      "type": "vless",
-      "server": "3.34.141.249",
+      "type": "ss",
+      "server": "169.197.141.84",
       "port": 443,
-      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
-      "network": "tcp",
-      "tls": true,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "TyWIy6paiFUX",
       "udp": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "awp-viewer.dtsolution.io",
-      "client-fingerprint": "chrome",
-      "reality-opts": {
-        "public-key": "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE",
-        "short-id": "e04a526b0b09c765",
-        "support-x25519mlkem768": true
-      },
-      "name": "🇰🇷 韩国 <1MB/s f6c527"
+      "name": "🇺🇸 美国 1-3MB/s dae17f"
     },
     {
-      "type": "vless",
-      "server": "56.10.189.134",
+      "server": "31.56.214.236",
       "port": 443,
-      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
-      "network": "tcp",
-      "tls": true,
+      "type": "vless",
+      "uuid": "0139a115-6885-4a78-85f4-cca41306b416",
       "udp": true,
+      "tls": true,
       "flow": "xtls-rprx-vision",
-      "servername": "mail-verify.io3.sg",
-      "client-fingerprint": "chrome",
+      "servername": "de.autoparts244.net",
       "reality-opts": {
-        "public-key": "x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g",
-        "short-id": "819a87bf1651bf44",
+        "public-key": "TDYUzMjtAUkbHkTYQr2hBZ9CBrf2hRhRmkC1mDNlWQg",
+        "short-id": "e6ca1c6d68a99ce6",
         "support-x25519mlkem768": true
       },
-      "name": "🇸🇬 新加坡 <1MB/s 0fe5a8"
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇳🇱 荷兰 1-3MB/s 3b7947"
+    },
+    {
+      "server": "31.58.191.73",
+      "port": 9443,
+      "type": "vless",
+      "uuid": "1c080f73-0f4b-4539-bf6b-e0ce97347cbf",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "it.jokervpn.space",
+      "reality-opts": {
+        "public-key": "w0AjCj84c1FwuuXJOyiLguMZqQnTEB-4sUlw2ulZKHM",
+        "short-id": "43c5dad9",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇬🇧 英国 1-3MB/s b6cb7a"
+    },
+    {
+      "server": "48.102.40.143",
+      "port": 49866,
+      "type": "vless",
+      "uuid": "4e291c34-0645-4d87-bcd5-65e87a3c9e66",
+      "udp": true,
+      "tls": true,
+      "servername": "www.cloudflare.com",
+      "reality-opts": {
+        "public-key": "F9_5qGCaryNyHGR8oIquAg3uak67BoLiGWetuWoHCEo",
+        "short-id": "5939e2e7818891",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇳🇱 荷兰 <1MB/s 50874e"
     }
   ],
   "proxy-groups": [
@@ -639,8 +665,10 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇰🇷 韩国 <1MB/s f6c527",
-        "🇸🇬 新加坡 <1MB/s 0fe5a8",
+        "🇺🇸 美国 1-3MB/s dae17f",
+        "🇳🇱 荷兰 1-3MB/s 3b7947",
+        "🇬🇧 英国 1-3MB/s b6cb7a",
+        "🇳🇱 荷兰 <1MB/s 50874e",
         "手动选择"
       ]
     },
@@ -648,9 +676,11 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇰🇷 韩国 <1MB/s f6c527",
-        "🇸🇬 新加坡 <1MB/s 0fe5a8",
-        "🇰🇷 韩国 <1MB/s f6c527"
+        "🇺🇸 美国 1-3MB/s dae17f",
+        "🇳🇱 荷兰 1-3MB/s 3b7947",
+        "🇬🇧 英国 1-3MB/s b6cb7a",
+        "🇳🇱 荷兰 <1MB/s 50874e",
+        "🇺🇸 美国 1-3MB/s dae17f"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
