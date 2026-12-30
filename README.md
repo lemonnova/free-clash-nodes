@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <strong>59 / 78</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>0</strong> 条<br><sub>其中 53 条为 HTTP 代理，仅支持 TCP；语音和游戏需另测支持 UDP 的节点。</sub><br>
-  <sub>Google 检测 · 2026-12-30 16:45（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>62 / 91</strong> 条普通线路通过　·　<strong>11</strong> 个地区　·　亚洲高速 <strong>0</strong> 条<br><sub>其中 55 条为 HTTP 代理，仅支持 TCP；语音和游戏需另测支持 UDP 的节点。</sub><br>
+  <sub>Google 晚间两轮复核 · 2026-12-30 17:33（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速上手：选一个订阅直接用
@@ -35,7 +35,7 @@
 | [跨区自动（新手推荐）](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | [主配置（固定地区）](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | [v2rayN（Base64）](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) |
 | :---: | :---: | :---: |
 | <a href="docs/images/auto.png"><img src="docs/images/auto.png" width="196" alt="自动选线版订阅二维码"></a> | <a href="docs/images/clash.png"><img src="docs/images/clash.png" width="196" alt="Clash 主配置订阅二维码"></a> | <a href="docs/images/v2rayn.png"><img src="docs/images/v2rayn.png" width="196" alt="v2rayN订阅二维码"></a> |
-| 36 条候选 · 10 个地区<br>自动按本机延迟择优 | 固定地区<br>同区断线自动切 | 仅节点列表<br>不含分流规则 |
+| 36 条候选 · 11 个地区<br>自动按本机延迟择优 | 固定地区<br>同区断线自动切 | 仅节点列表<br>不含分流规则 |
 
 </div>
 
@@ -57,7 +57,7 @@ https://lemonnova.github.io/free-clash-nodes/clash.yaml
 
 小火箭需要**分两步**导入（节点与分流规则分开管理）：
 
-**第 1 步：导入节点订阅**（当前 11 条兼容线路）
+**第 1 步：导入节点订阅**（当前 12 条兼容线路）
 
 在 Safari 打开网页点「导入小火箭」；若未跳转，在小火箭首页 → ＋ → 类型选 `Subscribe` → 粘贴下方地址 → 保存。
 
@@ -69,9 +69,9 @@ https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.yaml
 
 二维码请用小火箭 App 内扫码。系统相机打开网页时，复制网址后按上方步骤添加。
 
-[节点订阅 · 第三方转发（大陆备用）](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml)
+[节点订阅 · 第三方转发（大陆备用）](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [Raw 备用](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [旧版兼容 Base64（1 条）](https://lemonnova.github.io/free-clash-nodes/sub/shadowrocket.b64)
 
-YAML 支持 HTTPS 代理。小火箭订阅只收录通过 Google 检测且无需跳过证书验证的兼容线路。
+两个节点地址任选一个。YAML 支持 HTTPS 代理。若 YAML 解析失败或显示 0 个节点，可试 Base64 兼容版，协议和线路数量可能较少。小火箭订阅只收录通过 Google 检测且无需跳过证书验证的兼容线路。
 
 **第 2 步：导入国内直连分流配置**（避免微信、支付等走代理）
 
@@ -102,7 +102,7 @@ https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64
 | [sub/nodes.txt](https://lemonnova.github.io/free-clash-nodes/sub/nodes.txt) | 每行一条 URI |
 | [sub/nodes.b64](https://lemonnova.github.io/free-clash-nodes/sub/nodes.b64) | URI 列表的 Base64 编码 |
 | [sub/v2rayn.b64](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) | v2rayN 兼容协议 |
-| 本轮暂无合格节点 | v2rayN 亚洲线路 |
+| [sub/v2rayn-asia.b64](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn-asia.b64) | v2rayN 亚洲线路 |
 
 URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路可使用 Clash 配置。需要跳过 TLS 证书验证的 VLESS 和 VMess 线路会从分享链接中排除。
 
@@ -149,7 +149,9 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 | `sub/nodes.txt` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) |
 | `sub/nodes.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) |
 | `sub/v2rayn.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) |
+| `sub/v2rayn-asia.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) |
 | `sub/shadowrocket.yaml` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) |
+| `sub/shadowrocket.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.b64) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.b64) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.b64) |
 | `sub/shadowrocket.conf` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) |
 
 ## 导入后怎么选线路？
@@ -182,7 +184,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 
 ## 本轮记录与技术细则
 
-**本轮记录（北京时间）**　三轮下载测速完成于 2026-12-29 21:24。2026-12-29 23:34 晚间两轮通过 78 条，最近复测通过 59 条。上一版 60 条中保留 59 条，另有 0 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
+**本轮记录（北京时间）**　三轮下载测速完成于 2026-12-29 21:24。2026-12-30 17:33 复核完成，首轮通过 62 条，两轮均通过 62 条。上一版 59 条中保留 59 条，另有 3 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
 
 <details>
 <summary><strong>发布端测速与筛选细则</strong> · 门槛、复核节奏、命名规则与跨区候选口径</summary>
@@ -202,7 +204,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 
 本轮候选来自公开订阅源。 [来源审计](SOURCES.md)列出公开来源与解析结果。「上代复测」表示曾发布的线路本轮复测后继续入选。抓取可经本地代理，节点测试各自独立连接目标。
 
-当前跨区自动包含 36 条候选、覆盖 10 个地区，其中 34 条连续入选且三轮达标，分布在 22 组入口。
+当前跨区自动包含 36 条候选、覆盖 11 个地区，其中 33 条连续入选且三轮达标，分布在 23 组入口。
 
 跨区自动每 3 分钟用 Google 204 复查最多 36 条候选。选线时先覆盖各地区，兼顾不同协议和连续入选的线路，尽量分散共用账号与同一网段的入口。
 
@@ -232,7 +234,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 <!-- dsh-gemini-v1 -->
 ## Gemini 独立选线
 
-主配置（`clash.yaml`）和跨区自动（`sub/auto.yaml`）已内置「🚀 Gemini」专项分流，无需额外导入。本轮有 **5 条**专项线路通过复核，默认使用「🔄 Gemini 故障切换」，也可以在「🚀 Gemini」中手选线路或改为跟随「手动选择」。
+主配置（`clash.yaml`）和跨区自动（`sub/auto.yaml`）已内置「🚀 Gemini」专项分流。本轮暂无通过专项复核的线路，目前默认跟随「手动选择」；独立订阅保留上次合格结果，请先查看专项实测时间。
 
 <details>
 <summary>适用服务、健康检查与独立订阅</summary>
