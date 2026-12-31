@@ -659,47 +659,96 @@
     },
     {
       "type": "ss",
-      "server": "169.197.141.84",
-      "port": 443,
+      "server": "203.13.69.57",
+      "port": 8443,
+      "cipher": "2022-blake3-aes-128-gcm",
+      "password": "weQth6GlWiM2xSPAtbqXzA==",
+      "udp": true,
+      "name": "🇬🇧 英国 3-6MB/s 0793ea"
+    },
+    {
+      "type": "ss",
+      "server": "216.36.107.235",
+      "port": 8388,
       "cipher": "chacha20-ietf-poly1305",
-      "password": "TyWIy6paiFUX",
+      "password": "elDj2e2gD0gVQ5oM",
       "udp": true,
-      "name": "🇺🇸 美国 1-3MB/s dae17f"
+      "name": "🇺🇸 美国 1-3MB/s c07384"
     },
     {
       "type": "ss",
-      "server": "ca-mn-002.superfast-vpn.com",
-      "port": 31358,
-      "cipher": "2022-blake3-aes-256-gcm",
-      "password": "Dy541HxbJNx1Dymsz9Zmz7vFgR8i3o446hD8sxOKdh8=",
+      "server": "216.167.19.72",
+      "port": 2053,
+      "cipher": "2022-blake3-aes-128-gcm",
+      "password": "S2XBOX+y9u4mppJp5CHGkw==",
       "udp": true,
-      "name": "🇮🇳 IN 1-3MB/s c5702b"
+      "name": "🇺🇸 美国 1-3MB/s 45aff5"
     },
     {
-      "type": "ss",
-      "server": "18.203.223.214",
+      "server": "37.221.92.188",
       "port": 443,
-      "cipher": "2022-blake3-chacha20-poly1305",
-      "password": "SWMUGpfn6h3uizgOkSK/9BSjj5jKvhyGZ5YsET7HkCs=",
+      "type": "vless",
+      "uuid": "292a5f6f-4f9b-41dd-829f-72d1723964a4",
       "udp": true,
-      "name": "🇩🇪 德国 1-3MB/s 3298a6"
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "nl2.media-files.ru",
+      "reality-opts": {
+        "public-key": "wDByNFivuEKrAQ_v0NpHi7QMHuTYndZ9qOlWgXrlmjw",
+        "short-id": "b17b77b6542bfa80",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇩🇪 德国 1-3MB/s a95523"
     },
     {
       "type": "vless",
-      "server": "178.214.127.50",
+      "server": "sg-sg-003.superfast-vpn.com",
       "port": 443,
-      "uuid": "4e20435d-755d-49b5-894c-5e068b21389a",
-      "network": "tcp",
-      "flow": "xtls-rprx-vision",
-      "servername": "s4z21lap4a.mail.ru",
-      "client-fingerprint": "firefox",
+      "uuid": "8673eeae-6eb2-4161-bc64-eae476d74990",
       "udp": true,
+      "flow": "xtls-rprx-vision",
       "tls": true,
+      "servername": "www.googletagmanager.com",
+      "client-fingerprint": "chrome",
       "reality-opts": {
-        "public-key": "nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg",
-        "short-id": "208fcaa5883d97bb"
+        "public-key": "_Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY",
+        "short-id": "2a51b55c"
       },
-      "name": "🇺🇸 美国 <1MB/s 5c8385"
+      "name": "🇸🇬 新加坡 <1MB/s 4e8706"
+    },
+    {
+      "type": "vless",
+      "server": "38.244.25.89",
+      "port": 443,
+      "uuid": "96acd1f8-8225-4694-82ec-7018285c800d",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "www.cloudflare.com",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "etu3nw9EUlN4zZNQUy_S6e6SWH0XboXoCPIq_XLnwn8",
+        "short-id": "4786fc78d7727096"
+      },
+      "name": "🇺🇸 美国 1-3MB/s b8ad09 · 备用"
+    },
+    {
+      "type": "vless",
+      "server": "167.234.214.197",
+      "port": 443,
+      "uuid": "d852bf93-ae99-43bd-94bc-233b3bd3368b",
+      "udp": true,
+      "flow": "xtls-rprx-vision",
+      "tls": true,
+      "servername": "addons.mozilla.org",
+      "client-fingerprint": "firefox",
+      "reality-opts": {
+        "public-key": "tGX4jvlxWUO4IIpLJnwLj8FBVLysZU8eTig1aODWdkY",
+        "short-id": "5db392ec49659f5e"
+      },
+      "name": "🇺🇸 美国 1-3MB/s b81157 · 备用"
     }
   ],
   "proxy-groups": [
@@ -730,10 +779,13 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇺🇸 美国 1-3MB/s dae17f",
-        "🇮🇳 IN 1-3MB/s c5702b",
-        "🇩🇪 德国 1-3MB/s 3298a6",
-        "🇺🇸 美国 <1MB/s 5c8385",
+        "🇬🇧 英国 3-6MB/s 0793ea",
+        "荷兰 3-6MB/s bccdd2",
+        "🇺🇸 美国 1-3MB/s c07384",
+        "🇺🇸 美国 1-3MB/s 45aff5",
+        "🇩🇪 德国 1-3MB/s a95523",
+        "🇸🇬 新加坡 <1MB/s 4e8706",
+        "🛟 Gemini 备用",
         "手动选择"
       ]
     },
@@ -741,11 +793,13 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇺🇸 美国 1-3MB/s dae17f",
-        "🇮🇳 IN 1-3MB/s c5702b",
-        "🇩🇪 德国 1-3MB/s 3298a6",
-        "🇺🇸 美国 <1MB/s 5c8385",
-        "🇺🇸 美国 1-3MB/s dae17f"
+        "🇬🇧 英国 3-6MB/s 0793ea",
+        "荷兰 3-6MB/s bccdd2",
+        "🇺🇸 美国 1-3MB/s c07384",
+        "🇺🇸 美国 1-3MB/s 45aff5",
+        "🇩🇪 德国 1-3MB/s a95523",
+        "🇸🇬 新加坡 <1MB/s 4e8706",
+        "🇬🇧 英国 3-6MB/s 0793ea"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
@@ -755,6 +809,14 @@
       "lazy": true,
       "interval": 180,
       "max-failed-times": 2
+    },
+    {
+      "name": "🛟 Gemini 备用",
+      "type": "select",
+      "proxies": [
+        "🇺🇸 美国 1-3MB/s b8ad09 · 备用",
+        "🇺🇸 美国 1-3MB/s b81157 · 备用"
+      ]
     },
     {
       "name": "新加坡",
