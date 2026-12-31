@@ -912,10 +912,10 @@
     "original_accepted": 64
   },
   "budget_bytes_used": 2369802718,
-  "measurement_note": "Google 连通性与首页已复核。出口地区、三轮下载速度和双目标连接沿用最近一次完整实测。",
+  "measurement_note": "晚间两轮 Google 204 与首页均通过才入选，延迟取两轮较慢值。出口地区、三轮下载速度和双目标连接沿用最近一次完整实测。",
   "reexport": {
     "from": "20261230-194001-bbaee9",
-    "at": "2026-12-31T16:41:45+08:00",
+    "at": "2026-12-31T17:32:40+08:00",
     "reason": "Refresh Google reachability, retain the original download measurements"
   },
   "run_id": "20261230-194001-bbaee9",
@@ -941,17 +941,21 @@
   "last_success": "2026-12-30T19:40:01+08:00",
   "excluded_by_region": 0,
   "google_recheck": {
-    "started_at": "2026-12-31T16:40:28+08:00",
-    "finished_at": "2026-12-31T16:41:45+08:00",
+    "started_at": "2026-12-31T17:30:01+08:00",
+    "finished_at": "2026-12-31T17:32:40+08:00",
     "checked": 60,
     "passed": 53,
     "failed": 7,
     "baseline_sha256": "9ebf4e7ebae8544a6f9654619fc7d2eb20d1ccdc511cfecea252eab4c12da7d8",
-    "previous_passed": 55,
+    "rounds": 2,
+    "first_passed": 53,
+    "confirmation_failed": 0,
+    "previous_passed": 53,
     "retained": 53,
     "recovered": 0,
     "failure_counts": {
-      "tls": 7
+      "tls": 6,
+      "timeout": 1
     }
   },
   "quality": {
@@ -1516,14 +1520,14 @@
     "以色列": 1
   },
   "ordinary_http_count": 48,
-  "config_generated_at": "2026-12-31T08:41:45.381512+00:00",
+  "config_generated_at": "2026-12-31T09:32:40.482416+00:00",
   "rules_revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
   "rules_fetched_at": "2026-12-22T15:50:30.074606+00:00",
   "measurement_reused": true,
   "artifacts": {
     "clash.yaml": {
       "stale": false,
-      "count": 58,
+      "count": 55,
       "last_success": "2026-12-30T19:40:01+08:00"
     },
     "sub/nodes.yaml": {
@@ -1549,11 +1553,11 @@
   "v2rayn_asia_exported": 0,
   "gemini": {
     "stamp": "20261231-160501",
-    "api": 4,
+    "api": 1,
     "backup": 1,
-    "extra": 5,
+    "extra": 2,
     "ordinary": 53,
-    "total": 58,
+    "total": 55,
     "policy": "verified"
   }
 }
