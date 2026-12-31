@@ -727,6 +727,59 @@
         "h3"
       ],
       "name": "美国 <1MB/s fdb177"
+    },
+    {
+      "type": "ss",
+      "server": "169.197.141.84",
+      "port": 443,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "TyWIy6paiFUX",
+      "udp": true,
+      "name": "🇺🇸 美国 1-3MB/s dae17f"
+    },
+    {
+      "type": "ss",
+      "server": "ca-mn-002.superfast-vpn.com",
+      "port": 31358,
+      "cipher": "2022-blake3-aes-256-gcm",
+      "password": "Dy541HxbJNx1Dymsz9Zmz7vFgR8i3o446hD8sxOKdh8=",
+      "udp": true,
+      "name": "🇮🇳 IN 1-3MB/s c5702b"
+    },
+    {
+      "type": "ss",
+      "server": "18.203.223.214",
+      "port": 443,
+      "cipher": "2022-blake3-chacha20-poly1305",
+      "password": "SWMUGpfn6h3uizgOkSK/9BSjj5jKvhyGZ5YsET7HkCs=",
+      "udp": true,
+      "name": "🇩🇪 德国 1-3MB/s 3298a6"
+    },
+    {
+      "type": "vless",
+      "server": "178.214.127.50",
+      "port": 443,
+      "uuid": "4e20435d-755d-49b5-894c-5e068b21389a",
+      "network": "tcp",
+      "flow": "xtls-rprx-vision",
+      "servername": "s4z21lap4a.mail.ru",
+      "client-fingerprint": "firefox",
+      "udp": true,
+      "tls": true,
+      "reality-opts": {
+        "public-key": "nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg",
+        "short-id": "208fcaa5883d97bb"
+      },
+      "name": "🇺🇸 美国 <1MB/s 5c8385"
+    },
+    {
+      "cipher": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "port": 19999,
+      "server": "38.91.101.118",
+      "type": "ss",
+      "udp": true,
+      "name": "🇺🇸 美国 1-3MB/s 91a037 · 备用"
     }
   ],
   "proxy-groups": [
@@ -755,9 +808,39 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选",
-        "网页优先"
+        "🔄 Gemini 故障切换",
+        "🇺🇸 美国 1-3MB/s dae17f",
+        "🇮🇳 IN 1-3MB/s c5702b",
+        "🇩🇪 德国 1-3MB/s 3298a6",
+        "🇺🇸 美国 <1MB/s 5c8385",
+        "🛟 Gemini 备用",
+        "手动选择"
+      ]
+    },
+    {
+      "name": "🔄 Gemini 故障切换",
+      "type": "url-test",
+      "proxies": [
+        "🇺🇸 美国 1-3MB/s dae17f",
+        "🇮🇳 IN 1-3MB/s c5702b",
+        "🇩🇪 德国 1-3MB/s 3298a6",
+        "🇺🇸 美国 <1MB/s 5c8385",
+        "🇺🇸 美国 1-3MB/s dae17f"
+      ],
+      "hidden": true,
+      "url": "https://gemini.google.com/app",
+      "expected-status": "200/204",
+      "timeout": 6000,
+      "tolerance": 30000,
+      "lazy": true,
+      "interval": 180,
+      "max-failed-times": 2
+    },
+    {
+      "name": "🛟 Gemini 备用",
+      "type": "select",
+      "proxies": [
+        "🇺🇸 美国 1-3MB/s 91a037 · 备用"
       ]
     },
     {
@@ -5546,11 +5629,24 @@
     "modified_at": "2026-12-31T13:43:24.831527+00:00"
   },
   "x-dsh-gemini": {
-    "version": 1,
-    "stamp": "",
-    "api": [],
-    "backup": [],
-    "added": [],
+    "version": 2,
+    "stamp": "20270101-000501",
+    "api": [
+      "🇺🇸 美国 1-3MB/s dae17f",
+      "🇮🇳 IN 1-3MB/s c5702b",
+      "🇩🇪 德国 1-3MB/s 3298a6",
+      "🇺🇸 美国 <1MB/s 5c8385"
+    ],
+    "backup": [
+      "🇺🇸 美国 1-3MB/s 91a037 · 备用"
+    ],
+    "added": [
+      "🇺🇸 美国 1-3MB/s dae17f",
+      "🇮🇳 IN 1-3MB/s c5702b",
+      "🇩🇪 德国 1-3MB/s 3298a6",
+      "🇺🇸 美国 <1MB/s 5c8385",
+      "🇺🇸 美国 1-3MB/s 91a037 · 备用"
+    ],
     "main_count": 71
   }
 }
