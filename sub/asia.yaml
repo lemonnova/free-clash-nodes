@@ -10,19 +10,11 @@
   "proxies": [
     {
       "port": 443,
-      "server": "154.26.139.14",
+      "server": "154.26.139.24",
       "skip-cert-verify": true,
       "tls": true,
       "type": "http",
-      "name": "新加坡 1-3MB/s 99af79"
-    },
-    {
-      "server": "154.26.138.246",
-      "port": 443,
-      "type": "http",
-      "tls": true,
-      "skip-cert-verify": true,
-      "name": "新加坡 1-3MB/s 4694af"
+      "name": "新加坡 <1MB/s 4d3ae2"
     },
     {
       "port": 443,
@@ -90,12 +82,37 @@
       "name": "新加坡 1-3MB/s 9bba17"
     },
     {
+      "port": 443,
+      "server": "154.26.139.14",
+      "skip-cert-verify": true,
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 1-3MB/s 99af79"
+    },
+    {
+      "server": "154.26.138.246",
+      "port": 443,
+      "type": "http",
+      "tls": true,
+      "skip-cert-verify": true,
+      "name": "新加坡 1-3MB/s 4694af"
+    },
+    {
       "server": "154.26.138.244",
       "port": 443,
       "type": "http",
       "tls": true,
       "skip-cert-verify": true,
       "name": "新加坡 <1MB/s 0e702e"
+    },
+    {
+      "port": 443,
+      "server": "154.26.138.78",
+      "skip-cert-verify": true,
+      "sni": "154.26.138.78",
+      "tls": true,
+      "type": "http",
+      "name": "新加坡 1-3MB/s 53164c"
     },
     {
       "port": 443,
@@ -106,21 +123,13 @@
       "name": "新加坡 <1MB/s 0dd74f"
     },
     {
-      "port": 443,
-      "server": "154.26.139.24",
+      "port": 8443,
+      "server": "66.42.49.247",
       "skip-cert-verify": true,
+      "sni": "66.42.49.247",
       "tls": true,
       "type": "http",
-      "name": "新加坡 <1MB/s 4d3ae2"
-    },
-    {
-      "port": 443,
-      "server": "154.26.138.78",
-      "skip-cert-verify": true,
-      "sni": "154.26.138.78",
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 1-3MB/s 53164c"
+      "name": "新加坡 <1MB/s df9b4b"
     },
     {
       "port": 443,
@@ -145,15 +154,6 @@
       "tls": true,
       "type": "http",
       "name": "新加坡 <1MB/s 23de07"
-    },
-    {
-      "port": 8443,
-      "server": "66.42.49.247",
-      "skip-cert-verify": true,
-      "sni": "66.42.49.247",
-      "tls": true,
-      "type": "http",
-      "name": "新加坡 <1MB/s df9b4b"
     }
   ],
   "proxy-groups": [
@@ -170,8 +170,7 @@
       "type": "select",
       "proxies": [
         "自动切换 · 新加坡",
-        "新加坡 1-3MB/s 99af79",
-        "新加坡 1-3MB/s 4694af",
+        "新加坡 <1MB/s 4d3ae2",
         "新加坡 1-3MB/s cfbd92",
         "新加坡 1-3MB/s 2d12c7",
         "新加坡 1-3MB/s 331a11",
@@ -180,22 +179,22 @@
         "新加坡 1-3MB/s ee4f34",
         "新加坡 1-3MB/s 2881ac",
         "新加坡 1-3MB/s 9bba17",
+        "新加坡 1-3MB/s 99af79",
+        "新加坡 1-3MB/s 4694af",
         "新加坡 <1MB/s 0e702e",
-        "新加坡 <1MB/s 0dd74f",
-        "新加坡 <1MB/s 4d3ae2",
         "新加坡 1-3MB/s 53164c",
+        "新加坡 <1MB/s 0dd74f",
+        "新加坡 <1MB/s df9b4b",
         "新加坡 <1MB/s 28ff68",
         "新加坡 <1MB/s e25a1b",
-        "新加坡 <1MB/s 23de07",
-        "新加坡 <1MB/s df9b4b"
+        "新加坡 <1MB/s 23de07"
       ]
     },
     {
       "name": "自动切换 · 新加坡",
       "type": "fallback",
       "proxies": [
-        "新加坡 1-3MB/s 99af79",
-        "新加坡 1-3MB/s 4694af",
+        "新加坡 <1MB/s 4d3ae2",
         "新加坡 1-3MB/s cfbd92",
         "新加坡 1-3MB/s 2d12c7",
         "新加坡 1-3MB/s 331a11",
@@ -204,14 +203,15 @@
         "新加坡 1-3MB/s ee4f34",
         "新加坡 1-3MB/s 2881ac",
         "新加坡 1-3MB/s 9bba17",
+        "新加坡 1-3MB/s 99af79",
+        "新加坡 1-3MB/s 4694af",
         "新加坡 <1MB/s 0e702e",
-        "新加坡 <1MB/s 0dd74f",
-        "新加坡 <1MB/s 4d3ae2",
         "新加坡 1-3MB/s 53164c",
+        "新加坡 <1MB/s 0dd74f",
+        "新加坡 <1MB/s df9b4b",
         "新加坡 <1MB/s 28ff68",
         "新加坡 <1MB/s e25a1b",
-        "新加坡 <1MB/s 23de07",
-        "新加坡 <1MB/s df9b4b"
+        "新加坡 <1MB/s 23de07"
       ],
       "url": "https://www.google.com/generate_204",
       "expected-status": "204",
@@ -4586,6 +4586,6 @@
     "source": "https://github.com/lemonnova/free-clash-nodes/blob/main/rules/SOURCES.md",
     "license_file": "https://github.com/lemonnova/free-clash-nodes/blob/main/rules/LICENSE",
     "modification": "Added service policies, CN domains, local and GeoIP routing and UDP fallback guards. GPL-2.0, without warranty.",
-    "modified_at": "2026-12-31T00:38:54.045896+00:00"
+    "modified_at": "2026-12-31T04:35:47.135684+00:00"
   }
 }
