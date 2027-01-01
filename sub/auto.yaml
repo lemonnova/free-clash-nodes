@@ -604,47 +604,57 @@
       "name": "美国 <1MB/s fdb177"
     },
     {
+      "server": "74.211.99.85",
+      "port": 443,
       "type": "vless",
-      "server": "sg-sg-003.superfast-vpn.com",
-      "port": 443,
-      "uuid": "8673eeae-6eb2-4161-bc64-eae476d74990",
+      "uuid": "60bb6548-6b27-43ce-b6ba-131221aa95b0",
       "udp": true,
-      "flow": "xtls-rprx-vision",
       "tls": true,
-      "servername": "www.googletagmanager.com",
-      "client-fingerprint": "chrome",
+      "flow": "xtls-rprx-vision",
+      "servername": "www.bing.com",
       "reality-opts": {
-        "public-key": "_Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY",
-        "short-id": "2a51b55c"
+        "public-key": "HxgkAHzOHj-nU1ulyKK_v-jR315Xsn__ClJyZ9drfSA",
+        "short-id": "f10682e2426ffd8b",
+        "support-x25519mlkem768": true
       },
-      "name": "🇸🇬 新加坡 3-6MB/s 4e8706"
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇺🇸 美国 1-3MB/s 31c5b2"
     },
     {
-      "type": "ss",
-      "server": "216.36.107.235",
-      "port": 8388,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "elDj2e2gD0gVQ5oM",
-      "udp": true,
-      "name": "🇺🇸 美国 1-3MB/s c07384"
-    },
-    {
-      "type": "ss",
-      "server": "ca-mn-002.superfast-vpn.com",
-      "port": 31358,
-      "cipher": "2022-blake3-aes-256-gcm",
-      "password": "Dy541HxbJNx1Dymsz9Zmz7vFgR8i3o446hD8sxOKdh8=",
-      "udp": true,
-      "name": "🇮🇳 IN 1-3MB/s c5702b"
-    },
-    {
-      "type": "ss",
-      "server": "169.197.141.84",
+      "server": "45.205.30.74",
       "port": 443,
-      "cipher": "chacha20-ietf-poly1305",
-      "password": "TyWIy6paiFUX",
+      "type": "vless",
+      "uuid": "3522607c-c017-4f88-b840-af915c915ccd",
       "udp": true,
-      "name": "🇺🇸 美国 1-3MB/s dae17f"
+      "tls": true,
+      "servername": "www.microsoft.com",
+      "reality-opts": {
+        "public-key": "q9X7MHZh6dO_J07RjmsY78LlwTaOBpU5mov0zGy04QI",
+        "short-id": "a01fef9dd91af3ab",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇺🇸 美国 1-3MB/s 1ad74e"
+    },
+    {
+      "server": "141.133.200.109",
+      "port": 9443,
+      "type": "vless",
+      "uuid": "35b50be6-5a34-4128-88b5-bea0382f9a8e",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "nether.lunavpn.one",
+      "reality-opts": {
+        "public-key": "LBe5_y9W6CbViM2AiTa1IxjrlQmrmaaIDGzIk8zyxX4",
+        "short-id": "e927cb88fe53a2a9",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇳🇱 荷兰 1-3MB/s 526048"
     },
     {
       "server": "83.228.244.116",
@@ -665,21 +675,84 @@
       "name": "🇨🇭 瑞士 1-3MB/s d7d655"
     },
     {
-      "server": "188.245.51.173",
-      "port": 2089,
+      "server": "216.167.98.243",
+      "port": 443,
       "type": "vless",
-      "uuid": "37d5517c-c793-4d5b-a0d4-52b7f0fc3d56",
+      "uuid": "93e9c702-cc67-48ee-a3da-7e4a995cbf3a",
       "udp": true,
       "tls": true,
       "servername": "www.apple.com",
       "reality-opts": {
-        "public-key": "W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ",
-        "short-id": "f6a7b8c9",
+        "public-key": "hU0ECVDWyxsKd4TsVgqo5ujMddFWSBXuNZ1Sc9fFYD4",
+        "short-id": "07136572e2017186",
         "support-x25519mlkem768": true
       },
       "client-fingerprint": "chrome",
       "network": "tcp",
-      "name": "🇮🇳 IN 1-3MB/s c3a890"
+      "name": "🇺🇸 美国 1-3MB/s 0c5ac4 · 备用"
+    },
+    {
+      "server": "216.167.116.99",
+      "port": 8443,
+      "type": "vless",
+      "uuid": "6235c952-1808-4ece-bd09-6e28d4591f25",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "www.adobe.com",
+      "reality-opts": {
+        "public-key": "Nlicm147iUinqkT1q3mwmaAypfVPDoV2Im0K6Iit1DY",
+        "short-id": "bf71bb98b25fec36",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇺🇸 美国 1-3MB/s 563d98 · 备用"
+    },
+    {
+      "type": "ss",
+      "server": "169.197.141.84",
+      "port": 443,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "TyWIy6paiFUX",
+      "udp": true,
+      "name": "🇺🇸 美国 1-3MB/s dae17f · 备用"
+    },
+    {
+      "server": "154.29.152.44",
+      "port": 443,
+      "type": "vless",
+      "uuid": "168f35a2-7aee-4e4d-b5d7-3079f3c85027",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "www.yahoo.com",
+      "reality-opts": {
+        "public-key": "zWx9NyXp7id5okqQa58Hb3x0kzvVLUc_tf6LZS9Y9yA",
+        "short-id": "dba1e660648adfe1",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇺🇸 美国 1-3MB/s 69ce4d · 备用"
+    },
+    {
+      "server": "156.236.76.58",
+      "port": 443,
+      "type": "vless",
+      "uuid": "3c03f3b5-d4d7-41d6-bfc5-8c5f2d8984a9",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "www.apple.com",
+      "reality-opts": {
+        "public-key": "hUCOV77zIECpckPQuDXy6mj3hWUIakBuZ_sy_mtBQ0M",
+        "short-id": "009b5a81",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇺🇸 美国 <1MB/s 050548 · 备用"
     }
   ],
   "proxy-groups": [
@@ -709,12 +782,11 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇸🇬 新加坡 3-6MB/s 4e8706",
-        "🇺🇸 美国 1-3MB/s c07384",
-        "🇮🇳 IN 1-3MB/s c5702b",
-        "🇺🇸 美国 1-3MB/s dae17f",
+        "🇺🇸 美国 1-3MB/s 31c5b2",
+        "🇺🇸 美国 1-3MB/s 1ad74e",
+        "🇳🇱 荷兰 1-3MB/s 526048",
         "🇨🇭 瑞士 1-3MB/s d7d655",
-        "🇮🇳 IN 1-3MB/s c3a890",
+        "🛟 Gemini 备用",
         "手动选择"
       ]
     },
@@ -722,13 +794,11 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇸🇬 新加坡 3-6MB/s 4e8706",
-        "🇺🇸 美国 1-3MB/s c07384",
-        "🇮🇳 IN 1-3MB/s c5702b",
-        "🇺🇸 美国 1-3MB/s dae17f",
+        "🇺🇸 美国 1-3MB/s 31c5b2",
+        "🇺🇸 美国 1-3MB/s 1ad74e",
+        "🇳🇱 荷兰 1-3MB/s 526048",
         "🇨🇭 瑞士 1-3MB/s d7d655",
-        "🇮🇳 IN 1-3MB/s c3a890",
-        "🇸🇬 新加坡 3-6MB/s 4e8706"
+        "🇺🇸 美国 1-3MB/s 31c5b2"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
@@ -738,6 +808,18 @@
       "lazy": true,
       "interval": 180,
       "max-failed-times": 2
+    },
+    {
+      "name": "🛟 Gemini 备用",
+      "type": "select",
+      "proxies": [
+        "🇺🇸 美国 1-3MB/s 0c5ac4 · 备用",
+        "🇺🇸 美国 1-3MB/s 563d98 · 备用",
+        "🇺🇸 美国 1-3MB/s dae17f · 备用",
+        "🇺🇸 美国 1-3MB/s 69ce4d · 备用",
+        "🇺🇸 美国 <1MB/s 050548 · 备用",
+        "美国 1-3MB/s 514305"
+      ]
     },
     {
       "name": "新加坡",
