@@ -3,13 +3,6 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- type: ss
-  server: 203.13.69.57
-  port: 8443
-  cipher: 2022-blake3-aes-128-gcm
-  password: weQth6GlWiM2xSPAtbqXzA==
-  udp: true
-  name: 🇬🇧 英国 3-6MB/s 0793ea
 - type: vless
   server: sg-sg-003.superfast-vpn.com
   port: 443
@@ -22,14 +15,7 @@ proxies:
   reality-opts:
     public-key: _Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY
     short-id: 2a51b55c
-  name: 🇸🇬 新加坡 <1MB/s 4e8706
-- type: ss
-  server: 216.167.19.72
-  port: 2053
-  cipher: 2022-blake3-aes-128-gcm
-  password: S2XBOX+y9u4mppJp5CHGkw==
-  udp: true
-  name: 🇺🇸 美国 1-3MB/s 45aff5
+  name: 🇸🇬 新加坡 3-6MB/s 4e8706
 - type: ss
   server: 216.36.107.235
   port: 8388
@@ -37,77 +23,71 @@ proxies:
   password: elDj2e2gD0gVQ5oM
   udp: true
   name: 🇺🇸 美国 1-3MB/s c07384
-- cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+- type: ss
+  server: 169.197.141.84
   port: 443
-  server: a-3f5364904830.cuivert.ir
-  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
   udp: true
-  name: 🇳🇱 荷兰 1-3MB/s bccdd2
-- server: 37.221.92.188
+  name: 🇺🇸 美国 1-3MB/s dae17f
+- type: ss
+  server: ca-mn-002.superfast-vpn.com
+  port: 31358
+  cipher: 2022-blake3-aes-256-gcm
+  password: Dy541HxbJNx1Dymsz9Zmz7vFgR8i3o446hD8sxOKdh8=
+  udp: true
+  name: 🇮🇳 IN 1-3MB/s c5702b
+- server: 83.228.244.116
   port: 443
   type: vless
-  uuid: 292a5f6f-4f9b-41dd-829f-72d1723964a4
+  uuid: f47b9c3c-7b4a-42da-8696-33d426b68562
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: nl2.media-files.ru
+  servername: www.cloudflare.com
   reality-opts:
-    public-key: wDByNFivuEKrAQ_v0NpHi7QMHuTYndZ9qOlWgXrlmjw
-    short-id: b17b77b6542bfa80
+    public-key: GPIOKDE4zcYWIiKnsH_2MGI673VWY8t5nFuMC5htYRw
+    short-id: e94651569c57
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: tcp
-  name: 🇩🇪 德国 1-3MB/s a95523
-- type: vless
-  server: 38.244.25.89
-  port: 443
-  uuid: 96acd1f8-8225-4694-82ec-7018285c800d
+  name: 🇨🇭 瑞士 1-3MB/s d7d655
+- server: 188.245.51.173
+  port: 2089
+  type: vless
+  uuid: 37d5517c-c793-4d5b-a0d4-52b7f0fc3d56
   udp: true
-  flow: xtls-rprx-vision
   tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
+  servername: www.apple.com
   reality-opts:
-    public-key: etu3nw9EUlN4zZNQUy_S6e6SWH0XboXoCPIq_XLnwn8
-    short-id: 4786fc78d7727096
-  name: 🇺🇸 美国 1-3MB/s b8ad09 · 备用
-- type: vless
-  server: 167.234.214.197
-  port: 443
-  uuid: d852bf93-ae99-43bd-94bc-233b3bd3368b
-  udp: true
-  flow: xtls-rprx-vision
-  tls: true
-  servername: addons.mozilla.org
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: tGX4jvlxWUO4IIpLJnwLj8FBVLysZU8eTig1aODWdkY
-    short-id: 5db392ec49659f5e
-  name: 🇺🇸 美国 1-3MB/s b81157 · 备用
+    public-key: W0A9iauLYjm7HQDPBG0HyAkWIZ45vZiSMKbkOhwr5xQ
+    short-id: f6a7b8c9
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🇮🇳 IN 1-3MB/s c3a890
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇬🇧 英国 3-6MB/s 0793ea
-  - 🇸🇬 新加坡 <1MB/s 4e8706
-  - 🇺🇸 美国 1-3MB/s 45aff5
+  - 🇸🇬 新加坡 3-6MB/s 4e8706
   - 🇺🇸 美国 1-3MB/s c07384
-  - 🇳🇱 荷兰 1-3MB/s bccdd2
-  - 🇩🇪 德国 1-3MB/s a95523
-  - 🛟 备用
+  - 🇺🇸 美国 1-3MB/s dae17f
+  - 🇮🇳 IN 1-3MB/s c5702b
+  - 🇨🇭 瑞士 1-3MB/s d7d655
+  - 🇮🇳 IN 1-3MB/s c3a890
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇬🇧 英国 3-6MB/s 0793ea
-  - 🇸🇬 新加坡 <1MB/s 4e8706
-  - 🇺🇸 美国 1-3MB/s 45aff5
+  - 🇸🇬 新加坡 3-6MB/s 4e8706
   - 🇺🇸 美国 1-3MB/s c07384
-  - 🇳🇱 荷兰 1-3MB/s bccdd2
-  - 🇩🇪 德国 1-3MB/s a95523
-  - 🇬🇧 英国 3-6MB/s 0793ea
+  - 🇺🇸 美国 1-3MB/s dae17f
+  - 🇮🇳 IN 1-3MB/s c5702b
+  - 🇨🇭 瑞士 1-3MB/s d7d655
+  - 🇮🇳 IN 1-3MB/s c3a890
+  - 🇸🇬 新加坡 3-6MB/s 4e8706
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
@@ -116,12 +96,6 @@ proxy-groups:
   lazy: true
   interval: 180
   max-failed-times: 2
-- name: 🛟 备用
-  type: select
-  proxies:
-  - 🇺🇸 美国 1-3MB/s b8ad09 · 备用
-  - 🇺🇸 美国 1-3MB/s b81157 · 备用
-  - DIRECT
 rules:
 - DOMAIN-SUFFIX,ai.google.dev,🚀 Gemini
 - DOMAIN-SUFFIX,ai.google.dev,REJECT
