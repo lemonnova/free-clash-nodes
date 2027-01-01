@@ -617,6 +617,7 @@
       ['捷克', 'CZ', 14.42, 50.08],
       ['罗马尼亚', 'RO', 26.1, 44.43],
       ['乌克兰', 'UA', 30.52, 50.45],
+      ['白俄罗斯', 'BY', 27.56, 53.9],
       ['土耳其', 'TR', 28.98, 41.01],
       ['阿联酋', 'AE', 55.27, 25.2],
       ['以色列', 'IL', 34.78, 32.08],
@@ -677,7 +678,7 @@
       ['伊朗', 'IR', 51.39, 35.69],
       ['阿富汗', 'AF', 69.21, 34.56],
       ['乌兹别克斯坦', 'UZ', 69.28, 41.3],
-    ].map(([name, code, lon, lat]) => [name, { code, lon, lat }])
+    ].map(([name, code, lon, lat]) => [name, { name, code, lon, lat }])
   );
   const regionList = byId('regionList');
   const order = byId('orderRegions');
@@ -692,7 +693,13 @@
   function showNetwork(entries, version) {
     regions = entries.map(([name, count]) => {
       const center = centers.get(name) || [...centers.values()].find((item) => item.code === name);
-      return { name, count, code: center?.code || name, lon: center?.lon, lat: center?.lat };
+      return {
+        name: center?.name || name,
+        count,
+        code: center?.code || name,
+        lon: center?.lon,
+        lat: center?.lat,
+      };
     });
     setMetric('metricRegions', regions.length, '个');
     byId('regionEmpty').hidden = true;

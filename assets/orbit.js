@@ -81,6 +81,8 @@
     }
     showPick();
     resize();
+    // A sparse release can have all its regions on the far side of the Earth.
+    if (!pins.some((p) => p.code === picked && p.label)) centerRegion(picked);
     play();
   }
   function restoreWorld() {
@@ -131,9 +133,13 @@
   function prepareTexture() {
     if (texture) return texture;
     const data = new Image();
-    data.src = './assets/night-atlas.webp';
-    texture = data
-      .decode()
+    const ready = new Promise((resolve, reject) => {
+      data.onload = resolve;
+      data.onerror = reject;
+      data.src = './assets/night-atlas.webp';
+    });
+    texture = ready
+      .then(() => data.decode?.())
       .then(async () => {
         const atlas = document.createElement('canvas');
         const atlasWidth = Math.min(innerWidth < 780 ? 2560 : 4096, data.naturalWidth);

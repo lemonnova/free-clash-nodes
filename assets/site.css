@@ -2287,6 +2287,10 @@ footer .brand img {
     position: absolute;
     top: 0;
     padding-top: 12px;
+    pointer-events: none;
+  }
+  .sky-nav button {
+    pointer-events: auto;
   }
   #skyStage {
     grid-row: 1/3;
@@ -2298,8 +2302,6 @@ footer .brand img {
     padding: 6px 14px;
     gap: 9px;
     width: auto;
-  }
-  .sky-info {
     flex-wrap: wrap;
     justify-content: center;
   }
