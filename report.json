@@ -900,12 +900,13 @@
     "regions": {
       "SG": 20,
       "DE": 4,
+      "FR": 1,
       "GB": 3,
       "IL": 1,
-      "NL": 16,
+      "NL": 14,
       "PL": 2,
       "RO": 7,
-      "RU": 1,
+      "RU": 2,
       "US": 8
     },
     "rejected_reasons": {
@@ -929,7 +930,7 @@
   "measurement_note": "Google 连通性与首页已复核。出口地区、三轮下载速度和双目标连接沿用最近一次完整实测。",
   "reexport": {
     "from": "20261231-194002-92b24a",
-    "at": "2027-01-01T08:56:10+08:00",
+    "at": "2027-01-01T12:50:49+08:00",
     "reason": "Refresh Google reachability, retain the original download measurements"
   },
   "run_id": "20261231-194002-92b24a",
@@ -964,8 +965,8 @@
   "last_success": "2026-12-31T19:40:02+08:00",
   "excluded_by_region": 0,
   "google_recheck": {
-    "started_at": "2027-01-01T08:54:50+08:00",
-    "finished_at": "2027-01-01T08:56:10+08:00",
+    "started_at": "2027-01-01T12:49:22+08:00",
+    "finished_at": "2027-01-01T12:50:49+08:00",
     "checked": 66,
     "passed": 62,
     "failed": 4,
@@ -974,11 +975,12 @@
       "finished_at": "2027-01-01T00:42:06+08:00",
       "passed": 66
     },
-    "previous_passed": 65,
-    "retained": 62,
-    "recovered": 0,
+    "previous_passed": 62,
+    "retained": 60,
+    "recovered": 2,
     "failure_counts": {
-      "tls": 4
+      "tls": 2,
+      "timeout": 2
     }
   },
   "quality": {
@@ -990,22 +992,22 @@
     "known_exits": 62,
     "unknown_exits": 0,
     "groups": {
-      "网页优先": 2,
-      "视频优先": 1,
+      "网页优先": 1,
+      "视频优先": 0,
       "亚洲优选": 1,
-      "美国优选": 4
+      "美国优选": 3
     },
-    "selected_distinct": 7,
+    "selected_distinct": 5,
     "active_sources": 74,
-    "contributing_sources": 30,
-    "no_current_label": 13,
+    "contributing_sources": 15,
+    "no_current_label": 14,
     "by_source": {
       "0xRadikal/Free-v2ray-Configs": {
-        "kept": 4,
+        "kept": 3,
         "sole": 0,
         "asia": 0,
-        "google": 4,
-        "selected": 1
+        "google": 3,
+        "selected": 0
       },
       "ALIILAPRO/v2ray": {
         "kept": 0,
@@ -1015,11 +1017,11 @@
         "selected": 0
       },
       "Alirewa/config": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "Barabama/cfmem": {
         "kept": 0,
@@ -1043,11 +1045,11 @@
         "selected": 0
       },
       "Barabama/merged": {
-        "kept": 7,
+        "kept": 6,
         "sole": 0,
         "asia": 0,
-        "google": 7,
-        "selected": 5
+        "google": 6,
+        "selected": 3
       },
       "Barabama/merged.txt": {
         "kept": 0,
@@ -1092,11 +1094,11 @@
         "selected": 0
       },
       "MohammadBahemmat/all": {
-        "kept": 2,
+        "kept": 1,
         "sole": 0,
         "asia": 0,
-        "google": 2,
-        "selected": 2
+        "google": 1,
+        "selected": 1
       },
       "Pawdroid/sub": {
         "kept": 0,
@@ -1120,18 +1122,18 @@
         "selected": 0
       },
       "Ruk1ng001/clash": {
-        "kept": 41,
+        "kept": 39,
         "sole": 2,
         "asia": 18,
-        "google": 41,
-        "selected": 5
+        "google": 39,
+        "selected": 3
       },
       "Ruk1ng001/v2ray": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "SoulBoy/free-nodes-clash": {
         "kept": 0,
@@ -1197,11 +1199,11 @@
         "selected": 0
       },
       "Telegram/mfvpnmfjd": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "Telegram/mianfeijiediadian": {
         "kept": 0,
@@ -1260,25 +1262,25 @@
         "selected": 0
       },
       "cgp/list.txt": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "cgp/list.yml": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "discovered:lemonnova/free-clash-nodes": {
-        "kept": 4,
+        "kept": 3,
         "sole": 0,
         "asia": 0,
-        "google": 4,
-        "selected": 1
+        "google": 3,
+        "selected": 0
       },
       "dongchengjie/hysteria2": {
         "kept": 0,
@@ -1309,18 +1311,18 @@
         "selected": 0
       },
       "ermaozi/get_subscribe": {
-        "kept": 40,
+        "kept": 38,
         "sole": 0,
         "asia": 19,
-        "google": 40,
-        "selected": 5
+        "google": 38,
+        "selected": 3
       },
       "ermaozi/v2ray": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "ermaozi01/clash": {
         "kept": 0,
@@ -1330,11 +1332,11 @@
         "selected": 0
       },
       "farshid78/all": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "free18/v2ray": {
         "kept": 0,
@@ -1373,10 +1375,10 @@
       },
       "looomix/Node-Configs/main/configs/clash/config.yaml": {
         "kept": 5,
-        "sole": 0,
+        "sole": 1,
         "asia": 0,
         "google": 5,
-        "selected": 1
+        "selected": 0
       },
       "looomix/Node-Configs/main/configs/protocols/AllProtocols.txt": {
         "kept": 0,
@@ -1386,18 +1388,18 @@
         "selected": 0
       },
       "mahdibland/Eternity": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "mahdibland/merged": {
-        "kept": 38,
+        "kept": 36,
         "sole": 0,
         "asia": 19,
-        "google": 38,
-        "selected": 4
+        "google": 36,
+        "selected": 3
       },
       "mfuu/sub": {
         "kept": 0,
@@ -1407,32 +1409,32 @@
         "selected": 0
       },
       "mfuu/sub.yaml": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "node-sub-zixf": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "peasoft/NoMoreWalls": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "peasoft/raw.txt": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "rekt0ro/ProxyRift/main/subscriptions/all.txt": {
         "kept": 1,
@@ -1449,25 +1451,25 @@
         "selected": 0
       },
       "ripaojiedian/clash": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "ripaojiedian/sub": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "roosterkid/vless": {
-        "kept": 1,
+        "kept": 0,
         "sole": 0,
         "asia": 0,
-        "google": 1,
-        "selected": 1
+        "google": 0,
+        "selected": 0
       },
       "sakha1370/OpenRay": {
         "kept": 0,
@@ -1477,11 +1479,11 @@
         "selected": 0
       },
       "snakem982/source": {
-        "kept": 2,
+        "kept": 1,
         "sole": 0,
         "asia": 0,
-        "google": 2,
-        "selected": 1
+        "google": 1,
+        "selected": 0
       },
       "ts-sf/fly": {
         "kept": 0,
@@ -1512,18 +1514,18 @@
         "selected": 0
       },
       "zhangkai/passcro": {
-        "kept": 36,
+        "kept": 35,
         "sole": 0,
         "asia": 19,
-        "google": 36,
-        "selected": 4
+        "google": 35,
+        "selected": 3
       }
     }
   },
   "auto_selection": {
     "candidates": 36,
     "returning": 33,
-    "regions": 9,
+    "regions": 10,
     "entry_groups": 23
   },
   "shadowrocket": {
@@ -1543,14 +1545,15 @@
     "美国": 8,
     "英国": 3,
     "德国": 4,
-    "荷兰": 16,
-    "俄罗斯": 1,
+    "法国": 1,
+    "荷兰": 14,
+    "俄罗斯": 2,
     "波兰": 2,
     "罗马尼亚": 7,
     "以色列": 1
   },
   "ordinary_http_count": 53,
-  "config_generated_at": "2027-01-01T00:56:10.711590+00:00",
+  "config_generated_at": "2027-01-01T04:50:50.042581+00:00",
   "rules_revision": "0b6897dc17e0c513d25449c935a9694818e32f0c",
   "rules_fetched_at": "2026-12-22T15:50:30.074606+00:00",
   "measurement_reused": true,
@@ -1683,10 +1686,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:16:15+08:00",
       "google_ok": true,
-      "google_ms": 1188,
+      "google_ms": 858,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:54:52+08:00",
+      "google_checked_at": "2027-01-01T12:49:30+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 5
@@ -1840,10 +1843,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:16:55+08:00",
       "google_ok": true,
-      "google_ms": 2094,
+      "google_ms": 2000,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:20+08:00",
+      "google_checked_at": "2027-01-01T12:49:51+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 12
@@ -1872,10 +1875,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:17:27+08:00",
       "google_ok": true,
-      "google_ms": 2453,
+      "google_ms": 2406,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:14+08:00",
+      "google_checked_at": "2027-01-01T12:49:46+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 13
@@ -1904,10 +1907,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:17:53+08:00",
       "google_ok": true,
-      "google_ms": 2452,
+      "google_ms": 2453,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:13+08:00",
+      "google_checked_at": "2027-01-01T12:49:45+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 14
@@ -1936,10 +1939,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:18:23+08:00",
       "google_ok": true,
-      "google_ms": 2188,
+      "google_ms": 2327,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:22+08:00",
+      "google_checked_at": "2027-01-01T12:49:54+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 15
@@ -1991,10 +1994,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:19:10+08:00",
       "google_ok": true,
-      "google_ms": 2625,
+      "google_ms": 2468,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:54:58+08:00",
+      "google_checked_at": "2027-01-01T12:49:34+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 17
@@ -2023,10 +2026,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:19:33+08:00",
       "google_ok": true,
-      "google_ms": 2391,
+      "google_ms": 2422,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:54:56+08:00",
+      "google_checked_at": "2027-01-01T12:49:28+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 18
@@ -2055,10 +2058,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:19:57+08:00",
       "google_ok": true,
-      "google_ms": 2280,
+      "google_ms": 3235,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:16+08:00",
+      "google_checked_at": "2027-01-01T12:49:48+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 19
@@ -2087,10 +2090,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:20:22+08:00",
       "google_ok": true,
-      "google_ms": 2187,
+      "google_ms": 2140,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:07+08:00",
+      "google_checked_at": "2027-01-01T12:49:39+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 20
@@ -2122,7 +2125,7 @@
       "google_ms": 2375,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:10+08:00",
+      "google_checked_at": "2027-01-01T12:49:45+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 21
@@ -2150,10 +2153,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:21:13+08:00",
       "google_ok": true,
-      "google_ms": 2421,
+      "google_ms": 2390,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:05+08:00",
+      "google_checked_at": "2027-01-01T12:49:39+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 22
@@ -2182,10 +2185,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:21:39+08:00",
       "google_ok": true,
-      "google_ms": 2796,
+      "google_ms": 2625,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:15+08:00",
+      "google_checked_at": "2027-01-01T12:49:40+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 23
@@ -2214,10 +2217,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:22:05+08:00",
       "google_ok": true,
-      "google_ms": 3203,
+      "google_ms": 2375,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:09+08:00",
+      "google_checked_at": "2027-01-01T12:49:42+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 24
@@ -2270,10 +2273,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:22:53+08:00",
       "google_ok": true,
-      "google_ms": 2421,
+      "google_ms": 2437,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:02+08:00",
+      "google_checked_at": "2027-01-01T12:49:34+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 26
@@ -2302,10 +2305,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:23:17+08:00",
       "google_ok": true,
-      "google_ms": 2390,
+      "google_ms": 2327,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:54:55+08:00",
+      "google_checked_at": "2027-01-01T12:49:28+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 27
@@ -2334,10 +2337,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:23:42+08:00",
       "google_ok": true,
-      "google_ms": 2468,
+      "google_ms": 2390,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:02+08:00",
+      "google_checked_at": "2027-01-01T12:49:34+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 28
@@ -2390,10 +2393,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:24:31+08:00",
       "google_ok": true,
-      "google_ms": 2311,
+      "google_ms": 2452,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:02+08:00",
+      "google_checked_at": "2027-01-01T12:49:36+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 30
@@ -2421,10 +2424,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:24:54+08:00",
       "google_ok": true,
-      "google_ms": 2500,
+      "google_ms": 2563,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:54:56+08:00",
+      "google_checked_at": "2027-01-01T12:49:28+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 31
@@ -2477,10 +2480,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:25:57+08:00",
       "google_ok": true,
-      "google_ms": 2375,
+      "google_ms": 2436,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:20+08:00",
+      "google_checked_at": "2027-01-01T12:49:50+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 33
@@ -2507,10 +2510,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:26:25+08:00",
       "google_ok": true,
-      "google_ms": 2405,
+      "google_ms": 2172,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:18+08:00",
+      "google_checked_at": "2027-01-01T12:49:50+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 34
@@ -2574,10 +2577,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:26:49+08:00",
       "google_ok": true,
-      "google_ms": 1172,
+      "google_ms": 1108,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:56:04+08:00",
+      "google_checked_at": "2027-01-01T12:50:39+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 37
@@ -2607,10 +2610,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:27:02+08:00",
       "google_ok": true,
-      "google_ms": 1202,
+      "google_ms": 1266,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:56:06+08:00",
+      "google_checked_at": "2027-01-01T12:50:40+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 38
@@ -2913,7 +2916,7 @@
       "https_ms": 812,
       "successes": 5,
       "google_precheck_ok": true,
-      "ok": true,
+      "ok": false,
       "samples": [
         2.0812,
         3.2402,
@@ -2921,14 +2924,16 @@
       ],
       "mbps": 3.2402,
       "download_successes": 3,
-      "reason": "",
+      "reason": "google_unreachable",
       "tested_at": "2026-12-31T20:29:07+08:00",
-      "google_ok": true,
-      "google_ms": 655,
-      "google_status": 204,
-      "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:33+08:00",
-      "google_reason": "",
+      "google_ok": false,
+      "google_ms": 563,
+      "google_status": 0,
+      "google_errors": [
+        "tls_eof",
+        "tls_eof"
+      ],
+      "google_checked_at": "2027-01-01T12:50:03+08:00",
       "google_evening_ok": true,
       "exit_group": 51
     },
@@ -2957,10 +2962,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:29:21+08:00",
       "google_ok": true,
-      "google_ms": 1047,
+      "google_ms": 1094,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:56:01+08:00",
+      "google_checked_at": "2027-01-01T12:50:36+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 52
@@ -2988,10 +2993,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:29:51+08:00",
       "google_ok": true,
-      "google_ms": 1594,
+      "google_ms": 1812,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:31+08:00",
+      "google_checked_at": "2027-01-01T12:50:10+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 53
@@ -3016,10 +3021,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:30:06+08:00",
       "google_ok": true,
-      "google_ms": 1093,
+      "google_ms": 1094,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:42+08:00",
+      "google_checked_at": "2027-01-01T12:50:17+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 54
@@ -3044,10 +3049,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:30:26+08:00",
       "google_ok": true,
-      "google_ms": 1639,
+      "google_ms": 1500,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:39+08:00",
+      "google_checked_at": "2027-01-01T12:50:14+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 55
@@ -3076,10 +3081,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:30:44+08:00",
       "google_ok": true,
-      "google_ms": 1327,
+      "google_ms": 1625,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:39+08:00",
+      "google_checked_at": "2027-01-01T12:50:14+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 56
@@ -3108,7 +3113,7 @@
       "google_ms": 1578,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:46+08:00",
+      "google_checked_at": "2027-01-01T12:50:21+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 57
@@ -3133,10 +3138,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:31:32+08:00",
       "google_ok": true,
-      "google_ms": 1577,
+      "google_ms": 1640,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:48+08:00",
+      "google_checked_at": "2027-01-01T12:50:21+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 58
@@ -3191,7 +3196,7 @@
       "google_ms": 1625,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:35+08:00",
+      "google_checked_at": "2027-01-01T12:50:06+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 60
@@ -3220,10 +3225,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:32:25+08:00",
       "google_ok": true,
-      "google_ms": 1264,
+      "google_ms": 1422,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:39+08:00",
+      "google_checked_at": "2027-01-01T12:50:14+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 61
@@ -3252,10 +3257,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:32:42+08:00",
       "google_ok": true,
-      "google_ms": 1391,
+      "google_ms": 1297,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:55+08:00",
+      "google_checked_at": "2027-01-01T12:50:28+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 62
@@ -3285,10 +3290,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:33:10+08:00",
       "google_ok": true,
-      "google_ms": 1672,
+      "google_ms": 4250,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:56:10+08:00",
+      "google_checked_at": "2027-01-01T12:50:49+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 63
@@ -3313,10 +3318,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:33:29+08:00",
       "google_ok": true,
-      "google_ms": 1500,
+      "google_ms": 1483,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:27+08:00",
+      "google_checked_at": "2027-01-01T12:50:02+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 64
@@ -3345,10 +3350,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:33:42+08:00",
       "google_ok": true,
-      "google_ms": 1578,
+      "google_ms": 1485,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:31+08:00",
+      "google_checked_at": "2027-01-01T12:50:03+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 65
@@ -3374,10 +3379,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:34:00+08:00",
       "google_ok": true,
-      "google_ms": 1609,
+      "google_ms": 1655,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:45+08:00",
+      "google_checked_at": "2027-01-01T12:50:17+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 66
@@ -3391,7 +3396,7 @@
       "https_ms": 1563,
       "successes": 5,
       "google_precheck_ok": true,
-      "ok": false,
+      "ok": true,
       "samples": [
         1.6254,
         1.7778,
@@ -3399,16 +3404,14 @@
       ],
       "mbps": 1.7778,
       "download_successes": 3,
-      "reason": "google_unreachable",
+      "reason": "",
       "tested_at": "2026-12-31T20:34:15+08:00",
-      "google_ok": false,
-      "google_ms": 5015,
-      "google_status": 0,
-      "google_errors": [
-        "tls_eof",
-        "tls_eof"
-      ],
-      "google_checked_at": "2027-01-01T08:55:34+08:00",
+      "google_ok": true,
+      "google_ms": 1639,
+      "google_status": 204,
+      "google_home_status": 200,
+      "google_checked_at": "2027-01-01T12:49:58+08:00",
+      "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 67
     },
@@ -3460,10 +3463,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:34:48+08:00",
       "google_ok": true,
-      "google_ms": 1343,
+      "google_ms": 1640,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:49+08:00",
+      "google_checked_at": "2027-01-01T12:50:23+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 69
@@ -3488,10 +3491,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:35:07+08:00",
       "google_ok": true,
-      "google_ms": 1843,
+      "google_ms": 1672,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:49+08:00",
+      "google_checked_at": "2027-01-01T12:50:21+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 70
@@ -3516,10 +3519,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:35:24+08:00",
       "google_ok": true,
-      "google_ms": 1547,
+      "google_ms": 1625,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:44+08:00",
+      "google_checked_at": "2027-01-01T12:50:17+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 71
@@ -3544,10 +3547,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:35:52+08:00",
       "google_ok": true,
-      "google_ms": 1765,
+      "google_ms": 1734,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:35+08:00",
+      "google_checked_at": "2027-01-01T12:50:05+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 72
@@ -3599,10 +3602,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:36:47+08:00",
       "google_ok": true,
-      "google_ms": 1672,
+      "google_ms": 2108,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:56:10+08:00",
+      "google_checked_at": "2027-01-01T12:50:48+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 74
@@ -3757,10 +3760,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:39:00+08:00",
       "google_ok": true,
-      "google_ms": 750,
+      "google_ms": 655,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:21+08:00",
+      "google_checked_at": "2027-01-01T12:49:52+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 80
@@ -3844,9 +3847,9 @@
       "google_status": 0,
       "google_errors": [
         "tls_eof",
-        "tls_eof"
+        "tls_timeout"
       ],
-      "google_checked_at": "2027-01-01T08:55:30+08:00",
+      "google_checked_at": "2027-01-01T12:50:00+08:00",
       "google_evening_ok": true,
       "exit_group": 83
     },
@@ -4258,10 +4261,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:41:23+08:00",
       "google_ok": true,
-      "google_ms": 1109,
+      "google_ms": 1155,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:56:04+08:00",
+      "google_checked_at": "2027-01-01T12:50:39+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 101
@@ -4414,10 +4417,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:42:05+08:00",
       "google_ok": true,
-      "google_ms": 1483,
+      "google_ms": 1405,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:39+08:00",
+      "google_checked_at": "2027-01-01T12:50:14+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 107
@@ -4486,10 +4489,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:42:20+08:00",
       "google_ok": true,
-      "google_ms": 1327,
+      "google_ms": 1577,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:52+08:00",
+      "google_checked_at": "2027-01-01T12:50:28+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 110
@@ -4539,10 +4542,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:42:35+08:00",
       "google_ok": true,
-      "google_ms": 1265,
+      "google_ms": 1297,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:56:07+08:00",
+      "google_checked_at": "2027-01-01T12:50:42+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 112
@@ -4738,10 +4741,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:43:57+08:00",
       "google_ok": true,
-      "google_ms": 1359,
+      "google_ms": 1625,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:45+08:00",
+      "google_checked_at": "2027-01-01T12:50:19+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 121
@@ -5246,10 +5249,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:46:41+08:00",
       "google_ok": true,
-      "google_ms": 1608,
+      "google_ms": 1390,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:57+08:00",
+      "google_checked_at": "2027-01-01T12:50:32+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 144
@@ -5381,13 +5384,13 @@
       "reason": "google_unreachable",
       "tested_at": "2026-12-31T20:47:39+08:00",
       "google_ok": false,
-      "google_ms": 890,
+      "google_ms": 750,
       "google_status": 0,
       "google_errors": [
         "tls_eof",
         "tls_eof"
       ],
-      "google_checked_at": "2027-01-01T08:55:41+08:00",
+      "google_checked_at": "2027-01-01T12:50:15+08:00",
       "google_evening_ok": true,
       "exit_group": 150
     },
@@ -5414,10 +5417,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:47:52+08:00",
       "google_ok": true,
-      "google_ms": 1375,
+      "google_ms": 1530,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:58+08:00",
+      "google_checked_at": "2027-01-01T12:50:34+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 151
@@ -5574,10 +5577,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:48:39+08:00",
       "google_ok": true,
-      "google_ms": 1688,
+      "google_ms": 1608,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:56:00+08:00",
+      "google_checked_at": "2027-01-01T12:50:35+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 158
@@ -5632,10 +5635,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:49:23+08:00",
       "google_ok": true,
-      "google_ms": 1608,
+      "google_ms": 1672,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:53+08:00",
+      "google_checked_at": "2027-01-01T12:50:25+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 160
@@ -5684,10 +5687,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:51:17+08:00",
       "google_ok": true,
-      "google_ms": 1390,
+      "google_ms": 1515,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:51+08:00",
+      "google_checked_at": "2027-01-01T12:50:24+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 162
@@ -5777,10 +5780,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:52:26+08:00",
       "google_ok": true,
-      "google_ms": 1578,
+      "google_ms": 1640,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:56:01+08:00",
+      "google_checked_at": "2027-01-01T12:50:37+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 166
@@ -5849,10 +5852,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:53:10+08:00",
       "google_ok": true,
-      "google_ms": 2390,
+      "google_ms": 2609,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:27+08:00",
+      "google_checked_at": "2027-01-01T12:50:00+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 169
@@ -6179,7 +6182,7 @@
       "https_ms": 1188,
       "successes": 5,
       "google_precheck_ok": true,
-      "ok": true,
+      "ok": false,
       "samples": [
         0.2493,
         1.1179,
@@ -6187,14 +6190,16 @@
       ],
       "mbps": 1.1179,
       "download_successes": 3,
-      "reason": "",
+      "reason": "google_unreachable",
       "tested_at": "2026-12-31T20:55:57+08:00",
-      "google_ok": true,
-      "google_ms": 1421,
-      "google_status": 204,
-      "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:49+08:00",
-      "google_reason": "",
+      "google_ok": false,
+      "google_ms": 6452,
+      "google_status": 0,
+      "google_errors": [
+        "timeout",
+        "timeout"
+      ],
+      "google_checked_at": "2027-01-01T12:50:34+08:00",
       "google_evening_ok": true,
       "exit_group": 184
     },
@@ -6335,10 +6340,10 @@
       "reason": "",
       "tested_at": "2026-12-31T20:57:23+08:00",
       "google_ok": true,
-      "google_ms": 1312,
+      "google_ms": 1375,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:53+08:00",
+      "google_checked_at": "2027-01-01T12:50:27+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 190
@@ -6891,10 +6896,10 @@
       "reason": "",
       "tested_at": "2026-12-31T21:01:31+08:00",
       "google_ok": true,
-      "google_ms": 1312,
+      "google_ms": 4031,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:24+08:00",
+      "google_checked_at": "2027-01-01T12:50:01+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 49
@@ -6923,10 +6928,10 @@
       "reason": "",
       "tested_at": "2026-12-31T21:01:51+08:00",
       "google_ok": true,
-      "google_ms": 1702,
+      "google_ms": 1530,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:56+08:00",
+      "google_checked_at": "2027-01-01T12:50:30+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 50
@@ -7368,10 +7373,10 @@
       "reason": "",
       "tested_at": "2026-12-31T21:02:56+08:00",
       "google_ok": true,
-      "google_ms": 1172,
+      "google_ms": 1578,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:56+08:00",
+      "google_checked_at": "2027-01-01T12:50:32+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 68
@@ -7474,7 +7479,7 @@
       "https_ms": 1422,
       "successes": 5,
       "google_precheck_ok": true,
-      "ok": false,
+      "ok": true,
       "samples": [
         1.701,
         1.9541,
@@ -7482,16 +7487,14 @@
       ],
       "mbps": 1.701,
       "download_successes": 3,
-      "reason": "google_unreachable",
+      "reason": "",
       "tested_at": "2026-12-31T21:03:36+08:00",
-      "google_ok": false,
-      "google_ms": 5000,
-      "google_status": 0,
-      "google_errors": [
-        "tls_eof",
-        "tls_eof"
-      ],
-      "google_checked_at": "2027-01-01T08:56:06+08:00",
+      "google_ok": true,
+      "google_ms": 1296,
+      "google_status": 204,
+      "google_home_status": 200,
+      "google_checked_at": "2027-01-01T12:50:36+08:00",
+      "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 130
     },
@@ -7799,10 +7802,10 @@
       "reason": "",
       "tested_at": "2026-12-31T21:04:49+08:00",
       "google_ok": true,
-      "google_ms": 1469,
+      "google_ms": 1405,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:55:24+08:00",
+      "google_checked_at": "2027-01-01T12:49:54+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 59
@@ -8380,10 +8383,10 @@
       "reason": "",
       "tested_at": "2026-12-31T21:06:48+08:00",
       "google_ok": true,
-      "google_ms": 1110,
+      "google_ms": 1891,
       "google_status": 204,
       "google_home_status": 200,
-      "google_checked_at": "2027-01-01T08:56:03+08:00",
+      "google_checked_at": "2027-01-01T12:50:39+08:00",
       "google_reason": "",
       "google_evening_ok": true,
       "exit_group": 183
