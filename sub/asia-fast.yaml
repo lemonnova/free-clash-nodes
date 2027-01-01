@@ -10,16 +10,6 @@
   "proxies": [
     {
       "type": "hysteria2",
-      "server": "141.11.138.75",
-      "port": 443,
-      "password": "ev98SLmY6ryn9ojNIcwt",
-      "sni": "jp2-hy2.yuzakitsukasa.top",
-      "obfs": "salamander",
-      "obfs-password": "pqB5vngXlBmrlwih",
-      "name": "日本 6-10MB/s 41f8e7"
-    },
-    {
-      "type": "hysteria2",
       "server": "151.245.106.49",
       "port": 8444,
       "password": "capadm82c81367:a6RtzN3JClM6BaqzRTqO7etq",
@@ -69,7 +59,6 @@
       "name": "手动选择",
       "type": "select",
       "proxies": [
-        "日本",
         "新加坡",
         "韩国",
         "台湾",
@@ -77,14 +66,6 @@
         "视频优先",
         "亚洲优选",
         "DIRECT"
-      ]
-    },
-    {
-      "name": "日本",
-      "type": "select",
-      "proxies": [
-        "自动切换 · 日本",
-        "日本 6-10MB/s 41f8e7"
       ]
     },
     {
@@ -116,7 +97,6 @@
       "type": "select",
       "proxies": [
         "韩国 10+MB/s dbf518",
-        "日本 6-10MB/s 41f8e7",
         "台湾 1-3MB/s 17eeb6"
       ]
     },
@@ -125,7 +105,6 @@
       "type": "select",
       "proxies": [
         "韩国 10+MB/s dbf518",
-        "日本 6-10MB/s 41f8e7",
         "台湾 1-3MB/s 17eeb6"
       ]
     },
@@ -134,23 +113,8 @@
       "type": "select",
       "proxies": [
         "韩国 10+MB/s dbf518",
-        "日本 6-10MB/s 41f8e7",
         "台湾 1-3MB/s 17eeb6"
       ]
-    },
-    {
-      "name": "自动切换 · 日本",
-      "type": "fallback",
-      "proxies": [
-        "日本 6-10MB/s 41f8e7"
-      ],
-      "url": "https://www.google.com/generate_204",
-      "expected-status": "204",
-      "interval": 120,
-      "timeout": 5000,
-      "lazy": true,
-      "max-failed-times": 2,
-      "hidden": true
     },
     {
       "name": "自动切换 · 新加坡",
@@ -4559,6 +4523,6 @@
     "source": "https://github.com/lemonnova/free-clash-nodes/blob/main/rules/SOURCES.md",
     "license_file": "https://github.com/lemonnova/free-clash-nodes/blob/main/rules/LICENSE",
     "modification": "Added service policies, CN domains, local and GeoIP routing and UDP fallback guards. GPL-2.0, without warranty.",
-    "modified_at": "2027-01-01T13:43:48.179491+00:00"
+    "modified_at": "2027-01-01T16:47:26.664963+00:00"
   }
 }
