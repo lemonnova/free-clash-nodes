@@ -727,22 +727,21 @@
       "name": "美国 <1MB/s 5315ec"
     },
     {
-      "server": "nl02.oasisv.su",
+      "server": "45.205.30.74",
       "port": 443,
       "type": "vless",
-      "uuid": "2bfcc0a7-aea6-4cae-8de7-bc76921d2326",
+      "uuid": "3522607c-c017-4f88-b840-af915c915ccd",
       "udp": true,
       "tls": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "nl02.oasisv.su",
+      "servername": "www.microsoft.com",
       "reality-opts": {
-        "public-key": "mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs",
-        "short-id": "e632bdae512b4ccc",
+        "public-key": "q9X7MHZh6dO_J07RjmsY78LlwTaOBpU5mov0zGy04QI",
+        "short-id": "a01fef9dd91af3ab",
         "support-x25519mlkem768": true
       },
       "client-fingerprint": "chrome",
       "network": "tcp",
-      "name": "🇮🇶 IQ 1-3MB/s c8c9c1"
+      "name": "🇺🇸 美国 1-3MB/s 1ad74e"
     },
     {
       "server": "156.236.76.58",
@@ -763,21 +762,40 @@
       "name": "🇺🇸 美国 1-3MB/s 050548"
     },
     {
-      "server": "45.205.30.74",
+      "server": "83.228.244.116",
       "port": 443,
       "type": "vless",
-      "uuid": "3522607c-c017-4f88-b840-af915c915ccd",
+      "uuid": "f47b9c3c-7b4a-42da-8696-33d426b68562",
       "udp": true,
       "tls": true,
-      "servername": "www.microsoft.com",
+      "flow": "xtls-rprx-vision",
+      "servername": "www.cloudflare.com",
       "reality-opts": {
-        "public-key": "q9X7MHZh6dO_J07RjmsY78LlwTaOBpU5mov0zGy04QI",
-        "short-id": "a01fef9dd91af3ab",
+        "public-key": "GPIOKDE4zcYWIiKnsH_2MGI673VWY8t5nFuMC5htYRw",
+        "short-id": "e94651569c57",
         "support-x25519mlkem768": true
       },
       "client-fingerprint": "chrome",
       "network": "tcp",
-      "name": "🇺🇸 美国 <1MB/s 1ad74e"
+      "name": "🇨🇭 瑞士 1-3MB/s d7d655"
+    },
+    {
+      "server": "141.133.200.109",
+      "port": 9443,
+      "type": "vless",
+      "uuid": "35b50be6-5a34-4128-88b5-bea0382f9a8e",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "nether.lunavpn.one",
+      "reality-opts": {
+        "public-key": "LBe5_y9W6CbViM2AiTa1IxjrlQmrmaaIDGzIk8zyxX4",
+        "short-id": "e927cb88fe53a2a9",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇳🇱 荷兰 <1MB/s 526048"
     }
   ],
   "proxy-groups": [
@@ -812,9 +830,10 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇮🇶 IQ 1-3MB/s c8c9c1",
+        "🇺🇸 美国 1-3MB/s 1ad74e",
         "🇺🇸 美国 1-3MB/s 050548",
-        "🇺🇸 美国 <1MB/s 1ad74e",
+        "🇨🇭 瑞士 1-3MB/s d7d655",
+        "🇳🇱 荷兰 <1MB/s 526048",
         "手动选择"
       ]
     },
@@ -822,10 +841,11 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇮🇶 IQ 1-3MB/s c8c9c1",
+        "🇺🇸 美国 1-3MB/s 1ad74e",
         "🇺🇸 美国 1-3MB/s 050548",
-        "🇺🇸 美国 <1MB/s 1ad74e",
-        "🇮🇶 IQ 1-3MB/s c8c9c1"
+        "🇨🇭 瑞士 1-3MB/s d7d655",
+        "🇳🇱 荷兰 <1MB/s 526048",
+        "🇺🇸 美国 1-3MB/s 1ad74e"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
@@ -5721,17 +5741,19 @@
   },
   "x-dsh-gemini": {
     "version": 2,
-    "stamp": "20270102-000500",
+    "stamp": "20270102-040500",
     "api": [
-      "🇮🇶 IQ 1-3MB/s c8c9c1",
+      "🇺🇸 美国 1-3MB/s 1ad74e",
       "🇺🇸 美国 1-3MB/s 050548",
-      "🇺🇸 美国 <1MB/s 1ad74e"
+      "🇨🇭 瑞士 1-3MB/s d7d655",
+      "🇳🇱 荷兰 <1MB/s 526048"
     ],
     "backup": [],
     "added": [
-      "🇮🇶 IQ 1-3MB/s c8c9c1",
+      "🇺🇸 美国 1-3MB/s 1ad74e",
       "🇺🇸 美国 1-3MB/s 050548",
-      "🇺🇸 美国 <1MB/s 1ad74e"
+      "🇨🇭 瑞士 1-3MB/s d7d655",
+      "🇳🇱 荷兰 <1MB/s 526048"
     ],
     "main_count": 67
   }
