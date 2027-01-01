@@ -372,6 +372,7 @@
         byId('protocolNote').hidden = false;
       }
       if (hasPassed) {
+        byId('metricGoogle').previousElementSibling.textContent = 'Google 复核';
         setMetric('metricGoogle', recheck.passed, checked || '个');
         const first =
           twoRounds && Number.isSafeInteger(recheck.first_passed)
@@ -396,7 +397,7 @@
       const at = dateText(reportTime);
       if (at) {
         const time = byId('updateTime');
-        time.textContent = at.slice(5) + ' 更新 · 北京时间';
+        time.textContent = at.slice(5) + (hasPassed ? ' 复核' : ' 测速') + ' · 北京时间';
         time.hidden = false;
       }
       const ageHours = reportTime ? (Date.now() - new Date(reportTime).getTime()) / 36e5 : NaN;
@@ -804,10 +805,11 @@
   }
   document.addEventListener('nodepool:ready', loadMeasurements);
   document.addEventListener('nodepool:region', (event) => {
-    const region = regions.find((item) => item.code === event.detail);
-    if (region) openRegion(region);
+    const code = event.detail?.code ?? event.detail;
+    const region = regions.find((item) => item.code === code);
+    if (region) openRegion(region, event.detail.row);
   });
-  async function openRegion(item) {
+  async function openRegion(item, selected) {
     const summary = element('div', null, 'dialog-summary');
     summary.append(
       element('span', item.code, 'region-tag'),
@@ -855,8 +857,15 @@
     const body = table.createTBody();
     const ranked = item.rows.slice();
     if (order.value === 'speed') ranked.sort((a, b) => b.speed - a.speed);
+    const current = ranked.indexOf(selected);
+    if (current >= 0) {
+      ranked.splice(current, 1);
+      ranked.unshift(selected);
+      hint.textContent = '图中选中的线路已置顶。' + hint.textContent;
+    }
     for (const value of ranked) {
       const line = body.insertRow();
+      if (value === selected) line.setAttribute('aria-current', 'true');
       const type = line.insertCell();
       type.textContent = value.type;
       if (value.suffix) type.append(element('code', value.suffix));
@@ -879,10 +888,11 @@
       }
     }
     const timing = dateText(reportVersion.google_recheck?.finished_at || reportVersion.finished_at);
-    const sort = order.value === 'speed' ? '速度从高到低' : '延迟从低到高';
+    const sort = order.value === 'speed' ? '速度降序' : '延迟升序';
+    const sortNote = ranked.length > 1 ? ' · ' + (current >= 0 ? '其余按' : '') + sort : '';
     data.replaceChildren(
       table,
-      element('p', timing + ' 发布端检测 · ' + sort + '。速度为完整测速的三轮中位数。')
+      element('p', timing + ' 发布端检测' + sortNote + '。速度为完整测速的三轮中位数。')
     );
   }
 

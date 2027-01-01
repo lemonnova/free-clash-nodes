@@ -582,6 +582,35 @@ h1 em {
 .orb.waiting {
   cursor: progress;
 }
+.orb.waiting::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 30px;
+  height: 30px;
+  pointer-events: none;
+  border: 2px solid #7bcaff61;
+  border-top-color: #eaffff;
+  border-right-color: #53edff;
+  border-radius: 50%;
+  box-shadow:
+    0 0 16px #208ae78a,
+    inset 0 0 16px #1e67bc7d;
+  animation:
+    atlas-loading 0.9s linear infinite,
+    atlas-fade 0.2s ease-out 0.2s backwards;
+}
+@keyframes atlas-loading {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes atlas-fade {
+  from {
+    opacity: 0;
+  }
+}
 .world::after {
   z-index: 1;
   background:
@@ -1406,7 +1435,8 @@ summary {
 }
 .chart span,
 .plot-info,
-#pointStats p {
+.plot-legend,
+.round-bars {
   display: block;
   font-size: 12px;
   line-height: 1.6;
@@ -1422,6 +1452,52 @@ summary {
   display: block;
   margin: 5px 0 10px;
   touch-action: pan-y pinch-zoom;
+}
+.plot-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 12px;
+}
+.plot-legend::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #54dcd9;
+  margin-right: 7px;
+}
+.round-bars {
+  display: grid;
+  gap: 7px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  font-variant-numeric: tabular-nums;
+}
+.round-bars li {
+  display: grid;
+  grid-template-columns: auto 1fr 89px;
+  align-items: center;
+  text-align: right;
+  gap: 8px;
+  white-space: nowrap;
+}
+.round-bars i {
+  background: #253854;
+  height: 5px;
+  border-radius: 4px;
+}
+.round-bars i::before {
+  content: '';
+  display: block;
+  width: var(--amount);
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #438dff, #48dfe8);
 }
 .plot-inspect {
   display: flex;
@@ -2352,6 +2428,14 @@ dialog:not([open]) {
 }
 .node-table tr:hover {
   background: #1c364f78;
+}
+.node-table [aria-current='true'] {
+  background: #163653;
+  color: #9af6ff;
+  box-shadow: inset 3px 0 #59dfff;
+}
+.node-table [aria-current='true'] code {
+  color: inherit;
 }
 .node-table th:first-child {
   width: 34%;

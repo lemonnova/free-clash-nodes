@@ -8,7 +8,10 @@
   const display = byId('pointStats');
   const quickest = byId('bestDelay');
   const fastest = byId('bestSpeed');
+  const filter = byId('roundFloor');
+  let allPoints = [];
   let points = [];
+  let pinned = false;
   let topSpeed;
   let selected;
   let scales;
@@ -23,7 +26,7 @@
     const values = document.createElement('dl');
     for (const [label, number, unit] of [
       ['延迟', delay, 'ms'],
-      ['下载', speed.toFixed(2), 'MB/s'],
+      ['下载中位数', speed.toFixed(2), 'MB/s'],
     ]) {
       const group = document.createElement('div');
       const title = document.createElement('dt');
@@ -38,8 +41,17 @@
     }
     display.replaceChildren(name, tag, values);
     if (samples.length) {
-      const rounds = document.createElement('p');
-      rounds.textContent = '三轮下载 · ' + samples.map((x) => x.toFixed(2)).join(' / ') + ' MB/s';
+      const rounds = document.createElement('ol');
+      rounds.className = 'round-bars';
+      rounds.setAttribute('aria-label', '三轮下载速度');
+      const peak = Math.max(...samples, 0.001);
+      samples.forEach((value, i) => {
+        const line = document.createElement('li');
+        const track = document.createElement('i');
+        track.style.setProperty('--amount', (100 * value) / peak + '%');
+        line.append('第 ' + (i + 1) + ' 轮', track, value.toFixed(2) + ' MB/s');
+        rounds.append(line);
+      });
       display.append(rounds);
     }
     quickest.setAttribute('aria-pressed', String(selected === points[0]));
@@ -136,8 +148,10 @@
     scales = { width, height, minPower, maxPower, maxDelay };
     draw();
   }
-  function select(point) {
-    if (!point || point === selected) return;
+  function select(point, pin = true) {
+    if (!point) return;
+    pinned = pin;
+    if (point === selected) return;
     selected = point;
     updateDetails();
     draw();
@@ -154,13 +168,18 @@
         nearest = point;
       }
     }
-    select(nearest);
+    select(nearest, event.type === 'click');
   }
   function openRegion() {
-    document.dispatchEvent(new CustomEvent('nodepool:region', { detail: selected.region.code }));
+    document.dispatchEvent(
+      new CustomEvent('nodepool:region', { detail: { code: selected.region.code, row: selected.row } })
+    );
   }
   canvas.addEventListener('pointermove', (event) => {
-    if (event.pointerType !== 'touch') selectNearest(event);
+    if (!pinned && event.pointerType !== 'touch') selectNearest(event);
+  });
+  canvas.addEventListener('pointerleave', () => {
+    pinned = false;
   });
   canvas.addEventListener('click', selectNearest);
   canvas.addEventListener('keydown', (event) => {
@@ -179,19 +198,45 @@
   quickest.addEventListener('click', () => select(points[0]));
   fastest.addEventListener('click', () => select(topSpeed));
   byId('goRegion').addEventListener('click', openRegion);
+
+  function filterPoints() {
+    const floor = Number(filter?.value) || 0;
+    points = floor ? allPoints.filter((p) => p.minimum >= floor) : allPoints;
+    if (!points.length) {
+      filter.value = '0';
+      points = allPoints;
+    }
+    pinned = false;
+    selected = points[0];
+    topSpeed = points.reduce((top, row) => (row.speed > top.speed ? row : top));
+    const total =
+      points.length === allPoints.length ? '共 ' + points.length : points.length + ' / ' + allPoints.length;
+    byId('pointInfo').textContent = total + ' 个实测点 · 点按查看';
+    updateDetails();
+    sizePlot();
+  }
+  filter?.addEventListener('change', filterPoints);
   document.addEventListener(
     'nodepool:measured',
     (event) => {
-      points = event.detail
-        .flatMap((region) => region.rows.map((row) => ({ ...row, region })))
+      allPoints = event.detail
+        .flatMap((region) =>
+          region.rows.map((row) => ({
+            ...row,
+            region,
+            row,
+            minimum: row.samples.length === 3 ? Math.min(...row.samples) : null,
+          }))
+        )
         .sort((a, b) => a.delay - b.delay || b.speed - a.speed);
-      if (!points.length) return;
-      selected = points[0];
-      topSpeed = points.reduce((top, row) => (row.speed > top.speed ? row : top));
+      if (!allPoints.length) return;
+      if (filter) {
+        const bestFloor = Math.max(...allPoints.map((point) => point.minimum));
+        for (const option of filter.options) option.disabled = Number(option.value) > bestFloor;
+        byId('speedFilter').hidden = bestFloor < 0.5;
+      }
       byId('performance').hidden = false;
-      byId('pointInfo').textContent = '共 ' + points.length + ' 个实测点 · 点按查看';
-      updateDetails();
-      sizePlot();
+      filterPoints();
       if ('ResizeObserver' in window) {
         resize = new ResizeObserver(sizePlot);
         resize.observe(canvas);

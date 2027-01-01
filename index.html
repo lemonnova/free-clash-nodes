@@ -29,9 +29,9 @@
     <link rel="preload" href="./assets/earth.webp" as="image" type="image/webp" fetchpriority="high" />
     <link rel="preload" href="./assets/display.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="preload" href="./assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./assets/site.css" />
-    <script defer src="./assets/orbit.js"></script>
-    <script defer src="./assets/performance.js"></script>
+    <link rel="stylesheet" href="./assets/site.css?v=2" />
+    <script defer src="./assets/orbit.js?v=2"></script>
+    <script defer src="./assets/performance.js?v=2"></script>
   </head>
   <body id="top">
     <a href="#subscriptions" class="skip-link">跳转到订阅中心</a>
@@ -1160,7 +1160,7 @@
                 </div>
               </div>
               <div class="chart">
-                <span>下载 MB/s · 对数刻度</span>
+                <span>下载中位数 MB/s · 对数刻度</span>
                 <canvas
                   id="scatter"
                   tabindex="0"
@@ -1168,6 +1168,31 @@
                   aria-label="每个点代表一条线路，按左右方向键切换，按回车查看地区明细"
                 ></canvas>
                 <span>Google 延迟 · ms</span>
+              </div>
+              <div class="plot-tools">
+                <div class="region-sort" id="speedFilter" hidden>
+                  <label for="roundFloor">三轮最低</label>
+                  <select id="roundFloor" aria-controls="scatter pointStats">
+                    <option value="0">不限</option>
+                    <option value="0.5">≥ 0.5 MB/s</option>
+                    <option value="1">≥ 1 MB/s</option>
+                    <option value="2">≥ 2 MB/s</option>
+                    <option value="5">≥ 5 MB/s</option>
+                  </select>
+                  <svg
+                    class="icon i-chev"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </div>
+                <span class="plot-legend">同地区</span>
               </div>
             </div>
             <div class="plot-inspect">
@@ -1646,6 +1671,6 @@
     </dialog>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
     <script src="./tools/client/report.js"></script>
-    <script src="./assets/dashboard.js"></script>
+    <script src="./assets/dashboard.js?v=2"></script>
   </body>
 </html>

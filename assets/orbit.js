@@ -42,7 +42,7 @@
   let drag = null;
   let renderFrame = 0;
   let requested = home;
-  let flight = 0;
+  let flight = null;
   const full = document.getElementById('panorama');
   const expand = document.getElementById('expandWorld');
   const close = document.getElementById('closeWorld');
@@ -85,7 +85,8 @@
   }
   function restoreWorld() {
     if (!homeView) return;
-    cancelAnimationFrame(flight);
+    stopFlight();
+    drag = null;
     anchor.after(world, controls);
     picked = homeView.picked;
     requested = homeView.longitude;
@@ -133,7 +134,7 @@
     data.src = './assets/night-atlas.webp';
     texture = data
       .decode()
-      .then(() => {
+      .then(async () => {
         const atlas = document.createElement('canvas');
         const atlasWidth = Math.min(innerWidth < 780 ? 2560 : 4096, data.naturalWidth);
         atlas.width = atlasWidth;
@@ -148,7 +149,14 @@
         const tint = new Uint8ClampedArray(size * size * 3);
         const output = view.createImageData(size, size);
         const target = output.data;
+        let sliceStart = performance.now();
         for (let j = 0; j < size; j++) {
+          // Keep the close button and selection responsive during projection.
+          if (j % 16 === 0 && performance.now() - sliceStart > 12) {
+            if (window.scheduler?.yield) await window.scheduler.yield();
+            else await new Promise((resolve) => setTimeout(resolve, 0));
+            sliceStart = performance.now();
+          }
           const v = ((j + 0.5) * 2) / size - 1;
           for (let i = 0; i < size; i++) {
             const u = ((i + 0.5) * 2) / size - 1;
@@ -202,10 +210,12 @@
       })
       .then((draw) => {
         surface = draw;
+        orb.classList.remove('waiting');
         if (requested !== home) updateView();
       })
       .catch(() => {
         texture = null;
+        if (!orb.classList.contains('waiting')) return;
         orb.classList.remove('waiting');
         if (full.open) readout.textContent = '地图暂时无法旋转，仍可查看所选地区的线路。';
         else if (requested !== home) document.getElementById('nodes').scrollIntoView();
@@ -215,6 +225,7 @@
   }
 
   function updateView() {
+    cancelAnimationFrame(renderFrame);
     renderFrame = 0;
     if (!surface && requested !== home) {
       orb.classList.add('waiting');
@@ -232,29 +243,47 @@
     requested = angle;
     if (!renderFrame) renderFrame = requestAnimationFrame(updateView);
   }
+  function stopFlight() {
+    if (!flight) return;
+    cancelAnimationFrame(flight.frame);
+    flight = null;
+    orb.classList.remove('waiting');
+  }
   async function flyTo(angle) {
-    cancelAnimationFrame(flight);
-    if (reduced.matches || paused || angle === longitude) {
-      turn(angle);
+    stopFlight();
+    cancelAnimationFrame(renderFrame);
+    renderFrame = 0;
+    requested = longitude;
+    if (angle === longitude) {
+      updateView();
       return;
     }
+    // Cancelling a frame alone cannot cancel a pending image decode.
+    const move = { frame: 0 };
+    flight = move;
+    if (!surface) {
+      orb.classList.add('waiting');
+      await prepareTexture();
+    }
+    if (flight !== move) return;
+    if (!surface || drag) return stopFlight();
     const from = longitude;
-    if (!surface) await prepareTexture();
-    if (!surface || longitude !== from || drag) return;
     const arc = ((((angle - from) % 360) + 540) % 360) - 180;
     const start = performance.now();
     const duration = 420 + Math.abs(arc) * 3.3;
     function advance(time) {
-      const step = Math.min(1, Math.max(0, (time - start) / duration));
+      const step = paused || reduced.matches ? 1 : Math.min(1, Math.max(0, (time - start) / duration));
       const eased = step * step * (3 - 2 * step);
-      turn(step === 1 ? angle : from + arc * eased);
-      if (step < 1) flight = requestAnimationFrame(advance);
+      requested = step === 1 ? angle : from + arc * eased;
+      updateView();
+      if (step < 1) move.frame = requestAnimationFrame(advance);
+      else flight = null;
     }
-    flight = requestAnimationFrame(advance);
+    move.frame = requestAnimationFrame(advance);
   }
   orb.addEventListener('pointerdown', (event) => {
     if (!event.isPrimary || event.button !== 0) return;
-    cancelAnimationFrame(flight);
+    stopFlight();
     drag = { id: event.pointerId, x: event.clientX, lon: longitude };
     orb.setPointerCapture(event.pointerId);
   });
@@ -269,7 +298,7 @@
   orb.addEventListener('keydown', (event) => {
     if (!['ArrowRight', 'ArrowLeft', 'Home'].includes(event.key)) return;
     event.preventDefault();
-    cancelAnimationFrame(flight);
+    stopFlight();
     if (event.key === 'Home') turn(home);
     else turn(requested + (event.key === 'ArrowRight' ? 25 : -25));
   });
@@ -277,8 +306,7 @@
     picked = full.open ? regions.find((p) => p.code === 'SG')?.code || regions[0].code : '';
     highlighted = '';
     showPick();
-    if (surface) flyTo(home);
-    else turn(home);
+    flyTo(home);
   });
 
   // Layout the largest visible regions first. Close neighbors share space on
@@ -295,6 +323,7 @@
     button.title = '查看' + item.name + '实测';
     button.addEventListener('click', () => {
       if (full.open) {
+        stopFlight();
         picked = item.code;
         showPick();
         layout();
@@ -326,10 +355,14 @@
     const buttons = controls.getBoundingClientRect();
     const bottom = hero.bottom - box.top;
     const bounds = {
-      left: Math.max(12, mobile || full.open ? 12 : copy.right + 24) - box.left,
+      left: Math.max(12, mobile || !copy ? 12 : copy.right + 24) - box.left,
       right: innerWidth - box.left - 15,
     };
     pins = regions.map(project).filter((p) => p.depth > 1 / distance && p.y < bottom + 30);
+    if (full.open && !flight && pins.length && !pins.some((p) => p.code === picked)) {
+      picked = pins.reduce((a, b) => (a.depth > b.depth ? a : b)).code;
+      showPick();
+    }
     if (picked) pins.sort((a, b) => Number(b.code === picked) - Number(a.code === picked));
     const placed = [];
     const active = [];
