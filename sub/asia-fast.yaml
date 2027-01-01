@@ -18,40 +18,6 @@
       "obfs": "salamander",
       "obfs-password": "Hpp7fuZbpiaWTVGR",
       "name": "韩国 10+MB/s dbf518"
-    },
-    {
-      "server": "155.117.215.16",
-      "port": 52014,
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "udp": true,
-      "tls": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "cloudflare.com",
-      "reality-opts": {
-        "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-        "short-id": "d4b7e8c1a9f2b3e5"
-      },
-      "client-fingerprint": "random",
-      "network": "tcp",
-      "name": "新加坡 6-10MB/s bde15c"
-    },
-    {
-      "type": "vless",
-      "server": "217.156.49.65",
-      "port": 443,
-      "uuid": "8a5b9c7c-669e-4bc4-b163-9ef0629027c4",
-      "network": "tcp",
-      "flow": "xtls-rprx-vision",
-      "servername": "www.amazon.com",
-      "client-fingerprint": "firefox",
-      "udp": true,
-      "tls": true,
-      "reality-opts": {
-        "public-key": "mA-WWKB9AMzUj8CIJVAwVWN0vE23iXHiVdWbulyppRE",
-        "short-id": "95e1d85b"
-      },
-      "name": "台湾 1-3MB/s 17eeb6"
     }
   ],
   "proxy-groups": [
@@ -59,21 +25,11 @@
       "name": "手动选择",
       "type": "select",
       "proxies": [
-        "新加坡",
         "韩国",
-        "台湾",
         "网页优先",
         "视频优先",
         "亚洲优选",
         "DIRECT"
-      ]
-    },
-    {
-      "name": "新加坡",
-      "type": "select",
-      "proxies": [
-        "自动切换 · 新加坡",
-        "新加坡 6-10MB/s bde15c"
       ]
     },
     {
@@ -85,70 +41,31 @@
       ]
     },
     {
-      "name": "台湾",
-      "type": "select",
-      "proxies": [
-        "自动切换 · 台湾",
-        "台湾 1-3MB/s 17eeb6"
-      ]
-    },
-    {
       "name": "网页优先",
       "type": "select",
       "proxies": [
-        "韩国 10+MB/s dbf518",
-        "台湾 1-3MB/s 17eeb6"
+        "韩国 10+MB/s dbf518"
       ]
     },
     {
       "name": "视频优先",
       "type": "select",
       "proxies": [
-        "韩国 10+MB/s dbf518",
-        "台湾 1-3MB/s 17eeb6"
+        "韩国 10+MB/s dbf518"
       ]
     },
     {
       "name": "亚洲优选",
       "type": "select",
       "proxies": [
-        "韩国 10+MB/s dbf518",
-        "台湾 1-3MB/s 17eeb6"
+        "韩国 10+MB/s dbf518"
       ]
-    },
-    {
-      "name": "自动切换 · 新加坡",
-      "type": "fallback",
-      "proxies": [
-        "新加坡 6-10MB/s bde15c"
-      ],
-      "url": "https://www.google.com/generate_204",
-      "expected-status": "204",
-      "interval": 120,
-      "timeout": 5000,
-      "lazy": true,
-      "max-failed-times": 2,
-      "hidden": true
     },
     {
       "name": "自动切换 · 韩国",
       "type": "fallback",
       "proxies": [
         "韩国 10+MB/s dbf518"
-      ],
-      "url": "https://www.google.com/generate_204",
-      "expected-status": "204",
-      "interval": 120,
-      "timeout": 5000,
-      "lazy": true,
-      "max-failed-times": 2,
-      "hidden": true
-    },
-    {
-      "name": "自动切换 · 台湾",
-      "type": "fallback",
-      "proxies": [
-        "台湾 1-3MB/s 17eeb6"
       ],
       "url": "https://www.google.com/generate_204",
       "expected-status": "204",
@@ -4523,6 +4440,6 @@
     "source": "https://github.com/lemonnova/free-clash-nodes/blob/main/rules/SOURCES.md",
     "license_file": "https://github.com/lemonnova/free-clash-nodes/blob/main/rules/LICENSE",
     "modification": "Added service policies, CN domains, local and GeoIP routing and UDP fallback guards. GPL-2.0, without warranty.",
-    "modified_at": "2027-01-01T16:47:26.664963+00:00"
+    "modified_at": "2027-01-01T20:49:01.551182+00:00"
   }
 }
