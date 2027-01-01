@@ -835,6 +835,59 @@
         }
       },
       "name": "美国 1-3MB/s 8d9c97"
+    },
+    {
+      "server": "154.29.152.44",
+      "port": 443,
+      "type": "vless",
+      "uuid": "168f35a2-7aee-4e4d-b5d7-3079f3c85027",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "www.yahoo.com",
+      "reality-opts": {
+        "public-key": "zWx9NyXp7id5okqQa58Hb3x0kzvVLUc_tf6LZS9Y9yA",
+        "short-id": "dba1e660648adfe1",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇺🇸 美国 1-3MB/s 69ce4d"
+    },
+    {
+      "server": "45.205.30.74",
+      "port": 443,
+      "type": "vless",
+      "uuid": "3522607c-c017-4f88-b840-af915c915ccd",
+      "udp": true,
+      "tls": true,
+      "servername": "www.microsoft.com",
+      "reality-opts": {
+        "public-key": "q9X7MHZh6dO_J07RjmsY78LlwTaOBpU5mov0zGy04QI",
+        "short-id": "a01fef9dd91af3ab",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇺🇸 美国 1-3MB/s 1ad74e · 备用"
+    },
+    {
+      "server": "74.211.99.85",
+      "port": 443,
+      "type": "vless",
+      "uuid": "60bb6548-6b27-43ce-b6ba-131221aa95b0",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "www.bing.com",
+      "reality-opts": {
+        "public-key": "HxgkAHzOHj-nU1ulyKK_v-jR315Xsn__ClJyZ9drfSA",
+        "short-id": "f10682e2426ffd8b",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇺🇸 美国 1-3MB/s 31c5b2 · 备用"
     }
   ],
   "proxy-groups": [
@@ -870,9 +923,38 @@
       "name": "🚀 Gemini",
       "type": "select",
       "proxies": [
-        "手动选择",
-        "美国优选",
-        "网页优先"
+        "🔄 Gemini 故障切换",
+        "🇺🇸 美国 1-3MB/s 69ce4d",
+        "台湾 1-3MB/s 17eeb6",
+        "美国 1-3MB/s dae17f",
+        "🛟 Gemini 备用",
+        "手动选择"
+      ]
+    },
+    {
+      "name": "🔄 Gemini 故障切换",
+      "type": "url-test",
+      "proxies": [
+        "🇺🇸 美国 1-3MB/s 69ce4d",
+        "台湾 1-3MB/s 17eeb6",
+        "美国 1-3MB/s dae17f",
+        "🇺🇸 美国 1-3MB/s 69ce4d"
+      ],
+      "hidden": true,
+      "url": "https://gemini.google.com/app",
+      "expected-status": "200/204",
+      "timeout": 6000,
+      "tolerance": 30000,
+      "lazy": true,
+      "interval": 180,
+      "max-failed-times": 2
+    },
+    {
+      "name": "🛟 Gemini 备用",
+      "type": "select",
+      "proxies": [
+        "🇺🇸 美国 1-3MB/s 1ad74e · 备用",
+        "🇺🇸 美国 1-3MB/s 31c5b2 · 备用"
       ]
     },
     {
@@ -5823,11 +5905,22 @@
     "modified_at": "2027-01-01T13:43:48.179491+00:00"
   },
   "x-dsh-gemini": {
-    "version": 1,
-    "stamp": "",
-    "api": [],
-    "backup": [],
-    "added": [],
+    "version": 2,
+    "stamp": "20270101-215500",
+    "api": [
+      "🇺🇸 美国 1-3MB/s 69ce4d",
+      "台湾 1-3MB/s 17eeb6",
+      "美国 1-3MB/s dae17f"
+    ],
+    "backup": [
+      "🇺🇸 美国 1-3MB/s 1ad74e · 备用",
+      "🇺🇸 美国 1-3MB/s 31c5b2 · 备用"
+    ],
+    "added": [
+      "🇺🇸 美国 1-3MB/s 69ce4d",
+      "🇺🇸 美国 1-3MB/s 1ad74e · 备用",
+      "🇺🇸 美国 1-3MB/s 31c5b2 · 备用"
+    ],
     "main_count": 74
   }
 }

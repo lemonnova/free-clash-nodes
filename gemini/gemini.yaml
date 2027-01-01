@@ -3,130 +3,88 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- type: ss
-  server: 128.108.222.23
-  port: 33804
-  cipher: aes-256-gcm
-  password: Qo0sXQqA7tj9QcuZuM4M
-  udp: true
-  name: 🇲🇾 MY 3-6MB/s d27496
-- server: sg-sg-003.superfast-vpn.com
+- type: vless
+  server: 217.156.49.65
   port: 443
-  type: vless
-  uuid: 8673eeae-6eb2-4161-bc64-eae476d74990
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: _Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY
-    short-id: 2a51b55c
-  servername: www.googletagmanager.com
-  client-fingerprint: chrome
+  uuid: 8a5b9c7c-669e-4bc4-b163-9ef0629027c4
   network: tcp
-  udp: true
-  name: 🇸🇬 新加坡 <1MB/s 240fcb
-- type: ss
-  server: 186.244.210.86
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 4sIdEb9TScUFhlEu3Dg-R99pqkcJ-iOVwp6tWffVkQc
-  udp: true
-  name: 🇺🇸 美国 1-3MB/s 453dcf
-- type: ss
-  server: 172.96.194.51
-  port: 18760
-  cipher: aes-256-gcm
-  password: 5aUzhw8fGV8xRvVz
-  udp: true
-  name: 🇺🇸 美国 1-3MB/s 6f0187
-- server: 83.228.244.116
-  port: 443
-  type: vless
-  uuid: f47b9c3c-7b4a-42da-8696-33d426b68562
+  flow: xtls-rprx-vision
+  servername: www.amazon.com
+  client-fingerprint: firefox
   udp: true
   tls: true
-  flow: xtls-rprx-vision
-  servername: www.cloudflare.com
   reality-opts:
-    public-key: GPIOKDE4zcYWIiKnsH_2MGI673VWY8t5nFuMC5htYRw
-    short-id: e94651569c57
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🇨🇭 瑞士 <1MB/s d7d655
-- server: 45.13.226.192
-  port: 443
-  type: vless
-  uuid: 8850dcb3-3978-488e-899c-18def71e1ad9
-  udp: true
-  tls: true
-  flow: xtls-rprx-vision
-  servername: de.galactichub.online
-  reality-opts:
-    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
-    short-id: ''
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🇩🇪 德国 <1MB/s 5ebdbe
+    public-key: mA-WWKB9AMzUj8CIJVAwVWN0vE23iXHiVdWbulyppRE
+    short-id: 95e1d85b
+  name: 🇹🇼 台湾 1-3MB/s 17eeb6
 - type: ss
   server: 169.197.141.84
   port: 443
   cipher: chacha20-ietf-poly1305
   password: TyWIy6paiFUX
   udp: true
-  name: 🇺🇸 美国 1-3MB/s dae17f · 备用
-- server: 13.222.116.147
-  port: 52784
+  name: 🇺🇸 美国 <1MB/s dae17f
+- server: 154.29.152.44
+  port: 443
   type: vless
-  uuid: 04fa7947-c1e9-4739-898b-1c5236851277
-  udp: true
-  tls: true
-  servername: wwwqa.microsoft.com
-  reality-opts:
-    public-key: TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8
-    short-id: 972f
-    support-x25519mlkem768: true
-  client-fingerprint: chrome
-  network: tcp
-  name: 🇺🇸 美国 1-3MB/s ef11ef · 备用
-- server: 38.91.106.78
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 168f35a2-7aee-4e4d-b5d7-3079f3c85027
   udp: true
   tls: true
   flow: xtls-rprx-vision
-  servername: cloudflare.com
+  servername: www.yahoo.com
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+    public-key: zWx9NyXp7id5okqQa58Hb3x0kzvVLUc_tf6LZS9Y9yA
+    short-id: dba1e660648adfe1
     support-x25519mlkem768: true
   client-fingerprint: chrome
   network: tcp
-  name: 🇺🇸 美国 1-3MB/s 11d4b4 · 备用
+  name: 🇺🇸 美国 1-3MB/s 69ce4d
+- server: 45.205.30.74
+  port: 443
+  type: vless
+  uuid: 3522607c-c017-4f88-b840-af915c915ccd
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  reality-opts:
+    public-key: q9X7MHZh6dO_J07RjmsY78LlwTaOBpU5mov0zGy04QI
+    short-id: a01fef9dd91af3ab
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🇺🇸 美国 1-3MB/s 1ad74e · 备用
+- server: 74.211.99.85
+  port: 443
+  type: vless
+  uuid: 60bb6548-6b27-43ce-b6ba-131221aa95b0
+  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.bing.com
+  reality-opts:
+    public-key: HxgkAHzOHj-nU1ulyKK_v-jR315Xsn__ClJyZ9drfSA
+    short-id: f10682e2426ffd8b
+    support-x25519mlkem768: true
+  client-fingerprint: chrome
+  network: tcp
+  name: 🇺🇸 美国 1-3MB/s 31c5b2 · 备用
 proxy-groups:
 - name: 🚀 Gemini
   type: select
   proxies:
   - 🔄 Gemini 故障切换
-  - 🇲🇾 MY 3-6MB/s d27496
-  - 🇸🇬 新加坡 <1MB/s 240fcb
-  - 🇺🇸 美国 1-3MB/s 453dcf
-  - 🇺🇸 美国 1-3MB/s 6f0187
-  - 🇨🇭 瑞士 <1MB/s d7d655
-  - 🇩🇪 德国 <1MB/s 5ebdbe
+  - 🇹🇼 台湾 1-3MB/s 17eeb6
+  - 🇺🇸 美国 <1MB/s dae17f
+  - 🇺🇸 美国 1-3MB/s 69ce4d
   - 🛟 备用
   - DIRECT
 - name: 🔄 Gemini 故障切换
   type: url-test
   proxies:
-  - 🇲🇾 MY 3-6MB/s d27496
-  - 🇸🇬 新加坡 <1MB/s 240fcb
-  - 🇺🇸 美国 1-3MB/s 453dcf
-  - 🇺🇸 美国 1-3MB/s 6f0187
-  - 🇨🇭 瑞士 <1MB/s d7d655
-  - 🇩🇪 德国 <1MB/s 5ebdbe
-  - 🇲🇾 MY 3-6MB/s d27496
+  - 🇹🇼 台湾 1-3MB/s 17eeb6
+  - 🇺🇸 美国 <1MB/s dae17f
+  - 🇺🇸 美国 1-3MB/s 69ce4d
+  - 🇹🇼 台湾 1-3MB/s 17eeb6
   hidden: true
   url: https://gemini.google.com/app
   expected-status: 200/204
@@ -138,9 +96,8 @@ proxy-groups:
 - name: 🛟 备用
   type: select
   proxies:
-  - 🇺🇸 美国 1-3MB/s dae17f · 备用
-  - 🇺🇸 美国 1-3MB/s ef11ef · 备用
-  - 🇺🇸 美国 1-3MB/s 11d4b4 · 备用
+  - 🇺🇸 美国 1-3MB/s 1ad74e · 备用
+  - 🇺🇸 美国 1-3MB/s 31c5b2 · 备用
   - DIRECT
 rules:
 - DOMAIN-SUFFIX,ai.google.dev,🚀 Gemini
