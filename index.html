@@ -716,9 +716,17 @@
           const stamp = /^(\d{4})(\d{2})(\d{2})-(\d{2})(\d{2})\d{2}$/.exec(gemini.stamp);
           const manual = gemini.api === 0 || gemini.policy === 'manual';
           if (manual || stamp) {
-            byId('geminiDate').textContent = manual
-              ? '本轮暂无合格专项线路，Gemini 跟随手动选择'
-              : 'Gemini 专项批次 · ' + stamp[1] + '-' + stamp[2] + '-' + stamp[3] + ' ' + stamp[4] + ':' + stamp[5];
+            const details = [manual ? 'Gemini 跟随手动选择' : 'Gemini'];
+            if (!manual && Number.isSafeInteger(gemini.api) && gemini.api > 0) {
+              details.push('首选 ' + num(gemini.api) + ' 条');
+            }
+            if (Number.isSafeInteger(gemini.backup) && gemini.backup > 0) {
+              details.push('手选备用 ' + num(gemini.backup) + ' 条');
+            }
+            if (stamp) {
+              details.push('专项批次 ' + stamp[1] + '-' + stamp[2] + '-' + stamp[3] + ' ' + stamp[4] + ':' + stamp[5]);
+            }
+            byId('geminiDate').textContent = details.join(' · ');
             byId('geminiDate').hidden = false;
           }
 
@@ -779,7 +787,8 @@
           const ordinary = quality.final_count ?? artifacts['sub/nodes.yaml']?.count;
           if (artifacts['clash.yaml']?.count > 0) showRegionChoices(data.ordinary_region_counts, ordinary);
           setMetric('metricNodes', gemini.total ?? artifacts['clash.yaml']?.count ?? ordinary, '个');
-          byId('metricDetail').textContent = '普通 ' + num(ordinary) + (manual ? ' · Gemini 跟随手选' : ' · Gemini 新增 ' + num(gemini.extra ?? 0));
+          const added = Number.isSafeInteger(gemini.extra) && gemini.extra > 0 ? gemini.extra : 0;
+          byId('metricDetail').textContent = '普通 ' + num(ordinary) + (added ? ' · Gemini 新增 ' + num(added) : '');
           const http = data.ordinary_http_count;
           if (Number.isSafeInteger(http) && http > 0 && http <= ordinary) {
             byId('protocolNote').textContent = '普通线路中有 ' + num(http) + ' 条 HTTP 代理，只支持 TCP。网页可用时，语音或游戏仍需单独确认 UDP 支持。';
