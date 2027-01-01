@@ -85,7 +85,7 @@ HTTP Last-Modified 是文件响应元数据，不保证节点本身在此时更�
 
 ## 来源对最终清单的贡献
 
-本轮有 74 个可解析源，其中 12 个在最终清单里有记录。另有 14 条没有本轮来源标签，可能来自上代复测。
+本轮有 74 个可解析源，其中 20 个在最终清单里有记录。另有 14 条没有本轮来源标签，可能来自上代复测。
 同一条可被多个源收录。单一来源只统计本轮恰有一个有效来源标签的节点。优选列按节点去重，未入选也可能是当轮测试预算不足。
 
 | 来源 | 入选 | 单一来源 | 港日新韩台澳 | 谷歌可达 | 优选 |
@@ -95,42 +95,44 @@ HTTP Last-Modified 是文件响应元数据，不保证节点本身在此时更�
 | zhangkai/passcro | 36 | 0 | 19 | 36 | 4 |
 | Barabama/merged | 7 | 0 | 0 | 7 | 4 |
 | mahdibland/merged | 37 | 0 | 19 | 37 | 3 |
+| looomix/Node-Configs/main/configs/clash/config.yaml | 5 | 1 | 0 | 5 | 0 |
+| 0xRadikal/Free-v2ray-Configs | 4 | 0 | 0 | 4 | 0 |
 | Diversan313/apex-parser | 4 | 0 | 0 | 4 | 0 |
 | discovered:lemonnova/free-clash-nodes | 4 | 0 | 0 | 4 | 0 |
-| looomix/Node-Configs/main/configs/clash/config.yaml | 4 | 0 | 0 | 4 | 0 |
-| 0xRadikal/Free-v2ray-Configs | 3 | 0 | 0 | 3 | 0 |
-| rekt0ro/ProxyRift/main/subscriptions/light.txt | 2 | 0 | 0 | 2 | 0 |
-| rekt0ro/ProxyRift/main/subscriptions/all.txt | 1 | 0 | 0 | 1 | 0 |
+| rekt0ro/ProxyRift/main/subscriptions/all.txt | 2 | 0 | 0 | 2 | 0 |
+| Barabama/merged.txt | 1 | 0 | 0 | 1 | 0 |
+| MohammadBahemmat/all | 1 | 0 | 0 | 1 | 0 |
+| Surfboardv2ray/tg | 1 | 0 | 0 | 1 | 0 |
+| Telegram/ex_proxies | 1 | 0 | 0 | 1 | 0 |
+| Telegram/proxy_online_net | 1 | 0 | 0 | 1 | 0 |
+| Telegram/v2raynpvtconfig | 1 | 0 | 0 | 1 | 0 |
+| farshid78/all | 1 | 0 | 0 | 1 | 0 |
+| rekt0ro/ProxyRift/main/subscriptions/light.txt | 1 | 0 | 0 | 1 | 0 |
+| sakha1370/OpenRay | 1 | 0 | 0 | 1 | 0 |
 | snakem982/source | 1 | 0 | 0 | 1 | 0 |
 | ALIILAPRO/v2ray | 0 | 0 | 0 | 0 | 0 |
 | Alirewa/config | 0 | 0 | 0 | 0 | 0 |
 | Barabama/cfmem | 0 | 0 | 0 | 0 | 0 |
 | Barabama/datiya | 0 | 0 | 0 | 0 | 0 |
 | Barabama/fxrj | 0 | 0 | 0 | 0 | 0 |
-| Barabama/merged.txt | 0 | 0 | 0 | 0 | 0 |
 | FreeHarbor/all | 0 | 0 | 0 | 0 | 0 |
 | FreeHarbor/best | 0 | 0 | 0 | 0 | 0 |
 | Kwinshadow/tg | 0 | 0 | 0 | 0 | 0 |
 | LeilaoMi/AutoMergePublicNodes-Optimized | 0 | 0 | 0 | 0 | 0 |
-| MohammadBahemmat/all | 0 | 0 | 0 | 0 | 0 |
 | Pawdroid/sub | 0 | 0 | 0 | 0 | 0 |
 | Pawdroid/sub_ja | 0 | 0 | 0 | 0 | 0 |
 | Pawdroid/sub_ko | 0 | 0 | 0 | 0 | 0 |
 | Ruk1ng001/v2ray | 0 | 0 | 0 | 0 | 0 |
 | SoulBoy/free-nodes-clash | 0 | 0 | 0 | 0 | 0 |
-| Surfboardv2ray/tg | 0 | 0 | 0 | 0 | 0 |
 | Telegram/ShareCentrePro | 0 | 0 | 0 | 0 | 0 |
 | Telegram/chillguy_vpn | 0 | 0 | 0 | 0 | 0 |
 | Telegram/clashv8 | 0 | 0 | 0 | 0 | 0 |
 | Telegram/configv2rayng | 0 | 0 | 0 | 0 | 0 |
 | Telegram/configyab_free2 | 0 | 0 | 0 | 0 | 0 |
-| Telegram/ex_proxies | 0 | 0 | 0 | 0 | 0 |
 | Telegram/jcdyjdmf | 0 | 0 | 0 | 0 | 0 |
 | Telegram/mfvpnmfjd | 0 | 0 | 0 | 0 | 0 |
 | Telegram/mianfeijiediadian | 0 | 0 | 0 | 0 | 0 |
-| Telegram/proxy_online_net | 0 | 0 | 0 | 0 | 0 |
 | Telegram/soskeynet | 0 | 0 | 0 | 0 | 0 |
-| Telegram/v2raynpvtconfig | 0 | 0 | 0 | 0 | 0 |
 | Telegram/vpnine1 | 0 | 0 | 0 | 0 | 0 |
 | ZywChannel/free | 0 | 0 | 0 | 0 | 0 |
 | amirkma/proxykma | 0 | 0 | 0 | 0 | 0 |
@@ -143,7 +145,6 @@ HTTP Last-Modified 是文件响应元数据，不保证节点本身在此时更�
 | dongchengjie/vless | 0 | 0 | 0 | 0 | 0 |
 | ermaozi/v2ray | 0 | 0 | 0 | 0 | 0 |
 | ermaozi01/clash | 0 | 0 | 0 | 0 | 0 |
-| farshid78/all | 0 | 0 | 0 | 0 | 0 |
 | free18/v2ray | 0 | 0 | 0 | 0 | 0 |
 | freefq/free | 0 | 0 | 0 | 0 | 0 |
 | go4sharing/sub | 0 | 0 | 0 | 0 | 0 |
@@ -159,7 +160,6 @@ HTTP Last-Modified 是文件响应元数据，不保证节点本身在此时更�
 | ripaojiedian/clash | 0 | 0 | 0 | 0 | 0 |
 | ripaojiedian/sub | 0 | 0 | 0 | 0 | 0 |
 | roosterkid/vless | 0 | 0 | 0 | 0 | 0 |
-| sakha1370/OpenRay | 0 | 0 | 0 | 0 | 0 |
 | ts-sf/fly | 0 | 0 | 0 | 0 | 0 |
 | ts-sf/fly_1 | 0 | 0 | 0 | 0 | 0 |
 | ts-sf/v2 | 0 | 0 | 0 | 0 | 0 |
@@ -171,67 +171,68 @@ HTTP Last-Modified 是文件响应元数据，不保证节点本身在此时更�
 
 | 节点 | 实测地区 | 中位 MB/s | 来源 |
 |---|---|---:|---|
-| 新加坡 1-3MB/s df9b4b | SG | 1.480 | 上代复测 |
 | 新加坡 1-3MB/s 0dd74f | SG | 1.058 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
-| 新加坡 1-3MB/s 4d3ae2 | SG | 1.111 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
-| 新加坡 1-3MB/s 0e702e | SG | 1.096 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 新加坡 1-3MB/s 2d12c7 | SG | 1.082 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
-| 新加坡 1-3MB/s 8846f9 | SG | 1.101 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
 | 新加坡 1-3MB/s 331a11 | SG | 1.120 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
-| 新加坡 1-3MB/s ee4f34 | SG | 1.012 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 新加坡 <1MB/s 53164c | SG | 0.931 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
-| 新加坡 1-3MB/s 99af79 | SG | 1.196 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 新加坡 1-3MB/s cfbd92 | SG | 1.118 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
-| 新加坡 <1MB/s 5771e9 | SG | 0.914 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
+| 新加坡 1-3MB/s 0e702e | SG | 1.096 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
+| 新加坡 1-3MB/s ee4f34 | SG | 1.012 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 新加坡 1-3MB/s 4694af | SG | 1.111 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
-| 新加坡 1-3MB/s f4b990 | SG | 1.039 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
-| 新加坡 1-3MB/s d59570 | SG | 1.199 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
-| 新加坡 <1MB/s e25a1b | SG | 0.990 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 新加坡 <1MB/s 0b994a | SG | 0.909 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
+| 新加坡 1-3MB/s df9b4b | SG | 1.480 | 上代复测 |
 | 新加坡 1-3MB/s 28ff68 | SG | 1.135 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
+| 新加坡 1-3MB/s 4d3ae2 | SG | 1.111 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
+| 新加坡 <1MB/s e25a1b | SG | 0.990 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
+| 新加坡 <1MB/s 5771e9 | SG | 0.914 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
+| 新加坡 1-3MB/s 8846f9 | SG | 1.101 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
+| 新加坡 1-3MB/s d59570 | SG | 1.199 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
+| 新加坡 1-3MB/s f4b990 | SG | 1.039 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
+| 新加坡 1-3MB/s 99af79 | SG | 1.196 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 新加坡 <1MB/s 28675e | SG | 0.919 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
 | 新加坡 <1MB/s c1acf5 | SG | 0.959 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 德国 1-3MB/s ac79fd | DE | 1.502 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
 | 德国 <1MB/s b60256 | DE | 0.806 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
-| 德国 1-3MB/s 15799f | DE | 1.225 | [looomix/Node-Configs/main/configs/clash/config.yaml](https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/config.yaml)、[rekt0ro/ProxyRift/main/subscriptions/light.txt](https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light.txt)、[Diversan313/apex-parser](https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/main/alive_bl.yaml) |
 | 法国 1-3MB/s adc915 | FR | 1.778 | 上代复测 |
 | 英国 1-3MB/s eea57d | GB | 1.939 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 英国 1-3MB/s 641d95 | GB | 1.641 | 上代复测 |
 | 英国 <1MB/s 078f17 | GB | 0.673 | [0xRadikal/Free-v2ray-Configs](https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/clash.yaml)、[looomix/Node-Configs/main/configs/clash/config.yaml](https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/config.yaml)、[discovered:lemonnova/free-clash-nodes](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml)、上代复测 |
 | 以色列 <1MB/s b92f39 | IL | 0.929 | 上代复测 |
-| 荷兰 1-3MB/s 9521c2 | NL | 1.538 | 上代复测 |
 | 荷兰 1-3MB/s a1920f | NL | 1.510 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
-| 荷兰 1-3MB/s f1c97a | NL | 1.283 | 上代复测 |
 | 荷兰 1-3MB/s 85367d | NL | 2.160 | 上代复测 |
-| 荷兰 1-3MB/s 71cff6 | NL | 1.362 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 荷兰 1-3MB/s 0b85c0 | NL | 1.143 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 荷兰 1-3MB/s e23b21 | NL | 1.566 | 上代复测 |
 | 荷兰 1-3MB/s 3930a7 | NL | 1.502 | [Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、上代复测 |
+| 荷兰 1-3MB/s f1c97a | NL | 1.283 | 上代复测 |
 | 荷兰 1-3MB/s 3653ec | NL | 1.552 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
-| 荷兰 1-3MB/s baf84e | NL | 1.454 | 上代复测 |
-| 荷兰 1-3MB/s f3dd62 | NL | 1.261 | 上代复测 |
+| 荷兰 1-3MB/s 71cff6 | NL | 1.362 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 荷兰 1-3MB/s 117e7e | NL | 1.947 | [Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、上代复测 |
 | 荷兰 1-3MB/s 30ba5a | NL | 1.113 | 上代复测 |
+| 荷兰 1-3MB/s f3dd62 | NL | 1.261 | 上代复测 |
+| 荷兰 1-3MB/s 9521c2 | NL | 1.538 | 上代复测 |
+| 荷兰 1-3MB/s baf84e | NL | 1.454 | 上代复测 |
 | 荷兰 1-3MB/s e9b681 | NL | 1.118 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
 | 荷兰 1-3MB/s 24fc3c | NL | 1.673 | 上代复测 |
 | 波兰 1-3MB/s 681896 | PL | 1.340 | 上代复测 |
 | 波兰 <1MB/s e137cb | PL | 0.852 | [0xRadikal/Free-v2ray-Configs](https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/clash.yaml)、[looomix/Node-Configs/main/configs/clash/config.yaml](https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/config.yaml)、[Diversan313/apex-parser](https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/main/alive_bl.yaml) |
+| 罗马尼亚 1-3MB/s 665def | RO | 1.939 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
+| 罗马尼亚 1-3MB/s 204edc | RO | 1.977 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
 | 罗马尼亚 1-3MB/s 046224 | RO | 1.803 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
+| 罗马尼亚 1-3MB/s 076c6e | RO | 1.954 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 罗马尼亚 1-3MB/s 880ce6 | RO | 1.835 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 罗马尼亚 1-3MB/s 681ab6 | RO | 1.862 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
-| 罗马尼亚 1-3MB/s 204edc | RO | 1.977 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
-| 罗马尼亚 1-3MB/s 665def | RO | 1.939 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
-| 罗马尼亚 1-3MB/s 076c6e | RO | 1.954 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 罗马尼亚 1-3MB/s 887841 | RO | 1.939 | [ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
+| 俄罗斯 1-3MB/s c96449 | RU | 1.701 | [looomix/Node-Configs/main/configs/clash/config.yaml](https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/config.yaml) |
 | 俄罗斯 1-3MB/s e4bd0e | RU | 1.135 | [looomix/Node-Configs/main/configs/clash/config.yaml](https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/config.yaml)、[rekt0ro/ProxyRift/main/subscriptions/all.txt](https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all.txt)、[Diversan313/apex-parser](https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/main/alive_bl.yaml) |
 | 美国 1-3MB/s b4fbd6 | US | 1.939 | [Barabama/merged](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml)、[ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 美国 1-3MB/s daa6ad | US | 1.918 | [Barabama/merged](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml)、[ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml) |
-| 美国 1-3MB/s 514305 | US | 1.103 | [0xRadikal/Free-v2ray-Configs](https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/clash.yaml)、[rekt0ro/ProxyRift/main/subscriptions/light.txt](https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light.txt)、[Diversan313/apex-parser](https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/main/alive_bl.yaml) |
-| 美国 1-3MB/s fcb9f6 | US | 1.407 | 上代复测 |
 | 美国 1-3MB/s 5ce3a1 | US | 2.016 | [Barabama/merged](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml)、[ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml)、上代复测 |
 | 美国 1-3MB/s ef7a22 | US | 1.784 | [Barabama/merged](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml)、[ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[zhangkai/passcro](https://raw.githubusercontent.com/zhangkaiitugithub/passcro/main/speednodes.yaml)、[mahdibland/merged](https://raw.githubusercontent.com/mahdibland/SSAggregator/master/sub/sub_merge_yaml.yml) |
+| 美国 1-3MB/s fcb9f6 | US | 1.407 | 上代复测 |
+| 美国 1-3MB/s 514305 | US | 1.103 | [0xRadikal/Free-v2ray-Configs](https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/clash.yaml)、[rekt0ro/ProxyRift/main/subscriptions/light.txt](https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/light.txt)、[Diversan313/apex-parser](https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/main/alive_bl.yaml) |
+| 美国 1-3MB/s 040940 | US | 2.338 | [Surfboardv2ray/tg](https://raw.githubusercontent.com/Surfboardv2ray/TGParse/main/splitted/mixed)、[Barabama/merged.txt](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.txt)、[farshid78/all](https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/all/clash.yaml)、[MohammadBahemmat/all](https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt)、[Telegram/v2raynpvtconfig](https://t.me/s/v2raynpvtconfig)、[Telegram/ex_proxies](https://t.me/s/ex_proxies)、[Telegram/proxy_online_net](https://t.me/s/proxy_online_net)、[0xRadikal/Free-v2ray-Configs](https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/clash.yaml)、[looomix/Node-Configs/main/configs/clash/config.yaml](https://raw.githubusercontent.com/looomix/Node-Configs/main/configs/clash/config.yaml)、[rekt0ro/ProxyRift/main/subscriptions/all.txt](https://raw.githubusercontent.com/rekt0ro/ProxyRift/main/subscriptions/all.txt)、[sakha1370/OpenRay](https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/all_valid_proxies.txt)、[Diversan313/apex-parser](https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/main/alive_bl.yaml) |
 | 美国 <1MB/s 522448 | US | 0.908 | [Barabama/merged](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[discovered:lemonnova/free-clash-nodes](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml)、上代复测 |
-| 美国 <1MB/s fdb177 | US | 0.968 | [Barabama/merged](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[discovered:lemonnova/free-clash-nodes](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml)、上代复测 |
 | 美国 <1MB/s 5315ec | US | 0.950 | [Barabama/merged](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml)、[ermaozi/get_subscribe](https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[snakem982/source](https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml)、[discovered:lemonnova/free-clash-nodes](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml)、上代复测 |
+| 美国 <1MB/s fdb177 | US | 0.968 | [Barabama/merged](https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/merged.yaml)、[Ruk1ng001/clash](https://raw.githubusercontent.com/Ruk1ng001/freeSub/main/clash.yaml)、[discovered:lemonnova/free-clash-nodes](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml)、上代复测 |
 
 来源仓库版权归原作者所有，收录不代表背书；节点随时可能失效，以 [NODES.md](NODES.md) 当日实测为准。
