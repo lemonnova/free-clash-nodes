@@ -49,6 +49,61 @@ def http_response(body, missing=0):
 
 
 class LocalProfile(unittest.TestCase):
+    def manual_spares(self):
+        doc = fixture()
+        doc['proxies'].append(dict(name='reserve', type='http',server='reserve.example',port=443))
+        entry = next(g for g in doc['proxy-groups'] if g['name']==app.GEMINI)
+        entry['proxies'].insert(-1, '🛟 Gemini 备用')
+        doc['proxy-groups'].append(group('🛟 Gemini 备用',['reserve','third','reserve']))
+        return doc
+
+    def test_health_checked_backups_stay_available_when_all_primaries_fail(self):
+        doc = self.manual_spares()
+        checks = {'first':passed(100),'third':passed(80,gemini=False),
+                  'special':passed(90,gemini=False), 'reserve':passed(120,gemini=True)}
+        for primary in (False,True):
+            with self.subTest(primary=primary):
+                checks['special']['gemini']=primary
+                result=app.build_output(doc,checks)
+                groups={g['name']:g['proxies'] for g in result['proxy-groups']}
+                self.assertIn('🛟 Gemini 备用',groups[app.GEMINI])
+                self.assertEqual(groups['🛟 Gemini 备用'],['reserve'])
+                self.assertEqual(groups[app.GEMINI][0],app.SPECIAL if primary else app.MANUAL)
+                self.assertNotIn('reserve',groups.get(app.SPECIAL,[]))
+                self.assertNotIn('reserve',groups[app.AUTO])
+                self.assertIn('third',groups['日本'])
+                self.assertIn('reserve',[p['name'] for p in result['proxies']])
+                report=app.report(doc,checks,result,'A',2,'0'*64)
+                self.assertEqual(report['gemini_passed'],1+int(primary))
+                self.assertNotIn('reserve.example',str(report))
+                self.assertEqual(app.load_config(app.encode(result))['proxy-groups'],result['proxy-groups'])
+
+    def test_only_explicit_backup_group_gets_both_pages_and_all_rounds_must_pass(self):
+        doc = self.manual_spares()
+        doc['proxy-groups'] = [g for g in doc['proxy-groups'] if g['name']!=app.SPECIAL]
+        entry = next(g for g in doc['proxy-groups'] if g['name']==app.GEMINI)
+        entry['proxies']=[app.MANUAL,'🛟 Gemini 备用']
+        @contextmanager
+        def ports(nodes, *args):
+            yield {p['name']:p['name'] for p in nodes}
+        calls=[]
+        def probe(name, specialist):
+            calls.append((name,specialist))
+            if specialist:
+                return passed(55,gemini=(name=='third' or calls.count((name, True))>1))
+            return passed(80)
+        with patch.object(app,'kernel',ports),patch.object(app,'check_node',side_effect=probe):
+            checks=app.measure(doc,None,1,2,MagicMock())
+        self.assertEqual([name for name,flag in calls if flag],['third','reserve']*2)
+        result=app.build_output(doc,checks)
+        groups={g['name']:g['proxies'] for g in result['proxy-groups']}
+        self.assertEqual(groups[app.GEMINI],[app.MANUAL,'🛟 Gemini 备用'])
+        self.assertEqual(groups['🛟 Gemini 备用'],['third'])
+        self.assertNotIn(app.SPECIAL,groups)
+        self.assertNotIn('reserve',[p['name']for p in result['proxies']])
+        entry['proxies']=[app.MANUAL]
+        self.assertNotIn('🛟 Gemini 备用',[g['name'] for g in app.build_output(doc,checks)['proxy-groups']])
+
     def test_public_subscription_prefers_pages_and_retries_raw_on_transport_failure(self):
         self.assertEqual(app.DEFAULT_SOURCE, 'https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml')
         self.assertEqual(app.RAW_SOURCE, 'https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml')

@@ -35,6 +35,7 @@ AUTO = "跨区自动"
 LOCAL = "自动切换 · "
 GEMINI = "🚀 Gemini"
 SPECIAL = "🔄 Gemini 故障切换"
+BACKUP = "🛟 Gemini 备用"
 SHORTLISTS = {"亚洲优选", "美国优选", "网页优先", "视频优先"}
 GOOGLE = "https://www.google.com/generate_204"
 GEMINI_URL = "https://gemini.google.com/app"
@@ -498,16 +499,21 @@ def sample(doc, limit):
     return [lookup[name] for name in list(order)[:limit]]
 
 
-def specialist_names(doc):
+def specialist_names(doc, *, backup=False):
     groups = {g["name"]: g["proxies"] for g in doc["proxy-groups"]}
     nodes = {p["name"] for p in doc["proxies"]}
+    menu = groups.get(GEMINI, [])
+    spares = groups.get(BACKUP, []) if BACKUP in menu else []
+    if backup:
+        return [name for name in dict.fromkeys(spares) if name in nodes]
     # Older profiles exposed verified specialists directly in the Gemini selector.
-    entries = groups.get(SPECIAL, groups.get(GEMINI, []))
-    return [name for name in dict.fromkeys(entries) if name in nodes]
+    entries = groups.get(SPECIAL, menu)
+    return [name for name in dict.fromkeys(entries) if name in nodes and name not in spares]
 
 
 def measure(doc, executable, workers, rounds, progress, limit=0):
     specialists = set(specialist_names(doc))
+    specialists.update(specialist_names(doc, backup=True))
     pending = sample(doc, limit)
     checks = {}
     tls_context()
@@ -599,8 +605,9 @@ def build_output(doc, checks):
     selectors = [{"name": MANUAL, "type": "select", "proxies": menu}]
     kept = {n for members in columns for n in members}
     if GEMINI in groups:
-        api = [n for n in specialist_names(doc)
-               if checks.get(n, {}).get("gemini") is True and n in surviving]
+        verified = {n for n in surviving if checks[n].get("gemini") is True}
+        api = [n for n in specialist_names(doc) if n in verified]
+        spares = [n for n in specialist_names(doc, backup=True) if n in verified]
         choices = [MANUAL]
         if api:
             choices = [SPECIAL, *api, MANUAL]
@@ -612,7 +619,13 @@ def build_output(doc, checks):
         else:
             choices.extend(g["name"] for g in visible if g["name"] in ("美国优选", "网页优先")
                            and g["name"] in groups[GEMINI]["proxies"])
+        if spares:
+            # Keep manual-only access even if all primaries failed this network's checks.
+            choices.insert(choices.index(MANUAL) if api else 1, BACKUP)
+            kept.update(spares)
         selectors.append({"name": GEMINI, "type": "select", "proxies": choices})
+        if spares:
+            selectors.append({"name": BACKUP, "type": "select", "proxies": spares})
     validate_rules(doc["rules"], groups)
     result = {key: doc[key] for key in ("mixed-port", "ipv6", "x-routing-rules") if key in doc}
     result.update({"allow-lan": False, "mode": "rule", "log-level": "warning",
