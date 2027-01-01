@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <strong>60 / 66</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>0</strong> 条<br><sub>其中 53 条为 HTTP 代理，仅支持 TCP；语音和游戏需另测支持 UDP 的节点。</sub><br>
-  <sub>Google 检测 · 2027-01-01 16:55（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>62 / 73</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>0</strong> 条<br><sub>其中 54 条为 HTTP 代理，仅支持 TCP；语音和游戏需另测支持 UDP 的节点。</sub><br>
+  <sub>Google 晚间两轮复核 · 2027-01-01 17:33（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速上手：选一个订阅直接用
@@ -183,7 +183,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 
 ## 本轮记录与技术细则
 
-**本轮记录（北京时间）**　三轮下载测速完成于 2026-12-31 21:09。2027-01-01 00:42 晚间两轮通过 66 条，最近复测通过 60 条。上一版 62 条中保留 59 条，另有 1 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
+**本轮记录（北京时间）**　三轮下载测速完成于 2026-12-31 21:09。2027-01-01 17:33 复核完成，首轮通过 64 条，两轮均通过 62 条。上一版 60 条中保留 60 条，另有 2 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
 
 <details>
 <summary><strong>发布端测速与筛选细则</strong> · 门槛、复核节奏、命名规则与跨区候选口径</summary>
@@ -203,7 +203,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 
 本轮候选来自公开订阅源。 [来源审计](SOURCES.md)列出公开来源与解析结果。「上代复测」表示曾发布的线路本轮复测后继续入选。抓取可经本地代理，节点测试各自独立连接目标。
 
-当前跨区自动包含 36 条候选、覆盖 10 个地区，其中 33 条连续入选且三轮达标，分布在 23 组入口。
+当前跨区自动包含 36 条候选、覆盖 10 个地区，其中 34 条连续入选且三轮达标，分布在 22 组入口。
 
 跨区自动每 3 分钟用 Google 204 复查最多 36 条候选。选线时先覆盖各地区，兼顾不同协议和连续入选的线路，尽量分散共用账号与同一网段的入口。
 
@@ -233,7 +233,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 <!-- dsh-gemini-v1 -->
 ## Gemini 独立选线
 
-主配置（`clash.yaml`）和跨区自动（`sub/auto.yaml`）已内置「🚀 Gemini」专项分流，无需额外导入。本轮有 **6 条**专项线路通过复核，默认使用「🔄 Gemini 故障切换」，也可以在「🚀 Gemini」中手选线路或改为跟随「手动选择」。
+主配置（`clash.yaml`）和跨区自动（`sub/auto.yaml`）已内置「🚀 Gemini」专项分流，无需额外导入。本轮有 **4 条**专项线路通过复核，默认使用「🔄 Gemini 故障切换」，也可以在「🚀 Gemini」中手选线路或改为跟随「手动选择」。
 
 <details>
 <summary>适用服务、健康检查与独立订阅</summary>
