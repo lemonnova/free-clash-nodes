@@ -664,6 +664,42 @@
       "client-fingerprint": "firefox",
       "network": "tcp",
       "name": "南非 1-3MB/s f4b75c"
+    },
+    {
+      "server": "141.133.200.109",
+      "port": 9443,
+      "type": "vless",
+      "uuid": "35b50be6-5a34-4128-88b5-bea0382f9a8e",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "nether.lunavpn.one",
+      "reality-opts": {
+        "public-key": "LBe5_y9W6CbViM2AiTa1IxjrlQmrmaaIDGzIk8zyxX4",
+        "short-id": "e927cb88fe53a2a9",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇳🇱 荷兰 <1MB/s 526048"
+    },
+    {
+      "server": "74.211.99.85",
+      "port": 443,
+      "type": "vless",
+      "uuid": "60bb6548-6b27-43ce-b6ba-131221aa95b0",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "www.bing.com",
+      "reality-opts": {
+        "public-key": "HxgkAHzOHj-nU1ulyKK_v-jR315Xsn__ClJyZ9drfSA",
+        "short-id": "f10682e2426ffd8b",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇺🇸 美国 <1MB/s 31c5b2"
     }
   ],
   "proxy-groups": [
@@ -698,6 +734,8 @@
       "proxies": [
         "🔄 Gemini 故障切换",
         "美国 <1MB/s 050548",
+        "🇳🇱 荷兰 <1MB/s 526048",
+        "🇺🇸 美国 <1MB/s 31c5b2",
         "手动选择"
       ]
     },
@@ -705,6 +743,9 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
+        "美国 <1MB/s 050548",
+        "🇳🇱 荷兰 <1MB/s 526048",
+        "🇺🇸 美国 <1MB/s 31c5b2",
         "美国 <1MB/s 050548"
       ],
       "hidden": true,
@@ -5578,12 +5619,17 @@
   },
   "x-dsh-gemini": {
     "version": 2,
-    "stamp": "20270102-215542",
+    "stamp": "20270103-000502",
     "api": [
-      "美国 <1MB/s 050548"
+      "美国 <1MB/s 050548",
+      "🇳🇱 荷兰 <1MB/s 526048",
+      "🇺🇸 美国 <1MB/s 31c5b2"
     ],
     "backup": [],
-    "added": [],
+    "added": [
+      "🇳🇱 荷兰 <1MB/s 526048",
+      "🇺🇸 美国 <1MB/s 31c5b2"
+    ],
     "main_count": 64
   }
 }
