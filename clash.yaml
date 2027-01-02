@@ -521,93 +521,85 @@
       "name": "美国 1-3MB/s 82d236"
     },
     {
-      "type": "ss",
-      "server": "128.108.222.23",
-      "port": 33804,
-      "cipher": "aes-256-gcm",
-      "password": "Qo0sXQqA7tj9QcuZuM4M",
-      "udp": true,
-      "name": "🇲🇾 MY 3-6MB/s d27496"
-    },
-    {
-      "server": "45.205.30.74",
+      "server": "156.236.76.58",
       "port": 443,
       "type": "vless",
-      "uuid": "3522607c-c017-4f88-b840-af915c915ccd",
+      "uuid": "3c03f3b5-d4d7-41d6-bfc5-8c5f2d8984a9",
       "udp": true,
       "tls": true,
-      "servername": "www.microsoft.com",
+      "flow": "xtls-rprx-vision",
+      "servername": "www.apple.com",
       "reality-opts": {
-        "public-key": "q9X7MHZh6dO_J07RjmsY78LlwTaOBpU5mov0zGy04QI",
-        "short-id": "a01fef9dd91af3ab",
+        "public-key": "hUCOV77zIECpckPQuDXy6mj3hWUIakBuZ_sy_mtBQ0M",
+        "short-id": "009b5a81",
         "support-x25519mlkem768": true
       },
       "client-fingerprint": "chrome",
       "network": "tcp",
-      "name": "🇺🇸 美国 1-3MB/s 1ad74e"
+      "name": "🇺🇸 美国 1-3MB/s 050548"
     },
     {
+      "type": "ss",
+      "server": "8.209.117.187",
+      "port": 443,
+      "cipher": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+      "udp": true,
+      "name": "🇩🇪 德国 1-3MB/s 41dd07"
+    },
+    {
+      "type": "ss",
+      "server": "38.91.100.209",
+      "port": 19999,
       "cipher": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "port": 19999,
-      "server": "169.197.141.99",
+      "udp": true,
+      "name": "🇺🇸 美国 1-3MB/s 557471"
+    },
+    {
+      "server": "8.211.31.20",
+      "port": 443,
       "type": "ss",
+      "cipher": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
       "udp": true,
-      "name": "🇺🇸 美国 1-3MB/s 873ed3"
+      "name": "🇩🇪 德国 1-3MB/s e68aa4"
     },
     {
+      "server": "141.133.200.109",
+      "port": 9443,
       "type": "vless",
-      "server": "43.203.180.119",
+      "uuid": "35b50be6-5a34-4128-88b5-bea0382f9a8e",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "nether.lunavpn.one",
+      "reality-opts": {
+        "public-key": "LBe5_y9W6CbViM2AiTa1IxjrlQmrmaaIDGzIk8zyxX4",
+        "short-id": "e927cb88fe53a2a9",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇳🇱 荷兰 1-3MB/s 526048"
+    },
+    {
+      "server": "83.228.244.116",
       "port": 443,
-      "uuid": "7e68e32f-8015-4f37-9082-70e8b0b58043",
-      "network": "tcp",
-      "tls": true,
-      "udp": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "gw-shop-orca.openprompts.shop",
-      "client-fingerprint": "chrome",
-      "reality-opts": {
-        "public-key": "DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE",
-        "short-id": "e04a526b0b09c765",
-        "support-x25519mlkem768": true
-      },
-      "name": "🇰🇷 韩国 <1MB/s f6197f"
-    },
-    {
-      "server": "154.29.152.44",
-      "port": 443,
       "type": "vless",
-      "uuid": "168f35a2-7aee-4e4d-b5d7-3079f3c85027",
+      "uuid": "f47b9c3c-7b4a-42da-8696-33d426b68562",
       "udp": true,
       "tls": true,
       "flow": "xtls-rprx-vision",
-      "servername": "www.yahoo.com",
+      "servername": "www.cloudflare.com",
       "reality-opts": {
-        "public-key": "zWx9NyXp7id5okqQa58Hb3x0kzvVLUc_tf6LZS9Y9yA",
-        "short-id": "dba1e660648adfe1",
+        "public-key": "GPIOKDE4zcYWIiKnsH_2MGI673VWY8t5nFuMC5htYRw",
+        "short-id": "e94651569c57",
         "support-x25519mlkem768": true
       },
       "client-fingerprint": "chrome",
       "network": "tcp",
-      "name": "🇺🇸 美国 <1MB/s 69ce4d · 备用"
-    },
-    {
-      "server": "38.91.100.209",
-      "port": 52014,
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "udp": true,
-      "tls": true,
-      "flow": "xtls-rprx-vision",
-      "servername": "cloudflare.com",
-      "reality-opts": {
-        "public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-        "short-id": "d4b7e8c1a9f2b3e5",
-        "support-x25519mlkem768": true
-      },
-      "client-fingerprint": "chrome",
-      "network": "tcp",
-      "name": "🇺🇸 美国 1-3MB/s e31f7e · 备用"
+      "name": "🇨🇭 瑞士 <1MB/s d7d655"
     }
   ],
   "proxy-groups": [
@@ -634,11 +626,12 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇲🇾 MY 3-6MB/s d27496",
-        "🇺🇸 美国 1-3MB/s 1ad74e",
-        "🇺🇸 美国 1-3MB/s 873ed3",
-        "🇰🇷 韩国 <1MB/s f6197f",
-        "🛟 Gemini 备用",
+        "🇺🇸 美国 1-3MB/s 050548",
+        "🇩🇪 德国 1-3MB/s 41dd07",
+        "🇺🇸 美国 1-3MB/s 557471",
+        "🇩🇪 德国 1-3MB/s e68aa4",
+        "🇳🇱 荷兰 1-3MB/s 526048",
+        "🇨🇭 瑞士 <1MB/s d7d655",
         "手动选择"
       ]
     },
@@ -646,11 +639,13 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇲🇾 MY 3-6MB/s d27496",
-        "🇺🇸 美国 1-3MB/s 1ad74e",
-        "🇺🇸 美国 1-3MB/s 873ed3",
-        "🇰🇷 韩国 <1MB/s f6197f",
-        "🇲🇾 MY 3-6MB/s d27496"
+        "🇺🇸 美国 1-3MB/s 050548",
+        "🇩🇪 德国 1-3MB/s 41dd07",
+        "🇺🇸 美国 1-3MB/s 557471",
+        "🇩🇪 德国 1-3MB/s e68aa4",
+        "🇳🇱 荷兰 1-3MB/s 526048",
+        "🇨🇭 瑞士 <1MB/s d7d655",
+        "🇺🇸 美国 1-3MB/s 050548"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
@@ -660,14 +655,6 @@
       "lazy": true,
       "interval": 180,
       "max-failed-times": 2
-    },
-    {
-      "name": "🛟 Gemini 备用",
-      "type": "select",
-      "proxies": [
-        "🇺🇸 美国 <1MB/s 69ce4d · 备用",
-        "🇺🇸 美国 1-3MB/s e31f7e · 备用"
-      ]
     },
     {
       "name": "新加坡",
@@ -5387,24 +5374,23 @@
   },
   "x-dsh-gemini": {
     "version": 2,
-    "stamp": "20270102-120500",
+    "stamp": "20270102-160500",
     "api": [
-      "🇲🇾 MY 3-6MB/s d27496",
-      "🇺🇸 美国 1-3MB/s 1ad74e",
-      "🇺🇸 美国 1-3MB/s 873ed3",
-      "🇰🇷 韩国 <1MB/s f6197f"
+      "🇺🇸 美国 1-3MB/s 050548",
+      "🇩🇪 德国 1-3MB/s 41dd07",
+      "🇺🇸 美国 1-3MB/s 557471",
+      "🇩🇪 德国 1-3MB/s e68aa4",
+      "🇳🇱 荷兰 1-3MB/s 526048",
+      "🇨🇭 瑞士 <1MB/s d7d655"
     ],
-    "backup": [
-      "🇺🇸 美国 <1MB/s 69ce4d · 备用",
-      "🇺🇸 美国 1-3MB/s e31f7e · 备用"
-    ],
+    "backup": [],
     "added": [
-      "🇲🇾 MY 3-6MB/s d27496",
-      "🇺🇸 美国 1-3MB/s 1ad74e",
-      "🇺🇸 美国 1-3MB/s 873ed3",
-      "🇰🇷 韩国 <1MB/s f6197f",
-      "🇺🇸 美国 <1MB/s 69ce4d · 备用",
-      "🇺🇸 美国 1-3MB/s e31f7e · 备用"
+      "🇺🇸 美国 1-3MB/s 050548",
+      "🇩🇪 德国 1-3MB/s 41dd07",
+      "🇺🇸 美国 1-3MB/s 557471",
+      "🇩🇪 德国 1-3MB/s e68aa4",
+      "🇳🇱 荷兰 1-3MB/s 526048",
+      "🇨🇭 瑞士 <1MB/s d7d655"
     ],
     "main_count": 54
   }
