@@ -623,39 +623,106 @@
       "name": "美国 <1MB/s 522448"
     },
     {
-      "server": "45.205.30.74",
+      "server": "38.189.61.61",
       "port": 443,
       "type": "vless",
-      "uuid": "3522607c-c017-4f88-b840-af915c915ccd",
-      "udp": true,
-      "tls": true,
-      "servername": "www.microsoft.com",
-      "reality-opts": {
-        "public-key": "q9X7MHZh6dO_J07RjmsY78LlwTaOBpU5mov0zGy04QI",
-        "short-id": "a01fef9dd91af3ab",
-        "support-x25519mlkem768": true
-      },
-      "client-fingerprint": "chrome",
-      "network": "tcp",
-      "name": "🇺🇸 美国 1-3MB/s 1ad74e"
-    },
-    {
-      "server": "156.236.76.58",
-      "port": 443,
-      "type": "vless",
-      "uuid": "3c03f3b5-d4d7-41d6-bfc5-8c5f2d8984a9",
+      "uuid": "08dc4761-7bd7-4cd1-9b60-e7180ee456d4",
       "udp": true,
       "tls": true,
       "flow": "xtls-rprx-vision",
-      "servername": "www.apple.com",
+      "servername": "www.microsoft.com",
       "reality-opts": {
-        "public-key": "hUCOV77zIECpckPQuDXy6mj3hWUIakBuZ_sy_mtBQ0M",
-        "short-id": "009b5a81",
+        "public-key": "2TPulWUJ_1qe2N7nA99jX3_d6fnaLatW8L1SlowuyEg",
+        "short-id": "ab1d67d464eea6bd",
         "support-x25519mlkem768": true
       },
       "client-fingerprint": "chrome",
       "network": "tcp",
-      "name": "🇺🇸 美国 1-3MB/s 050548"
+      "name": "🇺🇸 美国 1-3MB/s 534042"
+    },
+    {
+      "server": "74.211.99.85",
+      "port": 443,
+      "type": "vless",
+      "uuid": "60bb6548-6b27-43ce-b6ba-131221aa95b0",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "www.bing.com",
+      "reality-opts": {
+        "public-key": "HxgkAHzOHj-nU1ulyKK_v-jR315Xsn__ClJyZ9drfSA",
+        "short-id": "f10682e2426ffd8b",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇺🇸 美国 1-3MB/s 31c5b2"
+    },
+    {
+      "server": "47.245.170.82",
+      "port": 443,
+      "type": "ss",
+      "cipher": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+      "udp": true,
+      "name": "🇩🇪 德国 1-3MB/s bf1356"
+    },
+    {
+      "type": "ss",
+      "server": "47.245.173.25",
+      "port": 443,
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+      "cipher": "2022-blake3-chacha20-poly1305",
+      "tls": false,
+      "skip-cert-verify": false,
+      "name": "🇩🇪 德国 1-3MB/s e982f4"
+    },
+    {
+      "server": "nl02.oasisv.su",
+      "port": 443,
+      "type": "vless",
+      "uuid": "2bfcc0a7-aea6-4cae-8de7-bc76921d2326",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "nl02.oasisv.su",
+      "reality-opts": {
+        "public-key": "mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs",
+        "short-id": "e632bdae512b4ccc",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇮🇶 IQ 1-3MB/s c8c9c1"
+    },
+    {
+      "type": "vless",
+      "server": "153.70.230.18",
+      "port": 443,
+      "uuid": "ad2a3c5f-689a-437a-beae-768e96757c3f",
+      "udp": true,
+      "tls": true,
+      "servername": "media11139cff.juivert.ir",
+      "client-fingerprint": "firefox",
+      "name": "🇳🇱 荷兰 1-3MB/s 1dc585"
+    },
+    {
+      "server": "141.133.200.109",
+      "port": 9443,
+      "type": "vless",
+      "uuid": "35b50be6-5a34-4128-88b5-bea0382f9a8e",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "nether.lunavpn.one",
+      "reality-opts": {
+        "public-key": "LBe5_y9W6CbViM2AiTa1IxjrlQmrmaaIDGzIk8zyxX4",
+        "short-id": "e927cb88fe53a2a9",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇳🇱 荷兰 1-3MB/s 526048"
     },
     {
       "server": "83.228.244.116",
@@ -676,22 +743,67 @@
       "name": "🇨🇭 瑞士 1-3MB/s d7d655"
     },
     {
-      "server": "141.133.200.109",
-      "port": 9443,
+      "type": "ss",
+      "server": "186.244.210.86",
+      "port": 443,
+      "cipher": "chacha20-ietf-poly1305",
+      "password": "4sIdEb9TScUFhlEu3Dg-R99pqkcJ-iOVwp6tWffVkQc",
+      "udp": true,
+      "name": "🇺🇸 美国 <1MB/s 453dcf · 备用"
+    },
+    {
+      "server": "154.29.152.44",
+      "port": 443,
       "type": "vless",
-      "uuid": "35b50be6-5a34-4128-88b5-bea0382f9a8e",
+      "uuid": "168f35a2-7aee-4e4d-b5d7-3079f3c85027",
       "udp": true,
       "tls": true,
       "flow": "xtls-rprx-vision",
-      "servername": "nether.lunavpn.one",
+      "servername": "www.yahoo.com",
       "reality-opts": {
-        "public-key": "LBe5_y9W6CbViM2AiTa1IxjrlQmrmaaIDGzIk8zyxX4",
-        "short-id": "e927cb88fe53a2a9",
+        "public-key": "zWx9NyXp7id5okqQa58Hb3x0kzvVLUc_tf6LZS9Y9yA",
+        "short-id": "dba1e660648adfe1",
         "support-x25519mlkem768": true
       },
       "client-fingerprint": "chrome",
       "network": "tcp",
-      "name": "🇳🇱 荷兰 <1MB/s 526048"
+      "name": "🇺🇸 美国 1-3MB/s 69ce4d · 备用"
+    },
+    {
+      "server": "156.236.76.58",
+      "port": 443,
+      "type": "vless",
+      "uuid": "3c03f3b5-d4d7-41d6-bfc5-8c5f2d8984a9",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "www.apple.com",
+      "reality-opts": {
+        "public-key": "hUCOV77zIECpckPQuDXy6mj3hWUIakBuZ_sy_mtBQ0M",
+        "short-id": "009b5a81",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇺🇸 美国 1-3MB/s 050548 · 备用"
+    },
+    {
+      "server": "nl2.media-files.ru",
+      "port": 443,
+      "type": "vless",
+      "uuid": "292a5f6f-4f9b-41dd-829f-72d1723964a4",
+      "udp": true,
+      "tls": true,
+      "flow": "xtls-rprx-vision",
+      "servername": "nl2.media-files.ru",
+      "reality-opts": {
+        "public-key": "wDByNFivuEKrAQ_v0NpHi7QMHuTYndZ9qOlWgXrlmjw",
+        "short-id": "52bc224964",
+        "support-x25519mlkem768": true
+      },
+      "client-fingerprint": "chrome",
+      "network": "tcp",
+      "name": "🇩🇪 德国 1-3MB/s b1d600 · 备用"
     }
   ],
   "proxy-groups": [
@@ -724,10 +836,15 @@
       "type": "select",
       "proxies": [
         "🔄 Gemini 故障切换",
-        "🇺🇸 美国 1-3MB/s 1ad74e",
-        "🇺🇸 美国 1-3MB/s 050548",
+        "🇺🇸 美国 1-3MB/s 534042",
+        "🇺🇸 美国 1-3MB/s 31c5b2",
+        "🇩🇪 德国 1-3MB/s bf1356",
+        "🇩🇪 德国 1-3MB/s e982f4",
+        "🇮🇶 IQ 1-3MB/s c8c9c1",
+        "🇳🇱 荷兰 1-3MB/s 1dc585",
+        "🇳🇱 荷兰 1-3MB/s 526048",
         "🇨🇭 瑞士 1-3MB/s d7d655",
-        "🇳🇱 荷兰 <1MB/s 526048",
+        "🛟 Gemini 备用",
         "手动选择"
       ]
     },
@@ -735,11 +852,15 @@
       "name": "🔄 Gemini 故障切换",
       "type": "url-test",
       "proxies": [
-        "🇺🇸 美国 1-3MB/s 1ad74e",
-        "🇺🇸 美国 1-3MB/s 050548",
+        "🇺🇸 美国 1-3MB/s 534042",
+        "🇺🇸 美国 1-3MB/s 31c5b2",
+        "🇩🇪 德国 1-3MB/s bf1356",
+        "🇩🇪 德国 1-3MB/s e982f4",
+        "🇮🇶 IQ 1-3MB/s c8c9c1",
+        "🇳🇱 荷兰 1-3MB/s 1dc585",
+        "🇳🇱 荷兰 1-3MB/s 526048",
         "🇨🇭 瑞士 1-3MB/s d7d655",
-        "🇳🇱 荷兰 <1MB/s 526048",
-        "🇺🇸 美国 1-3MB/s 1ad74e"
+        "🇺🇸 美国 1-3MB/s 534042"
       ],
       "hidden": true,
       "url": "https://gemini.google.com/app",
@@ -749,6 +870,16 @@
       "lazy": true,
       "interval": 180,
       "max-failed-times": 2
+    },
+    {
+      "name": "🛟 Gemini 备用",
+      "type": "select",
+      "proxies": [
+        "🇺🇸 美国 <1MB/s 453dcf · 备用",
+        "🇺🇸 美国 1-3MB/s 69ce4d · 备用",
+        "🇺🇸 美国 1-3MB/s 050548 · 备用",
+        "🇩🇪 德国 1-3MB/s b1d600 · 备用"
+      ]
     },
     {
       "name": "新加坡",
