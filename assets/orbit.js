@@ -9,6 +9,8 @@
   const controls = document.getElementById('earthControls');
   const motion = document.getElementById('motion');
   const reset = document.getElementById('orient');
+  const cruise = document.getElementById('cruise');
+  const dial = world.querySelector('.atmosphere');
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
   const still = document.createElement('canvas');
@@ -36,13 +38,17 @@
   let frame = 0;
   let elapsed = 0;
   let lastTime = 0;
-  let paused = reduced.matches;
+  let preferStill = reduced.matches;
+  let paused = preferStill;
   let visible = true;
   let highlighted = '';
   let drag = null;
   let renderFrame = 0;
   let requested = home;
   let flight = null;
+  let tour = null;
+  let drawingRoutes = false;
+  const details = document.getElementById('detailsDialog');
   const full = document.getElementById('panorama');
   const expand = document.getElementById('expandWorld');
   const close = document.getElementById('closeWorld');
@@ -54,6 +60,45 @@
   world.before(anchor);
   let picked = '';
   let homeView;
+  function syncCruise() {
+    if (!cruise) return;
+    cruise.hidden = regions.length < 2;
+    cruise.setAttribute('aria-pressed', String(!!tour));
+    cruise.querySelector('span').textContent = tour ? '停止巡航' : '环球巡航';
+    cruise.title = tour ? '停止自动旋转，停留在当前视角' : '依次查看本轮覆盖的地区';
+    world.classList.toggle('cruising', !!tour);
+    readout.setAttribute('aria-live', tour ? 'off' : 'polite');
+  }
+  function endTour() {
+    if (!tour) return;
+    const restorePause = tour.wasPaused && !paused;
+    tour = null;
+    stopFlight();
+    if (!full.open) picked = '';
+    syncCruise();
+    layout();
+    if (restorePause) {
+      paused = true;
+      play();
+    }
+  }
+  // Use the visible map's own clock. A loading atlas, a hidden tab or a dialog
+  // never consumes the time the reader has to inspect a stop.
+  function visitStop() {
+    tour.restUntil = 0;
+    centerRegion(regions[tour.index].code);
+    tour.index = (tour.index + 1) % regions.length;
+  }
+  cruise?.addEventListener('click', () => {
+    if (tour) return endTour();
+    if (regions.length < 2) return;
+    const first = regions.findIndex((r) => Math.abs(shortArc(r.lon - longitude)) > 35);
+    tour = { index: first < 0 ? 0 : first, restUntil: 0, wasPaused: paused };
+    paused = false;
+    syncCruise();
+    visitStop();
+    play();
+  });
   function showPick() {
     const region = regions.find((p) => p.code === picked);
     if (!region) return;
@@ -72,6 +117,8 @@
   }
   function openWorld() {
     if (!regions.length || !full.showModal) return;
+    endTour();
+    stopFlight();
     homeView = { longitude: requested, picked };
     full.showModal();
     stage.append(world, controls);
@@ -87,6 +134,7 @@
   }
   function restoreWorld() {
     if (!homeView) return;
+    endTour();
     stopFlight();
     drag = null;
     anchor.after(world, controls);
@@ -98,9 +146,15 @@
     play();
     expand.focus({ preventScroll: true });
   }
-  select.addEventListener('change', () => centerRegion(select.value));
+  select.addEventListener('change', () => {
+    const code = select.value;
+    endTour();
+    centerRegion(code);
+  });
   more.addEventListener('click', () => {
-    document.dispatchEvent(new CustomEvent('nodepool:region', { detail: picked }));
+    const code = picked;
+    endTour();
+    document.dispatchEvent(new CustomEvent('nodepool:region', { detail: code }));
   });
   document.addEventListener('nodepool:measured', showPick);
   expand.addEventListener('click', openWorld);
@@ -220,8 +274,12 @@
         texture = null;
         if (!orb.classList.contains('waiting')) return;
         orb.classList.remove('waiting');
+        const wasTouring = !!tour;
+        endTour();
         if (full.open) readout.textContent = '地图暂时无法旋转，仍可查看所选地区的线路。';
-        else if (requested !== home) document.getElementById('nodes').scrollIntoView();
+        else if (wasTouring) {
+          document.dispatchEvent(new Event('nodepool:atlas-unavailable'));
+        } else if (requested !== home) document.getElementById('nodes').scrollIntoView();
         requested = longitude;
       });
     return texture;
@@ -237,6 +295,7 @@
     }
     orb.classList.remove('waiting');
     longitude = requested;
+    dial.style.transform = 'scale(1.087) rotate(' + (longitude - home) + 'deg)';
     if (longitude !== home) surface(longitude);
     fabric.hidden = longitude === home;
     poster.hidden = longitude !== home;
@@ -252,7 +311,10 @@
     flight = null;
     orb.classList.remove('waiting');
   }
-  async function flyTo(angle) {
+  function shortArc(degrees) {
+    return (((degrees % 360) + 540) % 360) - 180;
+  }
+  async function flyTo(angle, coast = false) {
     stopFlight();
     cancelAnimationFrame(renderFrame);
     renderFrame = 0;
@@ -271,12 +333,20 @@
     if (flight !== move) return;
     if (!surface || drag) return stopFlight();
     const from = longitude;
-    const arc = ((((angle - from) % 360) + 540) % 360) - 180;
+    const arc = shortArc(angle - from);
     const start = performance.now();
-    const duration = 420 + Math.abs(arc) * 3.3;
+    const duration = coast ? 450 : tour ? 850 + Math.abs(arc) * 7 : 420 + Math.abs(arc) * 3.3;
+    let nextFrame = start;
     function advance(time) {
-      const step = paused || reduced.matches ? 1 : Math.min(1, Math.max(0, (time - start) / duration));
-      const eased = step * step * (3 - 2 * step);
+      // Keep high-refresh displays from projecting a million pixels 120+ times
+      // per second. Time, not the number of frames drawn, controls the flight.
+      if (time < nextFrame - 1 && !paused && !preferStill) {
+        move.frame = requestAnimationFrame(advance);
+        return;
+      }
+      nextFrame = Math.max(time, nextFrame + 1000 / 60);
+      const step = paused || preferStill ? 1 : Math.min(1, Math.max(0, (time - start) / duration));
+      const eased = coast ? 1 - (1 - step) ** 3 : step * step * (3 - 2 * step);
       requested = step === 1 ? angle : from + arc * eased;
       updateView();
       if (step < 1) move.frame = requestAnimationFrame(advance);
@@ -286,26 +356,42 @@
   }
   orb.addEventListener('pointerdown', (event) => {
     if (!event.isPrimary || event.button !== 0) return;
+    endTour();
     stopFlight();
-    drag = { id: event.pointerId, x: event.clientX, lon: longitude };
+    drag = { id: event.pointerId, x: event.clientX, lon: longitude, time: event.timeStamp, velocity: 0 };
     orb.setPointerCapture(event.pointerId);
   });
   orb.addEventListener('pointermove', (event) => {
     if (event.pointerId !== drag?.id) return;
     if (Math.abs(event.clientX - drag.x) < 3 && requested === drag.lon) return;
-    turn(drag.lon - ((event.clientX - drag.x) * 148) / width);
+    const angle = drag.lon - ((event.clientX - drag.x) * 148) / width;
+    const dt = event.timeStamp - drag.time;
+    const speed = (angle - requested) / Math.max(dt, 8);
+    drag.velocity = dt > 80 ? 0 : 0.4 * drag.velocity + 0.6 * speed;
+    drag.time = event.timeStamp;
+    turn(angle);
   });
-  orb.addEventListener('lostpointercapture', () => {
+  orb.addEventListener('pointerup', (event) => {
+    if (event.pointerId !== drag?.id) return;
+    const { velocity, time } = drag;
     drag = null;
+    if (paused || preferStill || !surface || event.timeStamp - time > 70 || Math.abs(velocity) < 0.06) return;
+    if (renderFrame) updateView();
+    flyTo(longitude + Math.max(-55, Math.min(55, velocity * 150)), true);
+  });
+  orb.addEventListener('lostpointercapture', (event) => {
+    if (event.pointerId === drag?.id) drag = null;
   });
   orb.addEventListener('keydown', (event) => {
     if (!['ArrowRight', 'ArrowLeft', 'Home'].includes(event.key)) return;
     event.preventDefault();
+    endTour();
     stopFlight();
     if (event.key === 'Home') turn(home);
     else turn(requested + (event.key === 'ArrowRight' ? 25 : -25));
   });
   reset.addEventListener('click', () => {
+    endTour();
     picked = full.open ? regions.find((p) => p.code === 'SG')?.code || regions[0].code : '';
     highlighted = '';
     showPick();
@@ -325,6 +411,7 @@
     button.setAttribute('aria-label', '查看' + item.name + '的' + item.count + '条普通线路');
     button.title = '查看' + item.name + '实测';
     button.addEventListener('click', () => {
+      endTour();
       if (full.open) {
         stopFlight();
         picked = item.code;
@@ -469,7 +556,13 @@
       const hot = highlighted && (a.code === highlighted || b.code === highlighted);
       lines.beginPath();
       lines.moveTo(a.x, a.y);
-      lines.quadraticCurveTo(x, y, b.x, b.y);
+      if (drawingRoutes) {
+        // Split the actual quadratic so the ink stays on the projected path.
+        const t = Math.max(0, Math.min(1, (elapsed - index * 58) / 640));
+        const progress = 1 - (1 - t) ** 2;
+        const end = arcPoint(arc, progress);
+        lines.quadraticCurveTo(a.x + (x - a.x) * progress, a.y + (y - a.y) * progress, end.x, end.y);
+      } else lines.quadraticCurveTo(x, y, b.x, b.y);
       lines.globalAlpha = highlighted ? (hot ? 1 : 0.19) : index < 4 ? 0.97 : 0.73;
       lines.strokeStyle = color;
       lines.lineWidth = hot ? 2.5 : index < 4 ? 1.55 : 1.05;
@@ -507,14 +600,42 @@
       y: s * s * arc.a.y + 2 * s * t * arc.y + t * t * arc.b.y,
     };
   }
+  function satellites() {
+    const rx = width * 0.673;
+    const ry = width * 0.205;
+    ctx.save();
+    ctx.translate(width / 2, width / 2);
+    ctx.rotate(-0.43);
+    // Hide the path behind the globe. The graphite counterweight follows
+    // the same ellipse, a quarter turn behind the vermilion marker.
+    ctx.beginPath();
+    ctx.rect(-width, -width, width * 2, width * 2);
+    ctx.moveTo(width / 2, 0);
+    ctx.arc(0, 0, width / 2, 0, tau);
+    ctx.clip('evenodd');
+    const angle = elapsed * 0.00046 - 0.48;
+    const x = rx * Math.cos(angle);
+    const y = ry * Math.sin(angle);
+    ctx.lineWidth = 1.65;
+    ctx.strokeStyle = '#f8521e';
+    ctx.beginPath();
+    ctx.ellipse(0, 0, rx, ry, 0, angle - 0.26, angle);
+    ctx.stroke();
+    dot(ctx, x, y, 4.8, '#fff8e4');
+    dot(ctx, x, y, 3.6, '#f54818');
+    dot(ctx, rx * Math.sin(angle), -ry * Math.cos(angle), 2.9, mapInk());
+    ctx.restore();
+  }
   function paint() {
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     ctx.drawImage(still, 0, 0);
     ctx.setTransform(scale, 0, 0, scale, offset * scale, offset * scale);
     ctx.save();
+    satellites();
 
     arcs.forEach((arc, i) => {
+      if (drawingRoutes && elapsed < 640 + 58 * i) return;
       if (highlighted && highlighted !== arc.a.code && highlighted !== arc.b.code) return;
       const cycle = (elapsed / (3400 + i * 350) + 0.16 + i * 0.333) % 1;
       const direction = i % 2 ? -1 : 1;
@@ -555,19 +676,32 @@
     if (!lastTime || time - lastTime >= 40) {
       if (lastTime) elapsed += Math.min(64, time - lastTime);
       lastTime = time;
-      paint();
+      if (drawingRoutes) {
+        if (elapsed >= 640 + 58 * Math.max(0, arcs.length - 1)) drawingRoutes = false;
+        paintBase();
+      }
+      if (tour && !flight) {
+        if (!tour.restUntil) tour.restUntil = elapsed + 3300;
+        if (elapsed >= tour.restUntil && !highlighted) visitStop();
+      }
+      if (!flight?.frame && !(preferStill && tour)) paint();
     }
     frame = requestAnimationFrame(animate);
   }
   function play() {
     cancelAnimationFrame(frame);
     lastTime = 0;
-    motion.dataset.paused = String(paused);
-    motion.title = paused ? '播放线路动画' : '暂停线路动画';
-    motion.setAttribute('aria-label', motion.title);
-    if (!paused && visible && !document.hidden && !document.querySelector('#detailsDialog[open]')) {
-      frame = requestAnimationFrame(animate);
+    if (paused && drawingRoutes) {
+      drawingRoutes = false;
+      paintBase();
+      paint();
     }
+    motion.dataset.paused = String(paused);
+    motion.title = paused ? '播放地图动效' : '暂停地图动效';
+    motion.setAttribute('aria-label', motion.title);
+    if (!paused && visible && !document.hidden && !details.open) {
+      frame = requestAnimationFrame(animate);
+    } else endTour();
   }
   function resize() {
     width = world.getBoundingClientRect().width;
@@ -581,14 +715,17 @@
   }
   motion.addEventListener('click', () => {
     paused = !paused;
+    if (paused) stopFlight();
     play();
   });
   reduced.addEventListener?.('change', (event) => {
-    paused = event.matches;
+    preferStill = event.matches;
+    paused = preferStill;
     play();
+    syncCruise();
   });
   document.addEventListener('visibilitychange', play);
-  new MutationObserver(play).observe(document.getElementById('detailsDialog'), {
+  new MutationObserver(play).observe(details, {
     attributes: true,
     attributeFilter: ['open'],
   });
@@ -607,6 +744,8 @@
     }
     expand.hidden = !full.showModal;
     controls.hidden = false;
+    drawingRoutes = !paused;
+    syncCruise();
     resize();
     play();
   });

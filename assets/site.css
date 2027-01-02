@@ -220,6 +220,7 @@ footer .shell,
   transform: rotate(-18deg);
 }
 .nav {
+  position: relative;
   gap: clamp(26px, 3vw, 48px);
   height: 100%;
 }
@@ -238,19 +239,18 @@ footer .shell,
 .nav a[aria-current] {
   color: var(--ink);
 }
-.nav a::after {
+.nav::after {
   content: '';
   position: absolute;
   bottom: -1px;
-  left: 50%;
-  transform: translateX(-50%) scaleX(0);
+  left: 0;
+  transform: translateX(var(--tab-x, 0px));
   height: 3px;
-  width: 100%;
+  width: var(--tab-width, 0px);
   background: var(--signal);
-  transition: transform 0.2s ease;
-}
-.nav a[aria-current]::after {
-  transform: translateX(-50%) scaleX(1);
+  transition:
+    transform 360ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    width 260ms ease;
 }
 .top-actions {
   gap: 10px;
@@ -310,6 +310,25 @@ footer .shell,
 :root[data-theme='ink'] #palette .sun {
   display: block;
 }
+/* The switch is the center of the eclipse. Use only one pair of snapshots. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-new(root) {
+    animation: eclipse 640ms cubic-bezier(0.42, 0, 0.18, 1) both;
+  }
+}
+@keyframes eclipse {
+  from {
+    clip-path: circle(0 at var(--iris-center));
+  }
+  to {
+    clip-path: circle(var(--iris-radius) at var(--iris-center));
+  }
+}
 .menu-button {
   display: none;
 }
@@ -358,23 +377,123 @@ footer .shell,
   width: max-content;
   max-width: 49%;
 }
-@keyframes appear {
+@keyframes typeset {
+  from {
+    clip-path: inset(0 -10% 96% -5%);
+    transform: translateY(0.28em);
+  }
+  to {
+    clip-path: inset(-6% -10% -6% -5%);
+    transform: none;
+  }
+}
+@keyframes register {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: scale(0.2) translateY(-1.9em);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.27) translateY(0.02em);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes settle {
+  from {
+    opacity: 0.1;
+    transform: translateY(9px);
   }
   to {
     opacity: 1;
     transform: none;
   }
 }
+@keyframes calibrate {
+  from {
+    transform: rotate(-30deg);
+    opacity: 0.05;
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes measure {
+  from {
+    clip-path: inset(0 0 100%);
+    transform: translateY(-7px);
+  }
+  to {
+    clip-path: inset(-6%);
+    transform: none;
+  }
+}
+@keyframes trace {
+  from {
+    stroke-dashoffset: 55;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes extend {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
-  .hero-copy h1 {
-    animation: appear 0.42s 0.03s both;
+  .hero-copy h1 span,
+  .hero-copy h1 em {
+    animation: typeset 0.62s cubic-bezier(0.18, 0.76, 0.16, 1) backwards;
+  }
+  .hero-copy h1 em {
+    animation-delay: 0.09s;
+  }
+  h1 em::after {
+    animation: register 0.42s 0.43s cubic-bezier(0.33, 0.4, 0.3, 1) backwards;
+  }
+  .sky .atmosphere::before {
+    animation: calibrate 1.35s cubic-bezier(0.2, 0.77, 0.22, 1) backwards;
+  }
+  .sky .atmosphere::after {
+    animation: calibrate 0.92s 0.06s cubic-bezier(0.2, 0.77, 0.22, 1) backwards;
   }
   .hero-copy p,
   .hero-actions {
-    animation: appear 0.4s 0.09s both;
+    animation: settle 0.48s 0.17s backwards;
+  }
+  .hero-actions {
+    animation-delay: 0.24s;
+  }
+  .metric:nth-child(2) {
+    --delay: 55ms;
+  }
+  .metric:nth-child(3) {
+    --delay: 110ms;
+  }
+  .metric:nth-child(4) {
+    --delay: 165ms;
+  }
+  .telemetry .measured {
+    animation: measure 0.46s var(--delay, 0ms) cubic-bezier(0.22, 0.76, 0.14, 1) backwards;
+  }
+  .hero-actions .secondary:is(:hover, :focus-visible) path {
+    stroke-dasharray: 55;
+    animation: trace 0.55s ease-out;
+  }
+  #regionList.plotted .region-bar span {
+    transform-origin: left;
+    animation: extend 0.56s cubic-bezier(0.21, 0.77, 0.2, 1) backwards;
+  }
+  #regionList.plotted button:nth-child(3n + 2) .region-bar span {
+    animation-delay: 40ms;
+  }
+  #regionList.plotted button:nth-child(3n + 3) .region-bar span {
+    animation-delay: 80ms;
   }
 }
 .update {
@@ -429,6 +548,7 @@ h1 {
   line-height: 1.105;
   margin: 27px 0 22px -0.04em;
 }
+h1 span,
 h1 em {
   display: inline-block;
   font-style: normal;
@@ -511,7 +631,7 @@ h1 em::after {
 .world {
   position: absolute;
   width: 44.4%;
-  top: 50%;
+  top: calc(50% - 6px);
   right: 4.4%;
   transform: translateY(-50%);
   aspect-ratio: 1;
@@ -650,12 +770,58 @@ h1 em::after {
 .earth-controls {
   position: absolute;
   right: 0;
+  width: 53%;
+  justify-content: flex-end;
+  pointer-events: none;
   bottom: 16px;
   gap: 7px;
   z-index: 4;
 }
+.earth-controls button {
+  pointer-events: auto;
+}
 .earth-controls .icon-button {
   background: var(--bg);
+}
+#cruise {
+  display: inline-flex;
+  margin-right: auto;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  gap: 6px;
+  font-weight: 590;
+  font-size: 12px;
+  border-radius: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  white-space: nowrap;
+}
+#cruise .icon {
+  width: 17px;
+  height: 17px;
+  transition: transform 0.45s cubic-bezier(0.18, 0.79, 0.32, 1.25);
+}
+#cruise:hover .icon {
+  transform: rotate(45deg);
+}
+#cruise:hover {
+  border-color: var(--ink);
+}
+#cruise[aria-pressed='true'],
+#world.cruising .pin-button.chosen {
+  color: var(--on-signal);
+  border-color: var(--on-signal);
+  background: var(--signal-fill);
+}
+#world.cruising .pin-button.chosen span {
+  color: inherit;
+}
+#cruise[aria-pressed='true'] .icon {
+  transform: rotate(180deg);
 }
 #motion .i-play,
 #motion[data-paused='true'] .i-pause {
@@ -855,6 +1021,20 @@ h3 {
 .jump:hover {
   border-color: var(--ink);
   background: var(--surface);
+}
+.jump .i-rocket,
+.repo-link .i-out,
+#regionList .i-out,
+.sub-icon .icon {
+  transition: transform 0.32s cubic-bezier(0.2, 0.85, 0.3, 1.1);
+}
+.jump:is(:hover, :focus-visible) .i-rocket,
+.repo-link:is(:hover, :focus-visible) .i-out,
+#regionList button:is(:hover, :focus-visible) .i-out {
+  transform: translate(2px, -2px);
+}
+.sub-item:is(:hover, :focus-within) .sub-icon .icon {
+  transform: rotate(-9deg) scale(1.08);
 }
 .text-link:hover,
 .local-guide:hover,
@@ -1110,6 +1290,43 @@ code,
   background: var(--ink);
   border-color: var(--ink);
   color: var(--bg);
+}
+.sub-actions .small-action.copy.copied,
+#dialogBody .button.copied {
+  color: var(--pass-bg);
+  background: var(--pass);
+  border-color: var(--pass);
+}
+.copied .i-copy {
+  display: none;
+}
+.small-action.copy.copied span {
+  display: none;
+}
+.small-action.copy.copied::after {
+  content: '复制成功';
+}
+.copied::before {
+  content: '';
+  width: 14px;
+  height: 7px;
+  position: relative;
+  top: -2px;
+  transform: rotate(-45deg);
+  border: solid currentColor;
+  border-width: 0 0 2px 2px;
+  animation: tick 0.34s cubic-bezier(0.2, 0.85, 0.32, 1) both;
+}
+@keyframes tick {
+  from {
+    clip-path: inset(0 100% 100% 0);
+  }
+  32% {
+    clip-path: inset(0 85% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
 }
 .sub-empty,
 .status-badge.warn {
@@ -1410,6 +1627,15 @@ summary {
   height: 100%;
   border-radius: inherit;
   background: var(--plot-orange);
+  animation: compare 0.29s cubic-bezier(0.25, 0.7, 0.16, 1) backwards;
+}
+@keyframes compare {
+  from {
+    width: var(--previous, var(--amount));
+  }
+  to {
+    width: var(--amount);
+  }
 }
 .plot-inspect {
   display: flex;
@@ -2091,6 +2317,7 @@ footer .brand img {
 }
 
 #skyStage .earth-controls {
+  width: 92%;
   bottom: 20px;
   right: 4%;
   gap: 12px;
@@ -2140,7 +2367,9 @@ footer .brand img {
   }
   #skyStage .world {
     width: min(87vw, 60vh);
-    width: min(86vw, 80cqh);
+    width: min(86vw, 80cqh, calc(88cqh - 56px));
+    bottom: auto;
+    top: -15px;
   }
   .sky-info {
     display: grid;
@@ -2528,6 +2757,7 @@ dialog:not([open]) {
     right: 2.8%;
   }
   .earth-controls {
+    width: 50%;
     gap: 4px;
     bottom: 11px;
   }
@@ -2764,7 +2994,7 @@ dialog:not([open]) {
     color: var(--accent);
     background: var(--soft);
   }
-  .nav a::after {
+  .nav::after {
     display: none;
   }
   .main-subs,
@@ -2990,10 +3220,11 @@ dialog:not([open]) {
     flex: none;
     align-self: center;
     width: min(78vw, 430px);
-    margin: 42px auto 61px;
+    margin: 42px auto 72px;
     transform: none;
   }
   .earth-controls {
+    width: 100%;
     bottom: 11px;
     right: 0;
     gap: 6px;
@@ -3010,6 +3241,10 @@ dialog:not([open]) {
   .earth-controls .icon {
     width: 15px;
     height: 15px;
+  }
+  #cruise {
+    padding: 0 10px;
+    gap: 5px;
   }
   .telemetry {
     grid-template-columns: repeat(2, minmax(0, 1fr));

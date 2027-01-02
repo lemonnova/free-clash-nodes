@@ -9,6 +9,12 @@
   const quickest = byId('bestDelay');
   const fastest = byId('bestSpeed');
   const filter = byId('roundFloor');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let scanning = false;
+  let inView = false;
+  let animationFrame = 0;
+  let aim;
+  let cursor;
   let allPoints = [];
   let points = [];
   let pinned = false;
@@ -19,6 +25,7 @@
 
   function updateDetails() {
     const { region, type, suffix, delay, speed, samples } = selected;
+    const prior = display.querySelectorAll('.round-bars i');
     const name = document.createElement('strong');
     name.textContent = region.name;
     const tag = document.createElement('span');
@@ -48,6 +55,8 @@
       samples.forEach((value, i) => {
         const line = document.createElement('li');
         const track = document.createElement('i');
+        const previous = prior[i]?.style.getPropertyValue('--amount');
+        if (previous) track.style.setProperty('--previous', previous);
         track.style.setProperty('--amount', (100 * value) / peak + '%');
         line.append('第 ' + (i + 1) + ' 轮', track, value.toFixed(2) + ' MB/s');
         rounds.append(line);
@@ -65,7 +74,16 @@
     ctx.lineTo(x2, y2);
     ctx.stroke();
   }
-  function draw() {
+  function animatePlot(time) {
+    animationFrame = 0;
+    draw(time);
+  }
+  function scan() {
+    if (reduced.matches || !inView || !scales) return;
+    scanning = performance.now();
+    draw();
+  }
+  function draw(time = performance.now()) {
     const { width, height, maxDelay, minPower, maxPower } = scales;
     const left = 31,
       bottom = height - 24,
@@ -101,16 +119,46 @@
       p.y = projectY(p.speed);
     }
     const { x, y } = selected;
+    // Sweep over the published samples, never interpolate the measurements.
+    // Only the guide lines travel when the selected route changes.
+    let sweep = right + 20;
+    if (scanning !== false) {
+      const step = Math.max(0, (time - scanning) / 940);
+      if (step >= 1 || reduced.matches) scanning = false;
+      else {
+        sweep = left + (right - left) * step;
+        const edge = Math.min(80, (right - left) * 0.18);
+        const ink = ctx.createLinearGradient(sweep - edge, 0, sweep, 0);
+        ink.addColorStop(0, '#ff774800');
+        ink.addColorStop(1, '#ff774837');
+        ctx.fillStyle = ink;
+        const start = Math.max(left, sweep - edge);
+        ctx.fillRect(start, top, sweep - start, bottom - top);
+        ctx.fillStyle = '#ff996d';
+        ctx.fillRect(sweep, top, 1, bottom - top);
+      }
+    }
+    cursor = { x, y };
+    if (aim) {
+      const step = Math.max(0, (time - aim.start) / 260);
+      if (step >= 1 || reduced.matches) aim = null;
+      else {
+        const remaining = (1 - step) ** 3;
+        cursor.x += (aim.x - x) * remaining;
+        cursor.y += (aim.y - y) * remaining;
+      }
+    }
     ctx.strokeStyle = '#ffab80b3';
-    gridLine(x, top, x, bottom);
-    gridLine(left, y, right, y);
+    gridLine(cursor.x, top, cursor.x, bottom);
+    gridLine(left, cursor.y, right, cursor.y);
     ctx.setLineDash([]);
     for (const p of points) {
       if (p === selected) continue;
       const related = p.region === selected.region;
+      const underScan = Math.abs(p.x - sweep) < 12;
       ctx.beginPath();
-      ctx.arc(p.x, p.y, related ? 4.4 : 3.9, 0, Math.PI * 2);
-      ctx.fillStyle = related ? '#ff966a' : '#d6dbccd0';
+      ctx.arc(p.x, p.y, underScan ? 5.4 : related ? 4.4 : 3.9, 0, Math.PI * 2);
+      ctx.fillStyle = underScan ? '#ffce8e' : related ? '#ff966a' : '#d6dbccd0';
       ctx.fill();
       ctx.strokeStyle = '#1e221f';
       ctx.stroke();
@@ -129,6 +177,7 @@
     ctx.arc(x, y, 5, 0, Math.PI * 2);
     ctx.fillStyle = '#ff7748';
     ctx.fill();
+    if ((scanning !== false || aim) && !animationFrame) animationFrame = requestAnimationFrame(animatePlot);
   }
   function sizePlot() {
     const width = canvas.clientWidth,
@@ -145,6 +194,7 @@
     const slices = width > 585 ? 6 : 4;
     const unit = slowest >= 1500 ? 100 : 10;
     const maxDelay = Math.max(1, Math.ceil(slowest / (slices * unit))) * slices * unit;
+    aim = null;
     scales = { width, height, minPower, maxPower, maxDelay };
     draw();
   }
@@ -152,6 +202,8 @@
     if (!point) return;
     pinned = pin;
     if (point === selected) return;
+    scanning = false;
+    aim = pin && cursor && !reduced.matches ? { ...cursor, start: performance.now() } : null;
     selected = point;
     updateDetails();
     draw();
@@ -215,7 +267,10 @@
     updateDetails();
     sizePlot();
   }
-  filter?.addEventListener('change', filterPoints);
+  filter?.addEventListener('change', () => {
+    filterPoints();
+    scan();
+  });
   document.addEventListener(
     'nodepool:measured',
     (event) => {
@@ -237,6 +292,23 @@
       }
       byId('performance').hidden = false;
       filterPoints();
+      if ('IntersectionObserver' in window) {
+        let firstView = true;
+        const observer = new IntersectionObserver(
+          ([entry]) => {
+            inView = entry.isIntersecting;
+            if (!inView) {
+              aim = null;
+              scanning = false;
+            } else if (firstView) {
+              firstView = false;
+              scan();
+            }
+          },
+          { threshold: 0.35 }
+        );
+        observer.observe(canvas);
+      } else inView = true;
       if ('ResizeObserver' in window) {
         resize = new ResizeObserver(sizePlot);
         resize.observe(canvas);

@@ -40,9 +40,9 @@
     <link rel="preload" href="./assets/earth.webp?v=4" as="image" type="image/webp" fetchpriority="high" />
     <link rel="preload" href="./assets/display.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="preload" href="./assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./assets/site.css?v=4" />
-    <script defer src="./assets/orbit.js?v=4"></script>
-    <script defer src="./assets/performance.js?v=4"></script>
+    <link rel="stylesheet" href="./assets/site.css?v=5" />
+    <script defer src="./assets/orbit.js?v=5"></script>
+    <script defer src="./assets/performance.js?v=5"></script>
   </head>
   <body id="top">
     <a href="#subscriptions" class="skip-link">跳转到订阅中心</a>
@@ -161,7 +161,7 @@
               <span class="lamp"></span><span id="updateMark">每日自动检测</span
               ><span id="updateTime" hidden></span>
             </a>
-            <h1 id="hero-title">每日实测的<br /><em>免费节点池</em></h1>
+            <h1 id="hero-title"><span>每日实测的</span><br /><em>免费节点池</em></h1>
             <p>晚高峰三轮测速，逐条验证 Google 连通性。<br />支持 Clash、Shadowrocket 和 v2rayN。</p>
             <div class="hero-actions">
               <a class="button primary" href="#subscriptions"
@@ -214,12 +214,29 @@
                 fetchpriority="high"
                 draggable="false"
               />
-              <canvas id="globe" aria-hidden="true"></canvas>
+              <canvas id="globe" aria-hidden="true" hidden></canvas>
             </div>
             <canvas id="routes" aria-hidden="true"></canvas>
             <div id="marks"></div>
           </div>
           <div class="earth-controls" id="earthControls" hidden>
+            <button id="cruise" type="button" aria-pressed="false" title="依次查看本轮覆盖的地区" hidden>
+              <svg
+                class="icon"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="9.5" />
+                <path d="m17 7-3 7-7 3 3-7Z" />
+                <path d="m10 10 4 4" />
+              </svg>
+              <span>环球巡航</span>
+            </button>
             <button
               class="icon-button"
               id="expandWorld"
@@ -265,8 +282,8 @@
               class="icon-button"
               id="motion"
               type="button"
-              aria-label="暂停线路动画"
-              title="暂停线路动画"
+              aria-label="暂停地图动效"
+              title="暂停地图动效"
             >
               <svg
                 class="icon i-pause"
@@ -1709,6 +1726,6 @@
     </dialog>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
     <script src="./tools/client/report.js"></script>
-    <script src="./assets/dashboard.js?v=4"></script>
+    <script src="./assets/dashboard.js?v=5"></script>
   </body>
 </html>

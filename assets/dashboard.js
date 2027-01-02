@@ -3,6 +3,27 @@
   const palette = byId('palette');
   const root = document.documentElement;
   const tint = document.querySelector('meta[name="theme-color"]');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const settle = 'cubic-bezier(.21,.77,.2,1)';
+  // Each reveal is progressive enhancement; links remain visible before JS and
+  // in browsers without IntersectionObserver or Web Animations.
+  function whenSeen(elements, reveal) {
+    if (reduced.matches || !window.IntersectionObserver || !Element.prototype.animate) return;
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        observer.unobserve(entry.target);
+        if (!reduced.matches) reveal(entry.target);
+      }
+    });
+    for (const element of elements) observer.observe(element);
+  }
+  whenSeen(document.querySelectorAll('.section .heading h2'), (title) => {
+    title.animate(
+      [{ clipPath: 'inset(0 0 64% 0)', transform: 'translateY(9px)' }, { clipPath: 'inset(0)' }],
+      { duration: 440, easing: settle }
+    );
+  });
   function syncPalette() {
     const night = root.dataset.theme === 'ink';
     palette.title = night ? '切换到日间配色' : '切换到夜间配色';
@@ -12,7 +33,8 @@
   if (palette) {
     syncPalette();
     palette.hidden = false;
-    palette.addEventListener('click', () => {
+    let transition;
+    function switchPalette() {
       const night = root.dataset.theme !== 'ink';
       if (night) root.dataset.theme = 'ink';
       else delete root.dataset.theme;
@@ -24,7 +46,21 @@
       } catch {
         // Switching colors still works for the open page.
       }
+    }
+    palette.addEventListener('click', () => {
+      transition?.skipTransition();
+      if (reduced.matches || !document.startViewTransition) return switchPalette();
+      const button = palette.getBoundingClientRect();
+      const x = button.left + button.width / 2;
+      const y = button.top + button.height / 2;
+      const radius = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+      root.style.setProperty('--iris-center', x + 'px ' + y + 'px');
+      root.style.setProperty('--iris-radius', Math.ceil(radius) + 'px');
+      transition = document.startViewTransition(switchPalette);
+      // A second click or a background tab can skip the visual transition.
+      transition.ready.catch(() => {});
     });
+    reduced.addEventListener?.('change', () => transition?.skipTransition());
   }
   const num = (value) =>
     value != null && Number.isFinite(Number(value))
@@ -65,6 +101,7 @@
     const unit = document.createElement('span');
     unit.textContent = suffix;
     element.append(unit);
+    if (element.closest('.telemetry')) element.classList.add('measured');
   };
 
   const addressSources = document.querySelectorAll('.address-source');
@@ -107,7 +144,12 @@
   qrImage.addEventListener('load', updateQRVisibility);
   qrImage.addEventListener('error', updateQRVisibility);
 
-  function selectAddress(value) {
+  const confirmations = new WeakMap();
+  function clearConfirmation(button) {
+    clearTimeout(confirmations.get(button));
+    button.classList.remove('copied');
+  }
+  function selectAddress(value, changed = false) {
     const source = sources[value];
     for (const group of addressSources) {
       group.querySelector('input[value="' + value + '"]').checked = true;
@@ -120,10 +162,17 @@
     }
     for (const { open, copy, path, app, address } of subscriptions) {
       if (!path) continue;
+      clearConfirmation(copy);
       const url = source.root + path;
       open.href = url;
       copy.dataset.copy = url;
       address.textContent = url;
+      if (changed && !reduced.matches && address.offsetWidth) {
+        address.animate?.([{ backgroundColor: 'var(--selected)' }, { backgroundColor: 'var(--soft)' }], {
+          duration: 620,
+          easing: 'ease-out',
+        });
+      }
       if (app) {
         app.href = path.endsWith('.conf')
           ? 'shadowrocket://config/add/' + url
@@ -137,7 +186,7 @@
     updateQRVisibility();
   }
   for (const group of addressSources) {
-    group.addEventListener('change', (event) => selectAddress(event.target.value));
+    group.addEventListener('change', (event) => selectAddress(event.target.value, true));
     group.hidden = false;
   }
   selectAddress(byId('addressSource').querySelector('input:checked').value);
@@ -473,12 +522,18 @@
   const navLinks = Array.from(nav.querySelectorAll('a'));
   const sections = navLinks.map((link) => document.querySelector(link.hash));
   let navFrame = 0;
-  function syncNav() {
+  function syncNav(remeasure = false) {
     navFrame = 0;
     let current = 0;
     sections.forEach((section, index) => {
       if (section.getBoundingClientRect().top < 136) current = index;
     });
+    const link = navLinks[current];
+    if (remeasure !== true && link.hasAttribute('aria-current')) return;
+    if (!compact.matches) {
+      nav.style.setProperty('--tab-x', link.offsetLeft + 'px');
+      nav.style.setProperty('--tab-width', link.offsetWidth + 'px');
+    }
     navLinks.forEach((item, index) => {
       if (index === current) item.setAttribute('aria-current', 'page');
       else item.removeAttribute('aria-current');
@@ -493,9 +548,10 @@
   );
   window.addEventListener('resize', () => {
     if (innerWidth > 780) toggleNav(false);
-    syncNav();
+    syncNav(true);
   });
-  syncNav();
+  syncNav(true);
+  document.fonts?.ready.then(() => syncNav(true));
 
   const dialog = byId('detailsDialog');
   const dialogBody = byId('dialogBody');
@@ -558,7 +614,7 @@
     const address = element('code', link, 'sub-url');
     const hint = element('p', '正在载入二维码…', 'note');
     const copy = element('button', '复制链接', 'button primary');
-    copy.addEventListener('click', () => copyAddress(link));
+    copy.addEventListener('click', () => copyAddress(link, copy));
     openDialog(subscription.row.querySelector('.sub-name').textContent, [hint, address, copy]);
     if (!qrSheet) {
       qrSheet = new Image();
@@ -736,6 +792,12 @@
   }
   function renderRegions() {
     const kind = order.value;
+    const before = new Map();
+    if (!reduced.matches && Element.prototype.animate) {
+      for (const button of regionList.children) {
+        before.set(button.dataset.region, button.getBoundingClientRect());
+      }
+    }
     const ranking = regions.slice().sort((a, b) => {
       if (kind === 'delay') return a.delay - b.delay || b.count - a.count;
       if (kind === 'speed') return b.speed - a.speed || b.count - a.count;
@@ -746,6 +808,7 @@
     const buttons = visible.map((item) => {
       const button = element('button');
       button.type = 'button';
+      button.dataset.region = item.code;
       const detail = element('span', null, 'region-row');
       let label = num(item.count) + ' 条';
       if (kind === 'delay' && item.delay != null) label += ' · 最低 ' + num(item.delay) + ' ms';
@@ -767,7 +830,33 @@
     allRegions.firstChild.textContent = expanded
       ? '收起地区 '
       : '查看全部 ' + num(regions.length) + ' 个地区 ';
+    if (before.size) {
+      // Measure both layouts before playing any movements. A second sort starts
+      // from the actual, possibly mid-animation, position of each region.
+      const after = buttons.map((button) => button.getBoundingClientRect());
+      buttons.forEach((button, i) => {
+        const first = before.get(button.dataset.region);
+        const last = after[i];
+        if (!first) {
+          button.animate(
+            [
+              { opacity: 0, transform: 'translateY(8px)' },
+              { opacity: 1, transform: 'none' },
+            ],
+            {
+              duration: 300,
+              easing: settle,
+            }
+          );
+          return;
+        }
+        const from = 'translate(' + (first.left - last.left) + 'px,' + (first.top - last.top) + 'px)';
+        if (first.left === last.left && first.top === last.top) return;
+        button.animate([{ transform: from }, { transform: 'none' }], { duration: 400, easing: settle });
+      });
+    }
   }
+  whenSeen([regionList], (list) => list.classList.add('plotted'));
   allRegions.addEventListener('click', () => {
     expanded = !expanded;
     renderRegions();
@@ -938,7 +1027,8 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
   }
-  async function copyAddress(url) {
+  document.addEventListener('nodepool:atlas-unavailable', () => showToast('地图加载失败，可稍后再试。'));
+  async function copyAddress(url, button) {
     try {
       await navigator.clipboard.writeText(url);
     } catch {
@@ -961,10 +1051,18 @@
       if (!copied) return showToast('请长按明文地址复制');
     }
     const source = Object.values(sources).find((item) => url.startsWith(item.root));
+    if (button.isConnected && (!button.dataset.copy || button.dataset.copy === url)) {
+      clearConfirmation(button);
+      button.classList.add('copied');
+      confirmations.set(
+        button,
+        setTimeout(() => clearConfirmation(button), 1750)
+      );
+    }
     showToast(source ? '已复制 ' + source.name + ' 地址' : '订阅地址已复制');
   }
   for (const option of subscriptions) {
     option.copy.hidden = false;
-    option.copy.addEventListener('click', () => copyAddress(option.copy.dataset.copy));
+    option.copy.addEventListener('click', () => copyAddress(option.copy.dataset.copy, option.copy));
   }
 })();
