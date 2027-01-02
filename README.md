@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <strong>61 / 70</strong> 条普通线路通过　·　<strong>12</strong> 个地区　·　亚洲高速 <strong>2</strong> 条<br><sub>其中 39 条为 HTTP 代理，仅支持 TCP；语音和游戏需另测支持 UDP 的节点。</sub><br>
-  <sub>Google 晚间两轮复核 · 2027-01-02 21:43（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>64 / 70</strong> 条普通线路通过　·　<strong>14</strong> 个地区　·　亚洲高速 <strong>2</strong> 条<br><sub>其中 40 条为 HTTP 代理，仅支持 TCP；语音和游戏需另测支持 UDP 的节点。</sub><br>
+  <sub>Google 晚间两轮复核 · 2027-01-02 23:33（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速上手：选一个订阅直接用
@@ -35,7 +35,7 @@
 | [跨区自动（新手推荐）](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | [主配置（固定地区）](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | [v2rayN（Base64）](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) |
 | :---: | :---: | :---: |
 | <a href="docs/images/auto.png"><img src="docs/images/auto.png" width="196" alt="自动选线版订阅二维码"></a> | <a href="docs/images/clash.png"><img src="docs/images/clash.png" width="196" alt="Clash 主配置订阅二维码"></a> | <a href="docs/images/v2rayn.png"><img src="docs/images/v2rayn.png" width="196" alt="v2rayN订阅二维码"></a> |
-| 36 条候选 · 12 个地区<br>自动按本机延迟择优 | 固定地区<br>同区断线自动切 | 仅节点列表<br>不含分流规则 |
+| 36 条候选 · 14 个地区<br>自动按本机延迟择优 | 固定地区<br>同区断线自动切 | 仅节点列表<br>不含分流规则 |
 
 </div>
 
@@ -57,7 +57,7 @@ https://lemonnova.github.io/free-clash-nodes/clash.yaml
 
 小火箭需要**分两步**导入（节点与分流规则分开管理）：
 
-**第 1 步：导入节点订阅**（当前 18 条兼容线路）
+**第 1 步：导入节点订阅**（当前 19 条兼容线路）
 
 在 Safari 打开网页点「导入小火箭」；若未跳转，在小火箭首页 → ＋ → 类型选 `Subscribe` → 粘贴下方地址 → 保存。
 
@@ -185,7 +185,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 
 ## 本轮记录与技术细则
 
-**本轮记录（北京时间）**　三轮下载测速完成于 2027-01-02 21:17。2027-01-02 21:43 复核完成，首轮通过 62 条，两轮均通过 61 条。上一版 70 条中保留 61 条，另有 0 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
+**本轮记录（北京时间）**　三轮下载测速完成于 2027-01-02 21:17。2027-01-02 23:33 复核完成，首轮通过 64 条，两轮均通过 64 条。上一版 61 条中保留 57 条，另有 7 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
 
 <details>
 <summary><strong>发布端测速与筛选细则</strong> · 门槛、复核节奏、命名规则与跨区候选口径</summary>
@@ -205,7 +205,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 
 本轮候选来自公开订阅源。 [来源审计](SOURCES.md)列出公开来源与解析结果。「上代复测」表示曾发布的线路本轮复测后继续入选。抓取可经本地代理，节点测试各自独立连接目标。
 
-当前跨区自动包含 36 条候选、覆盖 12 个地区，其中 26 条连续入选且三轮达标，分布在 22 组入口。
+当前跨区自动包含 36 条候选、覆盖 14 个地区，其中 24 条连续入选且三轮达标，分布在 25 组入口。
 
 跨区自动每 3 分钟用 Google 204 复查最多 36 条候选。选线时先覆盖各地区，兼顾不同协议和连续入选的线路，尽量分散共用账号与同一网段的入口。
 
