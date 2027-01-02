@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <strong>54 / 67</strong> 条普通线路通过　·　<strong>9</strong> 个地区　·　亚洲高速 <strong>0</strong> 条<br><sub>其中 46 条为 HTTP 代理，仅支持 TCP；语音和游戏需另测支持 UDP 的节点。</sub><br>
-  <sub>Google 检测 · 2027-01-02 12:48（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>53 / 67</strong> 条普通线路通过　·　<strong>9</strong> 个地区　·　亚洲高速 <strong>0</strong> 条<br><sub>其中 46 条为 HTTP 代理，仅支持 TCP；语音和游戏需另测支持 UDP 的节点。</sub><br>
+  <sub>Google 检测 · 2027-01-02 16:45（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速上手：选一个订阅直接用
@@ -183,7 +183,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 
 ## 本轮记录与技术细则
 
-**本轮记录（北京时间）**　三轮下载测速完成于 2027-01-01 21:26。2027-01-02 00:47 晚间两轮通过 67 条，最近复测通过 54 条。上一版 58 条中保留 53 条，另有 1 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
+**本轮记录（北京时间）**　三轮下载测速完成于 2027-01-01 21:26。2027-01-02 00:47 晚间两轮通过 67 条，最近复测通过 53 条。上一版 54 条中保留 53 条，另有 0 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
 
 <details>
 <summary><strong>发布端测速与筛选细则</strong> · 门槛、复核节奏、命名规则与跨区候选口径</summary>
