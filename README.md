@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <strong>60 / 67</strong> 条普通线路通过　·　<strong>12</strong> 个地区　·　亚洲高速 <strong>1</strong> 条<br><sub>其中 46 条为 HTTP 代理，仅支持 TCP；语音和游戏需另测支持 UDP 的节点。</sub><br>
-  <sub>Google 检测 · 2027-01-02 04:49（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
+  <strong>58 / 67</strong> 条普通线路通过　·　<strong>10</strong> 个地区　·　亚洲高速 <strong>0</strong> 条<br><sub>其中 45 条为 HTTP 代理，仅支持 TCP；语音和游戏需另测支持 UDP 的节点。</sub><br>
+  <sub>Google 检测 · 2027-01-02 08:52（北京时间）　<a href="NODES.md">实测清单</a> · <a href="SOURCES.md">来源审计</a> · <a href="status.json">运行状态</a></sub>
 </p>
 
 ## 快速上手：选一个订阅直接用
@@ -35,7 +35,7 @@
 | [跨区自动（新手推荐）](https://lemonnova.github.io/free-clash-nodes/sub/auto.yaml) | [主配置（固定地区）](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | [v2rayN（Base64）](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) |
 | :---: | :---: | :---: |
 | <a href="docs/images/auto.png"><img src="docs/images/auto.png" width="196" alt="自动选线版订阅二维码"></a> | <a href="docs/images/clash.png"><img src="docs/images/clash.png" width="196" alt="Clash 主配置订阅二维码"></a> | <a href="docs/images/v2rayn.png"><img src="docs/images/v2rayn.png" width="196" alt="v2rayN订阅二维码"></a> |
-| 36 条候选 · 12 个地区<br>自动按本机延迟择优 | 固定地区<br>同区断线自动切 | 仅节点列表<br>不含分流规则 |
+| 36 条候选 · 10 个地区<br>自动按本机延迟择优 | 固定地区<br>同区断线自动切 | 仅节点列表<br>不含分流规则 |
 
 </div>
 
@@ -98,11 +98,11 @@ https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64
 | [clash.yaml](https://lemonnova.github.io/free-clash-nodes/clash.yaml) | 主配置，按地区选线，含 Gemini 专项分流 |
 | [sub/nodes.yaml](https://lemonnova.github.io/free-clash-nodes/sub/nodes.yaml) | 普通实测节点及分流规则 |
 | [sub/asia.yaml](https://lemonnova.github.io/free-clash-nodes/sub/asia.yaml) | 香港、日本、新加坡、韩国、台湾、澳门 |
-| [sub/asia-fast.yaml](https://lemonnova.github.io/free-clash-nodes/sub/asia-fast.yaml) | 亚洲线路中三轮下载中位数达到 2.0 MB/s 的节点 |
+| 本轮暂无合格节点 | 亚洲线路中三轮下载中位数达到 2.0 MB/s 的节点 |
 | [sub/nodes.txt](https://lemonnova.github.io/free-clash-nodes/sub/nodes.txt) | 每行一条 URI |
 | [sub/nodes.b64](https://lemonnova.github.io/free-clash-nodes/sub/nodes.b64) | URI 列表的 Base64 编码 |
 | [sub/v2rayn.b64](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn.b64) | v2rayN 兼容协议 |
-| [sub/v2rayn-asia.b64](https://lemonnova.github.io/free-clash-nodes/sub/v2rayn-asia.b64) | v2rayN 亚洲线路 |
+| 本轮暂无合格节点 | v2rayN 亚洲线路 |
 
 URI 和 Base64 仅包含连接信息。HTTP、HTTPS 线路可使用 Clash 配置。需要跳过 TLS 证书验证的 VLESS 和 VMess 线路会从分享链接中排除。
 
@@ -145,12 +145,10 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 | `clash.yaml` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/clash.yaml) |
 | `sub/auto.yaml` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/auto.yaml) |
 | `sub/asia.yaml` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia.yaml) |
-| `sub/asia-fast.yaml` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/asia-fast.yaml) |
 | `sub/nodes.yaml` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.yaml) |
 | `sub/nodes.txt` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.txt) |
 | `sub/nodes.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/nodes.b64) |
 | `sub/v2rayn.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn.b64) |
-| `sub/v2rayn-asia.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/v2rayn-asia.b64) |
 | `sub/shadowrocket.yaml` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.yaml) |
 | `sub/shadowrocket.b64` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.b64) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.b64) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.b64) |
 | `sub/shadowrocket.conf` | [Raw 地址](https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) | [gh-proxy.com](https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) · [ghproxy.net](https://ghproxy.net/https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/sub/shadowrocket.conf) |
@@ -185,7 +183,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 
 ## 本轮记录与技术细则
 
-**本轮记录（北京时间）**　三轮下载测速完成于 2027-01-01 21:26。2027-01-02 00:47 晚间两轮通过 67 条，最近复测通过 60 条。上一版 67 条中保留 60 条，另有 0 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
+**本轮记录（北京时间）**　三轮下载测速完成于 2027-01-01 21:26。2027-01-02 00:47 晚间两轮通过 67 条，最近复测通过 58 条。上一版 60 条中保留 58 条，另有 0 条恢复。 复测只检查当时的连通性，下载速度沿用完整测速结果。
 
 <details>
 <summary><strong>发布端测速与筛选细则</strong> · 门槛、复核节奏、命名规则与跨区候选口径</summary>
@@ -205,7 +203,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 
 本轮候选来自公开订阅源。 [来源审计](SOURCES.md)列出公开来源与解析结果。「上代复测」表示曾发布的线路本轮复测后继续入选。抓取可经本地代理，节点测试各自独立连接目标。
 
-当前跨区自动包含 36 条候选、覆盖 12 个地区，其中 31 条连续入选且三轮达标，分布在 23 组入口。
+当前跨区自动包含 36 条候选、覆盖 10 个地区，其中 31 条连续入选且三轮达标，分布在 22 组入口。
 
 跨区自动每 3 分钟用 Google 204 复查最多 36 条候选。选线时先覆盖各地区，兼顾不同协议和连续入选的线路，尽量分散共用账号与同一网段的入口。
 
@@ -235,7 +233,7 @@ https://gh-proxy.com/https://raw.githubusercontent.com/lemonnova/free-clash-node
 <!-- dsh-gemini-v1 -->
 ## Gemini 独立选线
 
-主配置（`clash.yaml`）和跨区自动（`sub/auto.yaml`）已内置「🚀 Gemini」专项分流，无需额外导入。本轮有 **8 条**专项线路通过复核，默认使用「🔄 Gemini 故障切换」，也可以在「🚀 Gemini」中手选线路或改为跟随「手动选择」。
+主配置（`clash.yaml`）和跨区自动（`sub/auto.yaml`）已内置「🚀 Gemini」专项分流，无需额外导入。本轮有 **7 条**专项线路通过复核，默认使用「🔄 Gemini 故障切换」，也可以在「🚀 Gemini」中手选线路或改为跟随「手动选择」。
 
 <details>
 <summary>适用服务、健康检查与独立订阅</summary>
