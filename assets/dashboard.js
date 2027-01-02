@@ -1,5 +1,31 @@
 (() => {
   const byId = (id) => document.getElementById(id);
+  const palette = byId('palette');
+  const root = document.documentElement;
+  const tint = document.querySelector('meta[name="theme-color"]');
+  function syncPalette() {
+    const night = root.dataset.theme === 'ink';
+    palette.title = night ? '切换到日间配色' : '切换到夜间配色';
+    palette.setAttribute('aria-label', palette.title);
+    tint.content = getComputedStyle(root).getPropertyValue('--bg').trim();
+  }
+  if (palette) {
+    syncPalette();
+    palette.hidden = false;
+    palette.addEventListener('click', () => {
+      const night = root.dataset.theme !== 'ink';
+      if (night) root.dataset.theme = 'ink';
+      else delete root.dataset.theme;
+      syncPalette();
+      document.dispatchEvent(new Event('nodepool:palette'));
+      try {
+        if (night) localStorage.setItem('nodepool-theme', 'ink');
+        else localStorage.removeItem('nodepool-theme');
+      } catch {
+        // Switching colors still works for the open page.
+      }
+    });
+  }
   const num = (value) =>
     value != null && Number.isFinite(Number(value))
       ? new Intl.NumberFormat('zh-CN').format(Number(value))

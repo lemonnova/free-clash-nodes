@@ -75,10 +75,10 @@
     const projectY = (speed) =>
       top + ((maxPower - Math.log2(speed)) / (maxPower - minPower)) * (bottom - top);
     ctx.clearRect(0, 0, width, height);
-    ctx.fillStyle = '#91a7c4';
+    ctx.fillStyle = '#b6bdb2';
     ctx.font = '11px Inter, system-ui, sans-serif';
     ctx.lineWidth = 1;
-    ctx.strokeStyle = '#8cb7f31f';
+    ctx.strokeStyle = '#c6cdb62e';
     ctx.setLineDash([3, 4]);
     ctx.textAlign = 'right';
     ctx.textBaseline = 'middle';
@@ -101,7 +101,7 @@
       p.y = projectY(p.speed);
     }
     const { x, y } = selected;
-    ctx.strokeStyle = '#5bdcff80';
+    ctx.strokeStyle = '#ffab80b3';
     gridLine(x, top, x, bottom);
     gridLine(left, y, right, y);
     ctx.setLineDash([]);
@@ -110,24 +110,24 @@
       const related = p.region === selected.region;
       ctx.beginPath();
       ctx.arc(p.x, p.y, related ? 4.4 : 3.9, 0, Math.PI * 2);
-      ctx.fillStyle = related ? '#54dcd9' : '#539cffcb';
+      ctx.fillStyle = related ? '#ff966a' : '#d6dbccd0';
       ctx.fill();
-      ctx.strokeStyle = '#0e203a';
+      ctx.strokeStyle = '#1e221f';
       ctx.stroke();
     }
-    const glow = ctx.createRadialGradient(x, y, 1, x, y, 21);
-    glow.addColorStop(0, '#49ebffd9');
-    glow.addColorStop(1, '#3ad4ff00');
-    ctx.fillStyle = glow;
-    ctx.fillRect(x - 21, y - 21, 42, 42);
+    // Concentric rings distinguish the selection without relying on color alone.
+    ctx.beginPath();
+    ctx.arc(x, y, 10.5, 0, Math.PI * 2);
+    ctx.fillStyle = '#1e221f';
+    ctx.fill();
     ctx.beginPath();
     ctx.arc(x, y, 9.2, 0, Math.PI * 2);
-    ctx.strokeStyle = '#88f2ff';
+    ctx.strokeStyle = '#ff9b72';
     ctx.lineWidth = 1.4;
     ctx.stroke();
     ctx.beginPath();
     ctx.arc(x, y, 5, 0, Math.PI * 2);
-    ctx.fillStyle = 'white';
+    ctx.fillStyle = '#ff7748';
     ctx.fill();
   }
   function sizePlot() {

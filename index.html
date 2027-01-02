@@ -3,7 +3,18 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#050916" />
+    <meta name="theme-color" content="#f6f4ec" />
+    <script>
+      // Restore only the palette, before the first paint. Reports stay in memory.
+      try {
+        if (localStorage.getItem('nodepool-theme') === 'ink') {
+          document.documentElement.dataset.theme = 'ink';
+          document.querySelector('meta[name="theme-color"]').content = '#191b19';
+        }
+      } catch {
+        // Private browsers can disable storage.
+      }
+    </script>
     <meta name="referrer" content="no-referrer" />
     <meta http-equiv="x-dns-prefetch-control" content="off" />
     <meta
@@ -20,25 +31,25 @@
       content="从全球节点分布、实测延迟和三轮下载结果中选线，支持 Clash、Shadowrocket 和 v2rayN。"
     />
     <meta property="og:url" content="https://lemonnova.github.io/free-clash-nodes/" />
-    <meta property="og:image" content="https://lemonnova.github.io/free-clash-nodes/assets/share.jpg" />
+    <meta property="og:image" content="https://lemonnova.github.io/free-clash-nodes/assets/share.jpg?v=4" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="NodePool 每日免费节点池与地球夜间线路示意图" />
+    <meta property="og:image:alt" content="NodePool 每日免费节点池与地球线路示意图" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="./assets/orbit-mark.png" type="image/png" />
-    <link rel="preload" href="./assets/earth.webp" as="image" type="image/webp" fetchpriority="high" />
+    <link rel="icon" href="./assets/orbit-mark.png?v=4" type="image/png" />
+    <link rel="preload" href="./assets/earth.webp?v=4" as="image" type="image/webp" fetchpriority="high" />
     <link rel="preload" href="./assets/display.ttf" as="font" type="font/ttf" crossorigin />
     <link rel="preload" href="./assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./assets/site.css?v=3" />
-    <script defer src="./assets/orbit.js?v=3"></script>
-    <script defer src="./assets/performance.js?v=2"></script>
+    <link rel="stylesheet" href="./assets/site.css?v=4" />
+    <script defer src="./assets/orbit.js?v=4"></script>
+    <script defer src="./assets/performance.js?v=4"></script>
   </head>
   <body id="top">
     <a href="#subscriptions" class="skip-link">跳转到订阅中心</a>
     <header class="topbar">
       <div class="shell topbar-inner">
         <a class="brand" href="#top" aria-label="NodePool 每日免费节点池首页">
-          <img src="./assets/orbit-mark.png" width="43" height="43" alt="" /><span>NodePool</span>
+          <img src="./assets/orbit-mark.png?v=4" width="43" height="43" alt="" /><span>NodePool</span>
         </a>
         <nav class="nav" id="siteNav" aria-label="主导航">
           <a href="#top" aria-current="page">首页</a>
@@ -81,6 +92,33 @@
             >
               <path d="M5 19 19 5M6 5h13v13" /></svg
           ></a>
+          <button type="button" id="palette" class="icon-button" aria-label="切换到夜间配色" hidden>
+            <svg
+              aria-hidden="true"
+              class="moon icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linejoin="round"
+            >
+              <path d="M20.9 14a9.25 9.25 0 0 1-10.8-10.9A9 9 0 1 0 20.9 14Z" />
+            </svg>
+            <svg
+              aria-hidden="true"
+              class="sun icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.75"
+              stroke-linecap="round"
+            >
+              <circle cx="12" cy="12" r="4.45" />
+              <path
+                d="M12 1.5v2m0 17v2M1.5 12h2m17 0h2M4.6 4.6l1.5 1.5m11.8 11.8 1.5 1.5m-14.8 0 1.5-1.5M17.9 6.1l1.5-1.5"
+              />
+            </svg>
+          </button>
           <button
             class="icon-button menu-button"
             id="toggleNav"
@@ -169,8 +207,8 @@
               <img
                 class="globe-poster"
                 id="globePoster"
-                alt="亚洲与欧洲夜间卫星合成影像"
-                src="./assets/earth.webp"
+                alt="亚洲和欧洲的印刷风格卫星影像"
+                src="./assets/earth.webp?v=4"
                 width="1480"
                 height="1480"
                 fetchpriority="high"
@@ -1575,7 +1613,7 @@
     <footer>
       <div class="shell">
         <a class="brand" href="#top" aria-label="NodePool 每日免费节点池首页">
-          <img src="./assets/orbit-mark.png" width="43" height="43" alt="" /><span>NodePool</span>
+          <img src="./assets/orbit-mark.png?v=4" width="43" height="43" alt="" /><span>NodePool</span>
         </a>
         <div class="footer-links">
           <span>每日免费节点池</span
@@ -1671,6 +1709,6 @@
     </dialog>
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
     <script src="./tools/client/report.js"></script>
-    <script src="./assets/dashboard.js?v=3"></script>
+    <script src="./assets/dashboard.js?v=4"></script>
   </body>
 </html>

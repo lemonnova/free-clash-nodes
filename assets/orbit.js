@@ -20,12 +20,12 @@
   const focus = Math.sqrt(distance * distance - 1);
   const latitude = 22 * degree;
   const tilt = -17 * degree;
-  const home = 96;
+  const home = 83;
   const sinLat = Math.sin(latitude),
     cosLat = Math.cos(latitude);
   const sinTilt = Math.sin(tilt),
     cosTilt = Math.cos(tilt);
-  const colors = ['#48dfff', '#469aff', '#6b89ff', '#51e3ef'];
+  const colors = ['#ff4b1e', '#d54318', '#f54b1a', '#e64c1d'];
   let longitude = home;
   let regions = [];
   let pins = [];
@@ -136,7 +136,7 @@
     const ready = new Promise((resolve, reject) => {
       data.onload = resolve;
       data.onerror = reject;
-      data.src = './assets/night-atlas.webp';
+      data.src = './assets/night-atlas.webp?v=4';
     });
     texture = ready
       .then(() => data.decode?.())
@@ -169,7 +169,8 @@
             const square = u * u + v * v;
             if (square > 1) continue;
             const n = j * size + i;
-            const t = (distance - Math.sqrt(1 - square)) / (1 + square / (focus * focus));
+            const normal = Math.sqrt(1 - square);
+            const t = (distance - normal) / (1 + square / (focus * focus));
             const x = (u * t) / focus,
               y = (v * t) / focus,
               z = distance - t;
@@ -180,21 +181,18 @@
             const row = Math.min(atlas.height - 1, Math.floor((0.5 - phi / Math.PI) * atlas.height));
             const col = Math.floor((lam / tau + 0.5) * atlasWidth);
             lookup[n] = row * atlasWidth + col;
-            const sun = Math.max(0, -u * 0.475 - v * 0.88);
+            // Match the light, horizon and graphite ink of the pre-rendered cover.
+            const sun = Math.max(0, Math.min(1, -u * 0.6 - v * 0.65 + normal * 0.51));
+            const depth = Math.max(0, Math.min(1, 0.66 + (u * 0.52 + v * 0.46 - normal * 0.56) * 0.94));
             const edge = 1 - Math.sqrt(square);
-            const ring = Math.exp(-edge * 38),
-              haze = Math.exp(-edge * 7.1);
-            const rim = Math.exp(-edge * 290),
-              flare = Math.pow(sun, 9);
-            const shine = Math.exp(-edge * 65) * (1 + 2.3 * sun + 1.25 * flare);
-            const light = 0.19 + 0.88 * sun + 0.45 * flare;
-            shade[n] =
-              190 *
-              Math.max(0.15, Math.min(1.22, 0.97 + sun * 0.45 - (v + 0.12) * 0.39 - u * 0.15)) *
-              (1 - 0.62 * ring);
-            tint[n * 3] = light * (haze * 3.84 + ring * 9 + rim * 95 + shine * 11.31);
-            tint[n * 3 + 1] = light * (haze * 19.68 + ring * 46 + rim * 171 + shine * 25.23) + 2 + sun * 4;
-            tint[n * 3 + 2] = light * (haze * 54.24 + ring * 144 + rim * 227 + shine * 32.19) + 4 + sun * 7.5;
+            const rim = Math.exp(-edge * 62);
+            const shadow =
+              0.87 * Math.max(0, depth * depth * (3 - 2 * depth) * 0.86 + 0.12 * rim - 0.06 * sun);
+            const light = 0.9 * Math.exp(-edge * 5.2) * sun * sun + 0.2 * rim;
+            shade[n] = 255 * (1 - shadow);
+            tint[n * 3] = shadow * 15 + light * 64;
+            tint[n * 3 + 1] = shadow * 18 + light * 63;
+            tint[n * 3 + 2] = shadow * 18 + light * 58;
             target[n * 4 + 3] = 255;
           }
         }
@@ -205,11 +203,10 @@
             const index = lookup[n];
             const col = index % atlasWidth;
             const at = 4 * (index - col + ((col + shift) % atlasWidth));
-            const weight = shade[n] / 190;
-            const bloom = Math.min(pixels[at] / 31, 5);
-            target[n * 4] = pixels[at] * weight * 0.93 + tint[n * 3] + bloom;
-            target[n * 4 + 1] = pixels[at + 1] * weight * 1.08 + tint[n * 3 + 1] + bloom;
-            target[n * 4 + 2] = pixels[at + 2] * weight * 1.18 + tint[n * 3 + 2] + bloom;
+            const weight = shade[n] / 255;
+            target[n * 4] = pixels[at] * weight + tint[n * 3];
+            target[n * 4 + 1] = pixels[at + 1] * weight + tint[n * 3 + 1];
+            target[n * 4 + 2] = pixels[at + 2] * weight + tint[n * 3 + 2];
           }
           view.putImageData(output, 0, 0);
         };
@@ -374,7 +371,7 @@
     const active = [];
     for (const pin of pins) {
       if (pin.y > bottom - 8 || pin.x < bounds.left - 10 || pin.x > bounds.right + 20) continue;
-      if (active.some((other) => distanceTo(pin, other) < width * (mobile ? 0.205 : 0.145))) continue;
+      if (active.some((other) => distanceTo(pin, other) < Math.max(24, width * 0.078))) continue;
       if (active.length >= (full.open ? 7 : mobile ? 3 : 4)) break;
       const half = pin.name.length * 6.2 + 24;
       const low = pin.y > buttons.top - box.top - 32;
@@ -385,9 +382,14 @@
       const touchesButtons =
         x + half + 8 >= buttons.left - box.left && x - half - 8 <= buttons.right - box.left;
       const safeBottom = touchesButtons ? buttons.top - box.top - 29 : bottom - 42;
-      const y = Math.max(22, Math.min(safeBottom, pin.y - (mobile ? 31 : 23)));
+      const captionSpace = mobile ? 31 : 23;
+      let y = Math.max(22, Math.min(safeBottom, pin.y - captionSpace));
+      // Clustered exits on a small map can share the same side of the dial.
+      const crowded = (at) =>
+        placed.some((p) => Math.abs(at - p.y) < 47 && Math.abs(x - p.x) < half + p.half + 12);
+      if (crowded(y)) y = Math.min(safeBottom, pin.y + captionSpace);
       if (x + half > bounds.right || y > bottom - 32 || Math.hypot(pin.x - x, pin.y - y) < half - 2) continue;
-      if (placed.some((p) => Math.abs(y - p.y) < 47 && Math.abs(x - p.x) < half + p.half + 12)) continue;
+      if (crowded(y)) continue;
       placed.push({ x, y, half });
       pin.label = { x, y };
       pin.button.style.left = x + 'px';
@@ -429,47 +431,48 @@
     context.fillStyle = fill;
     context.fill();
   }
+  function mapInk() {
+    return document.documentElement.dataset.theme === 'ink' ? '#eae5d6' : '#3a403b';
+  }
+  document.addEventListener('nodepool:palette', () => {
+    if (!width) return;
+    paintBase();
+    paint();
+  });
   function paintBase() {
     lines.clearRect(-offset, -offset, width + offset * 2, width + offset * 2);
     lines.save();
     lines.lineCap = 'round';
-    // A pair of fine orbital traces dip behind the illuminated horizon.
+    // Clip the far side of the orbit against the disc, so the dial remains legible.
+    const ink = mapInk();
     lines.save();
     lines.translate(width / 2, width / 2);
     lines.rotate(-0.43);
-    const track = lines.createLinearGradient(-width * 0.68, 0, width * 0.68, 0);
-    track.addColorStop(0, '#579eff28');
-    track.addColorStop(0.18, '#488aff7a');
-    track.addColorStop(0.52, '#56cfff16');
-    track.addColorStop(0.92, '#52b4ff7a');
-    track.addColorStop(1, '#69c8ff12');
-    lines.strokeStyle = track;
-    lines.lineWidth = 0.85;
     lines.beginPath();
-    lines.ellipse(0, 0, width * 0.667, width * 0.182, 0, -0.77, Math.PI + 0.77);
+    lines.rect(-width, -width, width * 2, width * 2);
+    lines.moveTo(width / 2, 0);
+    lines.arc(0, 0, width / 2, 0, tau);
+    lines.clip('evenodd');
+    lines.strokeStyle = ink;
+    lines.lineWidth = 0.9;
+    lines.globalAlpha = 0.44;
+    lines.beginPath();
+    lines.ellipse(0, 0, width * 0.673, width * 0.205, 0, 0, tau);
     lines.stroke();
-    lines.rotate(0.035);
-    lines.setLineDash([1.5, 7]);
+    lines.setLineDash([1, 6]);
     lines.beginPath();
-    lines.ellipse(0, 0, width * 0.661, width * 0.205, 0, -0.75, Math.PI + 0.75);
+    lines.ellipse(0, 0, width * 0.69, width * 0.219, 0, 0, tau);
     lines.stroke();
     lines.restore();
-    // Fine paths behind the moving light pulses.
     arcs.forEach((arc, index) => {
       const { a, b, x, y, color } = arc;
       const hot = highlighted && (a.code === highlighted || b.code === highlighted);
       lines.beginPath();
       lines.moveTo(a.x, a.y);
       lines.quadraticCurveTo(x, y, b.x, b.y);
-      lines.globalAlpha = highlighted ? (hot ? 0.96 : 0.16) : index < 4 ? 0.85 : 0.55;
+      lines.globalAlpha = highlighted ? (hot ? 1 : 0.19) : index < 4 ? 0.97 : 0.73;
       lines.strokeStyle = color;
-      lines.lineWidth = hot ? 2.3 : index < 4 ? 1.3 : 0.85;
-      lines.shadowColor = color;
-      lines.shadowBlur = 5 * scale;
-      lines.stroke();
-      lines.globalAlpha *= 0.17;
-      lines.shadowBlur = 0;
-      lines.lineWidth *= 3;
+      lines.lineWidth = hot ? 2.5 : index < 4 ? 1.55 : 1.05;
       lines.stroke();
     });
     lines.restore();
@@ -481,25 +484,19 @@
         lines.moveTo(x, y);
         lines.lineTo(label.x, label.y);
         lines.lineWidth = 1;
-        lines.strokeStyle = '#9edfff90';
+        lines.strokeStyle = '#f55425';
         lines.stroke();
       }
-      const radius = label ? 4.4 : 2.4;
-      const glow = lines.createRadialGradient(x, y, 0, x, y, 6 * radius);
-      glow.addColorStop(0, '#b0fcff');
-      glow.addColorStop(0.17, '#25d7ffb8');
-      glow.addColorStop(0.48, '#1384ff57');
-      glow.addColorStop(1, '#177dff00');
-      dot(lines, x, y, 6 * radius, glow);
+      const radius = label ? 4.5 : 2.65;
+      dot(lines, x, y, radius + 1.6, '#fff8e4');
+      dot(lines, x, y, radius, '#f44010');
       if (label) {
-        dot(lines, x, y, radius * 2.65, '#1ccbf222');
-        lines.strokeStyle = highlighted === code ? '#fff' : '#62f1ffba';
-        lines.lineWidth = 1;
+        lines.beginPath();
+        lines.arc(x, y, radius * 2.18, 0, tau);
+        lines.strokeStyle = '#ff4a14';
+        lines.lineWidth = highlighted === code ? 2 : 1;
         lines.stroke();
       }
-      lines.shadowBlur = scale * 7;
-      lines.shadowColor = '#3ce8ff';
-      dot(lines, x, y, radius, label ? 'white' : '#99ffff');
       lines.restore();
     }
   }
@@ -516,7 +513,7 @@
     ctx.drawImage(still, 0, 0);
     ctx.setTransform(scale, 0, 0, scale, offset * scale, offset * scale);
     ctx.save();
-    ctx.globalCompositeOperation = 'lighter';
+
     arcs.forEach((arc, i) => {
       if (highlighted && highlighted !== arc.a.code && highlighted !== arc.b.code) return;
       const cycle = (elapsed / (3400 + i * 350) + 0.16 + i * 0.333) % 1;
@@ -526,7 +523,7 @@
       const end = arcPoint(arc, Math.max(0, Math.min(1, t - direction * 0.17)));
       const trail = ctx.createLinearGradient(end.x, end.y, point.x, point.y);
       trail.addColorStop(0, arc.color + '00');
-      trail.addColorStop(1, '#abfaffdb');
+      trail.addColorStop(1, '#ff6021');
       ctx.beginPath();
       ctx.moveTo(end.x, end.y);
       for (let j = 9; j >= 0; j--) {
@@ -534,13 +531,13 @@
         ctx.lineTo(tail.x, tail.y);
       }
       ctx.strokeStyle = trail;
-      ctx.shadowColor = arc.color;
-      ctx.shadowBlur = scale * 6;
+
       ctx.lineWidth = i < 4 ? 2 : 1.2;
       ctx.stroke();
-      dot(ctx, point.x, point.y, i < 4 ? 1.9 : 1.3, '#d9ffff');
+      dot(ctx, point.x, point.y, i < 4 ? 3.3 : 2.4, '#f54b1a');
+      dot(ctx, point.x, point.y, i < 4 ? 1.6 : 1.1, '#fffae8');
     });
-    ctx.shadowBlur = 0;
+
     for (let i = 0; i < pins.length; i++) {
       const pin = pins[i];
       if (!pin.label) continue;
@@ -549,7 +546,7 @@
       ctx.arc(pin.x, pin.y, 10 + 20 * t, 0, tau);
       ctx.globalAlpha = 0.53 * (1 - t) * (1 - t);
       ctx.lineWidth = 1.25;
-      ctx.strokeStyle = '#48daff';
+      ctx.strokeStyle = '#f54818';
       ctx.stroke();
     }
     ctx.restore();
